@@ -1,0 +1,38 @@
+---
+id: CMT-0574
+loai: comment-qltk
+tieu_de: kiểm tra, không ổn!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8432 · tờ ? · trang 6
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: kiểm tra, không ổn!
+mo_ta_loi: kiểm tra, không ổn!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8432'
+  nguoi: Anh.NTK
+  ngay: '2026-11-13'
+  file: 261112_8432_NLIzumiShowUnitSDLA4_MB(KAChecked).pdf
+  trang: 6
+  rect:
+  - 824.8
+  - 421.7
+  - 977.7
+  - 441.8
+  ma_phan_hoi: 261112_8432_NLIzumiShowUnitSDLA4_MB(KAChecked).pdf|6|2
+anh: []
+luat_lien_quan: []
+tags: []
+---

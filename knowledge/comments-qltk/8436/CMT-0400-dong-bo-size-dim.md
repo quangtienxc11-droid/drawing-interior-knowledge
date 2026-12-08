@@ -1,0 +1,41 @@
+---
+id: CMT-0400
+loai: comment-qltk
+tieu_de: đồng bộ size dim!
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8436 · tờ ? · trang 2
+muc: CS
+vai: KTS
+nhom: Đối chiếu chéo
+bo_nao: qc-ban-ve-ttta
+dang_loi: furniture.dong-bo-chi-tiet
+kiem_tu_dong: can-ai
+noi_dung_goc: đồng bộ size dim!
+mo_ta_loi: đồng bộ size dim!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8436'
+  nguoi: Anh.NTK
+  ngay: '2026-08-21'
+  file: 260820_8436_Tang2_KhuSanhDon&SanhThuongMai(KAChecked).pdf
+  trang: 2
+  rect:
+  - 1241.3
+  - 445.3
+  - 1382.8
+  - 465.6
+  ma_phan_hoi: 260820_8436_Tang2_KhuSanhDon&SanhThuongMai(KAChecked).pdf|2|5
+anh: []
+luat_lien_quan: []
+tags: []
+---

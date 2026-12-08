@@ -1,0 +1,41 @@
+---
+id: CMT-0515
+loai: comment-qltk
+tieu_de: tắt nét dầm!
+trang_thai: nhap
+bo_mon:
+- fitout
+hang_muc:
+- dinh-vi
+- tran
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8395 · A-08.04.103 · trang 8
+muc: CS
+vai: KTV
+nhom: Theo loại tờ
+bo_nao: qc-ban-ve-ttta
+dang_loi: thehien.tat-fur-rem-tren-mb
+kiem_tu_dong: can-ai
+noi_dung_goc: tắt nét dầm!
+mo_ta_loi: tắt nét dầm!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8395'
+  nguoi: Anh.NTK
+  ngay: '2026-08-26'
+  file: 260826_8395_ Can2PN_TopHouse(KAChecked).pdf
+  trang: 8
+  rect:
+  - 334.7
+  - 458.3
+  - 398.0
+  - 471.7
+  ma_phan_hoi: 260826_8395_ Can2PN_TopHouse(KAChecked).pdf|8|10
+anh: []
+luat_lien_quan: []
+tags: []
+---

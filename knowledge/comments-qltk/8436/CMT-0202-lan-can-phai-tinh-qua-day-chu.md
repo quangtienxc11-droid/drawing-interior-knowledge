@@ -1,0 +1,38 @@
+---
+id: CMT-0202
+loai: comment-qltk
+tieu_de: lan can phải tính qua đây chứ!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8436 · tờ ? · trang 24
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: lan can phải tính qua đây chứ!
+mo_ta_loi: lan can phải tính qua đây chứ!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8436'
+  nguoi: Anh.NTK
+  ngay: '2026-08-19'
+  file: 260815_8436_Tang1-KhuLobby_Fitout(KAChecked).pdf
+  trang: 24
+  rect:
+  - 1064.5
+  - 723.7
+  - 1306.6
+  - 743.8
+  ma_phan_hoi: 260815_8436_Tang1-KhuLobby_Fitout(KAChecked).pdf|24|36
+anh: []
+luat_lien_quan: []
+tags: []
+---
