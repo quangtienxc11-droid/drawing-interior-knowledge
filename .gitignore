@@ -1,0 +1,12 @@
+raw/*
+!raw/README.md
+!raw/MANIFEST.csv
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+~$*
+*.bak
+*.dwl
+*.dwl2

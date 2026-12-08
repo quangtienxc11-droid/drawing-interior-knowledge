@@ -1,0 +1,19 @@
+# Luật mẫu (ví dụ trong skill qc-rut-luat). Còn nháp: chạy bóng trong tool rồi mới chuyển sang rules/learned/.
+hop_dong: rut-luat/v1
+bo_nao: ai-vatlieu
+dang: vatlieu.ma-khong-dinh-nghia
+skill: qc-rut-luat
+ban: 0.1.0
+giai_thich: "Mã WD-xx/ST-xx trên mặt bằng 1xx không có ở bảng vật liệu tờ 002"
+tu_ban_ghi: []
+luat:
+  ten: "Mã vật liệu trên mặt bằng phải có ở bảng vật liệu tờ 002"
+  kiem: tag_has_definition
+  can_cu: "DES-03-13 tờ 002"
+  vai: KTV
+  sua: "Bổ sung mã {codes} vào bảng vật liệu tờ 002"
+  giai_doan: [DD, CD]
+  tham_so:
+    mau_ma: '^(WD|ST|MT|PT)-\d{2}[a-z]?$'
+    so_to: ["100-199"]
+    dinh_nghia_o: ["002"]

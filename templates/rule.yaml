@@ -1,0 +1,21 @@
+# Luật QC đã rút, cùng định dạng ket-qua.json của hợp đồng rut-luat/v1
+# (skill qc-rut-luat). Lưu ở rules/drafts/ khi còn nháp, chuyển sang
+# rules/learned/ khi đã chạy bóng và được duyệt.
+hop_dong: rut-luat/v1
+bo_nao: ai-vatlieu
+dang: vatlieu.ma-khong-dinh-nghia
+skill: qc-rut-luat
+ban: 0.1.0
+giai_thich: "Vì sao luật này bắt đúng các ví dụ lỗi và bỏ các ví dụ không phải lỗi"
+tu_ban_ghi: []              # ID bản ghi tri thức làm căn cứ: LL-0001, CMT-0003…
+luat:
+  ten: "Tên luật"
+  kiem: tag_has_definition  # một hàm có sẵn trong tool: sheet_has_text, sheet_forbids_text, tag_has_definition, red_short_codes_defined, material_tags_defined
+  can_cu: "DES-03-13 tờ 002"
+  vai: KTV
+  sua: "Bổ sung mã {codes} vào bảng vật liệu tờ 002"
+  giai_doan: [DD, CD]
+  tham_so:
+    mau_ma: '^(WD|ST|MT|PT)-\d{2}[a-z]?$'
+    so_to: ["100-199"]
+    dinh_nghia_o: ["002"]

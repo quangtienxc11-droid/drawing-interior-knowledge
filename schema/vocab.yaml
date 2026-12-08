@@ -1,0 +1,98 @@
+# Từ điển giá trị cho phép trong frontmatter của mọi bản ghi tri thức.
+# tools/kb.py đọc file này để kiểm hợp lệ. Muốn thêm giá trị mới: sửa ở đây,
+# ghi lý do trong commit, rồi chạy `python tools/kb.py validate`.
+# Mã giá trị khớp với tool QC TTTA và các skill qc-ai / qc-ban-ve-ttta / qc-rut-luat.
+
+version: 0.1.0
+
+loai:                     # loại bản ghi → thư mục và tiền tố ID
+  lesson:       {prefix: LL,  thu_muc: knowledge/lessons,       mo_ta: "Lesson learned, kinh nghiệm rút ra"}
+  comment-qltk: {prefix: CMT, thu_muc: knowledge/comments-qltk, mo_ta: "Comment của QLTK/QLKT/CĐT trên bản vẽ"}
+  checklist:    {prefix: CL,  thu_muc: knowledge/checklists,    mo_ta: "Một mục kiểm trong checklist QC"}
+  tieu-chuan:   {prefix: STD, thu_muc: knowledge/standards,     mo_ta: "Điều khoản tiêu chuẩn, quy chuẩn, quy định nội bộ"}
+
+trang_thai:               # vòng đời bản ghi
+  - nhap                  # mới nhập, chưa ai duyệt
+  - da-duyet              # BIM Manager / QLKT đã xác nhận nội dung đúng
+  - loai-bo               # sai hoặc lỗi thời, giữ lại để tra cứu lịch sử
+
+bo_mon:
+  - fitout
+  - furniture
+  - kien-truc
+  - ket-cau
+  - mep
+  - pccc
+  - ffe
+  - trang-tri
+  - chung                 # thống nhất chung, khung tên, bìa, danh mục
+
+hang_muc:
+  - khung-ten
+  - bia-danh-muc          # 000, 001
+  - ky-hieu-quy-uoc       # 002, 003
+  - dinh-vi               # 101
+  - hien-trang            # 102, 103
+  - vach                  # 104-106, 201, 301, 302
+  - san                   # 107, 303
+  - tran                  # 110-112, 304
+  - cua                   # 104, 305.x
+  - wc                    # 306.x
+  - cau-thang             # 307.x
+  - fur-co-dinh           # J-, 400
+  - fur-roi               # LF-, 500
+  - trang-tri             # 600: đèn trang trí, artwork, bảng chữ
+  - rem-tham
+  - den-chieu-sang        # 113-116
+  - pccc                  # 116-118
+  - dieu-hoa              # 119
+  - dien                  # 120-122
+  - vat-lieu
+  - kich-thuoc
+  - revision
+  - khac
+
+giai_doan: [SD, DD, CD]
+
+# Mức độ theo qc.json của tool QC (DES-03-13 mục 9)
+muc:
+  NT: "Nghiêm trọng"
+  CS: "Cần sửa"
+  LR: "Cần làm rõ"
+  KN: "Khuyến nghị"
+  NP: "Ngoài phạm vi"
+
+vai: ["Chủ trì", "QLKT", "KTS", "KTV"]
+
+# Bộ não của tool QC sẽ dùng bản ghi này (qc-rut-luat gom theo bo_nao + dang_loi)
+bo_nao:
+  - luat-cung             # kiểm được bằng luật cứng (chữ, mã, khung tên, số tờ)
+  - ai-vatlieu
+  - ai-pccc
+  - ai-giacong
+  - ai-y-do
+  - qc-ban-ve-ttta        # kiến thức chung cho người/AI QC, chưa gán bộ não cụ thể
+
+# Khả năng tự động hoá việc kiểm
+kiem_tu_dong:
+  - co-the                # đọc được từ chữ/mã/khung tên → ứng viên luật cứng
+  - can-ai                # cần phán đoán hình học, thẩm mỹ, gia công
+  - thu-cong              # chỉ người kiểm được
+  - da-co-luat            # đã có luật trong rules/learned hoặc rules.yaml của tool
+
+# Trạng thái xử lý comment (khớp qc-finding.schema.json)
+trang_thai_xu_ly: ["Mở", "Đã sửa", "Chưa sửa", "Sửa sai", "Không phải lỗi"]
+
+nguon_loai:
+  - comment-qltk
+  - comment-cdt
+  - qc-noi-bo
+  - hop-du-an
+  - su-co-cong-truong
+  - kinh-nghiem-ca-nhan
+  - tieu-chuan
+
+# Mã tờ hợp lệ: 000-699, có thể kèm .x (305.2) và chữ cái (108A)
+ma_to_regex: '^[0-6]\d{2}(\.\d+)?[A-Z]?$'
+# dang_loi: <nhóm>.<tên-ngắn> viết thường không dấu, ví dụ vatlieu.ma-khong-dinh-nghia
+dang_loi_regex: '^[a-z0-9]+(\.[a-z0-9-]+)+$'

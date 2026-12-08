@@ -1,0 +1,288 @@
+{
+  "tao_luc": "2026-12-08",
+  "so_ban_ghi": 6,
+  "ban_ghi": [
+    {
+      "id": "CL-0001",
+      "loai": "checklist",
+      "tieu_de": "Mã số tờ trong khung tên đủ 3 cấp và đúng dấu phân cách",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "khung-ten"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [],
+      "muc": "CS",
+      "vai": "KTV",
+      "bo_nao": "luat-cung",
+      "dang_loi": "chung.ma-to-sai-dinh-dang",
+      "kiem_tu_dong": "co-the",
+      "cau_hoi": "Mã số tờ có đủ 3 cấp [Tầng]-[Khu].[Số tờ] không?",
+      "cach_kiem": "Đọc ô mã bản vẽ trong khung tên từng tờ, so mẫu F1-LB.101; đối chiếu với tờ 001",
+      "dat_khi": "Khớp regex ^[A-Z0-9]+-[A-Z0-9]+\\.\\d{3}(\\.\\d+)*$",
+      "mo_ta_loi": "Thiếu cấp hoặc sai dấu phân cách",
+      "cach_sua": "Sửa mã tờ trong khung tên và tờ 001",
+      "can_cu": [
+        "DES-03-13 Thống nhất chung điều 07"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "",
+        "ngay": "2026-12-08",
+        "file": ""
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [],
+      "path": "knowledge/checklists/CL-0001-ma-so-to-dung-mau.md",
+      "noi_dung": "## Hướng dẫn kiểm\nLiên quan [STD-0001](../standards/STD-0001-ma-so-to-du-3-cap.md)."
+    },
+    {
+      "id": "CMT-0001",
+      "loai": "comment-qltk",
+      "tieu_de": "[Ví dụ] Thiếu kích thước tổng tủ trên mặt đứng J-301",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh",
+        "kich-thuoc"
+      ],
+      "giai_doan": [
+        "CD"
+      ],
+      "ma_to": [
+        "400"
+      ],
+      "vi_tri": "F1-MR.401 · tag J-301, mặt đứng A",
+      "muc": "CS",
+      "vai": "KTS",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "giacong.thieu-kich-thuoc-tong",
+      "kiem_tu_dong": "can-ai",
+      "noi_dung_goc": "Bổ sung DIM tổng cao/rộng/sâu cho J-301, xưởng không đo được.",
+      "mo_ta_loi": "Mặt đứng tủ cố định chỉ có kích thước chia khoang, thiếu kích thước tổng",
+      "cach_sua": "Thêm dim tổng 3 chiều trên mặt đứng và mặt bằng tủ",
+      "trang_thai_xu_ly": "Đã sửa",
+      "can_cu": [
+        "PL02 vật dụng cố định"
+      ],
+      "nguon": {
+        "loai": "comment-qltk",
+        "du_an": "VI-DU",
+        "dot": "Đợt 1",
+        "lan_qc": "L1",
+        "nguoi": "",
+        "ngay": "2026-12-08",
+        "file": ""
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "vi-du"
+      ],
+      "path": "knowledge/comments-qltk/VI-DU/CMT-0001-vi-du-thieu-kich-thuoc-tong-tu.md",
+      "noi_dung": "## Ghi chú thêm\nBản ghi mẫu minh hoạ cách nhập comment. Xoá thư mục `VI-DU/` khi đã có comment thật."
+    },
+    {
+      "id": "LL-0001",
+      "loai": "lesson",
+      "tieu_de": "Len chân tường chỉ tag một mã SK, vật liệu đưa vào ghi chú",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "san",
+        "vat-lieu"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "107"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "bo_nao": "ai-vatlieu",
+      "dang_loi": "vatlieu.len-chan-tuong-hai-ma",
+      "kiem_tu_dong": "co-the",
+      "mo_ta_loi": "Trên MB hoàn thiện sàn, len chân tường bị tag hai mã riêng (mã vật liệu + mã quy cách)",
+      "cach_sua": "Gộp thành một mã SK, vật liệu đưa vào ghi chú",
+      "can_cu": [
+        "DES-03-13 tờ 107",
+        "PL01 MB hoàn thiện sàn"
+      ],
+      "nguon": {
+        "loai": "qc-noi-bo",
+        "du_an": "",
+        "nguoi": "Ví dụ trong skill qc-ban-ve-ttta, bảng 9.2",
+        "ngay": "2026-12-08",
+        "file": ""
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "len-chan-tuong",
+        "SK"
+      ],
+      "path": "knowledge/lessons/LL-0001-len-chan-tuong-gop-mot-ma-sk.md",
+      "noi_dung": "## Bối cảnh\nLỗi gặp ở khu WC, trục C-D, tờ 107.\n\n## Dấu hiệu nhận biết\nCạnh một đường len có hai tag cạnh nhau, một tag mã vật liệu (ST-, WD-…) và một tag SK.\n\n## Bài học / cách phòng ngừa\n- Một đường len chỉ một tag SK-xx; bảng 002 định nghĩa SK-xx kèm vật liệu và quy cách."
+    },
+    {
+      "id": "LL-0002",
+      "loai": "lesson",
+      "tieu_de": "Mọi ghi chú 'xem bảng/tờ…' phải trỏ tới tờ có thật trong danh mục 001",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "bia-danh-muc",
+        "tran"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "001",
+        "111"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "bo_nao": "luat-cung",
+      "dang_loi": "thamchieu.to-khong-ton-tai",
+      "kiem_tu_dong": "co-the",
+      "mo_ta_loi": "Tờ 111 ghi 'xem bảng thống kê vật liệu' nhưng hồ sơ không có tờ này",
+      "cach_sua": "Bổ sung tờ được tham chiếu vào hồ sơ và 001, hoặc sửa ghi chú trỏ đúng tờ",
+      "can_cu": [
+        "DES-03-13 tờ 001"
+      ],
+      "nguon": {
+        "loai": "qc-noi-bo",
+        "du_an": "",
+        "nguoi": "Ví dụ trong skill qc-ban-ve-ttta, Bước 1",
+        "ngay": "2026-12-08",
+        "file": ""
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "tham-chieu"
+      ],
+      "path": "knowledge/lessons/LL-0002-tham-chieu-toi-to-khong-ton-tai.md",
+      "noi_dung": "## Dấu hiệu nhận biết\nChữ \"XEM BẢNG\", \"XEM TỜ\", \"SEE DWG\", \"REFER TO\" kèm tên hoặc mã tờ không có trong 001.\n\n## Bài học / cách phòng ngừa\n- Khi xoá hoặc gộp tờ, tìm toàn bộ ghi chú tham chiếu tới tờ đó (CAD: lệnh FIND trên cả bộ)."
+    },
+    {
+      "id": "STD-0001",
+      "loai": "tieu-chuan",
+      "tieu_de": "Mã số bản vẽ luôn đủ 3 cấp [Tầng]-[Khu].[Số tờ]",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "khung-ten",
+        "bia-danh-muc"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [],
+      "muc": "CS",
+      "vai": "KTV",
+      "bo_nao": "luat-cung",
+      "dang_loi": "chung.ma-to-sai-dinh-dang",
+      "kiem_tu_dong": "co-the",
+      "van_ban": "DES-03-13",
+      "phien_ban": "261107",
+      "dieu_khoan": "Thống nhất chung điều 07",
+      "hieu_luc": "2026-11-11",
+      "trich_dan": "Mã số bản vẽ luôn đủ 3 cấp [Tầng]-[Khu].[Số tờ], kể cả dự án 1 tầng/1 khu: ví dụ F1-LB.101; furniture F1-MR.401, F1-MR.400.301.",
+      "mo_ta_loi": "Thiếu cấp tầng hoặc khu, hoặc sai dấu phân cách (gạch ngang giữa tầng–khu, dấu chấm trước số tờ)",
+      "cach_sua": "Sửa mã trong khung tên và tờ 001 cho khớp mẫu F1-LB.101",
+      "can_cu": [
+        "DES-03-13 Thống nhất chung điều 07"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích từ skill qc-ban-ve-ttta (bản DD-261126)",
+        "ngay": "2026-12-08",
+        "file": ""
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "ma-so-ban-ve",
+        "khung-ten"
+      ],
+      "path": "knowledge/standards/STD-0001-ma-so-to-du-3-cap.md",
+      "noi_dung": "## Diễn giải\nÁp cho mọi tờ trong bộ, kể cả dự án một tầng một khu. Kiểm được tự động bằng regex trên ô mã bản vẽ của khung tên."
+    },
+    {
+      "id": "STD-0002",
+      "loai": "tieu-chuan",
+      "tieu_de": "Kích thước chẵn số: định vị thiết bị trần bội số 50 mm, chi tiết bội số 5 mm",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "furniture"
+      ],
+      "hang_muc": [
+        "kich-thuoc",
+        "tran"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "112",
+        "113"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "kichthuoc.le-khong-duyet",
+      "kiem_tu_dong": "can-ai",
+      "van_ban": "DES-03-13",
+      "phien_ban": "261107",
+      "dieu_khoan": "Thống nhất chung điều 09",
+      "hieu_luc": "2026-11-11",
+      "trich_dan": "Định vị thiết bị trần bội số 50 mm; kích thước chi tiết bội số 5 mm. Được lẻ khi chia đều (EQ), theo module vật liệu/trần hoặc kết cấu hiện trạng; kích thước lẻ ngoài các trường hợp này phải có QLKT duyệt.",
+      "mo_ta_loi": "Kích thước lẻ không có lý do và không có QLKT duyệt",
+      "cach_sua": "Làm chẵn theo bội số, hoặc ghi EQ / lý do module, hoặc xin QLKT duyệt",
+      "can_cu": [
+        "DES-03-13 Thống nhất chung điều 09"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích từ skill qc-ban-ve-ttta (bản DD-261126)",
+        "ngay": "2026-12-08",
+        "file": ""
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "kich-thuoc"
+      ],
+      "path": "knowledge/standards/STD-0002-kich-thuoc-chan-so.md",
+      "noi_dung": "## Diễn giải\nTrên PDF chỉ đọc được số kích thước; xác định \"có lý do hợp lệ\" cần phán đoán nên xếp `can-ai`."
+    }
+  ]
+}
