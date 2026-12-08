@@ -1,0 +1,38 @@
+---
+id: CMT-0626
+loai: comment-qltk
+tieu_de: kéo ra lấy hết ban công!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8432 · tờ ? · trang 14
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: kéo ra lấy hết ban công!
+mo_ta_loi: kéo ra lấy hết ban công!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8432'
+  nguoi: Anh.NTK
+  ngay: '2026-11-13'
+  file: 261112_8432_NLIzumiShowUnitSDLA4_MB(KAChecked).pdf
+  trang: 14
+  rect:
+  - 780.4
+  - 302.1
+  - 951.1
+  - 319.9
+  ma_phan_hoi: 261112_8432_NLIzumiShowUnitSDLA4_MB(KAChecked).pdf|14|7
+anh: []
+luat_lien_quan: []
+tags: []
+---

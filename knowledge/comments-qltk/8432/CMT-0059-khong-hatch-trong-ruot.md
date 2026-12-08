@@ -1,0 +1,44 @@
+---
+id: CMT-0059
+loai: comment-qltk
+tieu_de: không hatch trong ruột!
+trang_thai: nhap
+bo_mon:
+- furniture
+hang_muc:
+- fur-co-dinh
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8432 · F1.J-103 · trang 8
+muc: CS
+vai: KTV
+nhom: Theo loại tờ
+bo_nao: qc-ban-ve-ttta
+dang_loi: thehien.hatch-ruot-tu
+kiem_tu_dong: can-ai
+noi_dung_goc: 'không hatch
+
+
+  trong ruột!'
+mo_ta_loi: không hatch trong ruột!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8432'
+  nguoi: Anh.NTK
+  ngay: '2026-12-07'
+  file: 20261127_8432_NLG-Izumi-Show-Unit_LA4-SD02-1_BuiltinFur(KAChecked).pdf
+  trang: 8
+  rect:
+  - 124.0
+  - 15.4
+  - 179.8
+  - 37.8
+  ma_phan_hoi: 20261127_8432_NLG-Izumi-Show-Unit_LA4-SD02-1_BuiltinFur(KAChecked).pdf|8|33
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

@@ -1,0 +1,39 @@
+---
+id: CMT-0097
+loai: comment-qltk
+tieu_de: vẽ cùng tỷ lệ, bố cục thẳng hàng để so sánh!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8432 · F2.J-401 · trang 2
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: vẽ cùng tỷ lệ, bố cục thẳng hàng để so sánh!
+mo_ta_loi: vẽ cùng tỷ lệ, bố cục thẳng hàng để so sánh!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8432'
+  nguoi: Anh.NTK
+  ngay: '2026-12-07'
+  file: 20261207_8432_NLG-IzumiShowUnitSDLA4_BuiltinFurT2(KAChecked).pdf
+  trang: 2
+  rect:
+  - 281.4
+  - 128.2
+  - 555.4
+  - 168.5
+  ma_phan_hoi: 20261207_8432_NLG-IzumiShowUnitSDLA4_BuiltinFurT2(KAChecked).pdf|2|61
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

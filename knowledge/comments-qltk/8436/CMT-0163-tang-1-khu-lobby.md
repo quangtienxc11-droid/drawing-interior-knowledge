@@ -1,0 +1,38 @@
+---
+id: CMT-0163
+loai: comment-qltk
+tieu_de: TẦNG 1 - KHU LOBBY
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8436 · tờ ? · trang 2
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: TẦNG 1 - KHU LOBBY
+mo_ta_loi: TẦNG 1 - KHU LOBBY
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8436'
+  nguoi: Anh.NTK
+  ngay: '2026-08-19'
+  file: 260815_8436_Tang1-KhuLobby_Fitout(KAChecked).pdf
+  trang: 2
+  rect:
+  - 1246.8
+  - 507.1
+  - 1431.1
+  - 527.4
+  ma_phan_hoi: 260815_8436_Tang1-KhuLobby_Fitout(KAChecked).pdf|2|3
+anh: []
+luat_lien_quan: []
+tags: []
+---
