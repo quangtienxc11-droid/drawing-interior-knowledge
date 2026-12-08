@@ -1,0 +1,43 @@
+---
+id: CMT-0867
+loai: comment-qltk
+tieu_de: sắt gia cố
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+- fur-roi
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8432 · 5F2-LF.502 · trang 3
+muc: CS
+vai: KTS
+nhom: Theo loại tờ
+bo_nao: ai-giacong
+dang_loi: giacong.lien-ket-gia-co
+kiem_tu_dong: can-ai
+noi_dung_goc: sắt gia cố
+mo_ta_loi: sắt gia cố
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8432'
+  nguoi: Anh.NTK
+  ngay: '2026-12-04'
+  file: 261121_8432_NLG-Izumi-Show-Unit-SDLA4_LooseFur_T2(KAChecked).pdf
+  trang: 3
+  rect:
+  - 458.9
+  - 544.0
+  - 510.2
+  - 557.4
+  ma_phan_hoi: 261121_8432_NLG-Izumi-Show-Unit-SDLA4_LooseFur_T2(KAChecked).pdf|3|29
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

@@ -1,0 +1,38 @@
+---
+id: CMT-0393
+loai: comment-qltk
+tieu_de: GỖ CÙNG MÀU LM-01
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8436 · tờ ? · trang 15
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: GỖ CÙNG MÀU LM-01
+mo_ta_loi: GỖ CÙNG MÀU LM-01
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8436'
+  nguoi: Anh.NTK
+  ngay: '2026-08-20'
+  file: 260820_8436_Tang2- KhuCongCong_SanhDon_Fitout(KAChecked).pdf
+  trang: 15
+  rect:
+  - 1244.5
+  - 985.6
+  - 1431.4
+  - 1005.7
+  ma_phan_hoi: 260820_8436_Tang2- KhuCongCong_SanhDon_Fitout(KAChecked).pdf|15|11
+anh: []
+luat_lien_quan: []
+tags: []
+---

@@ -1,0 +1,38 @@
+---
+id: CMT-0316
+loai: comment-qltk
+tieu_de: vẽ chân giống MĐ chính luôn!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8436 · tờ ? · trang 8
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: vẽ chân giống MĐ chính luôn!
+mo_ta_loi: vẽ chân giống MĐ chính luôn!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8436'
+  nguoi: Anh.NTK
+  ngay: '2026-08-20'
+  file: 260817_8436_Tang1-KhuLobby_Fur(KAChecked).pdf
+  trang: 8
+  rect:
+  - 921.7
+  - 541.9
+  - 1159.7
+  - 561.9
+  ma_phan_hoi: 260817_8436_Tang1-KhuLobby_Fur(KAChecked).pdf|8|27
+anh: []
+luat_lien_quan: []
+tags: []
+---
