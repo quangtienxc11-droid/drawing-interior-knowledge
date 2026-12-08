@@ -70,9 +70,25 @@ def cat_anh(pdf_path: Path, trang: int, rect, out: Path, pad: float = 60) -> str
     return out.as_posix()
 
 
+GIAI_DOAN_RE = [("CD", r"THI CÔNG|SHOP DRAWING|CONSTRUCTION"), ("DD", r"KỸ THUẬT|DESIGN DEVELOPMENT"),
+                ("SD", r"SƠ PHÁC|CONCEPT|SCHEMATIC|Ý TƯỞNG")]
+
+
+def doc_giai_doan(text: str) -> str:
+    t = (text or "").upper()
+    for gd, pat in GIAI_DOAN_RE:
+        if re.search(pat, t):
+            return gd
+    return ""
+
+
 def trich(pdf: Path, msct: str, out_dir: Path, anh: bool) -> list[dict]:
     r = PdfReader(str(pdf))
     rows = []
+    try:
+        giai_doan = doc_giai_doan(r.pages[0].extract_text() or "")
+    except Exception:  # noqa: BLE001
+        giai_doan = ""
     for i, page in enumerate(r.pages, 1):
         try:
             text = page.extract_text() or ""
@@ -90,7 +106,7 @@ def trich(pdf: Path, msct: str, out_dir: Path, anh: bool) -> list[dict]:
                 continue
             rect = [round(float(v), 1) for v in a.get("/Rect", [0, 0, 0, 0])]
             row = {
-                "file": pdf.name, "msct": msct, "trang": i, "ma_to": ma_to,
+                "file": pdf.name, "msct": msct, "giai_doan": giai_doan, "trang": i, "ma_to": ma_to,
                 "tac_gia": tac_gia, "loai_annot": st.lstrip("/"),
                 "noi_dung": re.sub(r"[ \t]+", " ", noi_dung),
                 "rect": rect, "ngay": str(a.get("/M") or "")[2:10],
@@ -98,6 +114,7 @@ def trich(pdf: Path, msct: str, out_dir: Path, anh: bool) -> list[dict]:
             }
             if anh and row["co_nghia"]:
                 row["anh"] = cat_anh(pdf, i, rect, out_dir / "anh" / f"{pdf.stem}_p{i}_{k}.png")
+            row["stt"] = k
             rows.append(row)
     return rows
 

@@ -1,0 +1,427 @@
+# Chủ đề comment QLTK → bài học (LL) và dạng lỗi (dang_loi).
+# `kb.py import-comments` dùng `mau` (regex Python, so trên chữ thường đã bỏ dấu câu) để gắn
+# mỗi comment vào chủ đề ĐẦU TIÊN khớp, theo thứ tự trong file (chủ đề hẹp đặt trước).
+# Thêm chủ đề mới: thêm mục ở đây rồi chạy lại import-comments (comment đã nhập được gắn lại).
+# Rút từ 1.292 comment của 3 dự án 8395, 8432, 8436 (08/2026–12/2026).
+
+chu_de:
+  - dang_loi: thehien.hatch-ruot-tu
+    tieu_de: "Không hatch vật liệu trong ruột tủ trên mặt đứng, mặt cắt fur"
+    mau: 'hatch trong ruột|hatch vật liệu trong tủ|bỏ hatch trong ruột|đừng hatch trong ruột'
+    bo_mon: [furniture]
+    hang_muc: [fur-co-dinh]
+    muc: CS
+    vai: KTV
+    nhom: "Theo loại tờ"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Mặt đứng, mặt cắt tủ hatch vân gỗ, vật liệu cả phần ruột tủ (mặt trong thùng, đợt), làm bản vẽ rối và đọc nhầm vật liệu hoàn thiện"
+    cach_sua: "Chỉ hatch mặt hoàn thiện nhìn thấy (cánh, hông ngoài, đố). Ruột tủ để trắng; vân gỗ hatch đúng chiều (dọc/ngang) theo thiết kế"
+
+  - dang_loi: thehien.hatch-pham-vi-khong-trien-khai
+    tieu_de: "Hatch xám phạm vi không triển khai để phân biệt với phạm vi thiết kế"
+    mau: 'hatch phạm vi không triển khai|hach xám|thu gọn phạm vi|rút lại phạm vi|phạm vi triển khai'
+    bo_mon: [fitout]
+    hang_muc: [dinh-vi, hien-trang]
+    muc: CS
+    vai: KTV
+    nhom: "Định vị · tham chiếu"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Mặt bằng không phân biệt khu vực ngoài phạm vi hợp đồng, hoặc lấy phạm vi rộng hơn cần thiết"
+    cach_sua: "Hatch xám (đậm nhạt thống nhất) vùng không triển khai, rút khung nhìn gọn về phạm vi; ghi chú ranh giới phạm vi"
+
+  - dang_loi: thehien.hatch-loi
+    tieu_de: "Hatch vật liệu sai, đậm quá hoặc tràn vào ô cửa"
+    mau: 'lỗi hatch|hatch lỗi|ha[t]?ch.{0,20}đ[ậạ]m|hach gach|chừa trắng|hatch giống nhau|hatch cộ|hatch lại|không cần hatch|không hatch|bỏ hatch'
+    bo_mon: [fitout, furniture]
+    hang_muc: [san, vach]
+    muc: CS
+    vai: KTV
+    nhom: "Ký hiệu"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Hatch gạch, đá đậm nét, chồng lên ô cửa, không giống ký hiệu trong bảng ghi chú, hoặc hatch ở chỗ không cần"
+    cach_sua: "Dùng đúng pattern và màu nét theo bảng ký hiệu 002; hatch nét mờ; cắt hatch tại ô cửa; vùng lớn cùng vật liệu có thể chỉ bao 1 nét và ghi chú"
+
+  - dang_loi: thehien.net-chenh-cote
+    tieu_de: "Chỉ thể hiện một nét chênh cote; ở cửa chỉ có nét khi thật sự có chênh cote"
+    mau: 'chênh cote|truy cote|cote gốc'
+    bo_mon: [fitout]
+    hang_muc: [san]
+    muc: CS
+    vai: KTV
+    nhom: "Ký hiệu"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Mặt bằng có nét lạ ở ngưỡng cửa, ranh vật liệu không rõ có chênh cote hay không; thiếu cote gốc ±0.000"
+    cach_sua: "Ranh có chênh cote vẽ một nét và ghi cote; không chênh thì không vẽ nét ở cửa. Ghi rõ cote gốc ±0.000 lấy theo kiến trúc"
+
+  - dang_loi: thehien.truc-dinh-vi
+    tieu_de: "Trục định vị nét đậm, đúng tên trục kiến trúc, tỷ lệ chữ phù hợp"
+    mau: 'trục.{0,15}đậm|nét trục|trục bị chồng|tên trục|trục & chữ|trục đậm'
+    bo_mon: [fitout]
+    hang_muc: [dinh-vi]
+    muc: CS
+    vai: KTV
+    nhom: "Định vị · tham chiếu"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Trục định vị mờ, chồng nét, tên trục không khớp kiến trúc, bubble trục quá to hoặc nhỏ so với hình"
+    cach_sua: "Lấy trục từ Xref kiến trúc, nét đậm theo DES-03-14, tên khớp kiến trúc; chỉnh tỷ lệ bubble cho tất cả MB định vị"
+    can_cu: ["DES-03-13 tờ 101"]
+    luat_lien_quan: [GRID-01]
+
+  - dang_loi: thehien.tat-fur-rem-tren-mb
+    tieu_de: "Tắt fur, rèm, dầm trên MB định vị và MB trần tổng; giảm nét fur cho đỡ rối"
+    mau: 'tắt rèm|tắt fur|mbđv có fur|rèm hoặc tắt|tắt nét dầm|giảm nét|nét mờ hoặc tắt|ẩn nét|tắt fur ở mb'
+    bo_mon: [fitout]
+    hang_muc: [dinh-vi, tran]
+    muc: CS
+    vai: KTV
+    nhom: "Theo loại tờ"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "MB định vị còn hiện fur, rèm; MB trần tổng (có MEP) còn hiện fur; nét fur đậm làm rối mặt bằng"
+    cach_sua: "Theo nội dung từng loại tờ: MB định vị chỉ có trục, vách, định vị; MB trần tổng tắt fur và rèm (hoặc ghi chú rèm); fur trên MB fitout nét mờ"
+    can_cu: ["DES-03-13 tờ 101, 110"]
+
+  - dang_loi: danhmuc.gop-to-bo-cuc
+    tieu_de: "Gộp tờ, dồn hình cho gọn khi không rối (MB trần tổng + hoàn thiện trần, nhiều MĐ chung một tờ)"
+    mau: 'gộp|dồn .{0,20}(bản vẽ|tờ)|bố cục chung|gom thành|nối liền mđ|không tách ra|bỏ mb định vị|bỏ mbđv|bỏ định vị'
+    bo_mon: [fitout]
+    hang_muc: [bia-danh-muc]
+    muc: KN
+    vai: KTS
+    nhom: "Mã tờ · danh mục"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: thu-cong
+    mo_ta_loi: "Hồ sơ tách nhiều tờ ít nội dung (MB trần tổng và hoàn thiện trần riêng, MĐ một hành lang bị cắt rời)"
+    cach_sua: "Gộp khi không rối và ghi rõ ở 001 ('112 gộp vào 111'); vẽ MĐ suốt, không cắt rời; bỏ MB định vị thừa"
+    can_cu: ["DES-03-13 tờ 001 (ghi chú gộp tờ)"]
+    luat_lien_quan: []
+
+  - dang_loi: ghichu.thieu-ghi-chu-vat-lieu
+    tieu_de: "Mọi mã vật liệu, đèn, ký hiệu trên bản vẽ phải có ghi chú và khớp bảng ghi chú"
+    mau: 'thiếu ghi chú|bổ sung.{0,10}ghi chú|phải ghi chú|ghi sai|không khớp ghi chú|thiếu l-|thiếu ghi|chưa có ghi chú|ghi chú nếu|đặt tên'
+    bo_mon: [fitout, furniture]
+    hang_muc: [vat-lieu, ky-hieu-quy-uoc]
+    muc: CS
+    vai: KTV
+    nhom: "Ký hiệu"
+    bo_nao: luat-cung
+    kiem_tu_dong: co-the
+    mo_ta_loi: "Mã đèn L-05, L-08, LT-14, vật liệu, vách tiêu âm… có trên bản vẽ nhưng thiếu ghi chú hoặc ghi sai so với bảng"
+    cach_sua: "Bổ sung ghi chú cho mọi mã; đối chiếu bảng vật liệu/ký hiệu 002; bảng ghi chú fitout không dùng cho bộ fur"
+    can_cu: ["DES-03-13 tờ 002"]
+    luat_lien_quan: []
+
+  - dang_loi: maho.cua-vach-kien-truc
+    tieu_de: "Cửa, vách, tường của kiến trúc dùng ký hiệu D-00 / W0x, không đánh mã nội thất"
+    mau: 'd-00|cửa kiến trúc|cửa sổ kiến trúc|w0[a-d]|vách kiến trúc|tường bao kiến trúc'
+    bo_mon: [fitout]
+    hang_muc: [cua, vach]
+    muc: CS
+    vai: KTV
+    nhom: "Mã hoá"
+    bo_nao: luat-cung
+    kiem_tu_dong: co-the
+    mo_ta_loi: "Cửa, vách thuộc kiến trúc bị đánh mã như hạng mục nội thất, hoặc thiếu hatch sọc chéo và ghi chú tường bao kiến trúc"
+    cach_sua: "Cửa kiến trúc ký hiệu D-00; tường thấp/lan can kiến trúc W0c, W0d…; tường bao kiến trúc hatch sọc chéo kèm ghi chú"
+    can_cu: ["DES-03-13 tờ 104"]
+    luat_lien_quan: [CODE-03]
+
+  - dang_loi: kientruc.lech-mb-kien-truc
+    tieu_de: "Vị trí không điều chỉnh phải vẽ đúng MB kiến trúc; chỗ điều chỉnh phải khoanh mây"
+    mau: 'kiến trúc|mbkt|khoanh mây'
+    bo_mon: [fitout, kien-truc]
+    hang_muc: [hien-trang]
+    muc: CS
+    vai: KTS
+    nhom: "Đối chiếu chéo"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Vách, cửa, bậc, ô thang khác MB kiến trúc mà không đánh dấu; vẽ thêm vách kiến trúc không có"
+    cach_sua: "Lấy nền từ Xref kiến trúc chung; điều chỉnh thì khoanh mây ở MB kiến trúc và ghi lý do; không điều chỉnh thì giữ đúng kiến trúc"
+    can_cu: ["DES-03-13 Thống nhất chung điều 02 (một Xref chung)", "DES-03-13 điều 11 (revision)"]
+
+  - dang_loi: kichthuoc.dim-chi-chit
+    tieu_de: "Dim có chủ đích: theo module, kích thước tổng và kích thước cần sản xuất, không dim chi chít"
+    mau: 'dim chi chít|dim tè le|dim lung tung|dim nhiều|dim gì|chốt những số|không dim|dim kích thước từng module|làm tròn số|chẵn số'
+    bo_mon: [furniture, fitout]
+    hang_muc: [kich-thuoc]
+    muc: CS
+    vai: KTV
+    nhom: "Kích thước"
+    bo_nao: ai-giacong
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Mặt đứng dim dày đặc, không rõ dim để làm gì; đã cắt chi tiết vẫn dim lại ở mặt đứng; số lẻ"
+    cach_sua: "Dim kích thước tổng (không kể cập hông) và từng module; chi tiết dim ở mặt cắt; làm chẵn theo DES-03-13 điều 09"
+    can_cu: ["DES-03-13 Thống nhất chung điều 09"]
+
+  - dang_loi: doichieu.kich-thuoc-khong-khop
+    tieu_de: "Kích thước và hình vẽ phải khớp giữa MB kích thước, mặt đứng, mặt cắt và chi tiết"
+    mau: 'không khớp|khớp mb kích thước|dim khớp|khớp với mặt|phải khớp|không giống mb|vẽ mặt bên không khớp'
+    bo_mon: [fitout, furniture]
+    hang_muc: [kich-thuoc]
+    muc: NT
+    vai: KTS
+    nhom: "Đối chiếu chéo"
+    bo_nao: ai-giacong
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Mặt đứng/mặt cắt không khớp MB kích thước hoặc ký hiệu MB trần; chi tiết A, B liên quan nhưng vẽ lệch"
+    cach_sua: "Từ một kích thước gốc chỉnh lại tất cả hình liên quan; chi tiết liên quan vẽ thẳng hàng và nối lại để so"
+
+  - dang_loi: cauthang.thieu-sai-bac
+    tieu_de: "Cầu thang, bục, sân khấu: vẽ đủ bậc, đúng công thức bậc và đúng số bậc kiến trúc"
+    mau: 'cầu thang|bậc|sân khấu|ramp|tay vịn'
+    bo_mon: [fitout, kien-truc]
+    hang_muc: [cau-thang]
+    muc: NT
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: ai-giacong
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Thiếu bậc, sai số bậc so với kiến trúc, bậc cao không đúng công thức (vấp té), sân khấu cao 300 mà vẽ 3 bậc, thiếu tay vịn"
+    cach_sua: "Vẽ đủ bậc ở cả tầng trên; số bậc khớp kiến trúc; bậc ~150 (sân khấu 300 = 2 bậc); mặt cắt qua giữa bậc thể hiện cấu tạo; vẽ tay vịn"
+    can_cu: ["DES-03-13 tờ 307.x"]
+
+  - dang_loi: giacong.khoa-tu
+    tieu_de: "Xác định khóa tủ cho từng tủ; khóa riêng, không chung với tay nắm"
+    mau: '\bkhóa\b|khóa tủ|khóa riêng'
+    bo_mon: [furniture]
+    hang_muc: [fur-co-dinh]
+    muc: LR
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: ai-giacong
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Bản vẽ tủ không thể hiện có khóa hay không, vị trí khóa"
+    cach_sua: "Ghi rõ có/không khóa và chủng loại; thể hiện vị trí khóa trên mặt đứng, tách khỏi tay nắm"
+
+  - dang_loi: vatlieu.do-day-kinh
+    tieu_de: "Ghi và kiểm độ dày kính (kính ép vải, GL-xx) phù hợp cấu tạo"
+    mau: 'dày kính|kính ép vải|đầu kính'
+    bo_mon: [furniture, fitout]
+    hang_muc: [vat-lieu]
+    muc: LR
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: ai-vatlieu
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Độ dày kính ép vải, kính GL-02 không ghi hoặc không khớp khe ngàm; thanh giữ đầu kính quá nhỏ"
+    cach_sua: "Ghi độ dày kính theo spec; kiểm khe ngàm/nẹp đủ dày; thanh liên kết giữ đầu kính đủ cứng (không dùng U nhỏ)"
+
+  - dang_loi: giacong.canh-tu-mdf-profile
+    tieu_de: "Cánh tủ MDF chạy profile rồi sơn phủ, không đóng chỉ gỗ; đồng bộ profile cánh"
+    mau: 'profile|không đóng chỉ gỗ|mdf sơn|chạy profile|cnc'
+    bo_mon: [furniture]
+    hang_muc: [fur-co-dinh]
+    muc: KN
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: ai-giacong
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Cánh tủ vẽ đóng chỉ gỗ ghép từng thanh, profile mỗi tủ một kiểu, profile uốn lượn không gia công được"
+    cach_sua: "Cánh MDF 25 chạy profile CNC rồi sơn phủ hoặc dán giấy; đồng bộ một profile (vd 20x60) cho cả bộ"
+
+  - dang_loi: congnang.thanh-treo-chieu-cao
+    tieu_de: "Chiều cao thanh treo: tủ áo ≥ 1900 (đủ treo áo dài), treo khăn 1200–1400, gương tâm ~1500"
+    mau: 'thanh treo|treo áo|treo khăn|tim gương|gương treo'
+    bo_mon: [furniture, fitout]
+    hang_muc: [fur-co-dinh, wc]
+    muc: CS
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: ai-giacong
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Thanh treo áo thấp, không có khoang treo áo dài; thanh treo khăn, gương đặt quá cao"
+    cach_sua: "Thanh treo áo ~1900, có khoang áo dài; treo khăn 1200–1400; tâm gương ~1500 từ sàn"
+
+  - dang_loi: vatlieu.khu-uot-chong-am
+    tieu_de: "Tủ khu ướt (sink, vanity, bếp) dùng ván nhựa, MDF chống ẩm hoặc plywood kháng nước"
+    mau: 'chống ẩm|ván nhựa|plywood|kháng nước|cemboard|chịu nước|chống nước|lớp lót'
+    bo_mon: [furniture]
+    hang_muc: [fur-co-dinh, wc, vat-lieu]
+    muc: CS
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: ai-vatlieu
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Thùng tủ sink, nền tủ vanity, tủ bếp ghi MDF thường; ốp đá bậc thiếu lớp lót chịu nước"
+    cach_sua: "Thùng sink, nền vanity: ván nhựa hoặc plywood kháng nước; tủ bếp còn lại MDF chống ẩm; đá ốp có lớp lót cemboard/ván ép chịu nước 9–12"
+
+  - dang_loi: giacong.lien-ket-gia-co
+    tieu_de: "Thể hiện liên kết, gia cố, chống lật, khoảng hở lắp đặt khả thi khi gia công"
+    mau: 'liên kết|giằng|gia cố|chống lật|móc inox|ngàm|xương|khoảng hở|nối ván|quá khổ|bản lề|thừa xương|trục thép'
+    bo_mon: [furniture, fitout]
+    hang_muc: [fur-co-dinh, fur-roi]
+    muc: CS
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: ai-giacong
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Không vẽ móc/ngàm liên kết, giằng chân yếu, khoét sâu làm yếu chân, thiếu chống lật, khoảng hở lắp đặt quá nhỏ, tấm quá khổ ván không chia đường nối, cánh không gắn được bản lề"
+    cach_sua: "Vẽ chi tiết liên kết (móc inox, ngàm âm dương); giằng đủ tiết diện (kim loại 10x15 thay gỗ 15x20); chống lật theo PL02; chia đường nối theo khổ ván; chừa khe lắp"
+    can_cu: ["PL02 bàn 1 chân trụ, chống lật"]
+
+  - dang_loi: ydo.ty-le-theo-3d-concept
+    tieu_de: "Tỷ lệ, hình dáng, số lượng phải khớp 3D/concept; chỗ chưa rõ hỏi lại concept"
+    mau: '3d|concept|tỷ lệ không giống|tỷ lệ bồn'
+    bo_mon: [fitout, furniture]
+    hang_muc: [khac]
+    muc: LR
+    vai: KTS
+    nhom: "Đối chiếu chéo"
+    bo_nao: ai-y-do
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Mặt đứng vách, gương, gạch ốp, số múi, ghế bar… khác 3D; tự ý đổi so với concept"
+    cach_sua: "Đối chiếu 3D/mood board đã duyệt; điểm khác ghi [CẦN LÀM RÕ] hỏi concept trước khi triển khai"
+
+  - dang_loi: san.diem-duoi-ron-gach
+    tieu_de: "Điểm đuổi và ron gạch: đặt ở chỗ khuất, cân đối, thể hiện trên MB hoàn thiện sàn"
+    mau: 'đuổi|ron|chia ron|gạch|xoay dọc|thảm cuộn|lát'
+    bo_mon: [fitout]
+    hang_muc: [san, vach]
+    muc: CS
+    vai: KTV
+    nhom: "Theo loại tờ"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Điểm đuổi gạch đặt ở cửa/lối nhìn thấy, ron trần và ron vách không khớp, chia ron nát gạch, gạch khổ lớn lát vùng đổ dốc"
+    cach_sua: "Đặt điểm đuổi phía khuất, cân đối theo cửa; viên đuổi thể hiện ở MB hoàn thiện sàn; ron trần–vách khớp; thảm cuộn không kẻ caro"
+    can_cu: ["DES-03-13 tờ 107"]
+
+  - dang_loi: wc.phieu-thu-do-doc
+    tieu_de: "Kiểm phễu thu, hướng dốc sàn về phễu và va chạm dầm ở WC, ban công, sân"
+    mau: 'phễu|dốc|nước tràn|ống thoát'
+    bo_mon: [fitout, mep]
+    hang_muc: [wc, san]
+    muc: NT
+    vai: KTS
+    nhom: "Đối chiếu chéo"
+    bo_nao: ai-giacong
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Thiếu phễu sàn ban công/sân, sàn không dốc về phễu, phễu cấn dầm bê tông, dốc tắm làm nước tràn ra ngoài"
+    cach_sua: "Bố trí phễu theo ống thoát kiến trúc; ghi hướng và độ dốc về phễu; kiểm dầm dưới sàn; chặn nước khu tắm"
+
+  - dang_loi: tran.phoi-hop-den-mep
+    tieu_de: "Phối hợp trần với đèn, điều hoà, thiết bị gắn trần; thiết bị MEP do team MEP bố trí"
+    mau: 'mep|đhkk|điều hòa|thiết bị gắn trần|chỉnh khi chỉnh trần|chỉnh đèn|đèn trần|line đèn|bố trí theo đèn|đèn sân khấu|nét trần'
+    bo_mon: [fitout, mep]
+    hang_muc: [tran, den-chieu-sang, dieu-hoa]
+    muc: CS
+    vai: KTS
+    nhom: "Đối chiếu chéo"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Chỉnh trần mà không chỉnh đèn, dim liên quan; thiết bị gắn trần không lên MB trần tổng nên cấn đèn; tự bố trí thiết bị MEP"
+    cach_sua: "Chỉnh trần thì chỉnh đèn và dim theo; mọi thiết bị gắn trần lên MB trần tổng; thiết bị MEP để trống cho team MEP theo concept"
+    can_cu: ["DES-03-13 tờ 110, 113–122"]
+
+  - dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
+    tieu_de: "Đồng bộ cao độ trần, chỉ trần, chỉ vách và hốc rèm"
+    mau: 'chỉ trần|hốc rèm|cao độ|chỉ vách|trần.{0,20}bằng nhau|rèm cuộn|rèm'
+    bo_mon: [fitout]
+    hang_muc: [tran, rem-tham]
+    muc: CS
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Hai trần cạnh nhau khác cao độ làm chỉ trần lệch; hốc rèm không sát cửa, rèm ló khỏi hốc; rèm che màn hình khi mở"
+    cach_sua: "Binh cao độ trần/hốc rèm đồng bộ; chỉ trần ghi ở MBHT trần; hốc rèm sát cửa, tính khoảng gom rèm"
+
+  - dang_loi: khungten.chinh-ta-dong-bo-ten
+    tieu_de: "Khung tên: khoảng trắng trước/sau dấu '-', tên dự án và hạng mục đồng bộ, số tờ khớp danh mục"
+    mau: 'khoảng trắng|khung tên|tên da|số lượng bản vẽ|stt và tổng|lỗi word|bìa'
+    bo_mon: [chung]
+    hang_muc: [khung-ten, bia-danh-muc]
+    muc: CS
+    vai: Chủ trì
+    nhom: "Khung tên"
+    bo_nao: luat-cung
+    kiem_tu_dong: co-the
+    mo_ta_loi: "Tên hạng mục thiếu/thừa khoảng trắng quanh dấu '-', tên dự án ghi mỗi tờ một kiểu, STT và tổng số tờ không khớp 001"
+    cach_sua: "Dùng block khung tên chung; quy ước 'A - B' (cách đều hai bên dấu -); kiểm toàn bộ khung tên và 001 trước khi xuất"
+    can_cu: ["DES-03-13 khung tên, tờ 001"]
+    luat_lien_quan: [TXT-01, TB-02]
+
+  - dang_loi: cua.nguong-ban-le-chieu-mo
+    tieu_de: "Cửa: thể hiện ngạch, bản lề nét nhẹ, ghi chú chiều mở, khung đố đủ dày vách"
+    mau: 'ngạch|cánh mở|chiều mở|khung đố|khung bao cửa|tay nắm|cánh trượt|giữa cửa'
+    bo_mon: [fitout]
+    hang_muc: [cua]
+    muc: CS
+    vai: KTV
+    nhom: "Cửa · PCCC"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Không rõ ngạch đá/ngạch cửa ban công, bản lề vẽ đậm hoặc vẽ cả cửa mở vào trong, thiếu ghi chú chiều mở, khung đố không full dày vách"
+    cach_sua: "Vẽ cánh mở để thấy vật liệu ngạch; bản lề nét nhẹ; ghi chú 'chiều bản lề xem MB vách & cửa' khi không phân biệt trái/phải"
+    can_cu: ["DES-03-13 tờ 104, 305.x"]
+
+  - dang_loi: thehien.ve-thua-sai-loai-net
+    tieu_de: "Chỉ vẽ cái cần: mặt đứng thấy gì vẽ nấy, phụ kiện/thiết bị/fur nét đứt, không vẽ hình không cần"
+    mau: 'không cần vẽ|không vẽ|nét đứt|thấy gì vẽ nấy|vẽ tùm lum|nét gì|vẽ gì|không hiểu muốn vẽ'
+    bo_mon: [fitout, furniture]
+    hang_muc: [khac]
+    muc: KN
+    vai: KTV
+    nhom: "Ký hiệu"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Mặt đứng vẽ cả chi tiết khuất, nét lạ không rõ là gì, vẽ hình không cần thiết, thiết bị/fur vẽ nét liền trên MB fitout"
+    cach_sua: "Mặt đứng chỉ vẽ thấy; chi tiết bên trong để mặt cắt CD; fur, thiết bị, phụ kiện nét đứt; bỏ hình thừa"
+
+  - dang_loi: congnang.kich-thuoc-su-dung
+    tieu_de: "Kiểm kích thước công năng: quầy, bàn, ghế, giường, lối đi, số chỗ làm việc"
+    mau: 'nệm|giường|bàn cao|chiều cao mặt quầy|ghế|người làm việc|lối đi|cho 2 người|cho 4 người|tủ lạnh|máy giặt|máy hút mùi|bếp'
+    bo_mon: [furniture]
+    hang_muc: [fur-co-dinh, fur-roi]
+    muc: LR
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: ai-y-do
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Ghế không hợp bàn cao 750, quầy có bếp không cao ~900, lối đi bị cấn, giường kích thước không tiêu chuẩn, bếp không canh giữa máy hút mùi"
+    cach_sua: "Dùng kích thước chuẩn (bàn 750, quầy bếp ~900, nệm tiêu chuẩn); kiểm lối đi; canh bếp giữa chụp hút; số chỗ theo concept"
+
+  - dang_loi: vach.tieu-am-cach-am
+    tieu_de: "Vách tiêu âm, cách âm: xác định phòng có yêu cầu và ghi chú cấu tạo"
+    mau: 'tiêu âm|cách âm'
+    bo_mon: [fitout]
+    hang_muc: [vach]
+    muc: LR
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: ai-vatlieu
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Vách tiêu âm vẽ mà không ghi chú; chưa xác định phòng nào cần cách âm (hội nghị, văn phòng, phòng cô dâu)"
+    cach_sua: "Lập danh sách phòng có yêu cầu âm học; ghi chú tấm tiêu âm/cấu tạo cách âm trên MB vách và chi tiết"
+
+  - dang_loi: furniture.dong-bo-chi-tiet
+    tieu_de: "Đồng bộ chi tiết giữa các tủ, các tầng, các căn cùng loại; chỉnh theo comment đã có"
+    mau: 'đồng bộ|chỉnh theo com|giống nhau|bằng nhau|binh .{0,20}giống|sử dụng lại|chỉnh tương tự|module'
+    bo_mon: [furniture, fitout]
+    hang_muc: [fur-co-dinh]
+    muc: CS
+    vai: KTS
+    nhom: "Đối chiếu chéo"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Tủ cùng loại ở tầng 1 và tầng 2 (hoặc căn 2PN và 3PN) khác chi tiết, kích thước; comment ở bộ trước chưa áp sang bộ sau"
+    cach_sua: "Module hoá cấu tạo, dùng lại chi tiết đã duyệt; khi sửa theo comment một tủ/căn, áp cho mọi tủ/căn cùng loại"
+
+  - dang_loi: thehien.ty-le-vi-tri-mat-cat
+    tieu_de: "Chọn đúng tỷ lệ và vị trí mặt cắt để thể hiện kích thước thật và cấu tạo"
+    mau: 'tỷ lệ 1/|vẽ mặt cắt|cắt qua|view cắt|vị trí cắt|né view'
+    bo_mon: [furniture, fitout]
+    hang_muc: [fur-co-dinh]
+    muc: KN
+    vai: KTV
+    nhom: "Theo loại tờ"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Mặt cắt đặt chỗ không thấy cấu tạo; vẽ 1/5 khi không có gì đặc biệt; view cắt cầu thang không đúng vị trí"
+    cach_sua: "Đặt mặt cắt qua chỗ có cấu tạo/kích thước thật; tỷ lệ 1/10 đủ cho fur thường, 1/5 cho chi tiết đặc biệt"

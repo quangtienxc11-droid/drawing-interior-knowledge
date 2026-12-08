@@ -11,6 +11,9 @@ Lệnh:
                         Chép danh sách mã luật của tool vào schema/rules-index.json
   import-phan-hoi <file.jsonl>... [--thu]
                         Nhập phản hồi QC của tool thành bản ghi PH (bỏ qua dòng đã nhập)
+  import-comments <raw/_trich/*.jsonl>... [--bo-qua Hao.TV] [--thu]
+                        Nhập comment QLTK đã trích (tools/pdf_comments.py) thành CMT,
+                        gắn chủ đề theo schema/chu-de-comment.yaml và cập nhật bài học LL
   bundle [--out dist]   Đóng gói kb.zip + manifest.json cho tool QC tải về
   new <loai> "<tiêu đề>" [--du-an MSCT]
                         Tạo bản ghi mới từ template, tự cấp ID
@@ -56,7 +59,9 @@ EXTRA_REQUIRED = {
     "phan-hoi-qc": ["vi_tri", "danh_gia"],
 }
 # Phản hồi từ tool không mang giai đoạn
-OPTIONAL_BY_TYPE = {"phan-hoi-qc": {"giai_doan", "bo_mon"}}
+OPTIONAL_BY_TYPE = {"phan-hoi-qc": {"giai_doan", "bo_mon"}, "comment-qltk": {"giai_doan"}}
+CHU_DE_PATH = ROOT / "schema" / "chu-de-comment.yaml"
+AUTO_START, AUTO_END = "<!-- tu-dong:bat-dau -->", "<!-- tu-dong:ket-thuc -->"
 LIST_FIELDS = ["bo_mon", "hang_muc", "giai_doan", "ma_to", "can_cu", "anh",
                "luat_lien_quan", "tags"]
 RULE_FUNCS = {"sheet_has_text", "sheet_forbids_text", "tag_has_definition",
@@ -594,6 +599,197 @@ def cmd_import_phan_hoi(args) -> int:
     return 0
 
 
+# ---------------------------------------------------------------- import-comments
+def _norm(t: str) -> str:
+    return re.sub(r"[!?.\s]+", " ", str(t).lower()).strip()
+
+
+def _write_rec(path: Path, meta: dict, body: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("---\n" + _yaml_dump(meta) + "---\n" + body, encoding="utf-8")
+
+
+def cmd_import_comments(args) -> int:
+    import shutil
+    from collections import Counter
+
+    vocab = load_vocab()
+    chu_de = yaml.safe_load(CHU_DE_PATH.read_text(encoding="utf-8"))["chu_de"]
+    pats = [(c, re.compile(c["mau"])) for c in chu_de]
+    recs, errs = read_records()
+    if errs:
+        print("\n".join(errs))
+        return 1
+    rows = []
+    for f in args.files:
+        for line in Path(f).read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                rows.append(json.loads(line))
+    rows = [r for r in rows if r.get("co_nghia") and r.get("tac_gia") not in set(args.bo_qua)]
+    gd_du_an = defaultdict(Counter)
+    for r in rows:
+        if r.get("giai_doan"):
+            gd_du_an[r["msct"]][r["giai_doan"]] += 1
+
+    def theme_of(text):
+        n = _norm(text)
+        for c, rx in pats:
+            if rx.search(n):
+                return c
+        return None
+
+    existing = {(x.meta.get("nguon") or {}).get("ma_phan_hoi"): x for x in recs
+                if x.meta.get("loai") == "comment-qltk"}
+    nums = [int(x.id.split("-")[1]) for x in recs if re.fullmatch(r"CMT-\d{4}", x.id)]
+    nxt = max(nums) + 1 if nums else 1
+    by_theme = defaultdict(list)
+    them = sua = bo = 0
+    for r in rows:
+        c = theme_of(r["noi_dung"])
+        if c is None and len(_norm(r["noi_dung"])) < args.min_chu:
+            bo += 1
+            continue
+        if c:
+            by_theme[c["dang_loi"]].append(r)
+        ma = f"{r['file']}|{r['trang']}|{r.get('stt', '')}"
+        gd = r.get("giai_doan") or (gd_du_an[r["msct"]].most_common(1)[0][0] if gd_du_an[r["msct"]] else "")
+        noi_dung = r["noi_dung"].strip()
+        one_line = re.sub(r"\s+", " ", noi_dung)
+        meta = {
+            "id": None, "loai": "comment-qltk",
+            "tieu_de": one_line[:110],
+            "trang_thai": "nhap",
+            "bo_mon": (c or {}).get("bo_mon", ["chung"]),
+            "hang_muc": (c or {}).get("hang_muc", ["khac"]),
+            "giai_doan": [gd] if gd else [],
+            "ma_to": [],
+            "vi_tri": f"{r['msct']} · {r.get('ma_to') or 'tờ ?'} · trang {r['trang']}",
+            "muc": (c or {}).get("muc", "LR"),
+            "vai": (c or {}).get("vai", "KTS"),
+            "nhom": (c or {}).get("nhom"),
+            "bo_nao": (c or {}).get("bo_nao", "qc-ban-ve-ttta"),
+            "dang_loi": (c or {}).get("dang_loi"),
+            "kiem_tu_dong": (c or {}).get("kiem_tu_dong", "thu-cong"),
+            "noi_dung_goc": noi_dung,
+            "mo_ta_loi": one_line,
+            "trang_thai_xu_ly": "Mở",
+            "can_cu": [],
+            "nguon": {"loai": "comment-qltk", "du_an": r["msct"], "nguoi": r.get("tac_gia", ""),
+                      "ngay": (f"{r['ngay'][:4]}-{r['ngay'][4:6]}-{r['ngay'][6:8]}"
+                               if re.fullmatch(r"\d{8}", r.get("ngay", "")) else ""),
+                      "file": r["file"], "trang": r["trang"], "rect": r.get("rect"),
+                      "ma_phan_hoi": ma},
+            "anh": [], "luat_lien_quan": [], "tags": [] if gd == r.get("giai_doan") else ["giai-doan-suy-ra"],
+        }
+        if not gd:
+            meta["tags"] = ["giai-doan-chua-ro"]
+        if ma in existing:
+            x = existing[ma]
+            changed = False
+            for k in ("dang_loi", "bo_mon", "hang_muc", "muc", "vai", "nhom", "bo_nao", "kiem_tu_dong"):
+                # chỉ gắn lại chủ đề cho bản ghi còn nháp; bản đã duyệt giữ nguyên
+                if x.meta.get("trang_thai") == "nhap" and x.meta.get(k) != meta[k]:
+                    x.meta[k] = meta[k]
+                    changed = True
+            if changed:
+                x.meta = {k: v for k, v in x.meta.items() if v is not None}
+                if not args.thu:
+                    _write_rec(x.path, x.meta, x.body)
+                sua += 1
+            continue
+        meta["id"] = f"CMT-{nxt:04d}"
+        nxt += 1
+        meta = {k: v for k, v in meta.items() if v is not None}
+        path = (ROOT / vocab["loai"]["comment-qltk"]["thu_muc"] / slugify(r["msct"]).upper()
+                / f"{meta['id']}-{slugify(one_line, 50)}.md")
+        if not args.thu:
+            _write_rec(path, meta, "")
+        them += 1
+
+    # Bài học LL theo chủ đề
+    recs, _ = read_records()
+    ll_by_dl = {x.meta.get("dang_loi"): x for x in recs if x.meta.get("loai") == "lesson"}
+    ll_nums = [int(x.id.split("-")[1]) for x in recs if re.fullmatch(r"LL-\d{4}", x.id)]
+    ll_next = max(ll_nums) + 1 if ll_nums else 1
+    cmt_by_dl = defaultdict(list)
+    for x in recs:
+        if x.meta.get("loai") == "comment-qltk" and x.meta.get("dang_loi"):
+            cmt_by_dl[x.meta["dang_loi"]].append(x)
+    ll_new = ll_upd = 0
+    for c in chu_de:
+        dl = c["dang_loi"]
+        cm = cmt_by_dl.get(dl, [])
+        if len(cm) < args.min_ll:
+            continue
+        du_an = Counter((x.meta.get("nguon") or {}).get("du_an") for x in cm)
+        gds = sorted({g for x in cm for g in as_list(x.meta.get("giai_doan"))},
+                     key=["SD", "DD", "CD"].index)
+        quotes = []
+        seen = set()
+        for x in cm:
+            q = x.meta.get("mo_ta_loi", "")
+            if _norm(q) in seen:
+                continue
+            seen.add(_norm(q))
+            quotes.append(f"- \"{q}\" ({x.meta.get('vi_tri')}, [{x.id}](../../{rel(x.path)}))")
+            if len(quotes) >= 10:
+                break
+        auto = "\n".join([
+            AUTO_START,
+            "## Số liệu từ comment QLTK",
+            f"_Tự sinh bởi `kb.py import-comments` ngày {dt.date.today():%d/%m/%Y}; sửa phần ngoài khối này._",
+            "",
+            f"- **{len(cm)}** comment, **{len(du_an)}** dự án: "
+            + ", ".join(f"{k} ({v})" for k, v in du_an.most_common()),
+            "",
+            "### Trích comment",
+            *quotes,
+            AUTO_END,
+        ])
+        if dl in ll_by_dl:
+            x = ll_by_dl[dl]
+            body = x.body
+            if AUTO_START in body:
+                body = body[:body.index(AUTO_START)] + auto + body[body.index(AUTO_END) + len(AUTO_END):]
+            else:
+                body = body.rstrip() + "\n\n" + auto + "\n"
+            if not args.thu:
+                _write_rec(x.path, x.meta, body)
+            ll_upd += 1
+            continue
+        lid = f"LL-{ll_next:04d}"
+        ll_next += 1
+        imgs = []
+        for r in by_theme.get(dl, []):
+            src = r.get("anh")
+            if src and Path(src).exists() and len(imgs) < 2:
+                dst = ROOT / "assets" / "images" / f"{lid}_{len(imgs) + 1}.png"
+                if not args.thu:
+                    shutil.copyfile(src, dst)
+                imgs.append(rel(dst))
+        meta = {
+            "id": lid, "loai": "lesson", "tieu_de": c["tieu_de"], "trang_thai": "nhap",
+            "bo_mon": c["bo_mon"], "hang_muc": c["hang_muc"], "giai_doan": gds or ["DD", "CD"],
+            "ma_to": [], "muc": c["muc"], "vai": c["vai"], "nhom": c.get("nhom"),
+            "bo_nao": c["bo_nao"], "dang_loi": dl, "kiem_tu_dong": c["kiem_tu_dong"],
+            "mo_ta_loi": c["mo_ta_loi"], "cach_sua": c["cach_sua"], "can_cu": c.get("can_cu", []),
+            "nguon": {"loai": "comment-qltk", "du_an": "", "nguoi": "Tổng hợp từ comment QLTK",
+                      "ngay": dt.date.today(), "file": "schema/chu-de-comment.yaml"},
+            "anh": imgs, "luat_lien_quan": c.get("luat_lien_quan", []), "tags": ["tu-comment-qltk"],
+        }
+        meta = {k: v for k, v in meta.items() if v is not None}
+        img_md = "\n".join(f"![Ví dụ {i + 1}](../../{p})" for i, p in enumerate(imgs))
+        body = ("\n## Dấu hiệu nhận biết\n" + c["mo_ta_loi"] + "\n\n## Cách làm đúng\n" + c["cach_sua"]
+                + ("\n\n## Ảnh minh hoạ\n" + img_md if imgs else "") + "\n\n" + auto + "\n")
+        path = ROOT / "knowledge" / "lessons" / f"{lid}-{slugify(c['tieu_de'], 50)}.md"
+        if not args.thu:
+            _write_rec(path, meta, body)
+        ll_new += 1
+    print(f"{'(thử) ' if args.thu else ''}CMT: thêm {them}, gắn lại {sua}, bỏ {bo} comment quá ngắn "
+          f"không thuộc chủ đề. LL: tạo {ll_new}, cập nhật {ll_upd}.")
+    return 0
+
+
 # ---------------------------------------------------------------- bundle
 def cmd_bundle(args) -> int:
     """Gói cho tool QC: chỉ bản ghi đã duyệt, luật đã duyệt, ví dụ ai-*, vocab."""
@@ -692,6 +888,14 @@ def main(argv=None) -> int:
     p.add_argument("files", nargs="+")
     p.add_argument("--thu", action="store_true", help="chỉ in, không ghi file")
     p.set_defaults(fn=cmd_import_phan_hoi)
+    p = sub.add_parser("import-comments")
+    p.add_argument("files", nargs="+")
+    p.add_argument("--bo-qua", nargs="*", default=[], help="tác giả bỏ qua (vd Hao.TV)")
+    p.add_argument("--min-chu", type=int, default=15,
+                   help="comment không thuộc chủ đề phải dài tối thiểu (ký tự) mới lưu")
+    p.add_argument("--min-ll", type=int, default=3, help="số comment tối thiểu để tạo bài học")
+    p.add_argument("--thu", action="store_true")
+    p.set_defaults(fn=cmd_import_comments)
     p = sub.add_parser("bundle")
     p.add_argument("--out", default="dist")
     p.set_defaults(fn=cmd_bundle)
