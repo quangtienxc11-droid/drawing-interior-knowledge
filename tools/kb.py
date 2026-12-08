@@ -14,6 +14,9 @@ Lệnh:
   import-comments <raw/_trich/*.jsonl>... [--bo-qua Hao.TV] [--thu]
                         Nhập comment QLTK đã trích (tools/pdf_comments.py) thành CMT,
                         gắn chủ đề theo schema/chu-de-comment.yaml và cập nhật bài học LL
+  duyet <ID>... [--loai lesson] [--bo]
+                        Đổi trang_thai sang da-duyet (--bo: về lại nhap) cho các ID,
+                        hoặc mọi bản ghi của một loại
   bundle [--out dist]   Đóng gói kb.zip + manifest.json cho tool QC tải về
   new <loai> "<tiêu đề>" [--du-an MSCT]
                         Tạo bản ghi mới từ template, tự cấp ID
@@ -790,6 +793,29 @@ def cmd_import_comments(args) -> int:
     return 0
 
 
+# ---------------------------------------------------------------- duyet
+def cmd_duyet(args) -> int:
+    recs, errs = read_records()
+    if errs:
+        print("\n".join(errs))
+        return 1
+    want = set(args.ids)
+    moi = "nhap" if args.bo else "da-duyet"
+    n = 0
+    for r in recs:
+        if r.id in want or (args.loai and r.meta.get("loai") == args.loai):
+            want.discard(r.id)
+            if r.meta.get("trang_thai") != moi:
+                text = r.path.read_text(encoding="utf-8")
+                text = re.sub(r"^trang_thai: *\S+", f"trang_thai: {moi}", text, count=1, flags=re.M)
+                r.path.write_text(text, encoding="utf-8")
+                n += 1
+    if want:
+        print("Không tìm thấy:", ", ".join(sorted(want)))
+    print(f"Đã đổi {n} bản ghi sang {moi}. Chạy tiếp: python tools/kb.py index")
+    return 0
+
+
 # ---------------------------------------------------------------- bundle
 def cmd_bundle(args) -> int:
     """Gói cho tool QC: chỉ bản ghi đã duyệt, luật đã duyệt, ví dụ ai-*, vocab."""
@@ -896,6 +922,11 @@ def main(argv=None) -> int:
     p.add_argument("--min-ll", type=int, default=3, help="số comment tối thiểu để tạo bài học")
     p.add_argument("--thu", action="store_true")
     p.set_defaults(fn=cmd_import_comments)
+    p = sub.add_parser("duyet")
+    p.add_argument("ids", nargs="*")
+    p.add_argument("--loai", default="")
+    p.add_argument("--bo", action="store_true", help="bỏ duyệt, về lại nhap")
+    p.set_defaults(fn=cmd_duyet)
     p = sub.add_parser("bundle")
     p.add_argument("--out", default="dist")
     p.set_defaults(fn=cmd_bundle)
