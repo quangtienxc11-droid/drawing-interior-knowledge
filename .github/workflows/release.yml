@@ -1,0 +1,27 @@
+name: release-kb
+# Đóng gói tri thức đã duyệt thành Release để tool QC (Open PDF Studio) tải về.
+on:
+  push:
+    branches: [main]
+    paths: ["knowledge/**", "rules/learned/**", "schema/**", "tools/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - run: python tools/kb.py validate
+      - run: python tools/kb.py bundle --out dist
+      - name: Tạo Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="kb-$(date -u +%Y.%m.%d)-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" dist/kb.zip dist/manifest.json \
+            --title "$TAG" --notes "Gói tri thức tự động từ $(git rev-parse --short HEAD)"

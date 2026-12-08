@@ -7,6 +7,7 @@ Lệnh:
   examples              Xuất exports/examples/<bo_nao>.jsonl (định dạng qc-finding,
                         dùng làm examples.jsonl cho các skill ai-*)
   candidates            Liệt kê dạng lỗi đủ ngưỡng để rút luật (skill qc-rut-luat)
+  bundle [--out dist]   Đóng gói kb.zip + manifest.json cho tool QC tải về
   new <loai> "<tiêu đề>" [--du-an MSCT]
                         Tạo bản ghi mới từ template, tự cấp ID
 
@@ -345,6 +346,8 @@ def cmd_examples(args) -> int:
         return 1
     out_dir = EXPORTS / "examples"
     out_dir.mkdir(parents=True, exist_ok=True)
+    for old in out_dir.glob("*.jsonl"):  # xoá bản cũ để không lẫn ví dụ nháp
+        old.unlink()
     groups = defaultdict(list)
     for r in recs:
         m = r.meta
@@ -417,6 +420,55 @@ def cmd_candidates(args) -> int:
     return 0
 
 
+# ---------------------------------------------------------------- bundle
+def cmd_bundle(args) -> int:
+    """Gói cho tool QC: chỉ bản ghi đã duyệt, luật đã duyệt, ví dụ ai-*, vocab."""
+    import hashlib
+    import subprocess
+    import zipfile
+
+    recs, errs = read_records()
+    if errs:
+        print("\n".join(errs))
+        return 1
+    rc = cmd_examples(argparse.Namespace(ca_nhap=False))
+    if rc:
+        return rc
+    approved = [r for r in recs if r.meta.get("trang_thai") == "da-duyet"]
+    out = Path(args.out)
+    if not out.is_absolute():
+        out = ROOT / out
+    out.mkdir(parents=True, exist_ok=True)
+    try:
+        commit = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--short", "HEAD"],
+                                capture_output=True, text=True, check=True).stdout.strip()
+    except Exception:  # noqa: BLE001
+        commit = ""
+    knowledge = [{**to_jsonable(r.meta), "path": rel(r.path), "noi_dung": r.body.strip()}
+                 for r in approved]
+    zpath = out / "kb.zip"
+    with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("knowledge.json", json.dumps(knowledge, ensure_ascii=False, indent=2))
+        z.write(VOCAB_PATH, "vocab.yaml")
+        for p in sorted((EXPORTS / "examples").glob("*.jsonl")):
+            z.write(p, f"examples/{p.name}")
+        for p in sorted((RULES / "learned").glob("*.y*ml")):
+            z.write(p, f"rules/{p.name}")
+    manifest = {
+        "schema": "ttta-kb/v1",
+        "tao_luc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "commit": commit,
+        "so_ban_ghi": len(knowledge),
+        "so_luat": len(list((RULES / "learned").glob("*.y*ml"))),
+        "sha256": hashlib.sha256(zpath.read_bytes()).hexdigest(),
+    }
+    (out / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2),
+                                       encoding="utf-8")
+    print(f"Đã đóng gói {rel(zpath) if zpath.is_relative_to(ROOT) else zpath}: "
+          f"{manifest['so_ban_ghi']} bản ghi đã duyệt, {manifest['so_luat']} luật.")
+    return 0
+
+
 # ---------------------------------------------------------------- new
 def cmd_new(args) -> int:
     vocab = load_vocab()
@@ -459,6 +511,9 @@ def main(argv=None) -> int:
     p.add_argument("--min", type=int, default=3, help="số bản ghi tối thiểu (mặc định 3)")
     p.add_argument("--min-du-an", type=int, default=2, help="số dự án tối thiểu (mặc định 2)")
     p.set_defaults(fn=cmd_candidates)
+    p = sub.add_parser("bundle")
+    p.add_argument("--out", default="dist")
+    p.set_defaults(fn=cmd_bundle)
     p = sub.add_parser("new")
     p.add_argument("loai")
     p.add_argument("tieu_de")

@@ -10,3 +10,4 @@ Thumbs.db
 *.bak
 *.dwl
 *.dwl2
+dist/
