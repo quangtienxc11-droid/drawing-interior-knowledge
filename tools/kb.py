@@ -448,7 +448,7 @@ def cmd_candidates(args) -> int:
         found += ok
         kinds = sorted({str(r.meta.get("kiem_tu_dong")) for r in rs})
         lines.append(f"| {bo_nao} | `{dang}` | {len(rs)} | {len(du_an)} | {'✅' if ok else '—'} | "
-                     f"{', '.join(kinds)} | {', '.join(r.id for r in rs)} |")
+                     f"{', '.join(kinds)} | {', '.join(r.id for r in rs[:8])}{' …' if len(rs) > 8 else ''} |")
     # Nguồn ④: luật cứng bị người QC đánh giá khác "Đúng"
     idx = load_rules_index()
     per_rule = defaultdict(lambda: defaultdict(int))
