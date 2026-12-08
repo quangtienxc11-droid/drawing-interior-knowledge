@@ -7,6 +7,10 @@ Lệnh:
   examples              Xuất exports/examples/<bo_nao>.jsonl (định dạng qc-finding,
                         dùng làm examples.jsonl cho các skill ai-*)
   candidates            Liệt kê dạng lỗi đủ ngưỡng để rút luật (skill qc-rut-luat)
+  sync-rules <rules.yaml>
+                        Chép danh sách mã luật của tool vào schema/rules-index.json
+  import-phan-hoi <file.jsonl>... [--thu]
+                        Nhập phản hồi QC của tool thành bản ghi PH (bỏ qua dòng đã nhập)
   bundle [--out dist]   Đóng gói kb.zip + manifest.json cho tool QC tải về
   new <loai> "<tiêu đề>" [--du-an MSCT]
                         Tạo bản ghi mới từ template, tự cấp ID
@@ -37,6 +41,7 @@ KNOWLEDGE = ROOT / "knowledge"
 RULES = ROOT / "rules"
 EXPORTS = ROOT / "exports"
 TEMPLATES = ROOT / "templates"
+RULES_INDEX = ROOT / "schema" / "rules-index.json"
 
 FM_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n?(.*)$", re.S)
 
@@ -48,13 +53,16 @@ EXTRA_REQUIRED = {
     "comment-qltk": ["noi_dung_goc", "vi_tri", "trang_thai_xu_ly"],
     "checklist": ["cau_hoi"],
     "tieu-chuan": ["van_ban", "dieu_khoan"],
+    "phan-hoi-qc": ["vi_tri", "danh_gia"],
 }
+# Phản hồi từ tool không mang giai đoạn
+OPTIONAL_BY_TYPE = {"phan-hoi-qc": {"giai_doan", "bo_mon"}}
 LIST_FIELDS = ["bo_mon", "hang_muc", "giai_doan", "ma_to", "can_cu", "anh",
                "luat_lien_quan", "tags"]
 RULE_FUNCS = {"sheet_has_text", "sheet_forbids_text", "tag_has_definition",
               "red_short_codes_defined", "material_tags_defined"}
 # Chỉ lesson và comment là "lần gặp lỗi thật"; tiêu chuẩn/checklist không tính vào cụm
-OCCURRENCE_TYPES = {"lesson", "comment-qltk"}
+OCCURRENCE_TYPES = {"lesson", "comment-qltk", "phan-hoi-qc"}
 BO_NAO_SRC = {"ai-vatlieu": "AI-Vật liệu", "ai-pccc": "AI-PCCC",
               "ai-giacong": "AI-Gia công", "ai-y-do": "AI-Ý đồ"}
 
@@ -138,11 +146,19 @@ def read_rules() -> tuple[list[tuple[Path, dict]], list[str]]:
     return out, errs
 
 
+def load_rules_index() -> dict:
+    if not RULES_INDEX.exists():
+        return {}
+    return {r["id"]: r for r in json.loads(RULES_INDEX.read_text(encoding="utf-8"))["luat"]}
+
+
 # ---------------------------------------------------------------- validate
 def validate_record(r: Record, vocab: dict) -> list[str]:
     e, m, where = [], r.meta, rel(r.path)
     loai = m.get("loai")
     for k in COMMON_REQUIRED + EXTRA_REQUIRED.get(loai, []):
+        if k in OPTIONAL_BY_TYPE.get(loai, set()):
+            continue
         if m.get(k) in (None, "", []):
             e.append(f"{where}: thiếu trường bắt buộc '{k}'")
     if loai not in vocab["loai"]:
@@ -176,8 +192,13 @@ def validate_record(r: Record, vocab: dict) -> list[str]:
     check_enum("vai", vocab["vai"])
     check_enum("bo_nao", vocab["bo_nao"])
     check_enum("kiem_tu_dong", vocab["kiem_tu_dong"])
-    if loai == "comment-qltk":
+    check_enum("nhom", vocab["nhom"])
+    check_enum("danh_gia", vocab["danh_gia"])
+    if loai in ("comment-qltk", "phan-hoi-qc"):
         check_enum("trang_thai_xu_ly", vocab["trang_thai_xu_ly"])
+    hl = m.get("hieu_luc_tu")
+    if hl not in (None, "") and not isinstance(hl, dt.date):
+        e.append(f"{where}: hieu_luc_tu '{hl}' phải là ngày YYYY-MM-DD")
 
     for t in as_list(m.get("ma_to")):
         if not re.fullmatch(vocab["ma_to_regex"], str(t)):
@@ -256,10 +277,16 @@ def cmd_validate(_args) -> int:
     for p, d in rules:
         errs += validate_rule(p, d, known, vocab)
     rule_names = {Path(p).stem for p, _ in rules}
+    tool_ids = set(load_rules_index())
     for r in recs:
         for lid in as_list(r.meta.get("luat_lien_quan")):
-            if not any(str(lid) in n for n in rule_names):
-                errs.append(f"{rel(r.path)}: luat_lien_quan '{lid}' không có file trong rules/ (bỏ qua nếu luật nằm trong rules.yaml của tool)")
+            if str(lid) in tool_ids or any(str(lid) in n for n in rule_names):
+                continue
+            msg = f"{rel(r.path)}: luat_lien_quan '{lid}' không có trong rules/ hay schema/rules-index.json"
+            if tool_ids:
+                errs.append(msg)
+            else:
+                print("  cảnh báo:", msg, "(chưa chạy sync-rules)")
     if errs:
         print(f"LỖI ({len(errs)}):")
         for x in errs:
@@ -271,7 +298,7 @@ def cmd_validate(_args) -> int:
 
 # ---------------------------------------------------------------- index
 INDEX_COLS = ["id", "loai", "tieu_de", "trang_thai", "bo_mon", "hang_muc", "giai_doan",
-              "ma_to", "muc", "vai", "bo_nao", "dang_loi", "kiem_tu_dong", "du_an", "path"]
+              "ma_to", "muc", "vai", "nhom", "bo_nao", "dang_loi", "kiem_tu_dong", "du_an", "path"]
 
 
 def flat(r: Record) -> dict:
@@ -283,7 +310,8 @@ def flat(r: Record) -> dict:
         "bo_mon": as_list(m.get("bo_mon")), "hang_muc": as_list(m.get("hang_muc")),
         "giai_doan": as_list(m.get("giai_doan")),
         "ma_to": [str(x) for x in as_list(m.get("ma_to"))],
-        "muc": m.get("muc"), "vai": m.get("vai"), "bo_nao": m.get("bo_nao"),
+        "muc": m.get("muc"), "vai": m.get("vai"), "nhom": m.get("nhom") or "",
+        "bo_nao": m.get("bo_nao"),
         "dang_loi": m.get("dang_loi") or "", "kiem_tu_dong": m.get("kiem_tu_dong"),
         "du_an": nguon.get("du_an") or "", "path": rel(r.path),
     }
@@ -355,7 +383,10 @@ def cmd_examples(args) -> int:
             continue
         if m.get("trang_thai") != "da-duyet" and not args.ca_nhap:
             continue
-        verdict = "sai" if m.get("trang_thai_xu_ly") == "Không phải lỗi" else "dung"
+        if m.get("danh_gia"):
+            verdict = "sai" if m["danh_gia"] == "khong_phai_loi" else "dung"
+        else:
+            verdict = "sai" if m.get("trang_thai_xu_ly") == "Không phải lỗi" else "dung"
         nguon = m.get("nguon") or {}
         loc = m.get("vi_tri") or " · ".join(str(t) for t in as_list(m.get("ma_to")))
         issue = str(m.get("mo_ta_loi", "")).strip()
@@ -413,10 +444,153 @@ def cmd_candidates(args) -> int:
         kinds = sorted({str(r.meta.get("kiem_tu_dong")) for r in rs})
         lines.append(f"| {bo_nao} | `{dang}` | {len(rs)} | {len(du_an)} | {'✅' if ok else '—'} | "
                      f"{', '.join(kinds)} | {', '.join(r.id for r in rs)} |")
+    # Nguồn ④: luật cứng bị người QC đánh giá khác "Đúng"
+    idx = load_rules_index()
+    per_rule = defaultdict(lambda: defaultdict(int))
+    for r in recs:
+        m = r.meta
+        if m.get("loai") == "phan-hoi-qc" and m.get("bo_nao") == "luat-cung":
+            for lid in as_list(m.get("luat_lien_quan")) or ["?"]:
+                per_rule[lid][m.get("danh_gia")] += 1
+    if per_rule:
+        lines += ["", "## Luật cứng bị báo sai hoặc sai mức (nguồn ④)", "",
+                  "Luật có nhiều `khong_phai_loi`: xem lại ngưỡng hoặc thêm ngoại lệ. "
+                  "Nhiều `sai_muc`: xem lại `muc` trong rules.yaml.", "",
+                  "| Luật | Tên | Đúng | Sai mức | Sai vị trí | Không phải lỗi |",
+                  "|---|---|---|---|---|---|"]
+        def bad(kv):
+            return -(kv[1]["khong_phai_loi"] * 2 + kv[1]["sai_muc"] + kv[1]["sai_vi_tri"])
+        for lid, c in sorted(per_rule.items(), key=bad):
+            ten = idx.get(lid, {}).get("ten", "")
+            lines.append(f"| {lid} | {ten} | {c['dung']} | {c['sai_muc']} | {c['sai_vi_tri']} | {c['khong_phai_loi']} |")
     EXPORTS.mkdir(exist_ok=True)
     (EXPORTS / "ung-vien-rut-luat.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print("\n".join(lines[6:]))
+    print("\n".join(lines[2:]))
     print(f"\n{found} dạng lỗi đạt ngưỡng. Đã ghi exports/ung-vien-rut-luat.md")
+    return 0
+
+
+# ---------------------------------------------------------------- sync-rules
+def cmd_sync_rules(args) -> int:
+    src = Path(args.rules_yaml)
+    data = yaml.safe_load(src.read_text(encoding="utf-8"))
+    luat = []
+    for l in data.get("luat", []):
+        luat.append({k: to_jsonable(l.get(k)) for k in
+                     ("id", "ten", "nhom", "muc", "vai", "kiem", "giai_doan", "hieu_luc_tu",
+                      "trang_thai", "can_du_lieu", "nguon") if l.get(k) not in (None, "", [])})
+    out = {"nguon": "ttta_qc/rules/rules.yaml", "phien_ban": data.get("phien_ban"),
+           "so_tay": data.get("so_tay"), "dong_bo_luc": dt.date.today().isoformat(), "luat": luat}
+    RULES_INDEX.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    cho = sum(1 for l in luat if l.get("trang_thai") == "cho_du_lieu")
+    vocab_nhom = set(load_vocab()["nhom"])
+    moi = sorted({l.get("nhom") for l in luat} - vocab_nhom - {None})
+    print(f"Đã ghi {rel(RULES_INDEX)}: rules.yaml {out['phien_ban']}, {len(luat)} luật ({cho} chờ dữ liệu).")
+    if moi:
+        print("  Nhóm mới chưa có trong vocab.yaml, cần thêm:", ", ".join(moi))
+    return 0
+
+
+# ---------------------------------------------------------------- import-phan-hoi
+NHOM_HANG_MUC = {"Khung tên": "khung-ten", "Mã tờ · danh mục": "bia-danh-muc", "Mã hoá": "ky-hieu-quy-uoc",
+                 "Ký hiệu": "ky-hieu-quy-uoc", "Revision": "revision", "Kích thước": "kich-thuoc",
+                 "Định vị · tham chiếu": "dinh-vi", "Cửa · PCCC": "cua"}
+DANH_GIA_XU_LY = {"khong_phai_loi": "Không phải lỗi"}
+
+
+def _yaml_dump(meta: dict) -> str:
+    return yaml.safe_dump(meta, allow_unicode=True, sort_keys=False, width=1000)
+
+
+def cmd_import_phan_hoi(args) -> int:
+    vocab = load_vocab()
+    idx = load_rules_index()
+    recs, errs = read_records()
+    if errs:
+        print("\n".join(errs))
+        return 1
+    da_co = {(r.meta.get("nguon") or {}).get("ma_phan_hoi"): r for r in recs
+             if r.meta.get("loai") == "phan-hoi-qc"}
+    spec = vocab["loai"]["phan-hoi-qc"]
+    nums = [int(r.id.split("-")[1]) for r in recs if re.fullmatch(r"PH-\d{4}", r.id)]
+    nxt = max(nums) + 1 if nums else 1
+    # Tool ghi mỗi lần bấm một dòng: gom theo (dự án, run, tờ, số), giữ đánh giá mới nhất
+    moi_nhat: dict[str, dict] = {}
+    for f in args.files:
+        for line in Path(f).read_text(encoding="utf-8-sig").splitlines():
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            ma = f"{row.get('du_an')}|{row.get('run')}|{row.get('to')}|{row.get('n')}"
+            if ma not in moi_nhat or str(row.get("luc", "")) >= str(moi_nhat[ma].get("luc", "")):
+                moi_nhat[ma] = row
+    them = bo = sua = 0
+    for ma, row in moi_nhat.items():
+            if ma in da_co:
+                r = da_co[ma]
+                ng = r.meta.get("nguon") or {}
+                if str(row.get("luc", "")) > str(ng.get("luc", "")) and \
+                        row.get("danh_gia") != r.meta.get("danh_gia"):
+                    r.meta["danh_gia"] = row.get("danh_gia")
+                    r.meta["muc_moi"] = row.get("muc_moi")
+                    r.meta["trang_thai_xu_ly"] = DANH_GIA_XU_LY.get(row.get("danh_gia"), "Mở")
+                    ng["luc"] = row.get("luc")
+                    if not args.thu:
+                        r.path.write_text("---\n" + _yaml_dump(r.meta) + "---\n" + r.body, encoding="utf-8")
+                    sua += 1
+                else:
+                    bo += 1
+                continue
+            src = str(row.get("src") or "")
+            rule_id = src[5:] if src.startswith("RULE-") else ""
+            rinfo = idx.get(rule_id, {})
+            bo_nao = row.get("bo_nao") or "luat-cung"
+            if bo_nao not in vocab["bo_nao"]:
+                bo_nao = "qc-ban-ve-ttta"
+            nhom = rinfo.get("nhom") or ""
+            dang = row.get("dang") or (f"luat.{rule_id.lower()}" if rule_id else "")
+            muc_goc = row.get("muc")
+            muc = row.get("muc_moi") or muc_goc
+            if muc not in vocab["muc"]:
+                muc = "LR"
+            vai = rinfo.get("vai") if rinfo.get("vai") in vocab["vai"] else "KTV"
+            van_de = str(row.get("van_de") or "").strip()
+            ngay = str(row.get("luc") or "")[:10] or dt.date.today().isoformat()
+            new_id = f"PH-{nxt:04d}"
+            nxt += 1
+            meta = {
+                "id": new_id, "loai": "phan-hoi-qc",
+                "tieu_de": (van_de[:110] + "…") if len(van_de) > 110 else van_de,
+                "trang_thai": "nhap",
+                "hang_muc": [NHOM_HANG_MUC.get(nhom, "khac")],
+                "ma_to": [], "vi_tri": row.get("vi_tri") or row.get("to") or "",
+                "muc": muc, "vai": vai, "nhom": nhom or None, "bo_nao": bo_nao,
+                "dang_loi": dang or None,
+                "kiem_tu_dong": "da-co-luat" if rule_id else "can-ai",
+                "danh_gia": row.get("danh_gia"),
+                "muc_goc": muc_goc, "muc_moi": row.get("muc_moi"),
+                "trang_thai_xu_ly": DANH_GIA_XU_LY.get(row.get("danh_gia"), "Mở"),
+                "mo_ta_loi": van_de, "cach_sua": row.get("de_xuat") or "",
+                "can_cu": [row["can_cu"]] if row.get("can_cu") else [],
+                "nguon": {"loai": "qc-noi-bo", "du_an": row.get("du_an") or "",
+                          "run": row.get("run") or "", "to": row.get("to") or "",
+                          "ban_tool": row.get("ban") or "", "ngay": ngay,
+                          "file": row.get("file") or "", "luc": row.get("luc") or "",
+                          "ma_phan_hoi": ma},
+                "anh": [], "luat_lien_quan": [rule_id] if rule_id else [], "tags": [],
+            }
+            meta = {k: v for k, v in meta.items() if v is not None}
+            folder = ROOT / spec["thu_muc"] / slugify(str(row.get("du_an") or "khac")).upper()
+            path = folder / f"{new_id}-{slugify(van_de or 'phan-hoi')}.md"
+            body = f"\n## Ghi chú của người QC\n{row.get('ghi_chu') or '_Không có._'}\n"
+            if args.thu:
+                print("  +", rel(path), "·", row.get("danh_gia"), "·", rule_id or bo_nao)
+            else:
+                folder.mkdir(parents=True, exist_ok=True)
+                path.write_text("---\n" + _yaml_dump(meta) + "---\n" + body, encoding="utf-8")
+            them += 1
+    print(f"{'(thử) ' if args.thu else ''}Thêm {them}, cập nhật {sua} (đánh giá đổi), "
+          f"bỏ qua {bo} phản hồi đã có.")
     return 0
 
 
@@ -511,6 +685,13 @@ def main(argv=None) -> int:
     p.add_argument("--min", type=int, default=3, help="số bản ghi tối thiểu (mặc định 3)")
     p.add_argument("--min-du-an", type=int, default=2, help="số dự án tối thiểu (mặc định 2)")
     p.set_defaults(fn=cmd_candidates)
+    p = sub.add_parser("sync-rules")
+    p.add_argument("rules_yaml")
+    p.set_defaults(fn=cmd_sync_rules)
+    p = sub.add_parser("import-phan-hoi")
+    p.add_argument("files", nargs="+")
+    p.add_argument("--thu", action="store_true", help="chỉ in, không ghi file")
+    p.set_defaults(fn=cmd_import_phan_hoi)
     p = sub.add_parser("bundle")
     p.add_argument("--out", default="dist")
     p.set_defaults(fn=cmd_bundle)

@@ -10,6 +10,8 @@ ma_to: ["400"]
 vi_tri: "F1-MR.401 · tag J-301, mặt cắt A"   # mã tờ đầy đủ + trục/tag/ký hiệu
 muc: CS
 vai: KTS
+nhom: ""                    # nhóm luật như rules.yaml (xem vocab), có thể để trống
+hieu_luc_tu:                # ngày hiệu lực YYYY-MM-DD (nếu có)
 bo_nao: ai-giacong
 dang_loi: giacong.thieu-kich-thuoc
 kiem_tu_dong: can-ai

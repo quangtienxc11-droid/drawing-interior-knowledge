@@ -7,7 +7,7 @@ Giá trị hợp lệ của các trường liệt kê nằm trong [`schema/vocab
 | Trường | Bắt buộc | Kiểu | Ý nghĩa |
 |---|---|---|---|
 | `id` | ✓ | chuỗi | `LL-0001`, `CMT-0001`, `CL-0001`, `STD-0001`. Tên file bắt đầu bằng id |
-| `loai` | ✓ | enum | `lesson`, `comment-qltk`, `checklist`, `tieu-chuan` |
+| `loai` | ✓ | enum | `lesson`, `comment-qltk`, `checklist`, `tieu-chuan`, `phan-hoi-qc` |
 | `tieu_de` | ✓ | chuỗi | Một câu, viết như lời dặn |
 | `trang_thai` | ✓ | enum | `nhap` → `da-duyet` (hoặc `loai-bo`) |
 | `bo_mon` | ✓ | danh sách | fitout, furniture, kien-truc, ket-cau, mep, pccc, ffe, trang-tri, chung |
@@ -16,6 +16,8 @@ Giá trị hợp lệ của các trường liệt kê nằm trong [`schema/vocab
 | `ma_to` |  | danh sách chuỗi | Mã tờ DES-03-13: "104", "305.2", "108A" |
 | `muc` | ✓ | enum | NT Nghiêm trọng, CS Cần sửa, LR Cần làm rõ, KN Khuyến nghị, NP Ngoài phạm vi |
 | `vai` | ✓ | enum | Chủ trì, QLKT, KTS, KTV – người phải xử lý |
+| `nhom` |  | enum | Nhóm luật như trong rules.yaml: Khung tên, Mã tờ · danh mục, Revision… |
+| `hieu_luc_tu` |  | ngày | Ngày hiệu lực của yêu cầu (cổng điều 2); hồ sơ phát hành trước ngày này hạ mức KN |
 | `bo_nao` | ✓ | enum | luat-cung, ai-vatlieu, ai-pccc, ai-giacong, ai-y-do, qc-ban-ve-ttta |
 | `dang_loi` |  | chuỗi | `nhom.ten-ngan`, ví dụ `vatlieu.ma-khong-dinh-nghia`. **Cùng một dạng lỗi phải dùng chung mã** để gom cụm. Bắt buộc khi đã duyệt và `kiem_tu_dong` là co-the/can-ai |
 | `kiem_tu_dong` |  | enum | co-the, can-ai, thu-cong, da-co-luat |
@@ -34,6 +36,9 @@ Giá trị hợp lệ của các trường liệt kê nằm trong [`schema/vocab
 | `comment-qltk` | `noi_dung_goc` (chép nguyên văn), `vi_tri` (mã tờ + trục/tag), `trang_thai_xu_ly` (Mở, Đã sửa, Chưa sửa, Sửa sai, Không phải lỗi) | |
 | `checklist` | `cau_hoi` | `cach_kiem`, `dat_khi` |
 | `tieu-chuan` | `van_ban`, `dieu_khoan` | `phien_ban`, `hieu_luc`, `trich_dan` |
+| `phan-hoi-qc` | `vi_tri`, `danh_gia` (dung, sai_muc, sai_vi_tri, khong_phai_loi); không bắt buộc `giai_doan`, `bo_mon` | `muc_goc`, `muc_moi`; `nguon.ma_phan_hoi` = dự án\|run\|tờ\|số, dùng để chống nhập trùng. Do `kb.py import-phan-hoi` tạo, không nhập tay |
+
+`luat_lien_quan` được kiểm với `rules/` và `schema/rules-index.json` (tạo bằng `kb.py sync-rules`).
 
 ## Đặt mã `dang_loi`
 

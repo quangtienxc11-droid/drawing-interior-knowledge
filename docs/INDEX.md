@@ -37,3 +37,7 @@ Tổng: **6** bản ghi.
 |---|---|---|---|---|---|---|---|---|
 | [STD-0001](../knowledge/standards/STD-0001-ma-so-to-du-3-cap.md) | Mã số bản vẽ luôn đủ 3 cấp [Tầng]-[Khu].[Số tờ] | khung-ten, bia-danh-muc | SD, DD, CD |  | CS | KTV | luat-cung | nhap |
 | [STD-0002](../knowledge/standards/STD-0002-kich-thuoc-chan-so.md) | Kích thước chẵn số: định vị thiết bị trần bội số 50 mm, chi tiết bội số 5 mm | kich-thuoc, tran | DD, CD | 112, 113 | CS | KTV | ai-giacong | nhap |
+
+## Phản hồi của người QC trên tool (nhập từ phan-hoi/*.jsonl) (0)
+
+_Chưa có._

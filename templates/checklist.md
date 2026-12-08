@@ -9,6 +9,8 @@ giai_doan: [SD, DD, CD]
 ma_to: ["000"]
 muc: CS                     # mức khi KHÔNG đạt
 vai: KTV
+nhom: ""                    # nhóm luật như rules.yaml (xem vocab), có thể để trống
+hieu_luc_tu:                # ngày hiệu lực YYYY-MM-DD (nếu có)
 bo_nao: luat-cung
 dang_loi: chung.ma-to-sai-dinh-dang
 kiem_tu_dong: co-the

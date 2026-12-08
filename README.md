@@ -16,7 +16,8 @@ Mỗi bản ghi là **một file Markdown có frontmatter YAML**: người đọ
 │   ├── lessons/               # LL-xxxx  lesson learned, kinh nghiệm
 │   ├── comments-qltk/<MSCT>/  # CMT-xxxx comment QLTK/CĐT, chia theo dự án
 │   ├── checklists/            # CL-xxxx  từng mục kiểm (câu hỏi Có/Không)
-│   └── standards/             # STD-xxxx điều khoản DES-03-13, PL01, PL02, QCVN, TCVN
+│   ├── standards/             # STD-xxxx điều khoản DES-03-13, PL01, PL02, QCVN, TCVN
+│   └── phan-hoi-qc/<MSCT>/    # PH-xxxx  phản hồi người QC trên tool (nhập từ phan-hoi/*.jsonl)
 ├── rules/
 │   ├── drafts/                # luật nháp do qc-rut-luat viết (hợp đồng rut-luat/v1)
 │   └── learned/               # luật đã chạy bóng và được duyệt
@@ -59,6 +60,28 @@ Mục lục đầy đủ: [docs/INDEX.md](docs/INDEX.md). Giải thích từng t
 | `kiem_tu_dong` | `co-the` = đọc được từ chữ/mã/khung tên → ứng viên luật cứng; `can-ai` = cần bộ não AI |
 | `exports/examples/ai-*.jsonl` | Chép vào `examples.jsonl` của skill bộ não tương ứng (định dạng qc-finding, đã kiểm schema) |
 | `rules/*.yaml` | Định dạng `ket-qua.json` của hợp đồng `rut-luat/v1`, nhập bằng **Luật học được › Nhập nháp** |
+
+## Nối với tool QC (ttta_qc + add-in Open PDF Studio)
+
+Repo đứng **trước cổng kiểm 6 điều**: nó là kho nguồn ②–⑥, còn add-in vẫn chạy offline và chỉ đọc `rules.yaml`.
+
+```bash
+TOOL="D:/OneDrive/Máy tính/TTTA QC"
+# 1. Đồng bộ mã luật của tool (để luat_lien_quan được kiểm, báo cáo có tên luật)
+python tools/kb.py sync-rules "$TOOL/ttta_qc_reader/ttta_qc/rules/rules.yaml"
+# 2. Nhập phản hồi người QC (mỗi lần bấm một dòng; tool giữ đánh giá mới nhất, không nhập trùng)
+python tools/kb.py import-phan-hoi "$TOOL"/ops-addin/phan-hoi/*.jsonl
+# 3. Xem luật cứng bị báo sai / sai mức (nguồn ④) và dạng lỗi đủ ngưỡng rút luật (nguồn ③)
+python tools/kb.py candidates
+```
+
+| Nguồn trên sơ đồ | Trong repo |
+|---|---|
+| ② Sổ tay DES-03-13 · PL01 · PL02 | `STD` có `kiem_tu_dong: co-the` |
+| ③ Vòng tự học AI → luật | `candidates` → `qc-rut-luat` → `rules/drafts/` → `luat-hoc.yaml` |
+| ④ Báo sai "Không phải lỗi" | `PH` từ `import-phan-hoi`, bảng "Luật cứng bị báo sai" |
+| ⑤ Quy ước dự án · profile | `CMT` theo MSCT; lặp ≥ 2 dự án → đề xuất luật chung |
+| ⑥ RFI · lỗi xưởng · hiện trường | `LL` với `nguon.loai: su-co-cong-truong` |
 
 ## Quy ước
 

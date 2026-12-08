@@ -9,6 +9,8 @@ giai_doan: [SD, DD, CD]
 ma_to: []
 muc: CS                     # mức khi vi phạm
 vai: KTV
+nhom: ""                    # nhóm luật như rules.yaml (xem vocab), có thể để trống
+hieu_luc_tu:                # ngày hiệu lực YYYY-MM-DD (nếu có)
 bo_nao: qc-ban-ve-ttta
 dang_loi: ""
 kiem_tu_dong: thu-cong

@@ -1,0 +1,885 @@
+{
+  "nguon": "ttta_qc/rules/rules.yaml",
+  "phien_ban": "0.4.1",
+  "so_tay": "DES-03-13 bản 261107",
+  "dong_bo_luc": "2026-12-08",
+  "luat": [
+    {
+      "id": "REV-01",
+      "ten": "Ký hiệu revision trên bản vẽ phải có dòng tương ứng trong bảng revision",
+      "nhom": "Revision",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "rev_markers_in_table",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 11 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "TB-01",
+      "ten": "Mã giai đoạn trong mã hồ sơ khớp ô Giai đoạn của khung tên",
+      "nhom": "Khung tên",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "kiem": "stage_code_matches_stage",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 khung tên (tr.6); giai đoạn theo mức độ chi tiết (tr.5) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "TXT-01",
+      "ten": "Không sai chính tả trong khung tên",
+      "nhom": "Khung tên",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "kiem": "title_block_typos",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 06 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "ABB-01",
+      "ten": "Chữ viết tắt / ghi chú màu đỏ phải có định nghĩa trong bảng ký hiệu",
+      "nhom": "Ký hiệu",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "red_short_codes_defined",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 06 (tr.4); tờ 002 (tr.6) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "DOOR-02",
+      "ten": "Mã cửa trên tag khớp bảng chú giải cửa (door legend)",
+      "nhom": "Cửa · PCCC",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "door_tag_matches_legend",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 305.1 (tr.14); PL01 tr.55–57 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.8"
+    },
+    {
+      "id": "GRID-01",
+      "ten": "Mặt bằng có trục định vị theo cả hai phương",
+      "nhom": "Định vị · tham chiếu",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "grid_two_directions",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 101 (tr.7); PL01 tr.21–22 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.1"
+    },
+    {
+      "id": "REF-01",
+      "ten": "Mặt bằng phải có ký hiệu tham chiếu mặt đứng / mặt cắt / chi tiết",
+      "nhom": "Định vị · tham chiếu",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "plan_has_references",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 05 (tr.4), tờ 104 (tr.7); PL01 tr.52–54 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.1 · §6.8"
+    },
+    {
+      "id": "SET-01",
+      "ten": "Mã bản vẽ đủ 3 cấp [Tầng]-[Khu].[Số tờ], đúng dấu '-' và '.' (vd F1-LB.101)",
+      "nhom": "Mã tờ · danh mục",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "sheet_code_three_levels",
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 07 (tr.4, tr.5) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "SET-02",
+      "ten": "Danh mục 001 khớp 100% mã và tên tờ bên trong hồ sơ",
+      "nhom": "Mã tờ · danh mục",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B+C: đọc bảng danh mục 001 và cả bộ hồ sơ",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 001 (tr.6) · đối chiếu qc-ban-ve-ttta@DD-261126 §3"
+    },
+    {
+      "id": "SET-03",
+      "ten": "Danh mục 001 có ngày xuất, giữ lịch sử ngày xuất cũ, ghi số lần điều chỉnh",
+      "nhom": "Mã tờ · danh mục",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "sheet_has_text",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 001 (tr.6) · đối chiếu qc-ban-ve-ttta@DD-261126 §3"
+    },
+    {
+      "id": "SET-04",
+      "ten": "Thiếu tờ bắt buộc theo ma trận giai đoạn SD/DD/CD",
+      "nhom": "Mã tờ · danh mục",
+      "muc": "NT",
+      "vai": "Chủ trì",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C: cả bộ hồ sơ + phân loại tờ theo mã 000–600",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 danh mục tr.6–19; PL01/PL02 dòng 'Áp dụng tờ' · đối chiếu qc-ban-ve-ttta@DD-261126 §4"
+    },
+    {
+      "id": "SET-05",
+      "ten": "Gộp tờ (103→102, 112→111) phải ghi rõ trong danh mục 001",
+      "nhom": "Mã tờ · danh mục",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C: danh mục 001 + cả bộ hồ sơ",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 103 (tr.7), 112 (tr.9); PL01 tr.39 · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "SET-06",
+      "ten": "Câu 'xem tờ / xem bảng …' phải trỏ tới tờ hoặc bảng có trong hồ sơ",
+      "nhom": "Mã tờ · danh mục",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C: cả bộ hồ sơ (bỏ qua khi QC một phần bộ)",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 111 (tr.9) · đối chiếu qc-ban-ve-ttta@DD-261126 §3 · §7"
+    },
+    {
+      "id": "SET-07",
+      "ten": "Bộ Furniture tách riêng phải bắt đầu bằng 000, 001, 108 (A, B, C…), 109",
+      "nhom": "Mã tờ · danh mục",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C: cả bộ hồ sơ Furniture",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 08 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "TB-02",
+      "ten": "Khung tên đủ trường: tên công trình, mã dự án, hạng mục, đơn vị tham gia, tên bản vẽ, mã bản vẽ, ngày xuất",
+      "nhom": "Khung tên",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "kiem": "title_block_complete",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 khung tên (tr.6) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "TB-03",
+      "ten": "Tên công trình, mã dự án, chủ đầu tư thống nhất giữa mọi tờ trong bộ",
+      "nhom": "Khung tên",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "kiem": "title_block_consistent",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 01, 03 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "TB-04",
+      "ten": "Khung tên khớp hợp đồng (tên công trình, MSCT, CĐT, TVTK)",
+      "nhom": "Khung tên",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "D: hồ sơ nền (hợp đồng)",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 01 (tr.4), khung tên (tr.6) · đối chiếu qc-ban-ve-ttta@DD-261126 §3A"
+    },
+    {
+      "id": "COV-01",
+      "ten": "Bìa 000 có logo, tên công trình/địa điểm, hạng mục, mã dự án, tháng/năm xuất",
+      "nhom": "Khung tên",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: nhận diện tờ bìa 000",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 000 (tr.6); PL02 tr.65 · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "REL-01",
+      "ten": "Chưa có xác nhận QLKT thì kết luận 'chưa phát hành ra ngoài' (cờ cho kết luận phát hành)",
+      "nhom": "Phát hành",
+      "muc": "NT",
+      "vai": "QLKT",
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "Cờ kết luận phát hành: cần đọc ô ký/xác nhận QLKT trên khung tên",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 10 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §9.4"
+    },
+    {
+      "id": "LEG-01",
+      "ten": "Mọi mã tiền tố trên bản vẽ (J-, LF-, W1–W7, D-, HW-, SK, AW, CU, RUG…) có định nghĩa ở tờ 002 hoặc bảng quy ước TVTK",
+      "nhom": "Ký hiệu",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C: tờ 002 trong bộ hồ sơ",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 002 (tr.6); PL01 tr.33 · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "LEG-02",
+      "ten": "Tờ 002 ghi hệ mã fur đã chọn (J-XYY hay J-ABB)",
+      "nhom": "Ký hiệu",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "kiem": "sheet_has_text",
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 002 (tr.6); PL02 tr.63 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.7"
+    },
+    {
+      "id": "LEG-03",
+      "ten": "Tờ 002 ghi quy ước dim thiết bị điện (đứng: sàn hoàn thiện → đáy; ngang: tới tim)",
+      "nhom": "Ký hiệu",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "kiem": "sheet_has_text",
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 002 (tr.6), ghi chú tr.5, tờ 120 (tr.12) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "TXT-02",
+      "ten": "Hồ sơ song ngữ: tiếng Việt ghi trước tiếng Anh (trừ khi hợp đồng quy định khác)",
+      "nhom": "Khung tên",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "vietnamese_first",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 06 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "TXT-03",
+      "ten": "Viết tắt (mọi màu chữ) phải có trong bảng ký hiệu – viết tắt",
+      "nhom": "Ký hiệu",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B+C: từ điển từ tiếng Anh thường + tờ 002 (tránh báo nhầm WALL, SPEC…)",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 06 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "CODE-01",
+      "ten": "Mã vách thuộc hệ W1–W7 (cấp 1 thêm a, b, c; cấp 2 thêm 1, 2, 3 – vd W2a1)",
+      "nhom": "Mã hoá",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "wall_codes_ttta",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 104 (tr.7); PL01 tr.24–25 (chỉ ghi mã vách nội thất làm mới W1–W7, tường hiện trạng thể hiện bằng hatch) · đối chiếu qc-ban-ve-ttta@DD-261126 §6.1"
+    },
+    {
+      "id": "CODE-02",
+      "ten": "Mã fur đúng dạng J-/LF- + 3 chữ số (+ a, b, c); không lẫn hai hệ J-XYY và J-ABB",
+      "nhom": "Mã hoá",
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "kiem": "fur_code_format",
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · PL02 tr.63–64 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.7"
+    },
+    {
+      "id": "CODE-03",
+      "ten": "Mã cửa theo hệ D-xx (cửa kiến trúc D-00); hậu tố L/R chỉ dùng ở giai đoạn CD",
+      "nhom": "Cửa · PCCC",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "door_codes_ttta",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 104 (tr.7); PL01 tr.24 (mã cửa nội thất D-01, D-02…, không dùng ID-, Dv-), tr.25–26 (L/R chỉ ở CD) · đối chiếu qc-ban-ve-ttta@DD-261126 §6.1"
+    },
+    {
+      "id": "CODE-04",
+      "ten": "Mã bản vẽ fur theo PL02: [T]-[K].4xx (đơn giản) hoặc [T]-[K].400.[mã fur] (phức tạp); tương tự 500, 600",
+      "nhom": "Mã tờ · danh mục",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "fur_sheet_code",
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tr.5; PL02 tr.66 (công trình phức tạp BẮT BUỘC dùng mã fur trong mã bản vẽ; nhiều trang thêm .n) · đối chiếu qc-ban-ve-ttta@DD-261126 §6.7"
+    },
+    {
+      "id": "CODE-05",
+      "ten": "Len chân tường chỉ một mã SK, không tag hai mã riêng (vật liệu + quy cách)",
+      "nhom": "Mã hoá",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: nhận diện tờ 107 + ghép tag gần nhau",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 107 (tr.8); PL01 tr.32 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.1"
+    },
+    {
+      "id": "CODE-06",
+      "ten": "Mã vật liệu trên tag phải có trong bảng ghi chú vật liệu của tờ (không có mã 'mồ côi')",
+      "nhom": "Mã hoá",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "material_tags_defined",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 bảng ghi chú vật liệu (tr.17–18); tờ 002 (tr.6) · đối chiếu qc-ban-ve-ttta@DD-261126 §6.8"
+    },
+    {
+      "id": "DIM-01",
+      "ten": "Định vị thiết bị trần (tờ 113–118) là bội số 50 mm, trừ EQ / module / hiện trạng",
+      "nhom": "Kích thước",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: đọc số kích thước + phân loại tờ 113–118",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 09 (tr.4); PL01 tr.40–46 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.4"
+    },
+    {
+      "id": "DIM-02",
+      "ten": "Kích thước chi tiết là bội số 5 mm; lẻ phải ghi EQ, module, hiện trạng hoặc có QLKT duyệt",
+      "nhom": "Kích thước",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: đọc số kích thước trên bản vẽ (bắt được golden #7, #13)",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 09 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "DIM-03",
+      "ten": "Kích thước lặp giữa tờ 102 và 105 phải bằng nhau",
+      "nhom": "Kích thước",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B+C: đọc số kích thước + cả bộ hồ sơ",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 105 (tr.8); PL01 tr.27 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.8"
+    },
+    {
+      "id": "REV-02",
+      "ten": "Mây revision khoanh vùng sửa, không bao cả tờ",
+      "nhom": "Revision",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: nhận diện hình mây (bắt được golden #18)",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 11 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "REV-03",
+      "ten": "Bảng revision có lần phát hành sửa đổi nhưng bản vẽ không có mây / tam giác nào",
+      "nhom": "Revision",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "revision_without_marker",
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 11 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "REV-04",
+      "ten": "Bảng revision ghi số lần liên tục (không nhảy cóc) và ngày tăng dần",
+      "nhom": "Revision",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "revision_table_sequence",
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 11 (tr.4) · đối chiếu qc-ban-ve-ttta@DD-261126 §5"
+    },
+    {
+      "id": "SH-01",
+      "ten": "Mọi mặt bằng có trục định vị khớp hồ sơ kiến trúc (mở rộng GRID-01 khi phân loại được tờ)",
+      "nhom": "Định vị · tham chiếu",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: phân loại tờ theo mã (GRID-01 đang kiểm các mặt bằng nhận diện qua tên)",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 101 (tr.7); PL01 tr.21 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.1"
+    },
+    {
+      "id": "SH-02",
+      "ten": "Tờ 103 (đập phá) có ghi chú ý nghĩa nét đứt / đám mây",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "sheet_has_text",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 103 (tr.7) · đối chiếu qc-ban-ve-ttta@DD-261126 §6.1"
+    },
+    {
+      "id": "SH-03",
+      "ten": "Tờ 106: vách đã có ký hiệu mặt đứng thì không tag vật liệu tại cùng vách",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: ghép tag vật liệu với ký hiệu mặt đứng theo vị trí vách (bắt được golden #11)",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 106 (tr.8); PL01 tr.29–30 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.1"
+    },
+    {
+      "id": "SH-04",
+      "ten": "Tờ 108: tag vật dụng không đè lên nhau / lên chữ khác",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "tags_not_overlapping",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · PL02 tr.67 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.2"
+    },
+    {
+      "id": "SH-05",
+      "ten": "Tờ 108: bảng ghi chú vật dụng chia 3 nhóm LF- / J- / trang trí",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: đọc bảng ghi chú vật dụng",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 108 (tr.8); PL01 tr.33 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.2"
+    },
+    {
+      "id": "SH-06",
+      "ten": "Tờ 110/111 không thể hiện phễu thu sàn, cây xanh",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: phân loại tờ + nhận diện ký hiệu phễu thu",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 110, 111 (tr.9); PL01 tr.35, 37 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.3"
+    },
+    {
+      "id": "SH-07",
+      "ten": "Tờ 113–122 có ghi chú ranh giới trách nhiệm (nội thất chỉ định vị, thông số theo hồ sơ chuyên ngành)",
+      "nhom": "Theo loại tờ",
+      "muc": "LR",
+      "vai": "KTS",
+      "kiem": "mep_scope_note",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "qc-ban-ve-ttta@DD-261126 §6.4 · §7 (sổ tay chưa quy định – luật từ skill)"
+    },
+    {
+      "id": "SH-08",
+      "ten": "Tờ 201 không tag chỉ trần, vật liệu hoàn thiện trần/sàn",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: phân loại tờ 201 + phân biệt tag trần/sàn",
+      "nguon": "Sổ tay TTTA 261107 · PL01 tr.51 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.5"
+    },
+    {
+      "id": "SH-09",
+      "ten": "Bảng thống kê cửa 305.1 đủ cột: lỗ tường, loại cửa, vật liệu cánh, chống cháy/cách âm, mã HW",
+      "nhom": "Cửa · PCCC",
+      "muc": "CS",
+      "vai": "KTS",
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: đọc bảng thống kê cửa",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 305.1 (tr.14); PL01 tr.55 (lỗ tường Rộng × Cao) · đối chiếu qc-ban-ve-ttta@DD-261126 §6.6"
+    },
+    {
+      "id": "SH-10",
+      "ten": "Hồ sơ CD có cửa chống cháy/cách âm phải ghi xác nhận nhà cung cấp về kích thước",
+      "nhom": "Cửa · PCCC",
+      "muc": "CS",
+      "vai": "KTS",
+      "giai_doan": [
+        "CD"
+      ],
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: đọc bảng/chi tiết cửa 305",
+      "nguon": "Sổ tay TTTA 261107 · PL01 tr.57 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.6"
+    },
+    {
+      "id": "SH-11",
+      "ten": "Mặt đứng WC (306.7) không ghi mã thiết bị vệ sinh",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: phân loại tờ 306.7",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 306.7 (tr.15); PL01 tr.60 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.6"
+    },
+    {
+      "id": "SH-12",
+      "ten": "Bản vẽ 400/500 có bảng ghi chú vật liệu hoàn thiện",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "sheet_has_text",
+      "hieu_luc_tu": "2024-01-01",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tr.17–18 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.7"
+    },
+    {
+      "id": "SH-13",
+      "ten": "Hồ sơ CD: đèn tích hợp trong fur có tag mã LED",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "giai_doan": [
+        "CD"
+      ],
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: phân loại tờ 400/500 + nhận diện đèn tích hợp",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tr.17; PL02 tr.74, 78 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.7"
+    },
+    {
+      "id": "SH-14",
+      "ten": "Hồ sơ DD/CD có tờ 116–118 thì bắt buộc gọi bộ não PCCC (cờ cho điều phối)",
+      "nhom": "Cửa · PCCC",
+      "muc": "LR",
+      "vai": "KTS",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "Cờ điều phối: phân loại tờ 116–118",
+      "nguon": "qc-ban-ve-ttta@DD-261126 §6.4 · §8 · tu-van-pccc-noi-that (sổ tay chưa quy định – luật từ skill)"
+    },
+    {
+      "id": "XR-01",
+      "ten": "Ký hiệu tham chiếu tồn tại hai chiều, đúng mã tờ: 104↔301, 107↔303, 111↔304, 201↔302",
+      "nhom": "Đối chiếu chéo",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C: cả bộ hồ sơ",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 301–304 (tr.14); PL01 tr.52–54 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.8"
+    },
+    {
+      "id": "XR-02",
+      "ten": "106 ↔ 201: vách có ký hiệu mặt đứng thì có mặt đứng; vách ≥2 vật liệu không thiếu mặt đứng",
+      "nhom": "Đối chiếu chéo",
+      "muc": "CS",
+      "vai": "KTS",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C: cả bộ hồ sơ",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 106 (tr.8), 201 (tr.13) · đối chiếu qc-ban-ve-ttta@DD-261126 §6.8"
+    },
+    {
+      "id": "XR-03",
+      "ten": "108 ↔ 400/500 ↔ bảng thống kê: mã J-/LF- có bản vẽ chi tiết, mã/tên/kích thước khớp",
+      "nhom": "Đối chiếu chéo",
+      "muc": "CS",
+      "vai": "KTS",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C: cả bộ hồ sơ",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 108 (tr.8); PL02 tr.65 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.8"
+    },
+    {
+      "id": "XR-04",
+      "ten": "Mã cửa thống nhất 104 ↔ 305.1 ↔ 305.2 và giữa các tờ (cùng loại cửa cùng mã)",
+      "nhom": "Cửa · PCCC",
+      "muc": "CS",
+      "vai": "KTV",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C: cả bộ hồ sơ (liên quan golden #12)",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 305.1 (tr.14); PL01 tr.55–57 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.8"
+    },
+    {
+      "id": "XR-05",
+      "ten": "113 ↔ 116: dim định vị đèn sự cố khớp đèn chiếu sáng",
+      "nhom": "Đối chiếu chéo",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B+C: số kích thước + cả bộ hồ sơ",
+      "nguon": "Sổ tay TTTA 261107 · PL01 tr.43 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.4 · §6.8"
+    },
+    {
+      "id": "XR-06",
+      "ten": "Cao độ trần thống nhất 110/111/112 ↔ 201/306.7/400",
+      "nhom": "Đối chiếu chéo",
+      "muc": "CS",
+      "vai": "KTS",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B+C: đọc cao độ + cả bộ hồ sơ",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 301 (tr.14) · đối chiếu qc-ban-ve-ttta@DD-261126 §6.8"
+    },
+    {
+      "id": "XR-07",
+      "ten": "Cao độ, vị trí công tắc/ổ cắm 114/115/120–122 khớp mặt đứng 201/306.7/400",
+      "nhom": "Đối chiếu chéo",
+      "muc": "CS",
+      "vai": "KTS",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B+C: đọc cao độ + cả bộ hồ sơ",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 120–122 (tr.12); PL01 tr.47–51 · đối chiếu qc-ban-ve-ttta@DD-261126 §6.8"
+    },
+    {
+      "id": "BL-01",
+      "ten": "Danh mục 001 thiếu tờ so với danh mục tờ dự kiến của đợt",
+      "nhom": "Hồ sơ nền",
+      "muc": "NT",
+      "vai": "Chủ trì",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "D: hồ sơ nền",
+      "nguon": "qc-ban-ve-ttta@DD-261126 §3A.4 (sổ tay chưa quy định – luật từ skill)"
+    },
+    {
+      "id": "BL-02",
+      "ten": "Danh mục 001 có tờ ngoài phạm vi hợp đồng (rủi ro làm thêm không tính phí)",
+      "nhom": "Hồ sơ nền",
+      "muc": "LR",
+      "vai": "Chủ trì",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "D: hồ sơ nền",
+      "nguon": "qc-ban-ve-ttta@DD-261126 §3A.4 (sổ tay chưa quy định – luật từ skill)"
+    },
+    {
+      "id": "BL-03",
+      "ten": "Hạng mục BOQ thuộc khu của đợt không có tag / tờ chi tiết",
+      "nhom": "Hồ sơ nền",
+      "muc": "CS",
+      "vai": "KTS",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "D: hồ sơ nền (NT nếu ảnh hưởng báo giá, sản xuất)",
+      "nguon": "qc-ban-ve-ttta@DD-261126 §3A.4 (sổ tay chưa quy định – luật từ skill)"
+    },
+    {
+      "id": "BL-04",
+      "ten": "Tag trên bản vẽ không có trong BOQ (phát sinh tiềm ẩn)",
+      "nhom": "Hồ sơ nền",
+      "muc": "NT",
+      "vai": "Chủ trì",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "D: hồ sơ nền (D&B: NT; Design Only: LR)",
+      "nguon": "qc-ban-ve-ttta@DD-261126 §3A.4 (sổ tay chưa quy định – luật từ skill)"
+    },
+    {
+      "id": "BL-05",
+      "ten": "Số lượng đếm được (cửa, J-, LF-, đèn, TBVS) lệch BOQ",
+      "nhom": "Hồ sơ nền",
+      "muc": "LR",
+      "vai": "KTS",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "D: hồ sơ nền",
+      "nguon": "qc-ban-ve-ttta@DD-261126 §3A.4 (sổ tay chưa quy định – luật từ skill)"
+    },
+    {
+      "id": "BL-06",
+      "ten": "Mã vật liệu: tag ↔ 002 ↔ BOQ/spec không khớp",
+      "nhom": "Hồ sơ nền",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "D: hồ sơ nền",
+      "nguon": "qc-ban-ve-ttta@DD-261126 §3A.4 (sổ tay chưa quy định – luật từ skill)"
+    },
+    {
+      "id": "BL-07",
+      "ten": "Đợt hiện tại thiếu tờ so với hạn tiến độ (báo rủi ro trễ, không tính lỗi thể hiện)",
+      "nhom": "Hồ sơ nền",
+      "muc": "LR",
+      "vai": "Chủ trì",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "D: hồ sơ nền",
+      "nguon": "qc-ban-ve-ttta@DD-261126 §3A.4 (sổ tay chưa quy định – luật từ skill)"
+    },
+    {
+      "id": "SCALE-01",
+      "ten": "Tỷ lệ bản vẽ thuộc bộ tỷ lệ chuẩn: 201 1/20·1/25·1/50 · 300 chi tiết 1/1·1/2·1/5·1/10 (302 thêm 1/20; 305 thêm 1/20, 1/5) · 400 1/10·1/20·1/25·1/50 (+1/2, 1/5) · 500 1/10·1/20·1/25 (+1/2, 1/5)",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "scale_standard",
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tra cứu nhanh (tr.5); PL02 tr.72, 76"
+    },
+    {
+      "id": "DOOR-03",
+      "ten": "Chi tiết cửa 305.2: kích thước khung bao và độ dày tường ghi dạng giá trị danh định ± dung sai (vd 120±10)",
+      "nhom": "Cửa · PCCC",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "sheet_has_text",
+      "giai_doan": [
+        "CD"
+      ],
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · PL01 tr.57"
+    },
+    {
+      "id": "DOOR-04",
+      "ten": "Giai đoạn CD: bảng thống kê cửa thể hiện sơ đồ chiều mở (cửa cùng mã khác chiều mở thêm L/R theo EN 12519)",
+      "nhom": "Cửa · PCCC",
+      "muc": "CS",
+      "vai": "KTV",
+      "giai_doan": [
+        "CD"
+      ],
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: đọc bảng thống kê cửa 305.1",
+      "nguon": "Sổ tay TTTA 261107 · PL01 tr.26"
+    },
+    {
+      "id": "SH-15",
+      "ten": "Tờ 108 công trình đơn giản: số thứ tự tag tăng dần trái → phải, trên → dưới; tag đặt thẳng hàng, ngoài khung vật dụng",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C: biết hệ mã (đơn giản/phức tạp) từ tờ 002 + phân loại tờ 108",
+      "nguon": "Sổ tay TTTA 261107 · PL02 tr.67"
+    },
+    {
+      "id": "SH-16",
+      "ten": "Rèm (CU, BL) tag ở MB vật dụng cố định; tranh (AW), thảm (RUG), cây xanh tag ở MB vật dụng rời (công trình phức tạp tách hai MB)",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: phân biệt MB vật dụng cố định / rời",
+      "nguon": "Sổ tay TTTA 261107 · PL01 tr.33; PL02 tr.67"
+    },
+    {
+      "id": "SH-17",
+      "ten": "Hạng mục trang trí 600: có hình ảnh minh hoạ kiểu đèn và ghi rõ nguồn (phối cảnh TTTA hoặc ảnh nhà cung cấp)",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTS",
+      "kiem": "sheet_has_text",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 tờ 600 (tr.19)"
+    },
+    {
+      "id": "SH-18",
+      "ten": "Tờ 306.1: mã thiết bị vệ sinh khớp bảng thống kê thiết bị vệ sinh (theo Spec)",
+      "nhom": "Đối chiếu chéo",
+      "muc": "CS",
+      "vai": "KTV",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "C/D: bảng thống kê TBVS hoặc Spec dự án",
+      "nguon": "Sổ tay TTTA 261107 · PL01 tr.58"
+    },
+    {
+      "id": "FUR-01",
+      "ten": "Bản vẽ 400/500: vật liệu đã tag ở một mặt thì không tag lại ở mặt khác; vật liệu dùng chung đưa thành ghi chú",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: phân loại tờ 400/500 + gom tag theo hình chiếu",
+      "nguon": "Sổ tay TTTA 261107 · PL02 tr.71"
+    },
+    {
+      "id": "FUR-02",
+      "ten": "Bản vẽ 400/500 hồ sơ CD: không thể hiện độ hở cánh; có ghi chú chung 'Độ hở giữa ngăn kéo, cánh và hông ±2mm'",
+      "nhom": "Theo loại tờ",
+      "muc": "CS",
+      "vai": "KTV",
+      "kiem": "sheet_has_text",
+      "giai_doan": [
+        "CD"
+      ],
+      "hieu_luc_tu": "2026-11-11",
+      "nguon": "Sổ tay TTTA 261107 · PL02 tr.71"
+    },
+    {
+      "id": "FUR-03",
+      "ten": "Bản vẽ 400/500: không dim trùng lặp (trừ kích thước tổng); dim component để xưởng không phải cộng trừ",
+      "nhom": "Kích thước",
+      "muc": "CS",
+      "vai": "KTV",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "B: đọc số kích thước theo hình chiếu",
+      "nguon": "Sổ tay TTTA 261107 · PL02 tr.71"
+    },
+    {
+      "id": "CAD-01",
+      "ten": "Mọi bản vẽ (MEP, fit-out, built-in, loose furniture) dùng một Xref chung",
+      "nhom": "Kiểm trên CAD",
+      "muc": "CS",
+      "vai": "KTV",
+      "hieu_luc_tu": "2024-01-01",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "Cần file CAD (giai đoạn 2 – plugin AutoCAD); trên PDF chỉ thấy gián tiếp",
+      "nguon": "Sổ tay TTTA 261107 · DES-03-13 điều 02 (tr.4)"
+    },
+    {
+      "id": "CAD-02",
+      "ten": "Bản vẽ 400/500: tải Xref MB fit-out, layer Xref màu nhạt (số 08), tắt A-Furniture, A-Note, A-PheuThuSan…",
+      "nhom": "Kiểm trên CAD",
+      "muc": "CS",
+      "vai": "KTV",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "Cần file CAD (giai đoạn 2)",
+      "nguon": "Sổ tay TTTA 261107 · PL02 tr.72"
+    },
+    {
+      "id": "CAD-03",
+      "ten": "Bật/tắt layer furniture – TBVS theo từng tờ (110 nét mờ màu 8; 113 nét đứt màu 8; 116 bật fur, tắt TBVS; 117–119 tắt fur + TBVS; 120–122 nét mờ)",
+      "nhom": "Kiểm trên CAD",
+      "muc": "CS",
+      "vai": "KTV",
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "hieu_luc_tu": "2026-11-11",
+      "trang_thai": "cho_du_lieu",
+      "can_du_lieu": "Cần file CAD (giai đoạn 2); trên PDF để bộ não AI nhận diện",
+      "nguon": "Sổ tay TTTA 261107 · PL01 tr.36, 40–49"
+    }
+  ]
+}

@@ -3,13 +3,14 @@
 # ghi lý do trong commit, rồi chạy `python tools/kb.py validate`.
 # Mã giá trị khớp với tool QC TTTA và các skill qc-ai / qc-ban-ve-ttta / qc-rut-luat.
 
-version: 0.1.0
+version: 0.2.0
 
 loai:                     # loại bản ghi → thư mục và tiền tố ID
   lesson:       {prefix: LL,  thu_muc: knowledge/lessons,       mo_ta: "Lesson learned, kinh nghiệm rút ra"}
   comment-qltk: {prefix: CMT, thu_muc: knowledge/comments-qltk, mo_ta: "Comment của QLTK/QLKT/CĐT trên bản vẽ"}
   checklist:    {prefix: CL,  thu_muc: knowledge/checklists,    mo_ta: "Một mục kiểm trong checklist QC"}
   tieu-chuan:   {prefix: STD, thu_muc: knowledge/standards,     mo_ta: "Điều khoản tiêu chuẩn, quy chuẩn, quy định nội bộ"}
+  phan-hoi-qc:  {prefix: PH,  thu_muc: knowledge/phan-hoi-qc,   mo_ta: "Phản hồi của người QC trên tool (nhập từ phan-hoi/*.jsonl)"}
 
 trang_thai:               # vòng đời bản ghi
   - nhap                  # mới nhập, chưa ai duyệt
@@ -53,6 +54,25 @@ hang_muc:
   - khac
 
 giai_doan: [SD, DD, CD]
+
+# Nhóm luật, khớp trường `nhom` trong rules.yaml của tool QC (ttta_qc)
+nhom:
+  - "Khung tên"
+  - "Mã tờ · danh mục"
+  - "Mã hoá"
+  - "Ký hiệu"
+  - "Revision"
+  - "Kích thước"
+  - "Định vị · tham chiếu"
+  - "Theo loại tờ"
+  - "Cửa · PCCC"
+  - "Đối chiếu chéo"
+  - "Hồ sơ nền"
+  - "Kiểm trên CAD"
+  - "Phát hành"
+
+# Đánh giá của người QC trên tool (phan-hoi/*.jsonl)
+danh_gia: [dung, sai_muc, sai_vi_tri, khong_phai_loi]
 
 # Mức độ theo qc.json của tool QC (DES-03-13 mục 9)
 muc:

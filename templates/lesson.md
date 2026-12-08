@@ -9,6 +9,8 @@ giai_doan: [DD, CD]
 ma_to: ["104"]              # mã tờ liên quan, để chuỗi
 muc: CS                     # NT | CS | LR | KN | NP
 vai: KTV                    # Chủ trì | QLKT | KTS | KTV
+nhom: ""                    # nhóm luật như rules.yaml (xem vocab), có thể để trống
+hieu_luc_tu:                # ngày hiệu lực YYYY-MM-DD (nếu có)
 bo_nao: luat-cung           # luat-cung | ai-vatlieu | ai-pccc | ai-giacong | ai-y-do | qc-ban-ve-ttta
 dang_loi: vach.ma-thieu-dinh-nghia   # <nhóm>.<tên-ngắn>; cùng dạng lỗi thì dùng chung mã
 kiem_tu_dong: co-the        # co-the | can-ai | thu-cong | da-co-luat
