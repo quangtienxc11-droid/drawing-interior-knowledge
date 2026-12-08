@@ -1,1 +1,3 @@
 pyyaml>=6.0
+pypdf>=4.0          # tools/pdf_comments.py
+pypdfium2>=4.0      # tools/pdf_comments.py --anh (cắt ảnh)
