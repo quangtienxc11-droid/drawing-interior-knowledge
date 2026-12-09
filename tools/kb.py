@@ -1019,6 +1019,39 @@ def cmd_chuan_hoa(args) -> int:
     return 0
 
 
+# ---------------------------------------------------------------- ap-duyet
+def cmd_ap_duyet(args) -> int:
+    """Áp quyết định duyệt xuất từ giao diện sổ tay (db 'duyet' của trang).
+    Vào: JSON list [{id, data: {q: duyet|sua|loai, ghi, by, at}}] hoặc JSONL như db_list trả."""
+    raw = Path(args.file).read_text(encoding="utf-8").strip()
+    rows = json.loads(raw) if raw.startswith("[") else [json.loads(x) for x in raw.splitlines() if x.strip().startswith("{")]
+    ten = dict(x.split("=", 1) for x in args.ten)
+    recs, errs = read_records()
+    by_id = {r.id: r for r in recs}
+    dem = defaultdict(int)
+    for row in rows:
+        rid, d = row.get("id"), row.get("data") or {}
+        r = by_id.get(rid)
+        if not r or d.get("q") not in ("duyet", "sua", "loai"):
+            dem["bo-qua"] += 1
+            continue
+        tt = {"duyet": "da-duyet", "loai": "loai-bo", "sua": "nhap"}[d["q"]]
+        text = r.path.read_text(encoding="utf-8")
+        fm, rest = text[4:].split("\n---", 1)
+        fm = _dat_truong(fm, "trang_thai", tt)
+        nguoi = ten.get(d.get("by", ""), d.get("by", ""))
+        note = {"quyet_dinh": d["q"], "nguoi": nguoi, "ngay": str(d.get("at", ""))[:10]}
+        if d.get("ghi"):
+            note["ghi_chu"] = d["ghi"]
+        fm = re.sub(r"\nduyet:\n(  .*\n?)*", "\n", fm).rstrip("\n")
+        fm += "\nduyet:\n" + "".join(f"  {k}: {json.dumps(v, ensure_ascii=False)}\n" for k, v in note.items())
+        if not args.thu:
+            r.path.write_text("---\n" + fm.rstrip("\n") + "\n---" + rest, encoding="utf-8")
+        dem[d["q"]] += 1
+    print(f"{'(thử) ' if args.thu else ''}Áp duyệt: " + ", ".join(f"{k} {v}" for k, v in dem.items()))
+    return 0
+
+
 # ---------------------------------------------------------------- new
 def cmd_new(args) -> int:
     vocab = load_vocab()
@@ -1087,6 +1120,11 @@ def main(argv=None) -> int:
     p = sub.add_parser("chuan-hoa", help="điền ma_to, loai_ban_ve, kiem_bang cho mọi bản ghi")
     p.add_argument("--thu", action="store_true")
     p.set_defaults(fn=cmd_chuan_hoa)
+    p = sub.add_parser("ap-duyet", help="áp quyết định duyệt từ giao diện sổ tay")
+    p.add_argument("file")
+    p.add_argument("--ten", nargs="*", default=[], help="ánh xạ id người duyệt=tên")
+    p.add_argument("--thu", action="store_true")
+    p.set_defaults(fn=cmd_ap_duyet)
     p = sub.add_parser("new")
     p.add_argument("loai")
     p.add_argument("tieu_de")
