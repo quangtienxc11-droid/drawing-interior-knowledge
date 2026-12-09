@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["501"]
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · F25-SPA-501 · trang 22
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'chặn ở đây cửa không đẩy vô hết được!
 
 

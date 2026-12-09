@@ -14,7 +14,9 @@ vi_tri: 8436 · D-00D-00 · trang 3
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: DỒN MẶT BẰNG KÍCH THƯỚC DÀN LÊN TỜ NÀY CHO GỌN
 mo_ta_loi: DỒN MẶT BẰNG KÍCH THƯỚC DÀN LÊN TỜ NÀY CHO GỌN
 trang_thai_xu_ly: Mở

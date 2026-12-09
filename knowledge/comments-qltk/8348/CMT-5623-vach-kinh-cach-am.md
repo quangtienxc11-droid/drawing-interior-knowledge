@@ -9,7 +9,8 @@ hang_muc:
 - vach
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["104"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8348 · 2F.A.104 · trang 8
 muc: LR
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vach.tieu-am-cach-am
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: VÀCH KÍNH CÁCH ÂM
 mo_ta_loi: VÀCH KÍNH CÁCH ÂM
 trang_thai_xu_ly: Mở

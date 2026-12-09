@@ -12,6 +12,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh, ve-sinh]
 vi_tri: 8300 · tờ ? · trang 15
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.khu-uot-chong-am
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: toàn bộ fur làm MDF chống ẩm?
 mo_ta_loi: toàn bộ fur làm MDF chống ẩm?
 trang_thai_xu_ly: Mở

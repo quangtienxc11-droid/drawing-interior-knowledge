@@ -11,7 +11,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["500"]
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · F4-BR-500 · trang 14
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: sao bản lề chỉ vẽ 1 bên?
 mo_ta_loi: sao bản lề chỉ vẽ 1 bên?
 trang_thai_xu_ly: Mở

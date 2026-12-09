@@ -10,7 +10,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["104.1"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8432 · F1.J-104.1 · trang 9
 muc: LR
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: ai-y-do
 dang_loi: congnang.kich-thuoc-su-dung
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'nên binh cùng kích thước & cấu tạo với kệ tủ bếp!
 
 

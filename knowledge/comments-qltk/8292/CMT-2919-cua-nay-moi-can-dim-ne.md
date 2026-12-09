@@ -18,6 +18,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.thieu-dim
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: cửa này mới, cần dim nè!
 mo_ta_loi: cửa này mới, cần dim nè!
 trang_thai_xu_ly: Mở

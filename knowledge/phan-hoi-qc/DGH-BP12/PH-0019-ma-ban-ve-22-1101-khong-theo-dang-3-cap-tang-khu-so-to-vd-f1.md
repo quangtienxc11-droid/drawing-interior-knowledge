@@ -6,6 +6,7 @@ trang_thai: nhap
 hang_muc:
 - bia-danh-muc
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 vi_tri: 22-1101 · khung tên, ô mã bản vẽ
 muc: KN
 vai: KTV
@@ -13,6 +14,7 @@ nhom: Mã tờ · danh mục
 bo_nao: luat-cung
 dang_loi: luat.set-01
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 danh_gia: khong_phai_loi
 muc_goc: KN
 trang_thai_xu_ly: Không phải lỗi

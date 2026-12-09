@@ -18,6 +18,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.thieu-dim
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Đối tượng (vách ốp, tủ, thiết bị, ô trần) không có kích thước định vị về trục, tường hoặc thiếu kích thước tổng, kích thước sử dụng
 cach_sua: Dim định vị từ trục hoặc mặt hoàn thiện cố định, có kích thước tổng khép kín; chi tiết nhỏ thì phóng tỷ lệ lớn thay vì dim chồng chữ
 can_cu: []

@@ -14,7 +14,9 @@ vi_tri: 8436 · tờ ? · trang 3
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: TẦNG 2 - KHU HỘI NGHỊ
 mo_ta_loi: TẦNG 2 - KHU HỘI NGHỊ
 trang_thai_xu_ly: Mở

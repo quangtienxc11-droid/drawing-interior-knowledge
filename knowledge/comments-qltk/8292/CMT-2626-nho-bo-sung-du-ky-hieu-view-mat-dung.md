@@ -14,7 +14,9 @@ vi_tri: 8292 · tờ ? · trang 7
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: nhớ bổ sung đủ ký hiệu view mặt đứng!
 mo_ta_loi: nhớ bổ sung đủ ký hiệu view mặt đứng!
 trang_thai_xu_ly: Mở

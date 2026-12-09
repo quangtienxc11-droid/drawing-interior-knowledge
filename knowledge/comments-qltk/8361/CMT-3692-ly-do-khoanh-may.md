@@ -10,7 +10,8 @@ hang_muc:
 - hien-trang
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["101"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8361 · B2-2.101 · trang 11
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: lý do khoanh mây?
 mo_ta_loi: lý do khoanh mây?
 trang_thai_xu_ly: Mở

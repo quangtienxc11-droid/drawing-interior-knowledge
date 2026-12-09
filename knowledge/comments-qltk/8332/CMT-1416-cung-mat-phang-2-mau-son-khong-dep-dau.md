@@ -14,7 +14,9 @@ vi_tri: 8332 · tờ ? · trang 11
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: cùng mặt phẳng 2 màu sơn, không đẹp đâu!
 mo_ta_loi: cùng mặt phẳng 2 màu sơn, không đẹp đâu!
 trang_thai_xu_ly: Mở

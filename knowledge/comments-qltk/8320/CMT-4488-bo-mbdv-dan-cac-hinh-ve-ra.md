@@ -9,7 +9,8 @@ hang_muc:
 - bia-danh-muc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["102"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8320 · 2F.D.102 · trang 28
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Mã tờ · danh mục
 bo_nao: qc-ban-ve-ttta
 dang_loi: danhmuc.gop-to-bo-cuc
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: bỏ MBĐV, dãn các hình vẽ ra!
 mo_ta_loi: bỏ MBĐV, dãn các hình vẽ ra!
 trang_thai_xu_ly: Mở

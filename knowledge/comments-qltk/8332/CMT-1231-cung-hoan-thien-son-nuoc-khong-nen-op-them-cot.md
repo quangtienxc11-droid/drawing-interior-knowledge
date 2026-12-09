@@ -14,7 +14,9 @@ vi_tri: 8332 · tờ ? · trang 6
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: cùng hoàn thiện sơn nước, không nên ốp thêm cột!
 mo_ta_loi: cùng hoàn thiện sơn nước, không nên ốp thêm cột!
 trang_thai_xu_ly: Mở

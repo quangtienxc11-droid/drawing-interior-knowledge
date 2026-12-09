@@ -48,6 +48,8 @@ RULES = ROOT / "rules"
 EXPORTS = ROOT / "exports"
 TEMPLATES = ROOT / "templates"
 RULES_INDEX = ROOT / "schema" / "rules-index.json"
+DANH_MUC_DL = ROOT / "schema" / "danh-muc-dang-loi.yaml"
+DL_CHUA_PHAN_LOAI = "khac.chua-phan-loai"
 
 FM_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n?(.*)$", re.S)
 
@@ -65,7 +67,7 @@ EXTRA_REQUIRED = {
 OPTIONAL_BY_TYPE = {"phan-hoi-qc": {"giai_doan", "bo_mon"}, "comment-qltk": {"giai_doan"}}
 CHU_DE_PATH = ROOT / "schema" / "chu-de-comment.yaml"
 AUTO_START, AUTO_END = "<!-- tu-dong:bat-dau -->", "<!-- tu-dong:ket-thuc -->"
-LIST_FIELDS = ["bo_mon", "hang_muc", "giai_doan", "ma_to", "can_cu", "anh",
+LIST_FIELDS = ["bo_mon", "hang_muc", "giai_doan", "ma_to", "loai_ban_ve", "can_cu", "anh",
                "luat_lien_quan", "tags"]
 RULE_FUNCS = {"sheet_has_text", "sheet_forbids_text", "tag_has_definition",
               "red_short_codes_defined", "material_tags_defined"}
@@ -79,6 +81,95 @@ BO_NAO_SRC = {"ai-vatlieu": "AI-Vật liệu", "ai-pccc": "AI-PCCC",
 def load_vocab() -> dict:
     with VOCAB_PATH.open(encoding="utf-8") as f:
         return yaml.safe_load(f)
+
+
+def load_dang_loi() -> dict:
+    if not DANH_MUC_DL.exists():
+        return {}
+    d = yaml.safe_load(DANH_MUC_DL.read_text(encoding="utf-8")) or {}
+    return {x["ma"]: x for x in d.get("dang_loi", [])}
+
+
+# hạng mục → loại bản vẽ, dùng khi không biết mã tờ
+HANG_MUC_LBV = {"khung-ten": "bia-quy-uoc", "bia-danh-muc": "bia-quy-uoc",
+                "ky-hieu-quy-uoc": "bia-quy-uoc", "dinh-vi": "mat-bang", "hien-trang": "mat-bang",
+                "tran": "mat-bang-tran", "den-chieu-sang": "mat-bang-mep", "pccc": "mat-bang-mep",
+                "dieu-hoa": "mat-bang-mep", "dien": "mat-bang-mep", "cua": "cua", "wc": "ve-sinh",
+                "cau-thang": "cau-thang", "fur-co-dinh": "fur-co-dinh", "fur-roi": "fur-roi",
+                "trang-tri": "trang-tri"}
+# từ khoá tên file → loại bản vẽ
+FILE_LBV = [(r"built-?in|fur-?co-?dinh", "fur-co-dinh"), (r"loose", "fur-roi"),
+            (r"ceiling|_tran", "mat-bang-tran"), (r"detail|chi-?tiet", "chi-tiet"),
+            (r"elevation|mat-?dung", "mat-dung"), (r"_mb[_(.]|layout|mat-?bang", "mat-bang")]
+MA_TO_TAIL = re.compile(r"(?:^|[.\-_ ])([0-6]\d{2}(?:\.\d+)?[A-Z]?)$")
+
+
+def loai_ban_ve_tu_ma(ma: str, vocab: dict) -> str | None:
+    m = re.match(r"(\d{3})", str(ma))
+    if not m:
+        return None
+    n = int(m.group(1))
+    for k, v in vocab.get("loai_ban_ve", {}).items():
+        if v["tu"] <= n <= v["den"]:
+            return k
+    return None
+
+
+def suy_kiem_bang(meta: dict) -> str | None:
+    k = meta.get("kiem_tu_dong")
+    if k in ("co-the", "da-co-luat"):
+        return "luat"
+    if k == "can-ai":
+        return "ca-hai" if as_list(meta.get("luat_lien_quan")) else "ai"
+    if k == "thu-cong":
+        return "nguoi"
+    return None
+
+
+def chuan_hoa_meta(meta: dict, vocab: dict | None = None) -> dict:
+    """Điền trường suy ra: ma_to (comment, từ vi_tri), loai_ban_ve, kiem_bang, dang_loi mặc định.
+    Bản ghi nháp được tính lại kiem_bang theo kiem_tu_dong; bản đã duyệt chỉ điền khi trống."""
+    vocab = vocab or load_vocab()
+    loai = meta.get("loai")
+    if loai in ("comment-qltk", "phan-hoi-qc") and not as_list(meta.get("ma_to")):
+        vt = str(meta.get("vi_tri") or "")
+        parts = [x.strip() for x in vt.split("·")]
+        so_to = parts[1].replace("tờ", "").strip() if len(parts) > 1 else vt.strip()
+        m = MA_TO_TAIL.search(so_to)
+        if m and re.fullmatch(vocab["ma_to_regex"], m.group(1)):
+            meta["ma_to"] = [m.group(1)]
+    if loai == "comment-qltk" and not meta.get("dang_loi"):
+        meta["dang_loi"] = DL_CHUA_PHAN_LOAI
+    if not as_list(meta.get("loai_ban_ve")):
+        lbv = [x for x in (loai_ban_ve_tu_ma(t, vocab) for t in as_list(meta.get("ma_to"))) if x]
+        if not lbv:
+            f = str((meta.get("nguon") or {}).get("file", "")).lower() if isinstance(meta.get("nguon"), dict) else ""
+            lbv = [v for rx, v in FILE_LBV if f and re.search(rx, f)][:1]
+        if not lbv:
+            lbv = [HANG_MUC_LBV[h] for h in as_list(meta.get("hang_muc")) if h in HANG_MUC_LBV]
+        if lbv:
+            meta["loai_ban_ve"] = list(dict.fromkeys(lbv))
+    kb_ = suy_kiem_bang(meta)
+    if kb_ and (not meta.get("kiem_bang") or meta.get("trang_thai") == "nhap"):
+        meta["kiem_bang"] = kb_
+    return meta
+
+
+def _sap_xep(meta: dict) -> dict:
+    """Đặt loai_ban_ve ngay sau ma_to, kiem_bang ngay sau kiem_tu_dong cho dễ đọc."""
+    out = {}
+    for k, v in meta.items():
+        if k in ("loai_ban_ve", "kiem_bang"):
+            continue
+        out[k] = v
+        if k == "ma_to" and "loai_ban_ve" in meta:
+            out["loai_ban_ve"] = meta["loai_ban_ve"]
+        if k == "kiem_tu_dong" and "kiem_bang" in meta:
+            out["kiem_bang"] = meta["kiem_bang"]
+    for k in ("loai_ban_ve", "kiem_bang"):
+        if k in meta and k not in out:
+            out[k] = meta[k]
+    return out
 
 
 def slugify(text: str, maxlen: int = 60) -> str:
@@ -161,7 +252,7 @@ def load_rules_index() -> dict:
 
 
 # ---------------------------------------------------------------- validate
-def validate_record(r: Record, vocab: dict) -> list[str]:
+def validate_record(r: Record, vocab: dict, danh_muc: dict | None = None) -> list[str]:
     e, m, where = [], r.meta, rel(r.path)
     loai = m.get("loai")
     for k in COMMON_REQUIRED + EXTRA_REQUIRED.get(loai, []):
@@ -202,6 +293,8 @@ def validate_record(r: Record, vocab: dict) -> list[str]:
     check_enum("kiem_tu_dong", vocab["kiem_tu_dong"])
     check_enum("nhom", vocab["nhom"])
     check_enum("danh_gia", vocab["danh_gia"])
+    check_enum("loai_ban_ve", list(vocab.get("loai_ban_ve", {})), multi=True)
+    check_enum("kiem_bang", list(vocab.get("kiem_bang", {})))
     if loai in ("comment-qltk", "phan-hoi-qc"):
         check_enum("trang_thai_xu_ly", vocab["trang_thai_xu_ly"])
     hl = m.get("hieu_luc_tu")
@@ -214,6 +307,8 @@ def validate_record(r: Record, vocab: dict) -> list[str]:
     dl = m.get("dang_loi")
     if dl and not re.fullmatch(vocab["dang_loi_regex"], str(dl)):
         e.append(f"{where}: dang_loi '{dl}' phải dạng nhom.ten-ngan (viết thường, không dấu)")
+    elif dl and danh_muc and dl not in danh_muc:
+        e.append(f"{where}: dang_loi '{dl}' chưa có trong schema/danh-muc-dang-loi.yaml")
     if m.get("kiem_tu_dong") in ("co-the", "can-ai") and m.get("trang_thai") == "da-duyet" and not dl:
         e.append(f"{where}: bản ghi đã duyệt có thể tự động hoá cần 'dang_loi' để gom cụm rút luật")
 
@@ -272,9 +367,10 @@ def validate_rule(p: Path, d: dict, known_ids: set[str], vocab: dict) -> list[st
 def cmd_validate(_args) -> int:
     vocab = load_vocab()
     recs, errs = read_records()
+    dm = load_dang_loi()
     ids = defaultdict(list)
     for r in recs:
-        errs += validate_record(r, vocab)
+        errs += validate_record(r, vocab, dm)
         ids[r.id].append(rel(r.path))
     for i, paths in ids.items():
         if len(paths) > 1:
@@ -306,7 +402,8 @@ def cmd_validate(_args) -> int:
 
 # ---------------------------------------------------------------- index
 INDEX_COLS = ["id", "loai", "tieu_de", "trang_thai", "bo_mon", "hang_muc", "giai_doan",
-              "ma_to", "muc", "vai", "nhom", "bo_nao", "dang_loi", "kiem_tu_dong", "du_an", "path"]
+              "ma_to", "loai_ban_ve", "muc", "vai", "nhom", "bo_nao", "dang_loi", "kiem_tu_dong",
+              "kiem_bang", "du_an", "path"]
 
 
 def flat(r: Record) -> dict:
@@ -318,6 +415,7 @@ def flat(r: Record) -> dict:
         "bo_mon": as_list(m.get("bo_mon")), "hang_muc": as_list(m.get("hang_muc")),
         "giai_doan": as_list(m.get("giai_doan")),
         "ma_to": [str(x) for x in as_list(m.get("ma_to"))],
+        "loai_ban_ve": as_list(m.get("loai_ban_ve")), "kiem_bang": m.get("kiem_bang") or "",
         "muc": m.get("muc"), "vai": m.get("vai"), "nhom": m.get("nhom") or "",
         "bo_nao": m.get("bo_nao"),
         "dang_loi": m.get("dang_loi") or "", "kiem_tu_dong": m.get("kiem_tu_dong"),
@@ -435,6 +533,7 @@ def cmd_candidates(args) -> int:
         m = r.meta
         if m.get("loai") in OCCURRENCE_TYPES and m.get("dang_loi") \
                 and m.get("trang_thai") != "loai-bo" \
+                and m.get("dang_loi") != DL_CHUA_PHAN_LOAI \
                 and m.get("kiem_tu_dong") in ("co-the", "can-ai"):
             clusters[(m.get("bo_nao"), m["dang_loi"])].append(r)
     lines = ["# Ứng viên rút luật QC", "",
@@ -608,6 +707,7 @@ def _norm(t: str) -> str:
 
 
 def _write_rec(path: Path, meta: dict, body: str) -> None:
+    meta = _sap_xep(chuan_hoa_meta(meta))
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("---\n" + _yaml_dump(meta) + "---\n" + body, encoding="utf-8")
 
@@ -671,7 +771,7 @@ def cmd_import_comments(args) -> int:
             "vai": (c or {}).get("vai", "KTS"),
             "nhom": (c or {}).get("nhom"),
             "bo_nao": (c or {}).get("bo_nao", "qc-ban-ve-ttta"),
-            "dang_loi": (c or {}).get("dang_loi"),
+            "dang_loi": (c or {}).get("dang_loi", DL_CHUA_PHAN_LOAI),
             "kiem_tu_dong": (c or {}).get("kiem_tu_dong", "thu-cong"),
             "noi_dung_goc": noi_dung,
             "mo_ta_loi": one_line,
@@ -865,6 +965,93 @@ def cmd_bundle(args) -> int:
     return 0
 
 
+# ---------------------------------------------------------------- chuan-hoa
+_SAU_KHOA = {"loai_ban_ve": "ma_to", "kiem_bang": "kiem_tu_dong", "dang_loi": "bo_nao", "ma_to": "giai_doan"}
+
+
+def _dat_truong(fm: str, key: str, val) -> str:
+    """Sửa/chèn một trường trong frontmatter dạng chữ, giữ nguyên định dạng và chú thích còn lại."""
+    line = f"{key}: " + (("[" + ", ".join(f'"{x}"' if key == "ma_to" else str(x) for x in val) + "]")
+                         if isinstance(val, list) else str(val))
+    lines = fm.split("\n")
+    for i, ln in enumerate(lines):
+        if re.match(rf"{key}:", ln):
+            j = i + 1
+            while j < len(lines) and re.match(r"(\s+-|\s{2,}\S|-\s)", lines[j]):
+                j += 1
+            lines[i:j] = [line]
+            return "\n".join(lines)
+    anchor = _SAU_KHOA.get(key)
+    for i, ln in enumerate(lines):
+        if anchor and re.match(rf"{anchor}:", ln):
+            j = i + 1
+            while j < len(lines) and re.match(r"(\s+-|\s{2,}\S|-\s)", lines[j]):
+                j += 1
+            lines.insert(j, line)
+            return "\n".join(lines)
+    lines.append(line)
+    return "\n".join(lines)
+
+
+def cmd_chuan_hoa(args) -> int:
+    vocab = load_vocab()
+    recs, errs = read_records()
+    if errs:
+        print("\n".join(errs))
+        return 1
+    from collections import Counter
+    doi = Counter()
+    for r in recs:
+        truoc = {k: r.meta.get(k) for k in ("ma_to", "loai_ban_ve", "kiem_bang", "dang_loi")}
+        meta = chuan_hoa_meta(dict(r.meta), vocab)
+        sau = {k: meta.get(k) for k in truoc}
+        if sau != truoc:
+            text = r.path.read_text(encoding="utf-8")
+            fm, rest = text[4:].split("\n---", 1)
+            for k in truoc:
+                if sau[k] != truoc[k]:
+                    doi[k] += 1
+                    fm = _dat_truong(fm, k, sau[k])
+            if not args.thu:
+                r.path.write_text("---\n" + fm + "\n---" + rest, encoding="utf-8")
+    print(f"{'(thử) ' if args.thu else ''}Chuẩn hoá {len(recs)} bản ghi. Đã điền: "
+          + ", ".join(f"{k} {v}" for k, v in doi.items()))
+    return 0
+
+
+# ---------------------------------------------------------------- ap-duyet
+def cmd_ap_duyet(args) -> int:
+    """Áp quyết định duyệt xuất từ giao diện sổ tay (db 'duyet' của trang).
+    Vào: JSON list [{id, data: {q: duyet|sua|loai, ghi, by, at}}] hoặc JSONL như db_list trả."""
+    raw = Path(args.file).read_text(encoding="utf-8").strip()
+    rows = json.loads(raw) if raw.startswith("[") else [json.loads(x) for x in raw.splitlines() if x.strip().startswith("{")]
+    ten = dict(x.split("=", 1) for x in args.ten)
+    recs, errs = read_records()
+    by_id = {r.id: r for r in recs}
+    dem = defaultdict(int)
+    for row in rows:
+        rid, d = row.get("id"), row.get("data") or {}
+        r = by_id.get(rid)
+        if not r or d.get("q") not in ("duyet", "sua", "loai"):
+            dem["bo-qua"] += 1
+            continue
+        tt = {"duyet": "da-duyet", "loai": "loai-bo", "sua": "nhap"}[d["q"]]
+        text = r.path.read_text(encoding="utf-8")
+        fm, rest = text[4:].split("\n---", 1)
+        fm = _dat_truong(fm, "trang_thai", tt)
+        nguoi = ten.get(d.get("by", ""), d.get("by", ""))
+        note = {"quyet_dinh": d["q"], "nguoi": nguoi, "ngay": str(d.get("at", ""))[:10]}
+        if d.get("ghi"):
+            note["ghi_chu"] = d["ghi"]
+        fm = re.sub(r"\nduyet:\n(  .*\n?)*", "\n", fm).rstrip("\n")
+        fm += "\nduyet:\n" + "".join(f"  {k}: {json.dumps(v, ensure_ascii=False)}\n" for k, v in note.items())
+        if not args.thu:
+            r.path.write_text("---\n" + fm.rstrip("\n") + "\n---" + rest, encoding="utf-8")
+        dem[d["q"]] += 1
+    print(f"{'(thử) ' if args.thu else ''}Áp duyệt: " + ", ".join(f"{k} {v}" for k, v in dem.items()))
+    return 0
+
+
 # ---------------------------------------------------------------- new
 def cmd_new(args) -> int:
     vocab = load_vocab()
@@ -930,6 +1117,14 @@ def main(argv=None) -> int:
     p = sub.add_parser("bundle")
     p.add_argument("--out", default="dist")
     p.set_defaults(fn=cmd_bundle)
+    p = sub.add_parser("chuan-hoa", help="điền ma_to, loai_ban_ve, kiem_bang cho mọi bản ghi")
+    p.add_argument("--thu", action="store_true")
+    p.set_defaults(fn=cmd_chuan_hoa)
+    p = sub.add_parser("ap-duyet", help="áp quyết định duyệt từ giao diện sổ tay")
+    p.add_argument("file")
+    p.add_argument("--ten", nargs="*", default=[], help="ánh xạ id người duyệt=tên")
+    p.add_argument("--thu", action="store_true")
+    p.set_defaults(fn=cmd_ap_duyet)
     p = sub.add_parser("new")
     p.add_argument("loai")
     p.add_argument("tieu_de")

@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 14
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: sao có viền gì ở đây?
 mo_ta_loi: sao có viền gì ở đây?
 trang_thai_xu_ly: Mở

@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["103"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8436 · F2-SD.103 · trang 24
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'giấy dán tường này giới hạn tới đâu?
 
 

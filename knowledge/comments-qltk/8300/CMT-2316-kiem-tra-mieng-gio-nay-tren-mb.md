@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 35
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: kiểm tra miệng gió này trên MB!
 mo_ta_loi: kiểm tra miệng gió này trên MB!
 trang_thai_xu_ly: Mở

@@ -10,7 +10,8 @@ hang_muc:
 - vach
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["302"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8436 · 5F2-HN.302 · trang 20
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'kiểm tra: ngạch đá này không phải 170!'
 mo_ta_loi: 'kiểm tra: ngạch đá này không phải 170!'
 trang_thai_xu_ly: Mở

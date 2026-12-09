@@ -19,6 +19,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.hatch-loi
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Hatch gạch, đá đậm nét, chồng lên ô cửa, không giống ký hiệu trong bảng ghi chú, hoặc hatch ở chỗ không cần
 cach_sua: Dùng đúng pattern và màu nét theo bảng ký hiệu 002; hatch nét mờ; cắt hatch tại ô cửa; vùng lớn cùng vật liệu có thể chỉ bao 1 nét và ghi chú
 can_cu: []

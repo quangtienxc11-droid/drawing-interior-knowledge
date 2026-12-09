@@ -16,6 +16,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vach.tieu-am-cach-am
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Vách tiêu âm vẽ mà không ghi chú; chưa xác định phòng nào cần cách âm (hội nghị, văn phòng, phòng cô dâu)
 cach_sua: Lập danh sách phòng có yêu cầu âm học; ghi chú tấm tiêu âm/cấu tạo cách âm trên MB vách và chi tiết
 can_cu: []

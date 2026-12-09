@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["201"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8320 · 1F.C.201 · trang 22
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: bố cục view qua 2 bên cho bản vẽ thoáng!
 mo_ta_loi: bố cục view qua 2 bên cho bản vẽ thoáng!
 trang_thai_xu_ly: Mở

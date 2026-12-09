@@ -10,6 +10,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8361 · tờ ? · trang 143
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Mã tờ · danh mục
 bo_nao: qc-ban-ve-ttta
 dang_loi: danhmuc.gop-to-bo-cuc
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: gộp chung bản vẽ với J-309a!
 mo_ta_loi: gộp chung bản vẽ với J-309a!
 trang_thai_xu_ly: Mở

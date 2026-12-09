@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang]
 muc: CS
 vai: KTS
 nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Vách, cửa, bậc, ô thang khác MB kiến trúc mà không đánh dấu; vẽ thêm vách kiến trúc không có
 cach_sua: Lấy nền từ Xref kiến trúc chung; điều chỉnh thì khoanh mây ở MB kiến trúc và ghi lý do; không điều chỉnh thì giữ đúng kiến trúc
 can_cu:

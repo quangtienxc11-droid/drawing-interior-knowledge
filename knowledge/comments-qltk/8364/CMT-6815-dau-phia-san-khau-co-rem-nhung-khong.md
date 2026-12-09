@@ -10,7 +10,8 @@ hang_muc:
 - cau-thang
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["201"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8364 · F4-BR-201 · trang 21
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: cauthang.thieu-sai-bac
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "đầu phía sân khấu \n\ncó rèm nhung không?"
 mo_ta_loi: đầu phía sân khấu có rèm nhung không?
 trang_thai_xu_ly: Mở

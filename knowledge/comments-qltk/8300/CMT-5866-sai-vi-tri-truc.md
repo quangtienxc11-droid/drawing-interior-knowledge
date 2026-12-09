@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["202"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8300 · F3-B.202 · trang 55
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: sai vị trí trục!
 mo_ta_loi: sai vị trí trục!
 trang_thai_xu_ly: Mở

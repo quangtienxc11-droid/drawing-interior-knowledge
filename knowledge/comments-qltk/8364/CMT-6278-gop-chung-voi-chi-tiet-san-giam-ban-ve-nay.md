@@ -9,7 +9,8 @@ hang_muc:
 - bia-danh-muc
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["304"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F6-HL-304 · trang 28
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Mã tờ · danh mục
 bo_nao: qc-ban-ve-ttta
 dang_loi: danhmuc.gop-to-bo-cuc
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: gộp chung với chi tiết sàn, giảm bản vẽ này!
 mo_ta_loi: gộp chung với chi tiết sàn, giảm bản vẽ này!
 trang_thai_xu_ly: Mở

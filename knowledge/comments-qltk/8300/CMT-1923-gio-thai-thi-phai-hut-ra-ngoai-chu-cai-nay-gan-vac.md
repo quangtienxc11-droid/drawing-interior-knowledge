@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 39
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: gió thải thì phải hút ra ngoài chứ!, cái này gắn vách nè!
 mo_ta_loi: gió thải thì phải hút ra ngoài chứ!, cái này gắn vách nè!
 trang_thai_xu_ly: Mở

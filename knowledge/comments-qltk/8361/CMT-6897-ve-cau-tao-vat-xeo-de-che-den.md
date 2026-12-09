@@ -14,7 +14,9 @@ vi_tri: 8361 · tờ ? · trang 4
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "vẽ cấu tạo vát xéo \n\nđể che đèn!"
 mo_ta_loi: vẽ cấu tạo vát xéo để che đèn!
 trang_thai_xu_ly: Mở

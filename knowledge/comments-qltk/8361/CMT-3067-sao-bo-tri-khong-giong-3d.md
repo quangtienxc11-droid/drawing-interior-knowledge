@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: sao bố trí không giống 3D?
 mo_ta_loi: sao bố trí không giống 3D?
 trang_thai_xu_ly: Mở

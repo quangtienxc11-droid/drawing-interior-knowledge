@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 vi_tri: 8332 · 09-2025 · trang 2
 muc: CS
 vai: Chủ trì
@@ -18,6 +19,7 @@ nhom: Khung tên
 bo_nao: luat-cung
 dang_loi: khungten.chinh-ta-dong-bo-ten
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: kiểm tra đồng bộ tất cả khung tên!
 mo_ta_loi: kiểm tra đồng bộ tất cả khung tên!
 trang_thai_xu_ly: Mở

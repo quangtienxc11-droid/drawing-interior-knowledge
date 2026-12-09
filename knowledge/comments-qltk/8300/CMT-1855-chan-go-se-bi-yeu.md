@@ -14,7 +14,9 @@ vi_tri: 8300 · A-LF-03 · trang 20
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: chân gỗ sẽ bị yếu!
 mo_ta_loi: chân gỗ sẽ bị yếu!
 trang_thai_xu_ly: Mở

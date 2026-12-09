@@ -10,7 +10,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["110"]
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8361 · B1.3.110 · trang 8
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.dong-bo-chi-tiet
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: binh module kích thước chẵn đá!
 mo_ta_loi: binh module kích thước chẵn đá!
 trang_thai_xu_ly: Mở

@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["103"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8361 · F1-1.103 · trang 2
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: nhập 2 MBBT vật dụng rời và liền tường chung 1 bản vẽ! vì có rất ít fur!
 mo_ta_loi: nhập 2 MBBT vật dụng rời và liền tường chung 1 bản vẽ! vì có rất ít fur!
 trang_thai_xu_ly: Mở

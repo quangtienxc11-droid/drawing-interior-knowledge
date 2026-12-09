@@ -10,7 +10,8 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["105"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8395 · D-03.01.105 · trang 9
 muc: LR
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'hỏi lại Concept: bố trí 2 tủ lạnh à?'
 mo_ta_loi: 'hỏi lại Concept: bố trí 2 tủ lạnh à?'
 trang_thai_xu_ly: Mở

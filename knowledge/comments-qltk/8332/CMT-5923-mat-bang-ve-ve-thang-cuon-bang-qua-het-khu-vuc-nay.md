@@ -14,7 +14,9 @@ vi_tri: 8332 · tờ ? · trang 13
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: mặt bằng vẽ vế thang cuốn băng qua hết khu vực này!
 mo_ta_loi: mặt bằng vẽ vế thang cuốn băng qua hết khu vực này!
 trang_thai_xu_ly: Mở

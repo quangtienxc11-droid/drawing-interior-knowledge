@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-bang]
 vi_tri: 8332 · tờ ? · trang 7
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'kiểm tra trần C4: trần MDF, làm sao để phân biệt khi hatch khác nhau'
 mo_ta_loi: 'kiểm tra trần C4: trần MDF, làm sao để phân biệt khi hatch khác nhau'
 trang_thai_xu_ly: Mở

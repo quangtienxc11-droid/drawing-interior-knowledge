@@ -7,11 +7,13 @@ bo_mon: [chung]
 hang_muc: [khung-ten]
 giai_doan: [SD, DD, CD]
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 muc: CS
 vai: KTV
 bo_nao: luat-cung
 dang_loi: chung.ma-to-sai-dinh-dang
 kiem_tu_dong: co-the
+kiem_bang: luat
 cau_hoi: "Mã số tờ có đủ 3 cấp [Tầng]-[Khu].[Số tờ] không?"
 cach_kiem: "Đọc ô mã bản vẽ trong khung tên từng tờ, so mẫu F1-LB.101; đối chiếu với tờ 001"
 dat_khi: "Khớp regex ^[A-Z0-9]+-[A-Z0-9]+\\.\\d{3}(\\.\\d+)*$"

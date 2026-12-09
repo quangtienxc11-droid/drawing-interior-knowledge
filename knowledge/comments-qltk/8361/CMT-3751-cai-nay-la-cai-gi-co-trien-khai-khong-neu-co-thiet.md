@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8361 · tờ ? · trang 50
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "cái này là cái gì, có triển khai không?\n\nnếu có thiết kế thì phải có đủ thông tin, \n\nkhông thể chỉ ghi vl hoàn thiện!"
 mo_ta_loi: cái này là cái gì, có triển khai không? nếu có thiết kế thì phải có đủ thông tin, không thể chỉ ghi vl hoàn thiện!
 trang_thai_xu_ly: Mở

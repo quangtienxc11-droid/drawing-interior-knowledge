@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["401.2"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8300 · F3-A.401.2 · trang 8
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: dim tới tim vách compact!
 mo_ta_loi: dim tới tim vách compact!
 trang_thai_xu_ly: Mở

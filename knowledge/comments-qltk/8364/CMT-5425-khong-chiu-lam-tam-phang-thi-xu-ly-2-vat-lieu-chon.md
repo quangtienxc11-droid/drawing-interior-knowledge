@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · LB-J-01 · trang 11
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "không chịu làm tấm phẳng, \n\nthì xử lý 2 vật liệu chồng lên nhau \n\nnhư thế nào?"
 mo_ta_loi: không chịu làm tấm phẳng, thì xử lý 2 vật liệu chồng lên nhau như thế nào?
 trang_thai_xu_ly: Mở

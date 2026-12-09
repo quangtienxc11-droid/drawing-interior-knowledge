@@ -14,7 +14,9 @@ vi_tri: 8364 · tờ ? · trang 15
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "MB vách ghi là GL-02, \n\nkích thước dày 18 & 20 là không ổn!"
 mo_ta_loi: MB vách ghi là GL-02, kích thước dày 18 & 20 là không ổn!
 trang_thai_xu_ly: Mở

@@ -15,12 +15,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang-mep, fur-co-dinh]
 muc: CS
 vai: KTS
 nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: phoihop.o-cam-cong-tac-thiet-bi
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Mặt đứng vách, tủ không có ổ cắm, công tắc, chỗ đặt và nguồn cho thiết bị (máy in, CPU, TV), hoặc vị trí lệch với mặt bằng điện
 cach_sua: Cập nhật ổ cắm, công tắc từ mặt bằng điện lên mặt đứng vách và tủ; chừa hộc, lỗ đi dây, thông gió cho thiết bị âm tủ
 can_cu: []

@@ -18,6 +18,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ve-thua-sai-loai-net
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'nhớ dùm: vẽ cửa mở, không vẽ cửa đóng (đó là quy định bản vẽ)!'
 mo_ta_loi: 'nhớ dùm: vẽ cửa mở, không vẽ cửa đóng (đó là quy định bản vẽ)!'
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8436 · tờ ? · trang 6
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: SẢNH THANG MÁY+HÀNH LANG A
 mo_ta_loi: SẢNH THANG MÁY+HÀNH LANG A
 trang_thai_xu_ly: Mở

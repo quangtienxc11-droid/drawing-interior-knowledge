@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [chi-tiet]
 vi_tri: 8361 · tờ ? · trang 6
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'kiểm tra: 100 đủ lắp bộ xả cảm ứng không?
 
 

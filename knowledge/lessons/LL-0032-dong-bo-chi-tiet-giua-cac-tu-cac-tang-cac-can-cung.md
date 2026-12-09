@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 muc: CS
 vai: KTS
 nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.dong-bo-chi-tiet
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Tủ cùng loại ở tầng 1 và tầng 2 (hoặc căn 2PN và 3PN) khác chi tiết, kích thước; comment ở bộ trước chưa áp sang bộ sau
 cach_sua: Module hoá cấu tạo, dùng lại chi tiết đã duyệt; khi sửa theo comment một tủ/căn, áp cho mọi tủ/căn cùng loại
 can_cu: []

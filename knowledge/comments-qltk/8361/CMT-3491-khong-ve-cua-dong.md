@@ -10,7 +10,8 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["110"]
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8361 · F2.2.110 · trang 17
 muc: KN
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ve-thua-sai-loai-net
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: không vẽ cửa đóng!
 mo_ta_loi: không vẽ cửa đóng!
 trang_thai_xu_ly: Mở

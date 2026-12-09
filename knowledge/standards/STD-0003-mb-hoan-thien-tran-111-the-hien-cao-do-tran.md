@@ -7,12 +7,14 @@ bo_mon: [fitout]
 hang_muc: [tran]
 giai_doan: [SD, DD, CD]
 ma_to: ["111"]
+loai_ban_ve: [mat-bang-tran]
 muc: CS
 vai: KTV
 nhom: "Theo loại tờ"
 bo_nao: luat-cung
 dang_loi: tran.thieu-cao-do-tran-111
 kiem_tu_dong: co-the
+kiem_bang: luat
 hieu_luc_tu: 2026-11-11
 van_ban: "DES-03-13"
 phien_ban: "261107"

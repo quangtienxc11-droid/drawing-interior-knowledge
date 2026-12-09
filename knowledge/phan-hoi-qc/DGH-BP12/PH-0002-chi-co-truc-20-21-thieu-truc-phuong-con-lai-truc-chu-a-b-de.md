@@ -6,6 +6,7 @@ trang_thai: nhap
 hang_muc:
 - dinh-vi
 ma_to: []
+loai_ban_ve: [mat-bang]
 vi_tri: 09-1121 · hệ trục định vị
 muc: CS
 vai: KTV
@@ -13,6 +14,7 @@ nhom: Định vị · tham chiếu
 bo_nao: luat-cung
 dang_loi: luat.grid-01
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 danh_gia: khong_phai_loi
 muc_goc: CS
 trang_thai_xu_ly: Không phải lỗi

@@ -17,6 +17,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vach.tieu-am-cach-am
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: kính 2 lớp cách âm phải có khung hộp!
 mo_ta_loi: kính 2 lớp cách âm phải có khung hộp!
 trang_thai_xu_ly: Mở

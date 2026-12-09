@@ -18,6 +18,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.dim-chi-chit
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Mặt đứng dim dày đặc, không rõ dim để làm gì; đã cắt chi tiết vẫn dim lại ở mặt đứng; số lẻ
 cach_sua: Dim kích thước tổng (không kể cập hông) và từng module; chi tiết dim ở mặt cắt; làm chẵn theo DES-03-13 điều 09
 can_cu:

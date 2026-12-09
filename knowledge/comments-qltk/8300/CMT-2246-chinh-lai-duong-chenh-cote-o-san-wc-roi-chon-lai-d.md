@@ -17,6 +17,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.net-chenh-cote
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chỉnh lại đường chênh cote ở sàn WC, rồi chọn lại điểm đuổi phù hợp với chênh cote để gắn cửa ở cote cao!
 mo_ta_loi: chỉnh lại đường chênh cote ở sàn WC, rồi chọn lại điểm đuổi phù hợp với chênh cote để gắn cửa ở cote cao!
 trang_thai_xu_ly: Mở

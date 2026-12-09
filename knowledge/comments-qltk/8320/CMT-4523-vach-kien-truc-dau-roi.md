@@ -10,7 +10,8 @@ hang_muc:
 - vach
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["101"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8320 · 3F.C.101 · trang 47
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Mã hoá
 bo_nao: luat-cung
 dang_loi: maho.cua-vach-kien-truc
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: vách kiến trúc đâu rồi?
 mo_ta_loi: vách kiến trúc đâu rồi?
 trang_thai_xu_ly: Mở

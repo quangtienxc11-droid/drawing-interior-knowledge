@@ -17,6 +17,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: doichieu.lech-giua-cac-to
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Vật liệu, đèn, cửa, fur có ở mặt bằng này nhưng không có hoặc khác ở mặt bằng trần, mặt đứng, chi tiết; comment ở một tờ không được sửa đồng loạt ở tờ tương tự
 cach_sua: Sửa một chỗ thì rà toàn bộ tờ liên quan (MBHT, trần, mặt đứng, chi tiết, thống kê); dùng xref chung để không lệch
 can_cu: []

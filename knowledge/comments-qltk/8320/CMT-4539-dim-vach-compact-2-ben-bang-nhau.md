@@ -10,7 +10,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["104.1"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8320 · 3F.C.104.1 · trang 49
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.dong-bo-chi-tiet
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'dim vách compact
 
 

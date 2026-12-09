@@ -14,7 +14,9 @@ vi_tri: 8332 · 06-2026 · trang 2
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: nhớ bổ sung khi nộp bài!
 mo_ta_loi: nhớ bổ sung khi nộp bài!
 trang_thai_xu_ly: Mở

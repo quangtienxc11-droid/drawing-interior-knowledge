@@ -9,7 +9,8 @@ hang_muc:
 - bia-danh-muc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["106"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8300 · F3-B.106 · trang 46
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Mã tờ · danh mục
 bo_nao: qc-ban-ve-ttta
 dang_loi: danhmuc.gop-to-bo-cuc
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'không cần ghi chức năng ở bản vẽ này, sẽ bị rối!
 
 

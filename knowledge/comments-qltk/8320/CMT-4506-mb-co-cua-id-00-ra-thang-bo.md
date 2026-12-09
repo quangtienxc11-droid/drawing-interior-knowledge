@@ -10,7 +10,8 @@ hang_muc:
 - vach
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["203"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8320 · 3F.D.203 · trang 41
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Mã hoá
 bo_nao: luat-cung
 dang_loi: maho.cua-vach-kien-truc
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: MB có cửa ID-00 ra thang bộ?
 mo_ta_loi: MB có cửa ID-00 ra thang bộ?
 trang_thai_xu_ly: Mở

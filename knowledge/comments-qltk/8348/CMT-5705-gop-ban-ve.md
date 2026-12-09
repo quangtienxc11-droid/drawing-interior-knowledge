@@ -9,7 +9,8 @@ hang_muc:
 - bia-danh-muc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["108"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8348 · 2F.A.108 · trang 18
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Mã tờ · danh mục
 bo_nao: qc-ban-ve-ttta
 dang_loi: danhmuc.gop-to-bo-cuc
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: gộp bản vẽ!
 mo_ta_loi: gộp bản vẽ!
 trang_thai_xu_ly: Mở

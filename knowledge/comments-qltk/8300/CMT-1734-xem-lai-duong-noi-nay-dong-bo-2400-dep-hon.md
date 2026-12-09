@@ -10,7 +10,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["203"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8300 · F3-A.203 · trang 18
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.dong-bo-chi-tiet
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: xem lại đường nối này, đồng bộ 2400 đẹp hơn?
 mo_ta_loi: xem lại đường nối này, đồng bộ 2400 đẹp hơn?
 trang_thai_xu_ly: Mở

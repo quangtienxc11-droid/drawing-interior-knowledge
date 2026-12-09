@@ -14,7 +14,9 @@ vi_tri: 8361 · tờ ? · trang 68
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'một mặt fix thì binh J-201d đối xứng với J201c,
 
 

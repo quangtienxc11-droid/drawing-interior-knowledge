@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'LƯU Ý: ĐÃ BÁO LIÊN QUAN MEP VÀ BỐ TRÍ THIẾT BỊ ĐÈN, KO BỎ VÀO, TEAM MEP SẼ BỐ TRÍ THEO KIẾN TRUC VÀ Ý ĐỒ CONCEPT'
 mo_ta_loi: 'LƯU Ý: ĐÃ BÁO LIÊN QUAN MEP VÀ BỐ TRÍ THIẾT BỊ ĐÈN, KO BỎ VÀO, TEAM MEP SẼ BỐ TRÍ THEO KIẾN TRUC VÀ Ý ĐỒ CONCEPT'
 trang_thai_xu_ly: Mở

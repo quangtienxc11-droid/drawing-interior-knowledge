@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["402"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · F3-RE-402 · trang 29
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.thieu-dim
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: dim kích thước tổng của vách WC
 mo_ta_loi: dim kích thước tổng của vách WC
 trang_thai_xu_ly: Mở

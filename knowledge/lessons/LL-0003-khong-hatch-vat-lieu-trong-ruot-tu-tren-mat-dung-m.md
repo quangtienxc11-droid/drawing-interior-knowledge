@@ -10,12 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 muc: CS
 vai: KTV
 nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.hatch-ruot-tu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Mặt đứng, mặt cắt tủ hatch vân gỗ, vật liệu cả phần ruột tủ (mặt trong thùng, đợt), làm bản vẽ rối và đọc nhầm vật liệu hoàn thiện
 cach_sua: Chỉ hatch mặt hoàn thiện nhìn thấy (cánh, hông ngoài, đố). Ruột tủ để trắng; vân gỗ hatch đúng chiều (dọc/ngang) theo thiết kế
 can_cu: []

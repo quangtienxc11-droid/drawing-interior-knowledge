@@ -18,6 +18,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ve-thua-sai-loai-net
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Mặt đứng vẽ cả chi tiết khuất, nét lạ không rõ là gì, vẽ hình không cần thiết, thiết bị/fur vẽ nét liền trên MB fitout
 cach_sua: Mặt đứng chỉ vẽ thấy; chi tiết bên trong để mặt cắt CD; fur, thiết bị, phụ kiện nét đứt; bỏ hình thừa
 can_cu: []

@@ -13,6 +13,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-roi]
 vi_tri: 8361 · tờ ? · trang 28
 muc: CS
 vai: KTV
@@ -20,6 +21,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.chia-tam-kho-vat-lieu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: binh để 1 tấm ván cắt được 2 miếng!
 mo_ta_loi: binh để 1 tấm ván cắt được 2 miếng!
 trang_thai_xu_ly: Mở

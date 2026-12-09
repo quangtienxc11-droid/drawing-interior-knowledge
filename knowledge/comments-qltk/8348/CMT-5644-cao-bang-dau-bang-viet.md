@@ -14,7 +14,9 @@ vi_tri: 8348 · tờ ? · trang 3
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: cao bằng đầu bảng viết!
 mo_ta_loi: cao bằng đầu bảng viết!
 trang_thai_xu_ly: Mở

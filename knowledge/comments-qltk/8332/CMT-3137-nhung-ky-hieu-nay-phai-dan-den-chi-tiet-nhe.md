@@ -14,7 +14,9 @@ vi_tri: 8332 · tờ ? · trang 20
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: những ký hiệu này phải dẫn đến chi tiết nhé!
 mo_ta_loi: những ký hiệu này phải dẫn đến chi tiết nhé!
 trang_thai_xu_ly: Mở

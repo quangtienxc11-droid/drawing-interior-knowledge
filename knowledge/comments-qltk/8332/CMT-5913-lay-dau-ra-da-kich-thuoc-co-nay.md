@@ -14,7 +14,9 @@ vi_tri: 8332 · tờ ? · trang 11
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: lấy đâu ra đá kích thước cỡ này?
 mo_ta_loi: lấy đâu ra đá kích thước cỡ này?
 trang_thai_xu_ly: Mở

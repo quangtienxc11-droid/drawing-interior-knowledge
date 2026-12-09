@@ -13,12 +13,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [ve-sinh, fur-co-dinh]
 muc: CS
 vai: KTS
 nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: congnang.nguoi-khuyet-tat
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Vanity, bồn cầu, cửa, tay vịn trong phòng/WC tiếp cận không đủ khoảng quay xe lăn, chiều cao gầm hoặc vị trí tay vịn
 cach_sua: Kiểm vòng quay xe lăn, gầm vanity thông thủy, chiều cao mặt, tay vịn hai bên bồn cầu, cửa mở ra ngoài hoặc cửa lùa theo QCVN 10 về tiếp cận
 can_cu:

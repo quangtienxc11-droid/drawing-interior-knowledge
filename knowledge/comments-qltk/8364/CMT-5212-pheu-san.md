@@ -11,7 +11,8 @@ hang_muc:
 - san
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["302"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F25-GYM-302 · trang 10
 muc: NT
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: wc.phieu-thu-do-doc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: phễu sàn?
 mo_ta_loi: phễu sàn?
 trang_thai_xu_ly: Mở

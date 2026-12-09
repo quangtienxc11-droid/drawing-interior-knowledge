@@ -10,7 +10,8 @@ hang_muc:
 - hien-trang
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["302.3"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F1-LB.302.3 · trang 7
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: hatch khác tường kiến trúc!
 mo_ta_loi: hatch khác tường kiến trúc!
 trang_thai_xu_ly: Mở

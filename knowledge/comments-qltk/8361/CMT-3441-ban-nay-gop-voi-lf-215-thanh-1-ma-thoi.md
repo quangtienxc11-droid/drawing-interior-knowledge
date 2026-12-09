@@ -10,6 +10,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-roi]
 vi_tri: 8361 · F1-2-800 · trang 11
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Mã tờ · danh mục
 bo_nao: qc-ban-ve-ttta
 dang_loi: danhmuc.gop-to-bo-cuc
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "bàn này gộp với LF-215 \n\nthành 1 mã thôi!"
 mo_ta_loi: bàn này gộp với LF-215 thành 1 mã thôi!
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 34
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: nên làm thành 1 máng inox 1.5mm!
 mo_ta_loi: nên làm thành 1 máng inox 1.5mm!
 trang_thai_xu_ly: Mở

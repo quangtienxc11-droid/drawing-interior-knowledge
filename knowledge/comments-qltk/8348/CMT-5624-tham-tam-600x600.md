@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["105"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8348 · 2F.A.105 · trang 9
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: thảm tấm 600x600
 mo_ta_loi: thảm tấm 600x600
 trang_thai_xu_ly: Mở

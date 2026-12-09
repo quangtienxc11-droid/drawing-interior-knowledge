@@ -14,7 +14,9 @@ vi_tri: 8300 · A-LF-04.1 · trang 22
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: kiểm tra với MB?
 mo_ta_loi: kiểm tra với MB?
 trang_thai_xu_ly: Mở

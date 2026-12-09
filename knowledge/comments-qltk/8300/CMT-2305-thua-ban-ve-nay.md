@@ -14,7 +14,9 @@ vi_tri: 8300 · L-07L-07 · trang 29
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: thừa bản vẽ này!
 mo_ta_loi: thừa bản vẽ này!
 trang_thai_xu_ly: Mở

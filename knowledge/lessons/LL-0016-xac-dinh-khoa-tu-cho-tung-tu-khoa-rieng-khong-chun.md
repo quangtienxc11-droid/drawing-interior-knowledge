@@ -10,12 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 muc: LR
 vai: KTS
 nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.khoa-tu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Bản vẽ tủ không thể hiện có khóa hay không, vị trí khóa
 cach_sua: Ghi rõ có/không khóa và chủng loại; thể hiện vị trí khóa trên mặt đứng, tách khỏi tay nắm
 can_cu: []

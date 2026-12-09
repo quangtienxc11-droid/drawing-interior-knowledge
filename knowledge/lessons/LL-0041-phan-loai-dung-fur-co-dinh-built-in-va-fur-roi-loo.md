@@ -13,12 +13,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [fur-roi, fur-co-dinh]
 muc: LR
 vai: KTS
 nhom: Mã hoá
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.loai-fur-sai
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Đồ rời xếp vào bộ fur cố định hoặc ngược lại, đặt sai tên loại (armchair, sofa), lẫn đồ mua ngoài với đồ sản xuất
 cach_sua: Fur cố định mã J-, vào bộ built-in; fur rời mã LF-, vào bộ loose; đồ mua ngoài ghi rõ, không triển khai chi tiết sản xuất
 can_cu: []

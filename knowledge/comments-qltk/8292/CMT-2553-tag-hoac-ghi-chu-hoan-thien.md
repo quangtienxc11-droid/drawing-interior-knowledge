@@ -14,7 +14,9 @@ vi_tri: 8292 · tờ ? · trang 4
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: tag hoặc ghi chú hoàn thiện?
 mo_ta_loi: tag hoặc ghi chú hoàn thiện?
 trang_thai_xu_ly: Mở

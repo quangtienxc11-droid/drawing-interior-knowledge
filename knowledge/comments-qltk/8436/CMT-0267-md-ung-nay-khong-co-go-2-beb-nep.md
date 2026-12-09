@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["301.1"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8436 · 5F2-HN.301.1 · trang 19
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: MĐ ứng này, không có gờ 2 bêb nẹp!
 mo_ta_loi: MĐ ứng này, không có gờ 2 bêb nẹp!
 trang_thai_xu_ly: Mở

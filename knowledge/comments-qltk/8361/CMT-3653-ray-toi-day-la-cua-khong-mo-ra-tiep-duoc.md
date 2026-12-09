@@ -14,7 +14,9 @@ vi_tri: 8361 · tờ ? · trang 3
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: ray tới đây là cửa không mở ra tiếp được!
 mo_ta_loi: ray tới đây là cửa không mở ra tiếp được!
 trang_thai_xu_ly: Mở

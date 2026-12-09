@@ -14,7 +14,9 @@ vi_tri: 8436 · 07L-07L-07 · trang 11
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'kiểm tra: nếu vị trí đèn OK rồi thì chỉnh fur theo đèn!'
 mo_ta_loi: 'kiểm tra: nếu vị trí đèn OK rồi thì chỉnh fur theo đèn!'
 trang_thai_xu_ly: Mở

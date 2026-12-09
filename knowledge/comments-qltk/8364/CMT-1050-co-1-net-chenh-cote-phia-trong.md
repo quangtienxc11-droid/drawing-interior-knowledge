@@ -17,6 +17,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.net-chenh-cote
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'có 1 nét chênh cote!
 
 

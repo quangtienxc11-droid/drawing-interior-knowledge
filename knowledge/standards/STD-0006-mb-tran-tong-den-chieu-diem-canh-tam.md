@@ -7,12 +7,14 @@ bo_mon: [fitout, mep]
 hang_muc: [tran, den-chieu-sang]
 giai_doan: [SD, DD, CD]
 ma_to: ["110"]
+loai_ban_ve: [mat-bang-tran]
 muc: CS
 vai: KTS
 nhom: "Đối chiếu chéo"
 bo_nao: ai-y-do
 dang_loi: tran.den-khong-canh-tam-fur
 kiem_tu_dong: can-ai
+kiem_bang: ai
 hieu_luc_tu: 2026-11-11
 van_ban: "DES-03-13-PL01"
 phien_ban: "261107"

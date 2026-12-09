@@ -11,7 +11,8 @@ hang_muc:
 - wc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["203"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8395 · A-08.06.203 · trang 14
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: congnang.thanh-treo-chieu-cao
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'treo khăn thấp xuống
 
 

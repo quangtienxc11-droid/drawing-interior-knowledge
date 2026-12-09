@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["101"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8354 · F1-S.101 · trang 5
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: chẳng thấy giống ký hiệu nào trên bản vẽ!
 mo_ta_loi: chẳng thấy giống ký hiệu nào trên bản vẽ!
 trang_thai_xu_ly: Mở

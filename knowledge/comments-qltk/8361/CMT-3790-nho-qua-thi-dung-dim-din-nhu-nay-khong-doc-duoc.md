@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8361 · tờ ? · trang 72
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: nhỏ quá thì đừng dim, din như này không đọc được!
 mo_ta_loi: nhỏ quá thì đừng dim, din như này không đọc được!
 trang_thai_xu_ly: Mở

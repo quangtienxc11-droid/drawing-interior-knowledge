@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "ron đuổi gạch \n\nkhông khớp MB sàn!"
 mo_ta_loi: ron đuổi gạch không khớp MB sàn!
 trang_thai_xu_ly: Mở

@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · LB-LF-18 · trang 14
 muc: LR
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: ai-y-do
 dang_loi: congnang.kich-thuoc-su-dung
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'ghế này có bán sẵn!
 
 

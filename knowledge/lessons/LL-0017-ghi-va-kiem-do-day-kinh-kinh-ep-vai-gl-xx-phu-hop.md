@@ -18,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.do-day-kinh
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Độ dày kính ép vải, kính GL-02 không ghi hoặc không khớp khe ngàm; thanh giữ đầu kính quá nhỏ
 cach_sua: Ghi độ dày kính theo spec; kiểm khe ngàm/nẹp đủ dày; thanh liên kết giữ đầu kính đủ cứng (không dùng U nhỏ)
 can_cu: []

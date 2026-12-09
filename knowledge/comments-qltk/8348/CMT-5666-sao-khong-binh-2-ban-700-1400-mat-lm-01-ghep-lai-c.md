@@ -18,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: sao không binh 2 bàn 700 & 1400, mặt LM-01 ghép lại cho linh động trong phòng ăn khi cần kê, ghép!
 mo_ta_loi: sao không binh 2 bàn 700 & 1400, mặt LM-01 ghép lại cho linh động trong phòng ăn khi cần kê, ghép!
 trang_thai_xu_ly: Mở

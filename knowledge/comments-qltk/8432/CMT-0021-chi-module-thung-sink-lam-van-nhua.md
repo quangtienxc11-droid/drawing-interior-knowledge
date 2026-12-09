@@ -11,7 +11,8 @@ hang_muc:
 - vat-lieu
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["101.2"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8432 · F1.J-101.2 · trang 3
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.khu-uot-chong-am
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'chỉ module thùng sink
 
 

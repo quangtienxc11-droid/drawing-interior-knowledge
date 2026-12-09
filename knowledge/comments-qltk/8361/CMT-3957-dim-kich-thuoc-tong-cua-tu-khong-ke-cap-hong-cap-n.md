@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8361 · tờ ? · trang 197
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.thieu-dim
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: dim kích thước tổng của tủ, không kể cập hông, cập nóc!
 mo_ta_loi: dim kích thước tổng của tủ, không kể cập hông, cập nóc!
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 17
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: kiểm soát những dim không liên quan đến đèn vách và đèn đồ nội thất!
 mo_ta_loi: kiểm soát những dim không liên quan đến đèn vách và đèn đồ nội thất!
 trang_thai_xu_ly: Mở

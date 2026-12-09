@@ -12,6 +12,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · LB-J-06 · trang 12
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'CHƯA THẤY VẼ MC VẬY
 
 

@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8361 · tờ ? · trang 12
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.dong-bo-chi-tiet
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: cùng công năng, binh đồng bộ MB, để 2 MĐ sử dụng giống nhau!
 mo_ta_loi: cùng công năng, binh đồng bộ MB, để 2 MĐ sử dụng giống nhau!
 trang_thai_xu_ly: Mở

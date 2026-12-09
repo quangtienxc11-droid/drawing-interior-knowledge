@@ -1,0 +1,359 @@
+# Danh mục DẠNG LỖI cố định (bảng tra). `kb.py validate` bắt buộc mọi `dang_loi` phải có ở đây.
+# Thêm dạng lỗi mới: thêm một mục (ma, ten, hang_muc) rồi chạy validate. Không đổi `ma` đã dùng;
+# muốn gộp thì giữ mã cũ và thêm `thay_bang: <mã mới>` để tra lịch sử.
+# Tiền tố trước dấu chấm là nhóm dạng lỗi (vatlieu, kichthuoc, fur, wc, luat...).
+# luat.* = phản hồi trên luật cứng của tool (mã luật viết thường). khac.chua-phan-loai = chưa gắn.
+
+version: 0.1.0
+
+dang_loi:
+  # --- bia
+  - ma: bia.thieu-thong-tin
+    ten: "Bìa 000: logo theo hợp đồng, tên công trình/địa điểm khớp hợp đồng, hạng mục, mã dự án, tháng/năm xuất"
+    hang_muc: [bia-danh-muc]
+  # --- cad
+  - ma: cad.xref-chung
+    ten: "Mọi bản vẽ (MEP, fit-out, built-in, loose furniture) dùng chung một Xref"
+    hang_muc: [khac]
+  - ma: cad.xref-fur
+    ten: "Bản vẽ 400: tải Xref MB fit-out, layer Xref màu nhạt số 08, tắt A-Furniture, A-Note, A-PheuThuSan"
+    hang_muc: [fur-co-dinh]
+  # --- cauthang
+  - ma: cauthang.thieu-sai-bac
+    ten: "Cầu thang, bục, sân khấu: vẽ đủ bậc, đúng công thức bậc và đúng số bậc kiến trúc"
+    hang_muc: [cau-thang]
+  # --- chitiet
+  - ma: chitiet.giao-tran-san
+    ten: "Tờ 301 cấu tạo vách: theo ký hiệu tham chiếu từ 104; khớp cao độ trần đã triển khai; vẽ giao vách với trần, sàn hoàn thi"
+    hang_muc: [vach]
+  # --- chung
+  - ma: chung.ma-to-sai-dinh-dang
+    ten: "Mã số tờ trong khung tên đủ 3 cấp và đúng dấu phân cách"
+    hang_muc: [khung-ten]
+  # --- congnang
+  - ma: congnang.kich-thuoc-su-dung
+    ten: "Kiểm kích thước công năng: quầy, bàn, ghế, giường, lối đi, số chỗ làm việc"
+    hang_muc: [fur-co-dinh, fur-roi]
+  - ma: congnang.nguoi-khuyet-tat
+    ten: "Phòng, WC tiếp cận (accessible) phải dùng được cho xe lăn"
+    hang_muc: [wc, fur-co-dinh]
+  - ma: congnang.thanh-treo-chieu-cao
+    ten: "Chiều cao thanh treo: tủ áo ≥ 1900 (đủ treo áo dài), treo khăn 1200–1400, gương tâm ~1500"
+    hang_muc: [fur-co-dinh, wc]
+  # --- cua
+  - ma: cua.bang-thong-ke-du-cot
+    ten: "Bảng thống kê cửa 305.1 (từ DD): ký hiệu khớp 104; lỗ tường R × C; loại cửa, vật liệu cánh; chống cháy/cách âm theo hồ s"
+    hang_muc: [cua]
+  - ma: cua.nguong-ban-le-chieu-mo
+    ten: "Cửa: thể hiện ngạch, bản lề nét nhẹ, ghi chú chiều mở, khung đố đủ dày vách"
+    hang_muc: [cua]
+  # --- danhmuc
+  - ma: danhmuc.bo-fur-tach-rieng
+    ten: "Bộ furniture tách riêng bắt đầu bằng các tờ 000, 001, 108 (A, B, C…), 109"
+    hang_muc: [bia-danh-muc]
+  - ma: danhmuc.cd-thieu-121-122
+    ten: "Giai đoạn CD tách MB điện thành 121 (ổ cắm điện) và 122 (điện nhẹ)"
+    hang_muc: [dien, bia-danh-muc]
+  - ma: danhmuc.gop-to-bo-cuc
+    ten: "Gộp tờ, dồn hình cho gọn khi không rối (MB trần tổng + hoàn thiện trần, nhiều MĐ chung một tờ)"
+    hang_muc: [bia-danh-muc]
+  - ma: danhmuc.khop-to-ben-trong
+    ten: "Danh mục 001: đủ số tờ và số lần điều chỉnh, khớp mã/tên tờ bên trong, có ngày xuất (giữ ngày xuất cũ), đúng số thứ tự/t"
+    hang_muc: [bia-danh-muc]
+  - ma: danhmuc.thieu-to-theo-giai-doan
+    ten: "Mức độ chi tiết theo giai đoạn: SD bố cục; DD đủ báo giá, định vị, vật liệu có mã; CD đủ sản xuất, lắp đặt"
+    hang_muc: [bia-danh-muc]
+  # --- den
+  - ma: den.cong-tac-dieu-khien
+    ten: "Tờ 114 đèn & công tắc: thể hiện cao độ, loại, ký hiệu công tắc và rõ công tắc nào bật đèn nào theo ý đồ nội thất"
+    hang_muc: [den-chieu-sang, dien]
+  - ma: den.dinh-vi-boi-so-50
+    ten: "Tờ 113 định vị đèn: dim từ vách hoàn thiện và tim – tim giữa các đèn, bội số 50 mm; fur, TBVS nét đứt màu 8"
+    hang_muc: [den-chieu-sang, kich-thuoc]
+  - ma: den.ghi-chu-xem-mat-dung
+    ten: "Tờ 115 đèn sàn, vách, đồ nội thất: cao độ đèn tường, ghi chú 'vị trí – kích thước chính xác xem mặt đứng', công tắc đèn "
+    hang_muc: [den-chieu-sang]
+  # --- dien
+  - ma: dien.cao-do-den-day-thiet-bi
+    ten: "Quy ước đo cao độ thiết bị điện: từ sàn hoàn thiện đến đáy thiết bị; phương ngang đến tim"
+    hang_muc: [dien]
+  # --- doichieu
+  - ma: doichieu.kich-thuoc-khong-khop
+    ten: "Kích thước và hình vẽ phải khớp giữa MB kích thước, mặt đứng, mặt cắt và chi tiết"
+    hang_muc: [kich-thuoc]
+  - ma: doichieu.lech-giua-cac-to
+    ten: "Đối tượng có ở tờ này nhưng thiếu hoặc khác ở tờ liên quan"
+    hang_muc: [khac]
+  # --- fur
+  - ma: fur.phan-nhom-tag-108
+    ten: "Tờ 108 bố trí vật dụng: tag theo 002 và PL02; bảng ghi chú 3 nhóm LF- / J- / trang trí; rèm tag ở MB cố định, AW/RUG/cây"
+    hang_muc: [fur-co-dinh, fur-roi, rem-tham]
+  - ma: fur.tag-de-doc
+    ten: "Tờ 108: tag rõ ràng, không đè lên vật dụng khác, đặt thẳng hàng ngoài khung vật dụng; công trình đơn giản số thứ tự tăng"
+    hang_muc: [fur-co-dinh, fur-roi]
+  - ma: fur.ten-khop-108-400
+    ten: "Bìa, thống kê bộ furniture đồng bộ fit-out; tên fur khớp giữa mặt bằng bố trí, bảng thống kê và khung tên bản vẽ chi tiế"
+    hang_muc: [bia-danh-muc, fur-co-dinh, fur-roi]
+  - ma: fur.tich-hop-mep-led
+    ten: "Bản vẽ 400/500 tích hợp MEP: ổ cắm, công tắc dim cao độ từ sàn hoàn thiện đến đáy và từ vách gần nhất đến tâm; hồ sơ CD "
+    hang_muc: [fur-co-dinh, fur-roi, dien, den-chieu-sang]
+  # --- furniture
+  - ma: furniture.do-ho-canh
+    ten: "Bản vẽ 400/500 hồ sơ CD: không thể hiện độ hở cánh (tủ 1000 hai cánh vẽ 2 × 500), ghi chú chung 'độ hở ±2 mm'"
+    hang_muc: [fur-co-dinh]
+  - ma: furniture.dong-bo-chi-tiet
+    ten: "Đồng bộ chi tiết giữa các tủ, các tầng, các căn cùng loại; chỉnh theo comment đã có"
+    hang_muc: [fur-co-dinh]
+  - ma: furniture.loai-fur-sai
+    ten: "Phân loại đúng fur cố định (built-in) và fur rời (loose)"
+    hang_muc: [fur-roi, fur-co-dinh]
+  # --- ghichu
+  - ma: ghichu.thieu-ghi-chu-vat-lieu
+    ten: "Mọi mã vật liệu, đèn, ký hiệu trên bản vẽ phải có ghi chú và khớp bảng ghi chú"
+    hang_muc: [vat-lieu, ky-hieu-quy-uoc]
+  - ma: ghichu.viet-tat-ngon-ngu
+    ten: "Ngôn ngữ bản vẽ: không viết tắt khi không có chú thích, không dùng từ lóng, song ngữ thì tiếng Việt ghi trước"
+    hang_muc: [ky-hieu-quy-uoc]
+  # --- giacong
+  - ma: giacong.ban-mot-chan-chong-lat
+    ten: "Bàn một chân trụ: cạnh hoặc đường kính chân đế ≥ 2/3 kích thước nhỏ nhất của mặt bàn; không đạt phải vẽ gia cố chống lật"
+    hang_muc: [fur-roi]
+  - ma: giacong.canh-tu-mdf-profile
+    ten: "Cánh tủ MDF chạy profile rồi sơn phủ, không đóng chỉ gỗ; đồng bộ profile cánh"
+    hang_muc: [fur-co-dinh]
+  - ma: giacong.khoa-tu
+    ten: "Xác định khóa tủ cho từng tủ; khóa riêng, không chung với tay nắm"
+    hang_muc: [fur-co-dinh]
+  - ma: giacong.lien-ket-gia-co
+    ten: "Thể hiện liên kết, gia cố, chống lật, khoảng hở lắp đặt khả thi khi gia công"
+    hang_muc: [fur-co-dinh, fur-roi]
+  - ma: giacong.thieu-kich-thuoc-tong
+    ten: "[Ví dụ] Thiếu kích thước tổng tủ trên mặt đứng J-301"
+    hang_muc: [fur-co-dinh, kich-thuoc]
+  # --- hientrang
+  - ma: hientrang.dim-tong-thong-thuy
+    ten: "Tờ 102 hiện trạng/kiến trúc: dim tổng và thông thủy giữa tường, vách, cột; không dim chi tiết cấu tạo; trục khớp kiến tr"
+    hang_muc: [hien-trang]
+  - ma: hientrang.ghi-chu-pha-do
+    ten: "Tờ 103 đập phá: nét đứt/khoanh mây vị trí phá dỡ và ghi chú ý nghĩa ký hiệu; gộp vào 102 thì ghi '103 gộp vào 102' ở dan"
+    hang_muc: [hien-trang]
+  # --- khac
+  - ma: khac.chua-phan-loai
+    ten: "Chưa phân loại dạng lỗi (comment không khớp chủ đề nào, chờ người gắn)"
+    hang_muc: [khac]
+  # --- khungten
+  - ma: khungten.chinh-ta-dong-bo-ten
+    ten: "Khung tên: khoảng trắng trước/sau dấu '-', tên dự án và hạng mục đồng bộ, số tờ khớp danh mục"
+    hang_muc: [khung-ten, bia-danh-muc]
+  - ma: khungten.khop-hop-dong
+    ten: "Thông tin trên bản vẽ (MSCT, tên công trình, khung tên, nhân sự ký/kiểm) phải khớp hợp đồng đã ký"
+    hang_muc: [khung-ten]
+  # --- kichthuoc
+  - ma: kichthuoc.dim-chi-chit
+    ten: "Dim có chủ đích: theo module, kích thước tổng và kích thước cần sản xuất, không dim chi chít"
+    hang_muc: [kich-thuoc]
+  - ma: kichthuoc.dinh-vi-fur-109
+    ten: "Tờ 109: fur cố định dim kích thước tổng và định vị từ vách gần nhất; fur rời không dim tổng, chỉ dim định vị khi liên qu"
+    hang_muc: [fur-co-dinh, fur-roi, kich-thuoc]
+  - ma: kichthuoc.le-khong-duyet
+    ten: "Kích thước chẵn số: định vị thiết bị trần bội số 50 mm, chi tiết bội số 5 mm"
+    hang_muc: [kich-thuoc, tran]
+  - ma: kichthuoc.phan-lop-dim-fur
+    ten: "Bản vẽ 400/500 kích thước: tổng D × R × C khớp fit-out; nhân trắc học (lối đi, mặt ngồi, mặt thao tác); lọt lòng và độ d"
+    hang_muc: [fur-co-dinh, fur-roi, kich-thuoc]
+  - ma: kichthuoc.thieu-dim
+    ten: "Thiếu kích thước định vị và kích thước sử dụng"
+    hang_muc: [kich-thuoc]
+  # --- kientruc
+  - ma: kientruc.lech-mb-kien-truc
+    ten: "Vị trí không điều chỉnh phải vẽ đúng MB kiến trúc; chỗ điều chỉnh phải khoanh mây"
+    hang_muc: [hien-trang]
+  # --- kyhieu
+  - ma: kyhieu.bang-002-du-ma
+    ten: "Tờ 002: bảng ký hiệu – viết tắt theo DES-03-14, bổ sung mã mới (CU, RUG, BL, SS, L-, HW-, D-, W1–W7, J-/LF-), ghi hệ mã "
+    hang_muc: [ky-hieu-quy-uoc]
+  - ma: kyhieu.thong-ke-chi-hoa-van
+    ten: "Tờ 003 chỉ – hoa văn: thống kê đủ loại, kích thước chi tiết và tổng, vật liệu cốt nền/hoàn thiện, dùng cho trần hay tườn"
+    hang_muc: [ky-hieu-quy-uoc, vat-lieu]
+  # --- luat
+  - ma: luat.code-03
+    ten: "Mã cửa: mã cửa BC-2003, FC-1001b, FC-1001d, FC-1001e, FC-1001g, FC-1001h, FC-1001i, FC-1001j không theo hệ D-x…"
+    hang_muc: [cua]
+  - ma: luat.grid-01
+    ten: "Chỉ có trục 20, 21, thiếu trục phương còn lại (trục chữ (A, B…)) để định vị"
+    hang_muc: [dinh-vi]
+  - ma: luat.ref-01
+    ten: "Không có ký hiệu mặt đứng / mặt cắt / chi tiết tham chiếu trên mặt bằng (tờ 09-1101 có 4 ký hiệu)"
+    hang_muc: [dinh-vi]
+  - ma: luat.rev-01
+    ten: "Có mây và tam giác △3 (3 vị trí) nhưng bảng revision chỉ ghi tới REV02 (06/10/2025)"
+    hang_muc: [revision]
+  - ma: luat.set-01
+    ten: "Mã bản vẽ '22-1101' không theo dạng 3 cấp [Tầng]-[Khu].[Số tờ] (vd F1-LB.101)"
+    hang_muc: [bia-danh-muc]
+  - ma: luat.tb-01
+    ten: "Mã giai đoạn ghi 'DGH-BP12-SD' (= SD) trong khi ô Giai đoạn ghi 'CONSTRUCTION DRAWING / BẢN VẼ THI CÔNG' (= CD…"
+    hang_muc: [khung-ten]
+  - ma: luat.tb-02
+    ten: "Khung tên thiếu: tên công trình, mã dự án, tên bản vẽ, mã bản vẽ, đơn vị tham gia"
+    hang_muc: [khung-ten]
+  - ma: luat.txt-01
+    ten: "Sai chính tả 'LOCAL DESIGN CONSULTANL & AUTHOR SUPERVISION' ('CONSULTANL' → 'CONSULTANT')"
+    hang_muc: [khung-ten]
+  - ma: luat.txt-02
+    ten: "Tiếng Anh ghi trước tiếng Việt – ô Bộ môn: 'INTERIOR / NỘI THẤT 09/2025'"
+    hang_muc: [khung-ten]
+  # --- maho
+  - ma: maho.cua-vach-kien-truc
+    ten: "Cửa, vách, tường của kiến trúc dùng ký hiệu D-00 / W0x, không đánh mã nội thất"
+    hang_muc: [cua, vach]
+  - ma: maho.len-chan-tuong-sk
+    ten: "Len chân tường dùng một mã SK (gồm cả vật liệu và quy cách), không tag hai mã riêng"
+    hang_muc: [san]
+  - ma: maho.ma-ban-ve-fur
+    ten: "Mã bản vẽ furniture: đơn giản [T]-[K].4xx (vd F1-MR.401), phức tạp [T]-[K].400.<mã fur> (vd F1-MR.400.301); nhiều trang "
+    hang_muc: [fur-co-dinh, fur-roi, bia-danh-muc]
+  - ma: maho.ma-fur
+    ten: "Mã furniture: công trình phức tạp J-XYY / LF-XYY (X chủng loại), đơn giản J-ABB / LF-ABB (A tầng/khu); mã phụ a, b, c kh"
+    hang_muc: [fur-co-dinh, fur-roi]
+  - ma: maho.ma-vach-w
+    ten: "Tờ 104: mã vách W1–W7 (cấp 1 thêm a, b, c; cấp 2 thêm 1, 2, 3); vách trang trí W3a, W3b…; chỉ ghi vách nội thất làm mới"
+    hang_muc: [vach]
+  # --- matdung
+  - ma: matdung.khong-tag-tran-san
+    ten: "Tờ 201: không tag chỉ trần và vật liệu hoàn thiện trần/sàn trên mặt đứng; thể hiện chia tấm, dim module và bề rộng ron"
+    hang_muc: [vach, vat-lieu]
+  - ma: matdung.pham-vi-trien-khai
+    ten: "Tờ 201: chỉ triển khai mặt đứng có trang trí hoặc ≥ 2 vật liệu; ký hiệu view đúng vị trí, hướng; cắt qua trần/sàn; mặt đ"
+    hang_muc: [vach]
+  # --- pccc
+  - ma: pccc.cua-chong-chay-kiem-dinh
+    ten: "Cửa chống cháy, cách âm: theo thông số bộ cửa đã kiểm định (không áp dụng 40/46 mm), kích thước xác nhận với nhà cung cấ"
+    hang_muc: [cua, pccc]
+  - ma: pccc.dau-bao-chua-chay
+    ten: "Tờ 117, 118: đủ đầu báo khói/nhiệt, loa thông báo, đầu chữa cháy; dim định vị bội số 50 mm; tắt layer fur, TBVS"
+    hang_muc: [pccc]
+  - ma: pccc.den-su-co-exit
+    ten: "Tờ 116 đèn sự cố: đèn chiếu sáng sự cố, EXIT, chỉ hướng; bật fur màu 8 thấy lối thoát; dim khớp định vị đèn chiếu sáng"
+    hang_muc: [pccc, den-chieu-sang]
+  # --- phathanh
+  - ma: phathanh.xac-nhan-qlkt
+    ten: "Hồ sơ chưa có xác nhận của QLKT không được phát hành ra ngoài công ty"
+    hang_muc: [khung-ten]
+  # --- phoihop
+  - ma: phoihop.o-cam-cong-tac-thiet-bi
+    ten: "Thể hiện ổ cắm, công tắc, nguồn cho thiết bị trên mặt đứng và fur"
+    hang_muc: [dien, fur-co-dinh, vach]
+  # --- quytrinh
+  - ma: quytrinh.cap-nhat-ban-moi
+    ten: "Cập nhật theo bản kiến trúc, PC, comment đợt trước trước khi nộp"
+    hang_muc: [revision]
+  # --- revision
+  - ma: revision.may-tam-giac-bang
+    ten: "Cập nhật thiết kế: khoanh mây vùng sửa, đặt tam giác số lần sửa, ghi bảng revision; lần sau xoá mây cũ, giữ tam giác"
+    hang_muc: [revision]
+  # --- san
+  - ma: san.diem-duoi-ron-gach
+    ten: "Điểm đuổi và ron gạch: đặt ở chỗ khuất, cân đối, thể hiện trên MB hoàn thiện sàn"
+    hang_muc: [san, vach]
+  # --- thamchieu
+  - ma: thamchieu.ky-hieu-chi-tiet
+    ten: "KTV kiểm nét mờ, nét thấy, nét in và ký hiệu tham chiếu chi tiết trước khi giao bản vẽ cho KTS"
+    hang_muc: [khac]
+  - ma: thamchieu.to-khong-ton-tai
+    ten: "Mọi ghi chú 'xem bảng/tờ…' phải trỏ tới tờ có thật trong danh mục 001"
+    hang_muc: [bia-danh-muc, tran]
+  # --- thehien
+  - ma: thehien.hatch-loi
+    ten: "Hatch vật liệu sai, đậm quá hoặc tràn vào ô cửa"
+    hang_muc: [san, vach]
+  - ma: thehien.hatch-pham-vi-khong-trien-khai
+    ten: "Hatch xám phạm vi không triển khai để phân biệt với phạm vi thiết kế"
+    hang_muc: [dinh-vi, hien-trang]
+  - ma: thehien.hatch-ruot-tu
+    ten: "Không hatch vật liệu trong ruột tủ trên mặt đứng, mặt cắt fur"
+    hang_muc: [fur-co-dinh]
+  - ma: thehien.net-chenh-cote
+    ten: "Chỉ thể hiện một nét chênh cote; ở cửa chỉ có nét khi thật sự có chênh cote"
+    hang_muc: [san]
+  - ma: thehien.tat-fur-rem-tren-mb
+    ten: "Tắt fur, rèm, dầm trên MB định vị và MB trần tổng; giảm nét fur cho đỡ rối"
+    hang_muc: [dinh-vi, tran]
+  - ma: thehien.truc-dinh-vi
+    ten: "Trục định vị nét đậm, đúng tên trục kiến trúc, tỷ lệ chữ phù hợp"
+    hang_muc: [dinh-vi]
+  - ma: thehien.truc-dinh-vi-thieu
+    ten: "Mặt bằng, mặt đứng phải có trục định vị và định vị theo trục"
+    hang_muc: [dinh-vi]
+  - ma: thehien.ty-le-chuan
+    ten: "Tỷ lệ bản vẽ theo bộ tỷ lệ chuẩn của từng bộ tờ"
+    hang_muc: [khac]
+  - ma: thehien.ty-le-vi-tri-mat-cat
+    ten: "Chọn đúng tỷ lệ và vị trí mặt cắt để thể hiện kích thước thật và cấu tạo"
+    hang_muc: [fur-co-dinh]
+  - ma: thehien.ve-thua-sai-loai-net
+    ten: "Chỉ vẽ cái cần: mặt đứng thấy gì vẽ nấy, phụ kiện/thiết bị/fur nét đứt, không vẽ hình không cần"
+    hang_muc: [khac]
+  # --- tran
+  - ma: tran.den-khong-canh-tam-fur
+    ten: "MB trần tổng (110): đèn chiếu điểm canh tâm bàn, giường, tranh theo MB bố trí vật dụng 108"
+    hang_muc: [tran, den-chieu-sang]
+  - ma: tran.dinh-vi-tran-cong
+    ten: "Tờ 112 kích thước trần: cao độ, dim hốc và chi tiết trần đặc biệt, định vị trần tròn/cong bằng tâm hoặc lưới ô vuông; gộ"
+    hang_muc: [tran, kich-thuoc]
+  - ma: tran.dong-bo-cao-do-chi-hoc-rem
+    ten: "Đồng bộ cao độ trần, chỉ trần, chỉ vách và hốc rèm"
+    hang_muc: [tran, rem-tham]
+  - ma: tran.phoi-hop-den-mep
+    ten: "Phối hợp trần với đèn, điều hoà, thiết bị gắn trần; thiết bị MEP do team MEP bố trí"
+    hang_muc: [tran, den-chieu-sang, dieu-hoa]
+  - ma: tran.thieu-cao-do-tran-111
+    ten: "MB hoàn thiện trần (111) thể hiện cao độ trần so với cote ±0.000 và nét cắt giao vật liệu, cao độ"
+    hang_muc: [tran]
+  # --- trangtri
+  - ma: trangtri.thong-so-hinh-anh
+    ten: "Hạng mục trang trí 600: ghi thông số bóng đèn, mô tả vật liệu rõ; kích thước phù hợp khổ vật liệu; có hình ảnh minh hoạ "
+    hang_muc: [trang-tri]
+  # --- vach
+  - ma: vach.tag-hay-mat-dung
+    ten: "Tờ 106: vách một vật liệu thì tag vật liệu; vách ≥ 2 vật liệu hoặc có trang trí (chỉ, phào, rãnh, panel, đèn hắt, lệch m"
+    hang_muc: [vach]
+  - ma: vach.thieu-chia-tam-ron
+    ten: "Mặt đứng vách (201) thể hiện đường chia tấm theo khổ vật liệu, dim module tấm và bề rộng ron"
+    hang_muc: [vach]
+  - ma: vach.tieu-am-cach-am
+    ten: "Vách tiêu âm, cách âm: xác định phòng có yêu cầu và ghi chú cấu tạo"
+    hang_muc: [vach]
+  # --- vatlieu
+  - ma: vatlieu.chia-tam-kho-vat-lieu
+    ten: "Chia tấm theo khổ vật liệu, có mối nối, ron rõ ràng"
+    hang_muc: [vach, san, vat-lieu]
+  - ma: vatlieu.do-day-kinh
+    ten: "Ghi và kiểm độ dày kính (kính ép vải, GL-xx) phù hợp cấu tạo"
+    hang_muc: [vat-lieu]
+  - ma: vatlieu.khu-uot-chong-am
+    ten: "Tủ khu ướt (sink, vanity, bếp) dùng ván nhựa, MDF chống ẩm hoặc plywood kháng nước"
+    hang_muc: [fur-co-dinh, wc, vat-lieu]
+  - ma: vatlieu.len-chan-tuong-hai-ma
+    ten: "Len chân tường chỉ tag một mã SK, vật liệu đưa vào ghi chú"
+    hang_muc: [san, vat-lieu]
+  # --- wc
+  - ma: wc.chi-tiet-306-8
+    ten: "Chi tiết WC 306.8: bồn tắm nằm có cửa thăm; vách kính + cửa kính WC; két nước âm có khung đỡ và hoàn thiện; vách ngăn bồ"
+    hang_muc: [wc]
+  - ma: wc.mat-dung-khong-ma-tbvs
+    ten: "Mặt đứng WC 306.7: không ghi mã TBVS; TBVS và fur cố định nét đứt trong suốt; thể hiện công tắc, ổ cạo râu, LED; vật liệ"
+    hang_muc: [wc]
+  - ma: wc.phieu-thu-do-doc
+    ten: "Kiểm phễu thu, hướng dốc sàn về phễu và va chạm dầm ở WC, ban công, sân"
+    hang_muc: [wc, san]
+  - ma: wc.tbvs-khop-spec
+    ten: "Chi tiết WC 306.1–306.2: ký hiệu TBVS khớp bảng thống kê/spec, vẽ đúng thiết bị đã chọn; dim lắp đặt; vách WC dim theo t"
+    hang_muc: [wc]
+  - ma: wc.vien-cat-nho-cao-do-tran
+    ten: "WC: cao độ trần tính chẵn gạch, điểm đuổi gạch từ trên xuống, không cắt viên quá nhỏ (306.6, 306.7)"
+    hang_muc: [wc, tran, vach]
+  # --- ydo
+  - ma: ydo.ty-le-theo-3d-concept
+    ten: "Tỷ lệ, hình dáng, số lượng phải khớp 3D/concept; chỗ chưa rõ hỏi lại concept"
+    hang_muc: [khac]

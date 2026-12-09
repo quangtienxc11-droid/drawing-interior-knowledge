@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: cánh tủ MB/MĐ/MC phải khớp với nhau! vẽ MB như này về kỹ thuật không biết muốn vẽ để làm gì?
 mo_ta_loi: cánh tủ MB/MĐ/MC phải khớp với nhau! vẽ MB như này về kỹ thuật không biết muốn vẽ để làm gì?
 trang_thai_xu_ly: Mở

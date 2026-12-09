@@ -14,7 +14,9 @@ vi_tri: 8332 · tờ ? · trang 5
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "vì hồ sơ chưa có MĐ, \n\nnên tag đủ vật liệu\n\nhoàn thiện ở MB"
 mo_ta_loi: vì hồ sơ chưa có MĐ, nên tag đủ vật liệu hoàn thiện ở MB
 trang_thai_xu_ly: Mở

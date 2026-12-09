@@ -2,14 +2,14 @@
 
 _Tự sinh bởi `python tools/kb.py index` ngày 09/12/2026. Không sửa tay._
 
-Tổng: **7035** bản ghi.
+Tổng: **7096** bản ghi.
 
 | Mức | Số bản ghi |
 |---|---|
-| NT – Nghiêm trọng | 427 |
-| CS – Cần sửa | 2859 |
-| LR – Cần làm rõ | 3442 |
-| KN – Khuyến nghị | 307 |
+| NT – Nghiêm trọng | 432 |
+| CS – Cần sửa | 2905 |
+| LR – Cần làm rõ | 3444 |
+| KN – Khuyến nghị | 315 |
 | NP – Ngoài phạm vi | 0 |
 
 ## Lesson learned, kinh nghiệm rút ra (41)
@@ -330,10 +330,10 @@ Tổng: **7035** bản ghi.
 | [CMT-2820](../knowledge/comments-qltk/8292/CMT-2820-khong-dim-o-day-da-co-dim-o-mb-kich-thuoc-chi-can.md) | không dim ở đây, đã có dim ở MB kích thước! chỉ cần 2 bên có trục định vị! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
 | [CMT-2821](../knowledge/comments-qltk/8292/CMT-2821-kiem-tra-cach-dim-kich-thuoc-cua.md) | kiểm tra cách dim kích thước cửa! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2822](../knowledge/comments-qltk/8292/CMT-2822-bo-bot-he-truc-de-khong-lam-roi-ban-ve.md) | bỏ bớt hệ trục, để không làm rối bản vẽ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2823](../knowledge/comments-qltk/8292/CMT-2823-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2824](../knowledge/comments-qltk/8292/CMT-2824-dinh-vi-mat-dung-vach-khong-nam-o-mb-san.md) | định vị mặt đứng vách không nằm ở MB sàn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2825](../knowledge/comments-qltk/8292/CMT-2825-tat-vat-dung-thiet-bi.md) | tắt vật dụng, thiết bị! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2826](../knowledge/comments-qltk/8292/CMT-2826-dinh-vi-duoi-thieu.md) | định vị đuổi thiếu! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2823](../knowledge/comments-qltk/8292/CMT-2823-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD | 020 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2824](../knowledge/comments-qltk/8292/CMT-2824-dinh-vi-mat-dung-vach-khong-nam-o-mb-san.md) | định vị mặt đứng vách không nằm ở MB sàn! | khac | DD | 020 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2825](../knowledge/comments-qltk/8292/CMT-2825-tat-vat-dung-thiet-bi.md) | tắt vật dụng, thiết bị! | khac | DD | 020 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2826](../knowledge/comments-qltk/8292/CMT-2826-dinh-vi-duoi-thieu.md) | định vị đuổi thiếu! | san, vach | DD | 020 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-2827](../knowledge/comments-qltk/8292/CMT-2827-can-dim.md) | cần dim | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
 | [CMT-2828](../knowledge/comments-qltk/8292/CMT-2828-khong-dim-fur-xe-dich-duoc.md) | không dim fur xê dịch được! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
 | [CMT-2829](../knowledge/comments-qltk/8292/CMT-2829-vi-khong-ve-mb-wc-nen-em-dinh-vi-o-day-luon.md) | vì không vẽ MB WC, nên em định vị ở đây luôn! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
@@ -354,13 +354,13 @@ Tổng: **7035** bản ghi.
 | [CMT-2920](../knowledge/comments-qltk/8292/CMT-2920-op-vach-trang-tri-can-dim.md) | ốp vách trang trí, cần dim! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
 | [CMT-2921](../knowledge/comments-qltk/8292/CMT-2921-boc-1-cai-ra-ngoai-phong-lon-dim-chi-tiet-dim-chi.md) | bóc 1 cái ra ngoài phóng lớn dim chi tiết, dim chi chít như này không biết để làm chi luôn! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
 | [CMT-2922](../knowledge/comments-qltk/8292/CMT-2922-cho-nay-khong-co-thong-tin-de-hieu-muon-gi-luon.md) | chỗ này không có thông tin để hiểu muốn gì luôn? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2923](../knowledge/comments-qltk/8292/CMT-2923-dung-1-diem-duoi.md) | dùng 1 điểm đuổi | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2924](../knowledge/comments-qltk/8292/CMT-2924-thieu-diem-duoi.md) | thiếu điểm đuổi | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2925](../knowledge/comments-qltk/8292/CMT-2925-khong-can-dim-cung-tron.md) | không cần dim cung tròn | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-2926](../knowledge/comments-qltk/8292/CMT-2926-ngach-cua-vat-lieu-gi-ma-ve-2-net.md) | ngạch cửa vật liệu gì mà vẽ 2 nét? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2927](../knowledge/comments-qltk/8292/CMT-2927-chinh-duong-nay-an-ron-duoc-ne.md) | chỉnh đường này ăn ron được nè! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2928](../knowledge/comments-qltk/8292/CMT-2928-chia-ron.md) | chia ron? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2929](../knowledge/comments-qltk/8292/CMT-2929-thu-duoi-o-day.md) | thử đuổi ở đây! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2923](../knowledge/comments-qltk/8292/CMT-2923-dung-1-diem-duoi.md) | dùng 1 điểm đuổi | san, vach | DD | 020 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2924](../knowledge/comments-qltk/8292/CMT-2924-thieu-diem-duoi.md) | thiếu điểm đuổi | san, vach | DD | 020 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2925](../knowledge/comments-qltk/8292/CMT-2925-khong-can-dim-cung-tron.md) | không cần dim cung tròn | kich-thuoc | DD | 020 | CS | KTV | ai-giacong | nhap |
+| [CMT-2926](../knowledge/comments-qltk/8292/CMT-2926-ngach-cua-vat-lieu-gi-ma-ve-2-net.md) | ngạch cửa vật liệu gì mà vẽ 2 nét? | san, vach | DD | 020 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2927](../knowledge/comments-qltk/8292/CMT-2927-chinh-duong-nay-an-ron-duoc-ne.md) | chỉnh đường này ăn ron được nè! | san, vach | DD | 020 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2928](../knowledge/comments-qltk/8292/CMT-2928-chia-ron.md) | chia ron? | san, vach | DD | 020 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2929](../knowledge/comments-qltk/8292/CMT-2929-thu-duoi-o-day.md) | thử đuổi ở đây! | san, vach | DD | 020 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-2930](../knowledge/comments-qltk/8292/CMT-2930-bo-hatch-den-thui.md) | bỏ hatch đen thui! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-2931](../knowledge/comments-qltk/8292/CMT-2931-khong-du-de-dinh-vi.md) | không đủ để định vị | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2932](../knowledge/comments-qltk/8292/CMT-2932-dinh-vi-tao-lao-ne.md) | định vị tào lao nè! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -389,10 +389,10 @@ Tổng: **7035** bản ghi.
 | [CMT-2955](../knowledge/comments-qltk/8292/CMT-2955-vat-lieu-va-quy-cach.md) | vật liệu và quy cách | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2956](../knowledge/comments-qltk/8292/CMT-2956-the-hien-vach-cong-sai-chieu.md) | thể hiện vách cong sai chiều! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2957](../knowledge/comments-qltk/8292/CMT-2957-chuyen-truc-xuong-duoi-hinh.md) | chuyển trục xuống dưới hình! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2958](../knowledge/comments-qltk/8292/CMT-2958-ngach-cua-hay-gi-chenh-cote-o-dau.md) | ngạch cửa hay gì? chênh cote ở đâu? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2959](../knowledge/comments-qltk/8292/CMT-2959-100-luon-duoc-khong.md) | 100 luôn được không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2960](../knowledge/comments-qltk/8292/CMT-2960-khong-duoc-ve-ty-le-nay.md) | không được vẽ tỷ lệ này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2961](../knowledge/comments-qltk/8292/CMT-2961-co-qua-kho-gach-khong.md) | có quá khổ gạch không? | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
+| [CMT-2958](../knowledge/comments-qltk/8292/CMT-2958-ngach-cua-hay-gi-chenh-cote-o-dau.md) | ngạch cửa hay gì? chênh cote ở đâu? | san | DD | 020 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2959](../knowledge/comments-qltk/8292/CMT-2959-100-luon-duoc-khong.md) | 100 luôn được không? | khac | DD | 020 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2960](../knowledge/comments-qltk/8292/CMT-2960-khong-duoc-ve-ty-le-nay.md) | không được vẽ tỷ lệ này! | khac | DD | 020 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2961](../knowledge/comments-qltk/8292/CMT-2961-co-qua-kho-gach-khong.md) | có quá khổ gạch không? | fur-co-dinh, fur-roi | DD | 020 | CS | KTS | ai-giacong | nhap |
 | [CMT-2962](../knowledge/comments-qltk/8292/CMT-2962-moc-giay-de-phia-truoc-mat.md) | móc giấy để phía trước mặt | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2963](../knowledge/comments-qltk/8292/CMT-2963-wc-nay-thieu-moc-giay-voi-xit.md) | WC này thiếu móc giấy? vòi xịt? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2964](../knowledge/comments-qltk/8292/CMT-2964-chon-lavabo-nho-hon.md) | chọn lavabo nhỏ hơn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -403,8 +403,8 @@ Tổng: **7035** bản ghi.
 | [CMT-2969](../knowledge/comments-qltk/8292/CMT-2969-chan-duoc-khong.md) | chẵn được không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2970](../knowledge/comments-qltk/8292/CMT-2970-thieu-ghi-chu-vat-lieu.md) | thiếu ghi chú vật liệu? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
 | [CMT-2971](../knowledge/comments-qltk/8292/CMT-2971-sao-co-c4-o-day.md) | sao có C4 ở đây? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2972](../knowledge/comments-qltk/8292/CMT-2972-chinh-theo-wc-nam.md) | chỉnh theo WC nam! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2973](../knowledge/comments-qltk/8292/CMT-2973-moc-giay-ra-phia-truoc-mat.md) | móc giấy ra phía trước mặt! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2972](../knowledge/comments-qltk/8292/CMT-2972-chinh-theo-wc-nam.md) | chỉnh theo WC nam! | khac | DD | 020 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2973](../knowledge/comments-qltk/8292/CMT-2973-moc-giay-ra-phia-truoc-mat.md) | móc giấy ra phía trước mặt! | khac | DD | 020 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2974](../knowledge/comments-qltk/8292/CMT-2974-fit-fur-the-hien-net-dut-ko-tag-vat-lieu.md) | fit fur thể hiện nét đứt ko tag vật liệu | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-2975](../knowledge/comments-qltk/8292/CMT-2975-the-hien-net-dut-ko-tag-vat-lieu.md) | thể hiện nét đứt ko tag vật liệu | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-2976](../knowledge/comments-qltk/8292/CMT-2976-duoi-sai.md) | đuổi sai! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
@@ -583,130 +583,130 @@ Tổng: **7035** bản ghi.
 | [CMT-1392](../knowledge/comments-qltk/8300/CMT-1392-son-tren-van-phai-co-moi-noi.md) | sơn trên ván phải có mối nối! | vach, san, vat-lieu | DD |  | CS | KTV | ai-vatlieu | nhap |
 | [CMT-1393](../knowledge/comments-qltk/8300/CMT-1393-cau-tao-khong-the-giong-nhau.md) | cấu tao không thể giống nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1394](../knowledge/comments-qltk/8300/CMT-1394-son-pt-thi-nen-van-phai-co-moi-noi.md) | sơn PT-... thì nền ván, phải có mối nối! | vach, san, vat-lieu | DD |  | CS | KTV | ai-vatlieu | nhap |
-| [CMT-1420](../knowledge/comments-qltk/8300/CMT-1420-khu-vuc-trien-khai-khu-sanh-b-tang-2.md) | KHU VỰC TRIỂN KHAI KHU SẢNH B - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1421](../knowledge/comments-qltk/8300/CMT-1421-khu-sanh-a-tang-2.md) | KHU SẢNH A - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1422](../knowledge/comments-qltk/8300/CMT-1422-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1423](../knowledge/comments-qltk/8300/CMT-1423-ghi-ten-chuc-nang-phong.md) | Ghi tên chức năng phòng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1420](../knowledge/comments-qltk/8300/CMT-1420-khu-vuc-trien-khai-khu-sanh-b-tang-2.md) | KHU VỰC TRIỂN KHAI KHU SẢNH B - TẦNG 2 | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1421](../knowledge/comments-qltk/8300/CMT-1421-khu-sanh-a-tang-2.md) | KHU SẢNH A - TẦNG 2 | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1422](../knowledge/comments-qltk/8300/CMT-1422-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1423](../knowledge/comments-qltk/8300/CMT-1423-ghi-ten-chuc-nang-phong.md) | Ghi tên chức năng phòng! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1424](../knowledge/comments-qltk/8300/CMT-1424-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1425](../knowledge/comments-qltk/8300/CMT-1425-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1426](../knowledge/comments-qltk/8300/CMT-1426-kiem-tra-neu-cua-mo-2-chieu-thi-ve-dung-quy-dinh.md) | kiểm tra: nếu cửa mở 2 chiều thì vẽ đúng quy định! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1427](../knowledge/comments-qltk/8300/CMT-1427-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1428](../knowledge/comments-qltk/8300/CMT-1428-950-moi-can-doi-2-ben.md) | 950 mới cân đối 2 bên! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1429](../knowledge/comments-qltk/8300/CMT-1429-bang-nhau.md) | bằng nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1430](../knowledge/comments-qltk/8300/CMT-1430-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1431](../knowledge/comments-qltk/8300/CMT-1431-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1432](../knowledge/comments-qltk/8300/CMT-1432-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1433](../knowledge/comments-qltk/8300/CMT-1433-cho-nay-cung-co-fur-va-aw.md) | chỗ này cũng có fur và AW? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1434](../knowledge/comments-qltk/8300/CMT-1434-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1435](../knowledge/comments-qltk/8300/CMT-1435-dinh-vi-toi-tim-ghe.md) | định vị tới tim ghế! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-1436](../knowledge/comments-qltk/8300/CMT-1436-chan-de-trien-khai-fur.md) | chẵn để triển khai fur! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1437](../knowledge/comments-qltk/8300/CMT-1437-dinh-vi-fur-kich-thuoc-chan-fur-ro-xe-dich-duoc-th.md) | - định vị fur kích thước chẵn, - fur rờ xê dịch được thì không định vị! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1438](../knowledge/comments-qltk/8300/CMT-1438-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1439](../knowledge/comments-qltk/8300/CMT-1439-khong-hatch-toi.md) | không hatch tối! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1440](../knowledge/comments-qltk/8300/CMT-1440-chua-trang-khong-hatch-toi.md) | chừa trắng không hatch tối! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1441](../knowledge/comments-qltk/8300/CMT-1441-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1442](../knowledge/comments-qltk/8300/CMT-1442-kich-thuoc-qua-kho-laminate.md) | kích thước quá khổ laminate! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-1443](../knowledge/comments-qltk/8300/CMT-1443-ron-noi-mdf.md) | ron nối MDF? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1444](../knowledge/comments-qltk/8300/CMT-1444-tran-mdf-la-phai-xu-ly-ron-hoi-concept-khe-den-lam.md) | trần MDF là phải xử lý ron, hỏi Concept khe đèn làm trần thạch cao sơn nước được không? | khac | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-1445](../knowledge/comments-qltk/8300/CMT-1445-phai-xu-ly-ron-noi-mdf.md) | phải xử lý ron nối MDF | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1446](../knowledge/comments-qltk/8300/CMT-1446-don-mbdv-chung-lai.md) | dồn MBĐV chung lại! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1425](../knowledge/comments-qltk/8300/CMT-1425-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1426](../knowledge/comments-qltk/8300/CMT-1426-kiem-tra-neu-cua-mo-2-chieu-thi-ve-dung-quy-dinh.md) | kiểm tra: nếu cửa mở 2 chiều thì vẽ đúng quy định! | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1427](../knowledge/comments-qltk/8300/CMT-1427-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1428](../knowledge/comments-qltk/8300/CMT-1428-950-moi-can-doi-2-ben.md) | 950 mới cân đối 2 bên! | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1429](../knowledge/comments-qltk/8300/CMT-1429-bang-nhau.md) | bằng nhau! | fur-co-dinh | DD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1430](../knowledge/comments-qltk/8300/CMT-1430-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1431](../knowledge/comments-qltk/8300/CMT-1431-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1432](../knowledge/comments-qltk/8300/CMT-1432-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1433](../knowledge/comments-qltk/8300/CMT-1433-cho-nay-cung-co-fur-va-aw.md) | chỗ này cũng có fur và AW? | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1434](../knowledge/comments-qltk/8300/CMT-1434-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1435](../knowledge/comments-qltk/8300/CMT-1435-dinh-vi-toi-tim-ghe.md) | định vị tới tim ghế! | fur-co-dinh, fur-roi | DD | 107 | LR | KTS | ai-y-do | nhap |
+| [CMT-1436](../knowledge/comments-qltk/8300/CMT-1436-chan-de-trien-khai-fur.md) | chẵn để triển khai fur! | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1437](../knowledge/comments-qltk/8300/CMT-1437-dinh-vi-fur-kich-thuoc-chan-fur-ro-xe-dich-duoc-th.md) | - định vị fur kích thước chẵn, - fur rờ xê dịch được thì không định vị! | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1438](../knowledge/comments-qltk/8300/CMT-1438-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1439](../knowledge/comments-qltk/8300/CMT-1439-khong-hatch-toi.md) | không hatch tối! | san, vach | DD | 108 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1440](../knowledge/comments-qltk/8300/CMT-1440-chua-trang-khong-hatch-toi.md) | chừa trắng không hatch tối! | san, vach | DD | 108 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1441](../knowledge/comments-qltk/8300/CMT-1441-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1442](../knowledge/comments-qltk/8300/CMT-1442-kich-thuoc-qua-kho-laminate.md) | kích thước quá khổ laminate! | fur-co-dinh, fur-roi | DD | 109 | CS | KTS | ai-giacong | nhap |
+| [CMT-1443](../knowledge/comments-qltk/8300/CMT-1443-ron-noi-mdf.md) | ron nối MDF? | san, vach | DD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1444](../knowledge/comments-qltk/8300/CMT-1444-tran-mdf-la-phai-xu-ly-ron-hoi-concept-khe-den-lam.md) | trần MDF là phải xử lý ron, hỏi Concept khe đèn làm trần thạch cao sơn nước được không? | khac | DD | 109 | LR | KTS | ai-y-do | nhap |
+| [CMT-1445](../knowledge/comments-qltk/8300/CMT-1445-phai-xu-ly-ron-noi-mdf.md) | phải xử lý ron nối MDF | san, vach | DD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1446](../knowledge/comments-qltk/8300/CMT-1446-don-mbdv-chung-lai.md) | dồn MBĐV chung lại! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1447](../knowledge/comments-qltk/8300/CMT-1447-kiem-tra-ky-hieu-nay-neu-cua-mo-2-chieu.md) | kiểm tra ký hiệu này nếu cửa mở 2 chiều! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1448](../knowledge/comments-qltk/8300/CMT-1448-chi-ve-net-o-ngach-cua-neu-co-chenh-cote.md) | chỉ vẽ nét ở ngạch cửa, nếu có chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-1449](../knowledge/comments-qltk/8300/CMT-1449-khong-ve-cua-dong-chi-co-net-neu-co-che6ng-cote.md) | không vẽ cửa đóng, chỉ có nét nếu có che6ng cote! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1450](../knowledge/comments-qltk/8300/CMT-1450-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1451](../knowledge/comments-qltk/8300/CMT-1451-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1452](../knowledge/comments-qltk/8300/CMT-1452-net-chenh-cote.md) | nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1453](../knowledge/comments-qltk/8300/CMT-1453-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1454](../knowledge/comments-qltk/8300/CMT-1454-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1455](../knowledge/comments-qltk/8300/CMT-1455-nen-binh-da-lat-600x600-hoac-900x900-khong-nen-bin.md) | nên binh đá lát 600x600 hoặc 900x900, không nên binh kích thước tự do! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1456](../knowledge/comments-qltk/8300/CMT-1456-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1457](../knowledge/comments-qltk/8300/CMT-1457-net-chenh-cote.md) | nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1458](../knowledge/comments-qltk/8300/CMT-1458-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1459](../knowledge/comments-qltk/8300/CMT-1459-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1460](../knowledge/comments-qltk/8300/CMT-1460-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1461](../knowledge/comments-qltk/8300/CMT-1461-tran-mdf-la-phai-xu-ly-ron-hoi-concept-khe-den-lam.md) | trần MDF là phải xử lý ron, hỏi Concept khe đèn làm trần thạch cao sơn nước được không? | khac | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-1462](../knowledge/comments-qltk/8300/CMT-1462-don-luon-dinh-vi-khu-sanh-b-vo-day.md) | dồn luôn định vị Khu sảnh B vô đây! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1463](../knowledge/comments-qltk/8300/CMT-1463-sanh-khu-be-boi.md) | SẢNH KHU BỂ BƠI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1464](../knowledge/comments-qltk/8300/CMT-1464-be-boi-ngoai-troi.md) | BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1465](../knowledge/comments-qltk/8300/CMT-1465-khu-vuc-trien-khai-khu-sanh-b-tang-3.md) | KHU VỰC TRIỂN KHAI KHU SẢNH B - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1466](../knowledge/comments-qltk/8300/CMT-1466-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1467](../knowledge/comments-qltk/8300/CMT-1467-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1468](../knowledge/comments-qltk/8300/CMT-1468-chinh-dung-chieu-mo-cua.md) | chỉnh đúng chiều mở cửa! | cua | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1469](../knowledge/comments-qltk/8300/CMT-1469-net-chenh-cote-san-neu-co.md) | nét chênh cote sàn nếu có! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1450](../knowledge/comments-qltk/8300/CMT-1450-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1451](../knowledge/comments-qltk/8300/CMT-1451-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1452](../knowledge/comments-qltk/8300/CMT-1452-net-chenh-cote.md) | nét chênh cote! | san | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1453](../knowledge/comments-qltk/8300/CMT-1453-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1454](../knowledge/comments-qltk/8300/CMT-1454-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1455](../knowledge/comments-qltk/8300/CMT-1455-nen-binh-da-lat-600x600-hoac-900x900-khong-nen-bin.md) | nên binh đá lát 600x600 hoặc 900x900, không nên binh kích thước tự do! | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1456](../knowledge/comments-qltk/8300/CMT-1456-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1457](../knowledge/comments-qltk/8300/CMT-1457-net-chenh-cote.md) | nét chênh cote! | san | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1458](../knowledge/comments-qltk/8300/CMT-1458-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1459](../knowledge/comments-qltk/8300/CMT-1459-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1460](../knowledge/comments-qltk/8300/CMT-1460-khu-cong-cong-tang-2.md) | KHU CÔNG CỘNG - TẦNG 2 | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1461](../knowledge/comments-qltk/8300/CMT-1461-tran-mdf-la-phai-xu-ly-ron-hoi-concept-khe-den-lam.md) | trần MDF là phải xử lý ron, hỏi Concept khe đèn làm trần thạch cao sơn nước được không? | khac | DD | 109 | LR | KTS | ai-y-do | nhap |
+| [CMT-1462](../knowledge/comments-qltk/8300/CMT-1462-don-luon-dinh-vi-khu-sanh-b-vo-day.md) | dồn luôn định vị Khu sảnh B vô đây! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1463](../knowledge/comments-qltk/8300/CMT-1463-sanh-khu-be-boi.md) | SẢNH KHU BỂ BƠI | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1464](../knowledge/comments-qltk/8300/CMT-1464-be-boi-ngoai-troi.md) | BỂ BƠI NGOÀI TRỜI | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1465](../knowledge/comments-qltk/8300/CMT-1465-khu-vuc-trien-khai-khu-sanh-b-tang-3.md) | KHU VỰC TRIỂN KHAI KHU SẢNH B - TẦNG 3 | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1466](../knowledge/comments-qltk/8300/CMT-1466-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1467](../knowledge/comments-qltk/8300/CMT-1467-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1468](../knowledge/comments-qltk/8300/CMT-1468-chinh-dung-chieu-mo-cua.md) | chỉnh đúng chiều mở cửa! | cua | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1469](../knowledge/comments-qltk/8300/CMT-1469-net-chenh-cote-san-neu-co.md) | nét chênh cote sàn nếu có! | san | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-1470](../knowledge/comments-qltk/8300/CMT-1470-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1471](../knowledge/comments-qltk/8300/CMT-1471-mat-bang-kien-truc-sap-xep-truoc-mb-vach-va-cua.md) | Mặt bằng kiến trúc sắp xếp trước MB vách và cửa! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1472](../knowledge/comments-qltk/8300/CMT-1472-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1473](../knowledge/comments-qltk/8300/CMT-1473-bo-sung-cac-net-o-cua-co-chenh-cote.md) | bổ sung các nét ở cửa có chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1474](../knowledge/comments-qltk/8300/CMT-1474-cung-ma-cua-sao-khac-kich-thuoc.md) | cùng mã cửa sao khác kích thước? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1475](../knowledge/comments-qltk/8300/CMT-1475-khon-khop-mbkt.md) | khôn khớp MBKT! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1476](../knowledge/comments-qltk/8300/CMT-1476-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1477](../knowledge/comments-qltk/8300/CMT-1477-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1478](../knowledge/comments-qltk/8300/CMT-1478-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-1479](../knowledge/comments-qltk/8300/CMT-1479-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1480](../knowledge/comments-qltk/8300/CMT-1480-kiem-tra-co-bo-tri-gi-nhu-o-tang-2-khong.md) | kiểm tra có bố trí gì như ở tầng 2 không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1481](../knowledge/comments-qltk/8300/CMT-1481-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1482](../knowledge/comments-qltk/8300/CMT-1482-thieu-dim-kich-thuoc-dinh-vi.md) | thiếu dim kích thước định vị? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-1483](../knowledge/comments-qltk/8300/CMT-1483-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1484](../knowledge/comments-qltk/8300/CMT-1484-tat-ca-tran-mdf-qua-kho-van-phai-chia-ron-noi.md) | tất cả trần MDF quá khổ ván phải chia ron nối! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-1485](../knowledge/comments-qltk/8300/CMT-1485-nhung-khe-den-dai-nen-lam-tran-thach-cao-son-nuoc.md) | những khe đèn dài nên làm trần thạch cao sơn nước! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1486](../knowledge/comments-qltk/8300/CMT-1486-tat-dim-ben-day.md) | tắt dim bên đây! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1487](../knowledge/comments-qltk/8300/CMT-1487-bo-sung-du-den-va-mep.md) | bổ sung đủ đèn và MEP! | tran, den-chieu-sang, dieu-hoa | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1488](../knowledge/comments-qltk/8300/CMT-1488-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1489](../knowledge/comments-qltk/8300/CMT-1489-qua-kho-van-phai-chia-ron-noi.md) | quá khổ ván phải chia ron nối! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-1490](../knowledge/comments-qltk/8300/CMT-1490-khong-khop-ky-hieu-ghi-chu.md) | không khớp ký hiệu ghi chú! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-1491](../knowledge/comments-qltk/8300/CMT-1491-laminate-sao-dem-son.md) | laminate sao đem sơn? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1492](../knowledge/comments-qltk/8300/CMT-1492-c4-la-mdf-khong-phai-go.md) | C4 là MDF không phải gỗ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1493](../knowledge/comments-qltk/8300/CMT-1493-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1494](../knowledge/comments-qltk/8300/CMT-1494-lan-can-kien-truc.md) | LAN CAN KIẾN TRÚC? | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1495](../knowledge/comments-qltk/8300/CMT-1495-ve-thang-xuong-be.md) | vẽ thang xuống bể! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1472](../knowledge/comments-qltk/8300/CMT-1472-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1473](../knowledge/comments-qltk/8300/CMT-1473-bo-sung-cac-net-o-cua-co-chenh-cote.md) | bổ sung các nét ở cửa có chênh cote! | san | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1474](../knowledge/comments-qltk/8300/CMT-1474-cung-ma-cua-sao-khac-kich-thuoc.md) | cùng mã cửa sao khác kích thước? | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1475](../knowledge/comments-qltk/8300/CMT-1475-khon-khop-mbkt.md) | khôn khớp MBKT! | hien-trang | DD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1476](../knowledge/comments-qltk/8300/CMT-1476-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1477](../knowledge/comments-qltk/8300/CMT-1477-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1478](../knowledge/comments-qltk/8300/CMT-1478-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 105 | CS | KTV | luat-cung | nhap |
+| [CMT-1479](../knowledge/comments-qltk/8300/CMT-1479-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1480](../knowledge/comments-qltk/8300/CMT-1480-kiem-tra-co-bo-tri-gi-nhu-o-tang-2-khong.md) | kiểm tra có bố trí gì như ở tầng 2 không? | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1481](../knowledge/comments-qltk/8300/CMT-1481-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1482](../knowledge/comments-qltk/8300/CMT-1482-thieu-dim-kich-thuoc-dinh-vi.md) | thiếu dim kích thước định vị? | kich-thuoc | DD | 107 | CS | KTV | ai-giacong | nhap |
+| [CMT-1483](../knowledge/comments-qltk/8300/CMT-1483-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1484](../knowledge/comments-qltk/8300/CMT-1484-tat-ca-tran-mdf-qua-kho-van-phai-chia-ron-noi.md) | tất cả trần MDF quá khổ ván phải chia ron nối! | fur-co-dinh, fur-roi | DD | 108 | CS | KTS | ai-giacong | nhap |
+| [CMT-1485](../knowledge/comments-qltk/8300/CMT-1485-nhung-khe-den-dai-nen-lam-tran-thach-cao-son-nuoc.md) | những khe đèn dài nên làm trần thạch cao sơn nước! | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1486](../knowledge/comments-qltk/8300/CMT-1486-tat-dim-ben-day.md) | tắt dim bên đây! | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1487](../knowledge/comments-qltk/8300/CMT-1487-bo-sung-du-den-va-mep.md) | bổ sung đủ đèn và MEP! | tran, den-chieu-sang, dieu-hoa | DD | 108 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1488](../knowledge/comments-qltk/8300/CMT-1488-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1489](../knowledge/comments-qltk/8300/CMT-1489-qua-kho-van-phai-chia-ron-noi.md) | quá khổ ván phải chia ron nối! | fur-co-dinh, fur-roi | DD | 109 | CS | KTS | ai-giacong | nhap |
+| [CMT-1490](../knowledge/comments-qltk/8300/CMT-1490-khong-khop-ky-hieu-ghi-chu.md) | không khớp ký hiệu ghi chú! | kich-thuoc | DD | 109 | NT | KTS | ai-giacong | nhap |
+| [CMT-1491](../knowledge/comments-qltk/8300/CMT-1491-laminate-sao-dem-son.md) | laminate sao đem sơn? | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1492](../knowledge/comments-qltk/8300/CMT-1492-c4-la-mdf-khong-phai-go.md) | C4 là MDF không phải gỗ! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1493](../knowledge/comments-qltk/8300/CMT-1493-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1494](../knowledge/comments-qltk/8300/CMT-1494-lan-can-kien-truc.md) | LAN CAN KIẾN TRÚC? | hien-trang | DD | 102 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1495](../knowledge/comments-qltk/8300/CMT-1495-ve-thang-xuong-be.md) | vẽ thang xuống bể! | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1496](../knowledge/comments-qltk/8300/CMT-1496-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1497](../knowledge/comments-qltk/8300/CMT-1497-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1498](../knowledge/comments-qltk/8300/CMT-1498-ve-cot-co-chi-tiet-trang-tri-2-ben.md) | vẽ cột có chi tiết trang trí 2 bên! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1499](../knowledge/comments-qltk/8300/CMT-1499-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1500](../knowledge/comments-qltk/8300/CMT-1500-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1501](../knowledge/comments-qltk/8300/CMT-1501-hoi-concept-be-boi-nay-co-vi-thoat-nuoc-tran-khong.md) | hỏi Concept, bể bơi này có vĩ thoát nước tràn không? | khac | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-1502](../knowledge/comments-qltk/8300/CMT-1502-khong-giong-concept.md) | không giống Concept? | khac | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-1503](../knowledge/comments-qltk/8300/CMT-1503-mat-bang-bo-tri.md) | MẶT BẰNG BỐ TRÍ | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1504](../knowledge/comments-qltk/8300/CMT-1504-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1505](../knowledge/comments-qltk/8300/CMT-1505-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1506](../knowledge/comments-qltk/8300/CMT-1506-ban-ve-nay-khong-co-thong-tin-gi.md) | bản vẽ này không có thông tin gì! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1507](../knowledge/comments-qltk/8300/CMT-1507-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1508](../knowledge/comments-qltk/8300/CMT-1508-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-1509](../knowledge/comments-qltk/8300/CMT-1509-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1510](../knowledge/comments-qltk/8300/CMT-1510-gop-mbdv-tang-3-chung-lai-1-ban-ve.md) | gộp MBĐV tầng 3 chung lại 1 bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1511](../knowledge/comments-qltk/8300/CMT-1511-be-boi-ngoai-troi.md) | BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1512](../knowledge/comments-qltk/8300/CMT-1512-sanh-khu-be-boi.md) | SẢNH KHU BỂ BƠI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1513](../knowledge/comments-qltk/8300/CMT-1513-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1514](../knowledge/comments-qltk/8300/CMT-1514-chinh-cua-theo-comment-truoc.md) | chỉnh cửa theo comment trước! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1497](../knowledge/comments-qltk/8300/CMT-1497-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1498](../knowledge/comments-qltk/8300/CMT-1498-ve-cot-co-chi-tiet-trang-tri-2-ben.md) | vẽ cột có chi tiết trang trí 2 bên! | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1499](../knowledge/comments-qltk/8300/CMT-1499-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1500](../knowledge/comments-qltk/8300/CMT-1500-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1501](../knowledge/comments-qltk/8300/CMT-1501-hoi-concept-be-boi-nay-co-vi-thoat-nuoc-tran-khong.md) | hỏi Concept, bể bơi này có vĩ thoát nước tràn không? | khac | DD | 105 | LR | KTS | ai-y-do | nhap |
+| [CMT-1502](../knowledge/comments-qltk/8300/CMT-1502-khong-giong-concept.md) | không giống Concept? | khac | DD | 105 | LR | KTS | ai-y-do | nhap |
+| [CMT-1503](../knowledge/comments-qltk/8300/CMT-1503-mat-bang-bo-tri.md) | MẶT BẰNG BỐ TRÍ | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1504](../knowledge/comments-qltk/8300/CMT-1504-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1505](../knowledge/comments-qltk/8300/CMT-1505-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1506](../knowledge/comments-qltk/8300/CMT-1506-ban-ve-nay-khong-co-thong-tin-gi.md) | bản vẽ này không có thông tin gì! | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1507](../knowledge/comments-qltk/8300/CMT-1507-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1508](../knowledge/comments-qltk/8300/CMT-1508-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 108 | CS | KTV | luat-cung | nhap |
+| [CMT-1509](../knowledge/comments-qltk/8300/CMT-1509-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1510](../knowledge/comments-qltk/8300/CMT-1510-gop-mbdv-tang-3-chung-lai-1-ban-ve.md) | gộp MBĐV tầng 3 chung lại 1 bản vẽ! | bia-danh-muc | DD | 101 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1511](../knowledge/comments-qltk/8300/CMT-1511-be-boi-ngoai-troi.md) | BỂ BƠI NGOÀI TRỜI | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1512](../knowledge/comments-qltk/8300/CMT-1512-sanh-khu-be-boi.md) | SẢNH KHU BỂ BƠI | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1513](../knowledge/comments-qltk/8300/CMT-1513-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1514](../knowledge/comments-qltk/8300/CMT-1514-chinh-cua-theo-comment-truoc.md) | chỉnh cửa theo comment trước! | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1515](../knowledge/comments-qltk/8300/CMT-1515-ve-ro-net-bac-cap.md) | vẽ rõ nét bậc cấp! | cau-thang | DD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-1516](../knowledge/comments-qltk/8300/CMT-1516-cung-ma-cua-kiem-tra-kich-thuoc-khop-voi-khu-sanh.md) | cùng mã cửa, kiểm tra kích thước khớp với Khu sảnh A! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1517](../knowledge/comments-qltk/8300/CMT-1517-ban-ve-nay-sap-xep-truoc-ban-ve-mb-vach-va-cua.md) | bản vẽ này sắp xếp trước bản vẽ MB vách và cửa! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1518](../knowledge/comments-qltk/8300/CMT-1518-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1519](../knowledge/comments-qltk/8300/CMT-1519-kich-thuoc-khong-khop-mbkt.md) | kích thước không khớp MBKT? | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1520](../knowledge/comments-qltk/8300/CMT-1520-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1521](../knowledge/comments-qltk/8300/CMT-1521-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1522](../knowledge/comments-qltk/8300/CMT-1522-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1523](../knowledge/comments-qltk/8300/CMT-1523-khong-can-ghi-chuc-nang-o-ban-ve-nay-se-bi-roi-co.md) | không cần ghi chức năng ở bản vẽ này, sẽ bị rối! Có thể gộp luôn MBĐV chung vì bản vẽ ít fur! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1524](../knowledge/comments-qltk/8300/CMT-1524-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1525](../knowledge/comments-qltk/8300/CMT-1525-nen-gop-chung-voi-ban-ve-mbbt-vi-khong-co-nhieu-th.md) | Nên gộp chung với bản vẽ MBBT, vì không có nhiều thông tin! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1526](../knowledge/comments-qltk/8300/CMT-1526-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1527](../knowledge/comments-qltk/8300/CMT-1527-bo-sung-du-den-va-mep.md) | bổ sung đủ đèn và MEP! | tran, den-chieu-sang, dieu-hoa | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1528](../knowledge/comments-qltk/8300/CMT-1528-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1529](../knowledge/comments-qltk/8300/CMT-1529-xem-comment-truoc.md) | xem comment trước! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1530](../knowledge/comments-qltk/8300/CMT-1530-tranh-thap-xuong-dau-cua.md) | tranh thấp xuống = đầu cửa! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1531](../knowledge/comments-qltk/8300/CMT-1531-khu-sanh-a-ghi-nho-nho-o-goc-nay-ne.md) | KHU SẢNH A, ghi nhỏ nhỏ ở góc này nè! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1532](../knowledge/comments-qltk/8300/CMT-1532-chan-1000-duoc-khong.md) | chẵn 1000 được không? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1533](../knowledge/comments-qltk/8300/CMT-1533-khong-che-kich-thuoc-treo-tranh-phia-tren-dau-cua.md) | khống chế kích thước treo tranh phía trên = đầu cửa! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1534](../knowledge/comments-qltk/8300/CMT-1534-chua-chinh-theo-comment-mb.md) | chưa chỉnh theo comment MB? | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1535](../knowledge/comments-qltk/8300/CMT-1535-sao-co-eq-o-day-eq-nay-bang-voi-cai-nao.md) | sao có EQ ở đây? EQ này bằng với cái nào? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1536](../knowledge/comments-qltk/8300/CMT-1536-khu-sanh-a-ghi-nho-nho-o-goc-nay-ne.md) | KHU SẢNH A, ghi nhỏ nhỏ ở góc này nè! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1537](../knowledge/comments-qltk/8300/CMT-1537-gop-chung-2-md-vo-1-ban-ve.md) | gộp chung 2 MĐ vô 1 bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1538](../knowledge/comments-qltk/8300/CMT-1538-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1539](../knowledge/comments-qltk/8300/CMT-1539-cho-nay-la-cai-gi-ma-cat-qua-la-qua-vay.md) | chỗ này là cái gì mà cắt qua lạ quá vậy? | fur-co-dinh | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1540](../knowledge/comments-qltk/8300/CMT-1540-j-305-la-quay-bar-ma.md) | J-305 là quầy bar mà! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1664](../knowledge/comments-qltk/8300/CMT-1664-tham-roi-rug-102.md) | thảm rời RUG-102? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1665](../knowledge/comments-qltk/8300/CMT-1665-nhung-vat-dung-khong-trien-khai-co-the-ghi-ten-tru.md) | những vật dụng không triển khai có thể ghi tên trực tiếp, không cần tag mã số! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1666](../knowledge/comments-qltk/8300/CMT-1666-bo-tri-doi-xung-qua-man-hinh-led.md) | bố trí đối xứng qua màn hình led! | dien, fur-co-dinh, vach | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1518](../knowledge/comments-qltk/8300/CMT-1518-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1519](../knowledge/comments-qltk/8300/CMT-1519-kich-thuoc-khong-khop-mbkt.md) | kích thước không khớp MBKT? | hien-trang | DD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1520](../knowledge/comments-qltk/8300/CMT-1520-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1521](../knowledge/comments-qltk/8300/CMT-1521-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1522](../knowledge/comments-qltk/8300/CMT-1522-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1523](../knowledge/comments-qltk/8300/CMT-1523-khong-can-ghi-chuc-nang-o-ban-ve-nay-se-bi-roi-co.md) | không cần ghi chức năng ở bản vẽ này, sẽ bị rối! Có thể gộp luôn MBĐV chung vì bản vẽ ít fur! | bia-danh-muc | DD | 106 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1524](../knowledge/comments-qltk/8300/CMT-1524-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1525](../knowledge/comments-qltk/8300/CMT-1525-nen-gop-chung-voi-ban-ve-mbbt-vi-khong-co-nhieu-th.md) | Nên gộp chung với bản vẽ MBBT, vì không có nhiều thông tin! | bia-danh-muc | DD | 107 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1526](../knowledge/comments-qltk/8300/CMT-1526-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1527](../knowledge/comments-qltk/8300/CMT-1527-bo-sung-du-den-va-mep.md) | bổ sung đủ đèn và MEP! | tran, den-chieu-sang, dieu-hoa | DD | 108 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1528](../knowledge/comments-qltk/8300/CMT-1528-khu-cong-cong-tang-3.md) | KHU CÔNG CỘNG - TẦNG 3 | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1529](../knowledge/comments-qltk/8300/CMT-1529-xem-comment-truoc.md) | xem comment trước! | khac | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1530](../knowledge/comments-qltk/8300/CMT-1530-tranh-thap-xuong-dau-cua.md) | tranh thấp xuống = đầu cửa! | khac | CD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1531](../knowledge/comments-qltk/8300/CMT-1531-khu-sanh-a-ghi-nho-nho-o-goc-nay-ne.md) | KHU SẢNH A, ghi nhỏ nhỏ ở góc này nè! | khac | CD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1532](../knowledge/comments-qltk/8300/CMT-1532-chan-1000-duoc-khong.md) | chẵn 1000 được không? | khac | CD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1533](../knowledge/comments-qltk/8300/CMT-1533-khong-che-kich-thuoc-treo-tranh-phia-tren-dau-cua.md) | khống chế kích thước treo tranh phía trên = đầu cửa! | khac | CD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1534](../knowledge/comments-qltk/8300/CMT-1534-chua-chinh-theo-comment-mb.md) | chưa chỉnh theo comment MB? | fur-co-dinh | CD | 204 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1535](../knowledge/comments-qltk/8300/CMT-1535-sao-co-eq-o-day-eq-nay-bang-voi-cai-nao.md) | sao có EQ ở đây? EQ này bằng với cái nào? | khac | CD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1536](../knowledge/comments-qltk/8300/CMT-1536-khu-sanh-a-ghi-nho-nho-o-goc-nay-ne.md) | KHU SẢNH A, ghi nhỏ nhỏ ở góc này nè! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1537](../knowledge/comments-qltk/8300/CMT-1537-gop-chung-2-md-vo-1-ban-ve.md) | gộp chung 2 MĐ vô 1 bản vẽ! | bia-danh-muc | DD | 201 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1538](../knowledge/comments-qltk/8300/CMT-1538-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1539](../knowledge/comments-qltk/8300/CMT-1539-cho-nay-la-cai-gi-ma-cat-qua-la-qua-vay.md) | chỗ này là cái gì mà cắt qua lạ quá vậy? | fur-co-dinh | DD | 201 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1540](../knowledge/comments-qltk/8300/CMT-1540-j-305-la-quay-bar-ma.md) | J-305 là quầy bar mà! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1664](../knowledge/comments-qltk/8300/CMT-1664-tham-roi-rug-102.md) | thảm rời RUG-102? | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1665](../knowledge/comments-qltk/8300/CMT-1665-nhung-vat-dung-khong-trien-khai-co-the-ghi-ten-tru.md) | những vật dụng không triển khai có thể ghi tên trực tiếp, không cần tag mã số! | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1666](../knowledge/comments-qltk/8300/CMT-1666-bo-tri-doi-xung-qua-man-hinh-led.md) | bố trí đối xứng qua màn hình led! | dien, fur-co-dinh, vach | DD | 107 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1667](../knowledge/comments-qltk/8300/CMT-1667-van-qua-kho-van.md) | vẫn quá khổ ván! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-1668](../knowledge/comments-qltk/8300/CMT-1668-khay-dung-bi-co-hinh-tron.md) | khay đựng bi có hình tròn? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1669](../knowledge/comments-qltk/8300/CMT-1669-co-dong-tam-hau-thi-phai-binh-vat-lieu-qua-kho-van.md) | có đóng tấm hậu thì phải binh vật liệu quá khổ ván! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
@@ -754,50 +754,50 @@ Tổng: **7035** bản ghi.
 | [CMT-1711](../knowledge/comments-qltk/8300/CMT-1711-khong-du-on-dinh.md) | không đủ ổn định! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1712](../knowledge/comments-qltk/8300/CMT-1712-chia-lai-chan-bang-can-bang.md) | chia lại chân bằng cân bằng! | vach, san, vat-lieu | DD |  | CS | KTV | ai-vatlieu | nhap |
 | [CMT-1713](../knowledge/comments-qltk/8300/CMT-1713-lui-chan-de-khong-cung-mat-voi-inox-10x10.md) | lùi chân để không cùng mặt với inox 10x10! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1714](../knowledge/comments-qltk/8300/CMT-1714-chinh-lai-module-da-vi-tri-tranh-treo-dau-tren-dau.md) | chỉnh lại module đá, vị trí tranh treo đầu trên=đầu cửa thang máy! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1715](../knowledge/comments-qltk/8300/CMT-1715-phai-giong-nhau-chu.md) | phải giống nhau chứ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1716](../knowledge/comments-qltk/8300/CMT-1716-800-hay-1000-em-dong-bo-tat-ca-cac-md.md) | 800 hay 1000? em đồng bộ tất cả các MĐ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1717](../knowledge/comments-qltk/8300/CMT-1717-chinh-lai-module-da-cung-module-voi-md-a2.md) | chỉnh lại module đá, cùng module với MĐ A2 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1718](../knowledge/comments-qltk/8300/CMT-1718-binh-dong-bo.md) | binh đồng bộ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1719](../knowledge/comments-qltk/8300/CMT-1719-dong-bo-line-inox-nay-o-cac-md.md) | đồng bộ line inox này ở các MĐ | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1720](../knowledge/comments-qltk/8300/CMT-1720-j-203-ke-sach.md) | J-203 (kệ sách)? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1721](../knowledge/comments-qltk/8300/CMT-1721-cap-nhat-chinh-fur-theo-comment.md) | cập nhật chỉnh fur theo comment! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1722](../knowledge/comments-qltk/8300/CMT-1722-dong-bo-line-inox-nay-o-cac-md.md) | đồng bộ line inox này ở các MĐ | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1723](../knowledge/comments-qltk/8300/CMT-1723-ron-noi-laminate.md) | ron nối laminate? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1724](../knowledge/comments-qltk/8300/CMT-1724-rem-chan-cua-chia-lai-tung-doi.md) | rèm chẵn cửa, chia lại từng đôi! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1725](../knowledge/comments-qltk/8300/CMT-1725-150-gan-den-cho-dep.md) | 150 gắn đèn cho đẹp! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1726](../knowledge/comments-qltk/8300/CMT-1726-chia-ty-le-ron-khong-khop-voi-3d.md) | chia tỷ lệ ron không khớp với 3D! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-1727](../knowledge/comments-qltk/8300/CMT-1727-ve-kich-thuoc-aw-106.md) | vẽ = kích thước AW-106 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1728](../knowledge/comments-qltk/8300/CMT-1728-chia-lai-ty-le-ron.md) | chia lại tỷ lệ ron! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1729](../knowledge/comments-qltk/8300/CMT-1729-binh-dong-bo-module-da-binh-co-quy-luat.md) | binh đồng bộ module đá! binh có quy luật! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1730](../knowledge/comments-qltk/8300/CMT-1730-binh-ron-da.md) | binh ron đá! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1731](../knowledge/comments-qltk/8300/CMT-1731-co-binh-ron-da-giong-a1-khong.md) | có binh ron đá giống A1 không? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1732](../knowledge/comments-qltk/8300/CMT-1732-khong-khop-md-a1.md) | không khớp MĐ A1? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-1733](../knowledge/comments-qltk/8300/CMT-1733-cua-va-vach-kinh-co-chung-1-khung.md) | cửa và vách kính có chung 1 khung! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1734](../knowledge/comments-qltk/8300/CMT-1734-xem-lai-duong-noi-nay-dong-bo-2400-dep-hon.md) | xem lại đường nối này, đồng bộ 2400 đẹp hơn? | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1735](../knowledge/comments-qltk/8300/CMT-1735-kiem-tra-ron-tran-chia-lai-kich-thuoc-kinh-mi-102.md) | kiểm tra ron trần, chia lại kích thước kính MI-102! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1736](../knowledge/comments-qltk/8300/CMT-1736-xem-lai-duong-noi-nay-2400-dep-hon.md) | xem lại đường nối này, 2400 đẹp hơn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1737](../knowledge/comments-qltk/8300/CMT-1737-kiem-tra-ron-tran-chia-lai-kich-thuoc-kinh-mi-102.md) | kiểm tra ron trần, chia lại kích thước kính MI-102! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1738](../knowledge/comments-qltk/8300/CMT-1738-khong-khop-ghi-chu.md) | không khớp ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-1739](../knowledge/comments-qltk/8300/CMT-1739-den-logo-khong-phai-den-cay.md) | đèn logo, không phải đèn cây! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1740](../knowledge/comments-qltk/8300/CMT-1740-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-1741](../knowledge/comments-qltk/8300/CMT-1741-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-1742](../knowledge/comments-qltk/8300/CMT-1742-xu-ky-ne-san-vuong-ho-tham.md) | xử ký nề sàn vướng hố thăm! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1743](../knowledge/comments-qltk/8300/CMT-1743-thieu-net-cot-bt.md) | thiếu nét cột BT? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1744](../knowledge/comments-qltk/8300/CMT-1744-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-1745](../knowledge/comments-qltk/8300/CMT-1745-kiem-tra-fur-lech-vach.md) | kiểm tra fur lệch vách! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1746](../knowledge/comments-qltk/8300/CMT-1746-kiem-tra-kien-truc-cua-1-canh-ma-lon-qua.md) | kiểm tra kiến trúc, cửa 1 cánh mà lớn quá! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1747](../knowledge/comments-qltk/8300/CMT-1747-vi-tri-khong-khop-md-a1-gan-qua-vach-tuong-xay-cha.md) | vị trí không khớp MĐ A1 gắn qua vách tường xây chắc hơn! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-1748](../knowledge/comments-qltk/8300/CMT-1748-lam-cua-compact-dong-bo-650mm-het-di.md) | làm cửa compact đồng bộ 650mm hết đi! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1749](../knowledge/comments-qltk/8300/CMT-1749-lo-giay-khong-khop-mb-chinh-mb.md) | lô giấy không khớp MB! (chỉnh MB) | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-1750](../knowledge/comments-qltk/8300/CMT-1750-doi-qua-vach-tuong-xay.md) | dời qua vách tường xây! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1751](../knowledge/comments-qltk/8300/CMT-1751-de-ra-ngoai-de-su-dung.md) | để ra ngoài, dễ sử dụng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1752](../knowledge/comments-qltk/8300/CMT-1752-dim-toi-tim-vach-compact.md) | dim tới tim vách compact! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1753](../knowledge/comments-qltk/8300/CMT-1753-lam-cua-compact-dong-bo-650mm-het-di.md) | làm cửa compact đồng bộ 650mm hết đi! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1754](../knowledge/comments-qltk/8300/CMT-1754-lam-go-chu-lam-mdf-hoi-nuoc-len-no-no-tu-lu.md) | làm gỗ chứ làm MDF, hơi nước lên nó nở tù lu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1755](../knowledge/comments-qltk/8300/CMT-1755-khong-ghi-o-day.md) | không ghi ở đây! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1756](../knowledge/comments-qltk/8300/CMT-1756-dong-bo-cua-vach-conpact-650mm.md) | đồng bộ cửa vách Conpact 650mm | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1757](../knowledge/comments-qltk/8300/CMT-1757-cao-2500-duoc-khong.md) | cao 2500 được không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1714](../knowledge/comments-qltk/8300/CMT-1714-chinh-lai-module-da-vi-tri-tranh-treo-dau-tren-dau.md) | chỉnh lại module đá, vị trí tranh treo đầu trên=đầu cửa thang máy! | fur-co-dinh | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1715](../knowledge/comments-qltk/8300/CMT-1715-phai-giong-nhau-chu.md) | phải giống nhau chứ! | fur-co-dinh | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1716](../knowledge/comments-qltk/8300/CMT-1716-800-hay-1000-em-dong-bo-tat-ca-cac-md.md) | 800 hay 1000? em đồng bộ tất cả các MĐ! | fur-co-dinh | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1717](../knowledge/comments-qltk/8300/CMT-1717-chinh-lai-module-da-cung-module-voi-md-a2.md) | chỉnh lại module đá, cùng module với MĐ A2 | fur-co-dinh | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1718](../knowledge/comments-qltk/8300/CMT-1718-binh-dong-bo.md) | binh đồng bộ! | fur-co-dinh | DD | 203 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1719](../knowledge/comments-qltk/8300/CMT-1719-dong-bo-line-inox-nay-o-cac-md.md) | đồng bộ line inox này ở các MĐ | fur-co-dinh | DD | 207 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1720](../knowledge/comments-qltk/8300/CMT-1720-j-203-ke-sach.md) | J-203 (kệ sách)? | khac | DD | 209 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1721](../knowledge/comments-qltk/8300/CMT-1721-cap-nhat-chinh-fur-theo-comment.md) | cập nhật chỉnh fur theo comment! | khac | DD | 209 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1722](../knowledge/comments-qltk/8300/CMT-1722-dong-bo-line-inox-nay-o-cac-md.md) | đồng bộ line inox này ở các MĐ | fur-co-dinh | DD | 209 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1723](../knowledge/comments-qltk/8300/CMT-1723-ron-noi-laminate.md) | ron nối laminate? | san, vach | DD | 210 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1724](../knowledge/comments-qltk/8300/CMT-1724-rem-chan-cua-chia-lai-tung-doi.md) | rèm chẵn cửa, chia lại từng đôi! | tran, rem-tham | DD | 210 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1725](../knowledge/comments-qltk/8300/CMT-1725-150-gan-den-cho-dep.md) | 150 gắn đèn cho đẹp! | khac | DD | 211 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1726](../knowledge/comments-qltk/8300/CMT-1726-chia-ty-le-ron-khong-khop-voi-3d.md) | chia tỷ lệ ron không khớp với 3D! | kich-thuoc | DD | 211 | NT | KTS | ai-giacong | nhap |
+| [CMT-1727](../knowledge/comments-qltk/8300/CMT-1727-ve-kich-thuoc-aw-106.md) | vẽ = kích thước AW-106 | khac | DD | 211 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1728](../knowledge/comments-qltk/8300/CMT-1728-chia-lai-ty-le-ron.md) | chia lại tỷ lệ ron! | san, vach | DD | 212 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1729](../knowledge/comments-qltk/8300/CMT-1729-binh-dong-bo-module-da-binh-co-quy-luat.md) | binh đồng bộ module đá! binh có quy luật! | fur-co-dinh | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1730](../knowledge/comments-qltk/8300/CMT-1730-binh-ron-da.md) | binh ron đá! | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1731](../knowledge/comments-qltk/8300/CMT-1731-co-binh-ron-da-giong-a1-khong.md) | có binh ron đá giống A1 không? | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1732](../knowledge/comments-qltk/8300/CMT-1732-khong-khop-md-a1.md) | không khớp MĐ A1? | kich-thuoc | DD | 202 | NT | KTS | ai-giacong | nhap |
+| [CMT-1733](../knowledge/comments-qltk/8300/CMT-1733-cua-va-vach-kinh-co-chung-1-khung.md) | cửa và vách kính có chung 1 khung! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1734](../knowledge/comments-qltk/8300/CMT-1734-xem-lai-duong-noi-nay-dong-bo-2400-dep-hon.md) | xem lại đường nối này, đồng bộ 2400 đẹp hơn? | fur-co-dinh | DD | 203 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1735](../knowledge/comments-qltk/8300/CMT-1735-kiem-tra-ron-tran-chia-lai-kich-thuoc-kinh-mi-102.md) | kiểm tra ron trần, chia lại kích thước kính MI-102! | san, vach | DD | 203 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1736](../knowledge/comments-qltk/8300/CMT-1736-xem-lai-duong-noi-nay-2400-dep-hon.md) | xem lại đường nối này, 2400 đẹp hơn! | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1737](../knowledge/comments-qltk/8300/CMT-1737-kiem-tra-ron-tran-chia-lai-kich-thuoc-kinh-mi-102.md) | kiểm tra ron trần, chia lại kích thước kính MI-102! | san, vach | DD | 204 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1738](../knowledge/comments-qltk/8300/CMT-1738-khong-khop-ghi-chu.md) | không khớp ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 204 | CS | KTV | luat-cung | nhap |
+| [CMT-1739](../knowledge/comments-qltk/8300/CMT-1739-den-logo-khong-phai-den-cay.md) | đèn logo, không phải đèn cây! | khac | DD | 205 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1740](../knowledge/comments-qltk/8300/CMT-1740-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 205 | CS | KTV | luat-cung | nhap |
+| [CMT-1741](../knowledge/comments-qltk/8300/CMT-1741-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 201 | CS | KTV | luat-cung | nhap |
+| [CMT-1742](../knowledge/comments-qltk/8300/CMT-1742-xu-ky-ne-san-vuong-ho-tham.md) | xử ký nề sàn vướng hố thăm! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1743](../knowledge/comments-qltk/8300/CMT-1743-thieu-net-cot-bt.md) | thiếu nét cột BT? | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1744](../knowledge/comments-qltk/8300/CMT-1744-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 202 | CS | KTV | luat-cung | nhap |
+| [CMT-1745](../knowledge/comments-qltk/8300/CMT-1745-kiem-tra-fur-lech-vach.md) | kiểm tra fur lệch vách! | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1746](../knowledge/comments-qltk/8300/CMT-1746-kiem-tra-kien-truc-cua-1-canh-ma-lon-qua.md) | kiểm tra kiến trúc, cửa 1 cánh mà lớn quá! | hien-trang | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1747](../knowledge/comments-qltk/8300/CMT-1747-vi-tri-khong-khop-md-a1-gan-qua-vach-tuong-xay-cha.md) | vị trí không khớp MĐ A1 gắn qua vách tường xây chắc hơn! | kich-thuoc | DD | 401 | NT | KTS | ai-giacong | nhap |
+| [CMT-1748](../knowledge/comments-qltk/8300/CMT-1748-lam-cua-compact-dong-bo-650mm-het-di.md) | làm cửa compact đồng bộ 650mm hết đi! | fur-co-dinh | DD | 402 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1749](../knowledge/comments-qltk/8300/CMT-1749-lo-giay-khong-khop-mb-chinh-mb.md) | lô giấy không khớp MB! (chỉnh MB) | kich-thuoc | DD | 403 | NT | KTS | ai-giacong | nhap |
+| [CMT-1750](../knowledge/comments-qltk/8300/CMT-1750-doi-qua-vach-tuong-xay.md) | dời qua vách tường xây! | khac | DD | 401.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1751](../knowledge/comments-qltk/8300/CMT-1751-de-ra-ngoai-de-su-dung.md) | để ra ngoài, dễ sử dụng! | khac | DD | 401.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1752](../knowledge/comments-qltk/8300/CMT-1752-dim-toi-tim-vach-compact.md) | dim tới tim vách compact! | khac | DD | 401.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1753](../knowledge/comments-qltk/8300/CMT-1753-lam-cua-compact-dong-bo-650mm-het-di.md) | làm cửa compact đồng bộ 650mm hết đi! | fur-co-dinh | DD | 401.2 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1754](../knowledge/comments-qltk/8300/CMT-1754-lam-go-chu-lam-mdf-hoi-nuoc-len-no-no-tu-lu.md) | làm gỗ chứ làm MDF, hơi nước lên nó nở tù lu! | khac | DD | 401.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1755](../knowledge/comments-qltk/8300/CMT-1755-khong-ghi-o-day.md) | không ghi ở đây! | khac | DD | 401.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1756](../knowledge/comments-qltk/8300/CMT-1756-dong-bo-cua-vach-conpact-650mm.md) | đồng bộ cửa vách Conpact 650mm | fur-co-dinh | DD | 401.5 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1757](../knowledge/comments-qltk/8300/CMT-1757-cao-2500-duoc-khong.md) | cao 2500 được không? | khac | DD | 401.10 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1758](../knowledge/comments-qltk/8300/CMT-1758-1mm-han-khong-mai-duoc.md) | 1mm hàn không mài được! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1759](../knowledge/comments-qltk/8300/CMT-1759-cau-nay-muon-noi-gi.md) | câu này muốn nói gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1760](../knowledge/comments-qltk/8300/CMT-1760-cua-wc-chong-chay-chi-vay-em.md) | cửa WC chống cháy chi vậy em? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -832,11 +832,11 @@ Tổng: **7035** bản ghi.
 | [CMT-1816](../knowledge/comments-qltk/8300/CMT-1816-ghi-chu-co-kich-thuoc-chon-thiet-bi-bep.md) | ghi chú & có kích thước chọn thiết bị bếp! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-1817](../knowledge/comments-qltk/8300/CMT-1817-binh-lai-chua-khoang-lap-dat-kiem-tra-kich-thuoc-p.md) | binh lại, chừa khoảng lắp đặt! kiểm tra kích thước phụ kiện, thiết bị! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1818](../knowledge/comments-qltk/8300/CMT-1818-mat-da-luon-cho-sach.md) | mặt đá luôn cho sạch! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1819](../knowledge/comments-qltk/8300/CMT-1819-dau-can-ve-tam-nay.md) | đâu cần vẽ tấm này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1820](../knowledge/comments-qltk/8300/CMT-1820-kich-thuoc-nay-cua-thung-gao-ve-khong-khop-md.md) | kích thước này của thùng gạo! vẽ không khớp MĐ | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-1821](../knowledge/comments-qltk/8300/CMT-1821-o-day-la-mat-da.md) | ở đây là mặt đá! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1822](../knowledge/comments-qltk/8300/CMT-1822-lm-04a-hoac-khong-can.md) | LM-04a hoặc không cần! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1823](../knowledge/comments-qltk/8300/CMT-1823-lui-canh-vo-khoi-mat-da-20.md) | lùi cánh vô khỏi mặt đá 20 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1819](../knowledge/comments-qltk/8300/CMT-1819-dau-can-ve-tam-nay.md) | đâu cần vẽ tấm này! | khac | DD | 249 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1820](../knowledge/comments-qltk/8300/CMT-1820-kich-thuoc-nay-cua-thung-gao-ve-khong-khop-md.md) | kích thước này của thùng gạo! vẽ không khớp MĐ | kich-thuoc | DD | 249 | NT | KTS | ai-giacong | nhap |
+| [CMT-1821](../knowledge/comments-qltk/8300/CMT-1821-o-day-la-mat-da.md) | ở đây là mặt đá! | khac | DD | 249 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1822](../knowledge/comments-qltk/8300/CMT-1822-lm-04a-hoac-khong-can.md) | LM-04a hoặc không cần! | khac | DD | 249 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1823](../knowledge/comments-qltk/8300/CMT-1823-lui-canh-vo-khoi-mat-da-20.md) | lùi cánh vô khỏi mặt đá 20 | khac | DD | 076 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1824](../knowledge/comments-qltk/8300/CMT-1824-lo-suoi-dau-roi.md) | lò sưởi đâu rồi? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1825](../knowledge/comments-qltk/8300/CMT-1825-ve-mb-tu-tv-bo-vach-tv-thuoc-vach-fitout-ra-coi-no.md) | vẽ MB tủ TV bỏ vách TV (thuộc vách fitout) ra coi nó là cái gì! | dien, fur-co-dinh, vach | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1826](../knowledge/comments-qltk/8300/CMT-1826-ve-mb-tu-tu-day-nhin-xuong-thu-coi.md) | vẽ MB tủ từ đây nhìn xuống thử coi! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -914,8 +914,8 @@ Tổng: **7035** bản ghi.
 | [CMT-1935](../knowledge/comments-qltk/8300/CMT-1935-canh-vo-dung-ron-gach.md) | canh vô đúng ron gạch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-1936](../knowledge/comments-qltk/8300/CMT-1936-canh-cua-2100-30-thanh-chan-giong-wc1.md) | cánh cửa 2100 + 30 thanh chặn, giống WC1 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1937](../knowledge/comments-qltk/8300/CMT-1937-khoang-trang.md) | khoảng trắng! | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-1938](../knowledge/comments-qltk/8300/CMT-1938-kiem-tra-cung-ma-so-duoc-khong.md) | kiểm tra: cùng mã số được không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1939](../knowledge/comments-qltk/8300/CMT-1939-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
+| [CMT-1938](../knowledge/comments-qltk/8300/CMT-1938-kiem-tra-cung-ma-so-duoc-khong.md) | kiểm tra: cùng mã số được không? | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1939](../knowledge/comments-qltk/8300/CMT-1939-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 106 | CS | KTV | luat-cung | nhap |
 | [CMT-1940](../knowledge/comments-qltk/8300/CMT-1940-sao-dat-xuyen-qua-dot-ke-duoc.md) | sao đặt xuyên qua đợt kệ được? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1941](../knowledge/comments-qltk/8300/CMT-1941-khong-lam-2-lop-dong-hop-de-di-day-dien.md) | không làm 2 lớp, đóng hộp để đi dây điện! | dien, fur-co-dinh, vach | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1942](../knowledge/comments-qltk/8300/CMT-1942-nen-bang-nhau.md) | nên bằng nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
@@ -940,8 +940,8 @@ Tổng: **7035** bản ghi.
 | [CMT-1961](../knowledge/comments-qltk/8300/CMT-1961-toan-bo-fur-khu-vuc-be-boi-ngoai-troi-lam-van-ep-c.md) | toàn bộ fur khu vực bể bơi ngoài trời làm ván ép chống ẩm nhé! | fur-co-dinh, wc, vat-lieu | DD |  | CS | KTS | ai-vatlieu | nhap |
 | [CMT-1962](../knowledge/comments-qltk/8300/CMT-1962-vi-tri-thay-doi-khi-dat-thiet-bi-su-dung.md) | VỊ TRÍ THAY ĐỔI KHI ĐẶT THIẾT BỊ SỬ DỤNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1963](../knowledge/comments-qltk/8300/CMT-1963-nep-nhom-bo-goc-profilee.md) | NẸP NHÔM BO GÓC PROFILEE | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-1964](../knowledge/comments-qltk/8300/CMT-1964-xem-lai-3d.md) | xem lại 3D! | khac | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-1965](../knowledge/comments-qltk/8300/CMT-1965-chinh-tieng-viet.md) | chỉnh tiếng Việt! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1964](../knowledge/comments-qltk/8300/CMT-1964-xem-lai-3d.md) | xem lại 3D! | khac | DD | 041 | LR | KTS | ai-y-do | nhap |
+| [CMT-1965](../knowledge/comments-qltk/8300/CMT-1965-chinh-tieng-viet.md) | chỉnh tiếng Việt! | khac | DD | 457 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1966](../knowledge/comments-qltk/8300/CMT-1966-sao-co-vien-gi-o-day.md) | sao có viền gì ở đây? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1967](../knowledge/comments-qltk/8300/CMT-1967-chang-hieu-muon-ve-cai-gi-luon.md) | chẳng hiểu muốn vẽ cái gì luôn? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1968](../knowledge/comments-qltk/8300/CMT-1968-add-hinh-3d.md) | add hình 3D | khac | DD |  | LR | KTS | ai-y-do | nhap |
@@ -988,64 +988,64 @@ Tổng: **7035** bản ghi.
 | [CMT-2009](../knowledge/comments-qltk/8300/CMT-2009-dim-kich-thuoc-dinh-vi.md) | dim kích thước, định vị? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2010](../knowledge/comments-qltk/8300/CMT-2010-mieng-gio-lech-den.md) | miệng gió lệch đèn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2011](../knowledge/comments-qltk/8300/CMT-2011-dim-kich-thuoc-dim-dinh-vi.md) | dim kích thước, & dim định vị? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-2012](../knowledge/comments-qltk/8300/CMT-2012-cai-gi-khuyet-tat.md) | cái gì khuyết tật? | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2013](../knowledge/comments-qltk/8300/CMT-2013-khong-can-ghi-hoac-ghi-ro-wc-nguoi-khuyet-tat.md) | không cần ghi hoặc ghi rõ WC NGƯỜI KHUYẾT TẬT | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2014](../knowledge/comments-qltk/8300/CMT-2014-tao-thanh-tung-module-tran-680x680-roi-ghep-voi-nh.md) | tạo thành từng module trần 680x680, rồi ghép với nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2015](../knowledge/comments-qltk/8300/CMT-2015-canh-noi-theo-tran-duoi-dep-hon.md) | canh nối theo trần dưới đẹp hơn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2016](../knowledge/comments-qltk/8300/CMT-2016-lam-veneer-duoc-khong-go-kho-tim-ban-rong.md) | làm veneer được không? gỗ khó tìm bản rộng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2042](../knowledge/comments-qltk/8300/CMT-2042-chia-lai-ron-lm-107-se-dep-hon.md) | chia lại ron LM-107 sẽ đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2043](../knowledge/comments-qltk/8300/CMT-2043-khe-tran-gan-thong-gio-ngan-lai.md) | khe trần gắn thông gió ngắn lại! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2044](../knowledge/comments-qltk/8300/CMT-2044-con-loi-chinh-ta-ne.md) | còn lỗi chính tả nè! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2045](../knowledge/comments-qltk/8300/CMT-2045-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-2046](../knowledge/comments-qltk/8300/CMT-2046-chia-lai-ron-lm-107-chinh-lai-den-se-dep-hon.md) | chia lại ron LM-107, chỉnh lại đèn sẽ đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2047](../knowledge/comments-qltk/8300/CMT-2047-thieu-ghi-chu-l-19.md) | thiếu ghi chú L-19? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-2048](../knowledge/comments-qltk/8300/CMT-2048-roi-nui-khong-biet-dim-gi-luon.md) | rối nùi, không biết dim gì luôn! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-2049](../knowledge/comments-qltk/8300/CMT-2049-cho-nao-l-05-cho-nao-l-06.md) | chỗ nào L-05? chỗ nào L-06? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2050](../knowledge/comments-qltk/8300/CMT-2050-keo-ghi-chu-ra-ngoai.md) | kéo ghi chú ra ngoài! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2051](../knowledge/comments-qltk/8300/CMT-2051-can-dim-mieng-gio-dim-dhkk-chu-dim-gi-tum-lum.md) | cần dim miệng gió, dim ĐHKK, chứ dim gì tùm lum! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-2052](../knowledge/comments-qltk/8300/CMT-2052-chinh-ron-tran-laminate.md) | chỉnh ron trần laminate! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2053](../knowledge/comments-qltk/8300/CMT-2053-co-line-vien-ngoai-nhu-tran-sanh-a.md) | có line viền ngoài như trần sảnh A! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2054](../knowledge/comments-qltk/8300/CMT-2054-chia-lai-ron-lm-107-chinh-lai-den-se-dep-hon.md) | chia lại ron LM-107, chỉnh lại đèn sẽ đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2055](../knowledge/comments-qltk/8300/CMT-2055-chia-lai-ron-lm-107-chinh-lai-den-se-dep-hon.md) | chia lại ron LM-107, chỉnh lại đèn sẽ đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2056](../knowledge/comments-qltk/8300/CMT-2056-ghi-chu-tao-lao.md) | ghi chú tào lao! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2057](../knowledge/comments-qltk/8300/CMT-2057-dinh-vi-roi-nui.md) | định vị rối nùi! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2058](../knowledge/comments-qltk/8300/CMT-2058-keo-ghi-chu-ra-ngoai.md) | kéo ghi chú ra ngoài! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2059](../knowledge/comments-qltk/8300/CMT-2059-dim-kich-thuoc-tren-ban-ve.md) | dim kích thước trên bản vẽ? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2060](../knowledge/comments-qltk/8300/CMT-2060-cai-nay-la-mb-sanh-a-khong-phai-sanh-b.md) | cái này là Mb sảnh A, không phải sảnh B! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2061](../knowledge/comments-qltk/8300/CMT-2061-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-2062](../knowledge/comments-qltk/8300/CMT-2062-ron-xau.md) | ron xấu! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2063](../knowledge/comments-qltk/8300/CMT-2063-cao-do.md) | cao độ? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2064](../knowledge/comments-qltk/8300/CMT-2064-chinh-den-sau-khi-chinh-tran.md) | chỉnh đèn sau khi chỉnh trần! | tran, den-chieu-sang, dieu-hoa | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2065](../knowledge/comments-qltk/8300/CMT-2065-chinh-den-theo-chia-ron-tran.md) | chỉnh đèn theo chia ron trần! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2066](../knowledge/comments-qltk/8300/CMT-2066-chinh-kich-thuoc-den-chan-xong-doi-fur-vo-dung-vi.md) | chỉnh kích thước đèn chẵn xong, dời fur vô đúng vị trí! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2067](../knowledge/comments-qltk/8300/CMT-2067-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-2068](../knowledge/comments-qltk/8300/CMT-2068-mo-fur-len-neu-co.md) | mở fur lên (nếu có) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2069](../knowledge/comments-qltk/8300/CMT-2069-2-den-nay-le-loi-qua-he-them-den-duoc-khong.md) | 2 đèn này lẻ loi quá he! thêm đèn được không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2070](../knowledge/comments-qltk/8300/CMT-2070-binh-lai-den-va-mieng-gio-cho-can-doi.md) | binh lại đèn và miệng gió cho cân đối! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2071](../knowledge/comments-qltk/8300/CMT-2071-thieu-o-cam-cho-hut-bui-ve-sinh-san.md) | thiếu ổ cắm cho hút bụi vệ sinh sàn! | dien, fur-co-dinh, vach | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2072](../knowledge/comments-qltk/8300/CMT-2072-den-lech-ron-tran-rat-xau-kiem-tra-va-binh-lai.md) | đèn lệch ron trần rất xấu! kiểm tra và binh lại! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2073](../knowledge/comments-qltk/8300/CMT-2073-duoi-tu-day-thu.md) | đuổi từ đây thử! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2074](../knowledge/comments-qltk/8300/CMT-2074-binh-den-can-doi-giua-nhung-ron-noi-tren-tran.md) | binh đèn cân đối giữa những ron nối trên trần! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2075](../knowledge/comments-qltk/8300/CMT-2075-chinh-kich-thuoc-chan-cho-nao-eq-thi-dim-eq.md) | chỉnh kích thước chẵn, chỗ nào EQ thì dim EQ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2076](../knowledge/comments-qltk/8300/CMT-2076-chinh-ron-chinh-den-roi-chinh-dim.md) | chỉnh ron, chỉnh đèn rồi chỉnh dim! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2077](../knowledge/comments-qltk/8300/CMT-2077-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-2078](../knowledge/comments-qltk/8300/CMT-2078-khong-dung-ky-hieu.md) | không đúng ký hiệu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2079](../knowledge/comments-qltk/8300/CMT-2079-chinh-sau-khi-dieu-chinh-ron-tran.md) | chỉnh sau khi điều chỉnh ron trần! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2080](../knowledge/comments-qltk/8300/CMT-2080-luu-y-tran-c5-chia-ron-cho-laminate.md) | lưu ý trần C5: chia ron cho laminate? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2081](../knowledge/comments-qltk/8300/CMT-2081-nen-ghi-tran-tam-xuyen-sang.md) | nên ghi: TRẦN TẤM XUYÊN SÁNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2082](../knowledge/comments-qltk/8300/CMT-2082-barrisol-la-ten-vat-lieu.md) | BARRISOL là tên vật liệu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2083](../knowledge/comments-qltk/8300/CMT-2083-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-2084](../knowledge/comments-qltk/8300/CMT-2084-luu-y-tran-c5-chia-ron-cho-laminate.md) | lưu ý trần C5: chia ron cho laminate? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2085](../knowledge/comments-qltk/8300/CMT-2085-khong-binh-kich-thuoc-le.md) | không binh kích thước lẻ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2086](../knowledge/comments-qltk/8300/CMT-2086-theo-thuc-te-the-nao-ttt-dang-thet-ke-ma.md) | theo thực tế thế nào? TTT đang thết kế mà! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2087](../knowledge/comments-qltk/8300/CMT-2087-khu-vuc-nay-phai-su-dung-o-cam-chong-nuoc.md) | khu vực này phải sử dụng ổ cắm chống nước! | fur-co-dinh, wc, vat-lieu | DD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-2088](../knowledge/comments-qltk/8300/CMT-2088-xem-comment-o-mb-chieu-sang.md) | xem comment ở MB chiếu sáng! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2089](../knowledge/comments-qltk/8300/CMT-2089-chi-de-ma-cua-son.md) | chỉ để mã của sơn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2090](../knowledge/comments-qltk/8300/CMT-2090-xem-comment-o-mb-chieu-sang.md) | xem comment ở MB chiếu sáng! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2091](../knowledge/comments-qltk/8300/CMT-2091-binh-den-can-doi-voi-vach.md) | binh đèn cân đối với vách! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2092](../knowledge/comments-qltk/8300/CMT-2092-chinh-den-can-doi-voi-vach.md) | chỉnh đèn cân đối với vách! | tran, den-chieu-sang, dieu-hoa | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2093](../knowledge/comments-qltk/8300/CMT-2093-xem-comment-o-mb-chieu-sang.md) | xem comment ở MB chiếu sáng! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2094](../knowledge/comments-qltk/8300/CMT-2094-them-1-o-cam-cho-ve-sinh-san.md) | thêm 1 ổ cắm cho vệ sinh sàn! | dien, fur-co-dinh, vach | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2012](../knowledge/comments-qltk/8300/CMT-2012-cai-gi-khuyet-tat.md) | cái gì khuyết tật? | wc, fur-co-dinh | DD | 102 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2013](../knowledge/comments-qltk/8300/CMT-2013-khong-can-ghi-hoac-ghi-ro-wc-nguoi-khuyet-tat.md) | không cần ghi hoặc ghi rõ WC NGƯỜI KHUYẾT TẬT | wc, fur-co-dinh | DD | 102 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2014](../knowledge/comments-qltk/8300/CMT-2014-tao-thanh-tung-module-tran-680x680-roi-ghep-voi-nh.md) | tạo thành từng module trần 680x680, rồi ghép với nhau! | fur-co-dinh | DD | 108 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2015](../knowledge/comments-qltk/8300/CMT-2015-canh-noi-theo-tran-duoi-dep-hon.md) | canh nối theo trần dưới đẹp hơn! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2016](../knowledge/comments-qltk/8300/CMT-2016-lam-veneer-duoc-khong-go-kho-tim-ban-rong.md) | làm veneer được không? gỗ khó tìm bản rộng! | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2042](../knowledge/comments-qltk/8300/CMT-2042-chia-lai-ron-lm-107-se-dep-hon.md) | chia lại ron LM-107 sẽ đẹp hơn! | san, vach | DD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2043](../knowledge/comments-qltk/8300/CMT-2043-khe-tran-gan-thong-gio-ngan-lai.md) | khe trần gắn thông gió ngắn lại! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2044](../knowledge/comments-qltk/8300/CMT-2044-con-loi-chinh-ta-ne.md) | còn lỗi chính tả nè! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2045](../knowledge/comments-qltk/8300/CMT-2045-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 110 | CS | KTV | luat-cung | nhap |
+| [CMT-2046](../knowledge/comments-qltk/8300/CMT-2046-chia-lai-ron-lm-107-chinh-lai-den-se-dep-hon.md) | chia lại ron LM-107, chỉnh lại đèn sẽ đẹp hơn! | san, vach | DD | 111 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2047](../knowledge/comments-qltk/8300/CMT-2047-thieu-ghi-chu-l-19.md) | thiếu ghi chú L-19? | vat-lieu, ky-hieu-quy-uoc | DD | 111 | CS | KTV | luat-cung | nhap |
+| [CMT-2048](../knowledge/comments-qltk/8300/CMT-2048-roi-nui-khong-biet-dim-gi-luon.md) | rối nùi, không biết dim gì luôn! | kich-thuoc | DD | 111 | CS | KTV | ai-giacong | nhap |
+| [CMT-2049](../knowledge/comments-qltk/8300/CMT-2049-cho-nao-l-05-cho-nao-l-06.md) | chỗ nào L-05? chỗ nào L-06? | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2050](../knowledge/comments-qltk/8300/CMT-2050-keo-ghi-chu-ra-ngoai.md) | kéo ghi chú ra ngoài! | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2051](../knowledge/comments-qltk/8300/CMT-2051-can-dim-mieng-gio-dim-dhkk-chu-dim-gi-tum-lum.md) | cần dim miệng gió, dim ĐHKK, chứ dim gì tùm lum! | kich-thuoc | DD | 113 | CS | KTV | ai-giacong | nhap |
+| [CMT-2052](../knowledge/comments-qltk/8300/CMT-2052-chinh-ron-tran-laminate.md) | chỉnh ron trần laminate! | san, vach | DD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2053](../knowledge/comments-qltk/8300/CMT-2053-co-line-vien-ngoai-nhu-tran-sanh-a.md) | có line viền ngoài như trần sảnh A! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2054](../knowledge/comments-qltk/8300/CMT-2054-chia-lai-ron-lm-107-chinh-lai-den-se-dep-hon.md) | chia lại ron LM-107, chỉnh lại đèn sẽ đẹp hơn! | san, vach | DD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2055](../knowledge/comments-qltk/8300/CMT-2055-chia-lai-ron-lm-107-chinh-lai-den-se-dep-hon.md) | chia lại ron LM-107, chỉnh lại đèn sẽ đẹp hơn! | san, vach | DD | 111 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2056](../knowledge/comments-qltk/8300/CMT-2056-ghi-chu-tao-lao.md) | ghi chú tào lao! | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2057](../knowledge/comments-qltk/8300/CMT-2057-dinh-vi-roi-nui.md) | định vị rối nùi! | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2058](../knowledge/comments-qltk/8300/CMT-2058-keo-ghi-chu-ra-ngoai.md) | kéo ghi chú ra ngoài! | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2059](../knowledge/comments-qltk/8300/CMT-2059-dim-kich-thuoc-tren-ban-ve.md) | dim kích thước trên bản vẽ? | khac | DD | 113 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2060](../knowledge/comments-qltk/8300/CMT-2060-cai-nay-la-mb-sanh-a-khong-phai-sanh-b.md) | cái này là Mb sảnh A, không phải sảnh B! | khac | DD | 114 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2061](../knowledge/comments-qltk/8300/CMT-2061-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 108 | CS | KTV | luat-cung | nhap |
+| [CMT-2062](../knowledge/comments-qltk/8300/CMT-2062-ron-xau.md) | ron xấu! | san, vach | DD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2063](../knowledge/comments-qltk/8300/CMT-2063-cao-do.md) | cao độ? | tran, rem-tham | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2064](../knowledge/comments-qltk/8300/CMT-2064-chinh-den-sau-khi-chinh-tran.md) | chỉnh đèn sau khi chỉnh trần! | tran, den-chieu-sang, dieu-hoa | DD | 110 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2065](../knowledge/comments-qltk/8300/CMT-2065-chinh-den-theo-chia-ron-tran.md) | chỉnh đèn theo chia ron trần! | san, vach | DD | 111 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2066](../knowledge/comments-qltk/8300/CMT-2066-chinh-kich-thuoc-den-chan-xong-doi-fur-vo-dung-vi.md) | chỉnh kích thước đèn chẵn xong, dời fur vô đúng vị trí! | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2067](../knowledge/comments-qltk/8300/CMT-2067-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 111 | CS | KTV | luat-cung | nhap |
+| [CMT-2068](../knowledge/comments-qltk/8300/CMT-2068-mo-fur-len-neu-co.md) | mở fur lên (nếu có) | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2069](../knowledge/comments-qltk/8300/CMT-2069-2-den-nay-le-loi-qua-he-them-den-duoc-khong.md) | 2 đèn này lẻ loi quá he! thêm đèn được không? | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2070](../knowledge/comments-qltk/8300/CMT-2070-binh-lai-den-va-mieng-gio-cho-can-doi.md) | binh lại đèn và miệng gió cho cân đối! | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2071](../knowledge/comments-qltk/8300/CMT-2071-thieu-o-cam-cho-hut-bui-ve-sinh-san.md) | thiếu ổ cắm cho hút bụi vệ sinh sàn! | dien, fur-co-dinh, vach | DD | 114 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2072](../knowledge/comments-qltk/8300/CMT-2072-den-lech-ron-tran-rat-xau-kiem-tra-va-binh-lai.md) | đèn lệch ron trần rất xấu! kiểm tra và binh lại! | san, vach | DD | 108 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2073](../knowledge/comments-qltk/8300/CMT-2073-duoi-tu-day-thu.md) | đuổi từ đây thử! | san, vach | DD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2074](../knowledge/comments-qltk/8300/CMT-2074-binh-den-can-doi-giua-nhung-ron-noi-tren-tran.md) | binh đèn cân đối giữa những ron nối trên trần! | san, vach | DD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2075](../knowledge/comments-qltk/8300/CMT-2075-chinh-kich-thuoc-chan-cho-nao-eq-thi-dim-eq.md) | chỉnh kích thước chẵn, chỗ nào EQ thì dim EQ! | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2076](../knowledge/comments-qltk/8300/CMT-2076-chinh-ron-chinh-den-roi-chinh-dim.md) | chỉnh ron, chỉnh đèn rồi chỉnh dim! | san, vach | DD | 111 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2077](../knowledge/comments-qltk/8300/CMT-2077-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 112 | CS | KTV | luat-cung | nhap |
+| [CMT-2078](../knowledge/comments-qltk/8300/CMT-2078-khong-dung-ky-hieu.md) | không đúng ký hiệu! | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2079](../knowledge/comments-qltk/8300/CMT-2079-chinh-sau-khi-dieu-chinh-ron-tran.md) | chỉnh sau khi điều chỉnh ron trần! | san, vach | DD | 113 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2080](../knowledge/comments-qltk/8300/CMT-2080-luu-y-tran-c5-chia-ron-cho-laminate.md) | lưu ý trần C5: chia ron cho laminate? | san, vach | DD | 108 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2081](../knowledge/comments-qltk/8300/CMT-2081-nen-ghi-tran-tam-xuyen-sang.md) | nên ghi: TRẦN TẤM XUYÊN SÁNG | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2082](../knowledge/comments-qltk/8300/CMT-2082-barrisol-la-ten-vat-lieu.md) | BARRISOL là tên vật liệu! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2083](../knowledge/comments-qltk/8300/CMT-2083-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 109 | CS | KTV | luat-cung | nhap |
+| [CMT-2084](../knowledge/comments-qltk/8300/CMT-2084-luu-y-tran-c5-chia-ron-cho-laminate.md) | lưu ý trần C5: chia ron cho laminate? | san, vach | DD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2085](../knowledge/comments-qltk/8300/CMT-2085-khong-binh-kich-thuoc-le.md) | không binh kích thước lẻ! | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2086](../knowledge/comments-qltk/8300/CMT-2086-theo-thuc-te-the-nao-ttt-dang-thet-ke-ma.md) | theo thực tế thế nào? TTT đang thết kế mà! | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2087](../knowledge/comments-qltk/8300/CMT-2087-khu-vuc-nay-phai-su-dung-o-cam-chong-nuoc.md) | khu vực này phải sử dụng ổ cắm chống nước! | fur-co-dinh, wc, vat-lieu | DD | 113 | CS | KTS | ai-vatlieu | nhap |
+| [CMT-2088](../knowledge/comments-qltk/8300/CMT-2088-xem-comment-o-mb-chieu-sang.md) | xem comment ở MB chiếu sáng! | khac | DD | 108 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2089](../knowledge/comments-qltk/8300/CMT-2089-chi-de-ma-cua-son.md) | chỉ để mã của sơn! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2090](../knowledge/comments-qltk/8300/CMT-2090-xem-comment-o-mb-chieu-sang.md) | xem comment ở MB chiếu sáng! | khac | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2091](../knowledge/comments-qltk/8300/CMT-2091-binh-den-can-doi-voi-vach.md) | binh đèn cân đối với vách! | khac | DD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2092](../knowledge/comments-qltk/8300/CMT-2092-chinh-den-can-doi-voi-vach.md) | chỉnh đèn cân đối với vách! | tran, den-chieu-sang, dieu-hoa | DD | 111 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2093](../knowledge/comments-qltk/8300/CMT-2093-xem-comment-o-mb-chieu-sang.md) | xem comment ở MB chiếu sáng! | khac | DD | 111 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2094](../knowledge/comments-qltk/8300/CMT-2094-them-1-o-cam-cho-ve-sinh-san.md) | thêm 1 ổ cắm cho vệ sinh sàn! | dien, fur-co-dinh, vach | DD | 114 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2200](../knowledge/comments-qltk/8300/CMT-2200-thieu-ghi-chu-ky-hieu-vach-nay-tuong-moi-hay-kien.md) | thiếu ghi chú ký hiệu vách này? tường mới hay kiến trúc, nếu mới thì bỏ đi! | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
 | [CMT-2201](../knowledge/comments-qltk/8300/CMT-2201-thieu-ghi-chu-ky-hieu-vach-nay.md) | thiếu ghi chú ký hiệu vách này? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
 | [CMT-2202](../knowledge/comments-qltk/8300/CMT-2202-tag-hoan-thien-ngoai-balcon-nhu-may-can-kia.md) | tag hoàn thiện ngoài balcon như mấy căn kia! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -1152,14 +1152,14 @@ Tổng: **7035** bản ghi.
 | [CMT-2315](../knowledge/comments-qltk/8300/CMT-2315-thieu-ghi-chu-fur.md) | thiếu ghi chú fur? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
 | [CMT-2316](../knowledge/comments-qltk/8300/CMT-2316-kiem-tra-mieng-gio-nay-tren-mb.md) | kiểm tra miệng gió này trên MB! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2317](../knowledge/comments-qltk/8300/CMT-2317-mieng-lanh-trong-hoc-nay-thoi-ra-duoc-khong.md) | miệng lạnh trong hốc này thổi ra được không? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2750](../knowledge/comments-qltk/8300/CMT-2750-laminate-noi-van-la-xu-ly-hoan-thien-ron-chu-khong.md) | laminate nối ván là xử lý hoàn thiện ron chứ không nối liền được! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-2751](../knowledge/comments-qltk/8300/CMT-2751-ron-gi.md) | ron gì? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2752](../knowledge/comments-qltk/8300/CMT-2752-dan-giay-lam-sao-co-duoc-soc-nay.md) | dán giấy làm sao có được sọc này? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2753](../knowledge/comments-qltk/8300/CMT-2753-ron-ngang-doc-giong-nhau-khong.md) | ron ngang dọc giống nhau không? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2750](../knowledge/comments-qltk/8300/CMT-2750-laminate-noi-van-la-xu-ly-hoan-thien-ron-chu-khong.md) | laminate nối ván là xử lý hoàn thiện ron chứ không nối liền được! | fur-co-dinh, fur-roi | DD | 210 | CS | KTS | ai-giacong | nhap |
+| [CMT-2751](../knowledge/comments-qltk/8300/CMT-2751-ron-gi.md) | ron gì? | san, vach | DD | 211 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2752](../knowledge/comments-qltk/8300/CMT-2752-dan-giay-lam-sao-co-duoc-soc-nay.md) | dán giấy làm sao có được sọc này? | khac | DD | 211 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2753](../knowledge/comments-qltk/8300/CMT-2753-ron-ngang-doc-giong-nhau-khong.md) | ron ngang dọc giống nhau không? | san, vach | DD | 212 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-2754](../knowledge/comments-qltk/8300/CMT-2754-kiem-tra-huong-mo-cua-sai-chinh-ma-chang-hieu-chin.md) | kiểm tra hướng mở cửa sai! chỉnh mà chẳng hiểu chỉnh gì! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2755](../knowledge/comments-qltk/8300/CMT-2755-khong-tim-thay-tren-mb.md) | không tìm thấy trên MB? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2756](../knowledge/comments-qltk/8300/CMT-2756-chang-khop-vi-tri-note-tren-mb-vach.md) | chẳng khớp vị trí note trên MB vách? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2757](../knowledge/comments-qltk/8300/CMT-2757-khong-khop-m-cat-2-bo-tri-xuong-cho-hop-ly-khong-v.md) | không khớp M cắt 2? bố trí xương cho hợp lý, không vẽ đại! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-2755](../knowledge/comments-qltk/8300/CMT-2755-khong-tim-thay-tren-mb.md) | không tìm thấy trên MB? | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2756](../knowledge/comments-qltk/8300/CMT-2756-chang-khop-vi-tri-note-tren-mb-vach.md) | chẳng khớp vị trí note trên MB vách? | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2757](../knowledge/comments-qltk/8300/CMT-2757-khong-khop-m-cat-2-bo-tri-xuong-cho-hop-ly-khong-v.md) | không khớp M cắt 2? bố trí xương cho hợp lý, không vẽ đại! | kich-thuoc | DD | 102 | NT | KTS | ai-giacong | nhap |
 | [CMT-2758](../knowledge/comments-qltk/8300/CMT-2758-vach-hoan-thien-dan-giay-chi-can-1-lop-nen-thach-c.md) | vách hoàn thiện dán giấy chỉ cần 1 lớp nền thạch cao dày 12mm khung xương nhôm của vách thạch cao! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-2759](../knowledge/comments-qltk/8300/CMT-2759-cau-tao-lung-tung.md) | cấu tạo lung tung! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2760](../knowledge/comments-qltk/8300/CMT-2760-chi-tiet-lay-toi-het-ranh-am-10x10-ranh-am-hoan-th.md) | chi tiết lấy tới hết rãnh âm 10x10! rãnh âm hoàn thiện gì? làm sao dán giấy băng qua được? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -1168,42 +1168,42 @@ Tổng: **7035** bản ghi.
 | [CMT-2763](../knowledge/comments-qltk/8300/CMT-2763-bo-lop-xuong-ngang-nay.md) | bỏ lớp xương ngang này! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-2764](../knowledge/comments-qltk/8300/CMT-2764-binh-lai-chi-tiet.md) | binh lại chi tiết! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2765](../knowledge/comments-qltk/8300/CMT-2765-chi-tiet-nay-khong-on-dau.md) | chi tiết này không ổn đâu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2766](../knowledge/comments-qltk/8300/CMT-2766-muon-noi-nhu-the-nao-vat-goc-mai-goc.md) | muốn nối như thế nào? vát góc? mài góc? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2767](../knowledge/comments-qltk/8300/CMT-2767-bo-tri-xuong-cho-hop-ly-khong-ve-dai.md) | bố trí xương cho hợp lý, không vẽ đại! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
+| [CMT-2766](../knowledge/comments-qltk/8300/CMT-2766-muon-noi-nhu-the-nao-vat-goc-mai-goc.md) | muốn nối như thế nào? vát góc? mài góc? | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2767](../knowledge/comments-qltk/8300/CMT-2767-bo-tri-xuong-cho-hop-ly-khong-ve-dai.md) | bố trí xương cho hợp lý, không vẽ đại! | fur-co-dinh, fur-roi | DD | 102 | CS | KTS | ai-giacong | nhap |
 | [CMT-2768](../knowledge/comments-qltk/8300/CMT-2768-guong-5mm-co-cau-tao-2-lop-1-van-nen-va-1-lop-van.md) | gương 5mm có cấu tạo 2 lớp: 1 ván nền và 1 lớp ván lót gương! - lớp ván nền 9mm - lớp lót gương dày 6~9mm tùy  | fur-co-dinh, wc, vat-lieu | DD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-2769](../knowledge/comments-qltk/8300/CMT-2769-bo-tri-xuong-dung-cach-khoang-600mm.md) | bố trí xương đứng cách khoảng <600mm | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
+| [CMT-2769](../knowledge/comments-qltk/8300/CMT-2769-bo-tri-xuong-dung-cach-khoang-600mm.md) | bố trí xương đứng cách khoảng <600mm | fur-co-dinh, fur-roi | DD | 102 | CS | KTS | ai-giacong | nhap |
 | [CMT-2770](../knowledge/comments-qltk/8300/CMT-2770-chi-tiet-khong-on.md) | chi tiết không ổn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2771](../knowledge/comments-qltk/8300/CMT-2771-chong-tham-het-cho-da-luon.md) | chống thấm hết cho đá luôn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2772](../knowledge/comments-qltk/8300/CMT-2772-nep-t-ve-gi-ky.md) | nẹp T vẽ gì kỳ? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2773](../knowledge/comments-qltk/8300/CMT-2773-ron-gi-nuoc-xuong-hu-san-het.md) | ron gì? nước xuống hư sàn hết! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2774](../knowledge/comments-qltk/8300/CMT-2774-sao-lam-duoc-chi-tiet-nay.md) | sao làm được chi tiết này? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2775](../knowledge/comments-qltk/8300/CMT-2775-3-so-nay-khong-khop-nhau.md) | 3 số này không khớp nhau? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-2776](../knowledge/comments-qltk/8300/CMT-2776-cho-nay-se-bi-hoan-thien-2-mau-ep-02-pt-106.md) | chỗ này sẽ bị hoàn thiện 2 màu EP-02 & PT-106? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2777](../knowledge/comments-qltk/8300/CMT-2777-quy-cach-cnc.md) | quy cách CNC? | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-2778](../knowledge/comments-qltk/8300/CMT-2778-thap-xuong-va-rong-ra.md) | thấp xuống và rộng ra ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2779](../knowledge/comments-qltk/8300/CMT-2779-tran-nay-ve-2-lop-van-nhu-c10.md) | trần này vẽ 2 lớp ván như C10! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2780](../knowledge/comments-qltk/8300/CMT-2780-tran-nay-ve-2-lop-van-ne.md) | trần này vẽ 2 lớp ván nè! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2771](../knowledge/comments-qltk/8300/CMT-2771-chong-tham-het-cho-da-luon.md) | chống thấm hết cho đá luôn! | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2772](../knowledge/comments-qltk/8300/CMT-2772-nep-t-ve-gi-ky.md) | nẹp T vẽ gì kỳ? | khac | DD | 105 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2773](../knowledge/comments-qltk/8300/CMT-2773-ron-gi-nuoc-xuong-hu-san-het.md) | ron gì? nước xuống hư sàn hết! | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2774](../knowledge/comments-qltk/8300/CMT-2774-sao-lam-duoc-chi-tiet-nay.md) | sao làm được chi tiết này? | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2775](../knowledge/comments-qltk/8300/CMT-2775-3-so-nay-khong-khop-nhau.md) | 3 số này không khớp nhau? | kich-thuoc | DD | 105 | NT | KTS | ai-giacong | nhap |
+| [CMT-2776](../knowledge/comments-qltk/8300/CMT-2776-cho-nay-se-bi-hoan-thien-2-mau-ep-02-pt-106.md) | chỗ này sẽ bị hoàn thiện 2 màu EP-02 & PT-106? | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2777](../knowledge/comments-qltk/8300/CMT-2777-quy-cach-cnc.md) | quy cách CNC? | fur-co-dinh | DD | 109 | KN | KTS | ai-giacong | nhap |
+| [CMT-2778](../knowledge/comments-qltk/8300/CMT-2778-thap-xuong-va-rong-ra.md) | thấp xuống và rộng ra ! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2779](../knowledge/comments-qltk/8300/CMT-2779-tran-nay-ve-2-lop-van-nhu-c10.md) | trần này vẽ 2 lớp ván như C10! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2780](../knowledge/comments-qltk/8300/CMT-2780-tran-nay-ve-2-lop-van-ne.md) | trần này vẽ 2 lớp ván nè! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2781](../knowledge/comments-qltk/8300/CMT-2781-kiem-tra-day-vach.md) | kiểm tra dày vách? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2782](../knowledge/comments-qltk/8300/CMT-2782-kiem-tra-cua-vao-wc-can-chong-chay-khong.md) | kiểm tra cửa vào WC, cần chống cháy không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2783](../knowledge/comments-qltk/8300/CMT-2783-tang-2-khong-co-cua-nao-neu-tach-rieng-ho-so-thi-b.md) | tầng 2 không có cửa nào, nếu tách riêng hồ sơ thì bỏ bản vẽ này ra! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2784](../knowledge/comments-qltk/8300/CMT-2784-kiem-tra-day-vach-conpact.md) | kiểm tra dày vách conpact! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2785](../knowledge/comments-qltk/8300/CMT-2785-su-dung-chan-ung-nhom-chuyen-dung-cho-vach-compact.md) | sử dụng chân ủng nhôm chuyên dụng cho vách compact! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2786](../knowledge/comments-qltk/8300/CMT-2786-su-dung-chan-ung-nhom-chuyen-dung-cho-vach-compact.md) | sử dụng chân ủng nhôm chuyên dụng cho vách compact! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2787](../knowledge/comments-qltk/8300/CMT-2787-su-dung-chan-ung-nhom-chuyen-dung-cho-vach-compact.md) | sử dụng chân ủng nhôm chuyên dụng cho vách compact! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2788](../knowledge/comments-qltk/8300/CMT-2788-su-dung-chan-ung-nhom-chuyen-dung-cho-vach-compact.md) | sử dụng chân ủng nhôm chuyên dụng cho vách compact! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2784](../knowledge/comments-qltk/8300/CMT-2784-kiem-tra-day-vach-conpact.md) | kiểm tra dày vách conpact! | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2785](../knowledge/comments-qltk/8300/CMT-2785-su-dung-chan-ung-nhom-chuyen-dung-cho-vach-compact.md) | sử dụng chân ủng nhôm chuyên dụng cho vách compact! | khac | DD | 403 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2786](../knowledge/comments-qltk/8300/CMT-2786-su-dung-chan-ung-nhom-chuyen-dung-cho-vach-compact.md) | sử dụng chân ủng nhôm chuyên dụng cho vách compact! | khac | DD | 404 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2787](../knowledge/comments-qltk/8300/CMT-2787-su-dung-chan-ung-nhom-chuyen-dung-cho-vach-compact.md) | sử dụng chân ủng nhôm chuyên dụng cho vách compact! | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2788](../knowledge/comments-qltk/8300/CMT-2788-su-dung-chan-ung-nhom-chuyen-dung-cho-vach-compact.md) | sử dụng chân ủng nhôm chuyên dụng cho vách compact! | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2979](../knowledge/comments-qltk/8300/CMT-2979-chi-tiet-cabin-thang-may.md) | CHI TIẾT CABIN THANG MÁY | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2980](../knowledge/comments-qltk/8300/CMT-2980-em-ve-hien-trang-khong-dung-thi-dung-ve-ve-chang-k.md) | em vẽ hiện trạng không đúng thì đừng vẽ! Vẽ chẳng khớp với MBHT nên chẳng hiểu em vẽ gì! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-2981](../knowledge/comments-qltk/8300/CMT-2981-muon-lam-moi-em-phai-thao-do-het-hien-trang-nay-ha.md) | muốn làm mới em phải tháo dỡ hết hiện trạng này hả? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2982](../knowledge/comments-qltk/8300/CMT-2982-hien-trang-thi-dau-can-ve-nhieu-ban-ve-nhu-the-nay.md) | hiện trạng thì đâu cần vẽ nhiều bản vẽ như thế này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2983](../knowledge/comments-qltk/8300/CMT-2983-khong-khop-chi-tiet.md) | không khớp chi tiết! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-2984](../knowledge/comments-qltk/8300/CMT-2984-tran-kien-truc.md) | TRẦN KIẾN TRÚC | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2985](../knowledge/comments-qltk/8300/CMT-2985-theo-kien-truc.md) | THEO KIẾN TRÚC | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2986](../knowledge/comments-qltk/8300/CMT-2986-noi-guong-vat-canh.md) | NỐI GƯƠNG VÁT CẠNH? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2987](../knowledge/comments-qltk/8300/CMT-2987-noi-laminate-ron-son-dong-mau-laminate-5x5.md) | NỐI LAMINATE RON SƠN ĐỒNG MÀU LAMINATE 5X5? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2988](../knowledge/comments-qltk/8300/CMT-2988-dim-gi.md) | dim gì? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-3142](../knowledge/comments-qltk/8300/CMT-3142-bo-nay-khong-co-fur-tang-2.md) | bộ này không có fur Tầng 2! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3143](../knowledge/comments-qltk/8300/CMT-3143-kiem-tra-dim-lech.md) | kiểm tra dim lệch! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3144](../knowledge/comments-qltk/8300/CMT-3144-bo-nay-khong-co-fur-tang-2.md) | bộ này không có fur Tầng 2! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2983](../knowledge/comments-qltk/8300/CMT-2983-khong-khop-chi-tiet.md) | không khớp chi tiết! | kich-thuoc | DD | 305.12 | NT | KTS | ai-giacong | nhap |
+| [CMT-2984](../knowledge/comments-qltk/8300/CMT-2984-tran-kien-truc.md) | TRẦN KIẾN TRÚC | hien-trang | DD | 305.12 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2985](../knowledge/comments-qltk/8300/CMT-2985-theo-kien-truc.md) | THEO KIẾN TRÚC | hien-trang | DD | 305.12 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2986](../knowledge/comments-qltk/8300/CMT-2986-noi-guong-vat-canh.md) | NỐI GƯƠNG VÁT CẠNH? | khac | DD | 305.12 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2987](../knowledge/comments-qltk/8300/CMT-2987-noi-laminate-ron-son-dong-mau-laminate-5x5.md) | NỐI LAMINATE RON SƠN ĐỒNG MÀU LAMINATE 5X5? | san, vach | DD | 305.12 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2988](../knowledge/comments-qltk/8300/CMT-2988-dim-gi.md) | dim gì? | kich-thuoc | DD | 305.12 | CS | KTV | ai-giacong | nhap |
+| [CMT-3142](../knowledge/comments-qltk/8300/CMT-3142-bo-nay-khong-co-fur-tang-2.md) | bộ này không có fur Tầng 2! | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3143](../knowledge/comments-qltk/8300/CMT-3143-kiem-tra-dim-lech.md) | kiểm tra dim lệch! | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3144](../knowledge/comments-qltk/8300/CMT-3144-bo-nay-khong-co-fur-tang-2.md) | bộ này không có fur Tầng 2! | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3145](../knowledge/comments-qltk/8300/CMT-3145-net-gi-co-noi-khong.md) | nét gì? có nối không? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-3146](../knowledge/comments-qltk/8300/CMT-3146-kich-thuoc-da-marble-2800-doi-qua-vicostone-duoc-k.md) | kích thước đá marble 2800, đổi qua Vicostone được không? Marble tìm khổ đá 2800 rất khó! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3147](../knowledge/comments-qltk/8300/CMT-3147-sanh-nao-dang-ve-nguoc-voi-mb.md) | sảnh nào? đang vẽ ngược với MB! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -1219,7 +1219,7 @@ Tổng: **7035** bản ghi.
 | [CMT-3157](../knowledge/comments-qltk/8300/CMT-3157-xem-comment-j-206b-tang-2.md) | xem comment J-206B tầng 2! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3158](../knowledge/comments-qltk/8300/CMT-3158-kiem-tra-phai-mau-xanh-khong.md) | kiểm tra, phải màu xanh không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3159](../knowledge/comments-qltk/8300/CMT-3159-ve-nhu-nay-la-40x40-chu-lam-sao-20x40-duoc.md) | vẽ như này là 40x40 chứ làm sao 20x40 được? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3160](../knowledge/comments-qltk/8300/CMT-3160-khong-khop-ten-ban-ve-fur.md) | không khớp tên bản vẽ fur! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-3160](../knowledge/comments-qltk/8300/CMT-3160-khong-khop-ten-ban-ve-fur.md) | không khớp tên bản vẽ fur! | kich-thuoc | DD | 106 | NT | KTS | ai-giacong | nhap |
 | [CMT-3161](../knowledge/comments-qltk/8300/CMT-3161-noi-loi-khoi-cho-nay-xau-vay.md) | nối lơi khơi chỗ này xấu vậy? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3162](../knowledge/comments-qltk/8300/CMT-3162-nep-vat-lieu-gi.md) | nẹp vật liệu gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3163](../knowledge/comments-qltk/8300/CMT-3163-3000-phai-noi-van-hoac-su-dung-nep-go.md) | 3000 phải nối ván hoặc sử dụng nẹp gỗ! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
@@ -1254,10 +1254,10 @@ Tổng: **7035** bản ghi.
 | [CMT-3192](../knowledge/comments-qltk/8300/CMT-3192-cat-ngang-day-moi-du-thong-tin-thi-cong.md) | cắt ngang đây mới đủ thông tin thi công! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3193](../knowledge/comments-qltk/8300/CMT-3193-ban-khong-phai-ghe.md) | bàn không phải ghế! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-3194](../knowledge/comments-qltk/8300/CMT-3194-gia-co-la-sat-chiu-luc-op-da-2-ben-da-marble-de-nu.md) | gia cố la sắt chịu lực, ốp đá 2 bên! đá marble dễ nứt gãy! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-3195](../knowledge/comments-qltk/8300/CMT-3195-chinh-kich-thuoc-2-ben-giong-nhau.md) | chỉnh kích thước 2 bên giống nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3196](../knowledge/comments-qltk/8300/CMT-3196-dim-gi.md) | dim gì? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-3197](../knowledge/comments-qltk/8300/CMT-3197-tang-3-khong-phai-tang-2.md) | tầng 3 không phải tầng 2! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3198](../knowledge/comments-qltk/8300/CMT-3198-thieu-mbbt-khu-be-boi.md) | thiếu MBBT khu bể bơi? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3195](../knowledge/comments-qltk/8300/CMT-3195-chinh-kich-thuoc-2-ben-giong-nhau.md) | chỉnh kích thước 2 bên giống nhau! | fur-co-dinh | DD | 106 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3196](../knowledge/comments-qltk/8300/CMT-3196-dim-gi.md) | dim gì? | kich-thuoc | DD | 106 | CS | KTV | ai-giacong | nhap |
+| [CMT-3197](../knowledge/comments-qltk/8300/CMT-3197-tang-3-khong-phai-tang-2.md) | tầng 3 không phải tầng 2! | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3198](../knowledge/comments-qltk/8300/CMT-3198-thieu-mbbt-khu-be-boi.md) | thiếu MBBT khu bể bơi? | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3199](../knowledge/comments-qltk/8300/CMT-3199-hatch-lai-huong-bo-cong.md) | hatch lại hướng bo cong | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-3200](../knowledge/comments-qltk/8300/CMT-3200-cap-noc-cung-bo-chu.md) | cập nóc cũng bo chứ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3201](../knowledge/comments-qltk/8300/CMT-3201-hatch-sai-huong-bo-cong.md) | hatch sai hướng bo cong! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -1268,11 +1268,11 @@ Tổng: **7035** bản ghi.
 | [CMT-3206](../knowledge/comments-qltk/8300/CMT-3206-du-cao-de-dat-may-an-toan.md) | đủ cao để đăt máy an toàn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3207](../knowledge/comments-qltk/8300/CMT-3207-bo-goc-song-song.md) | bo góc song song! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3208](../knowledge/comments-qltk/8300/CMT-3208-nep-gi-quy-cach.md) | nẹp gì? quy cách? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3209](../knowledge/comments-qltk/8300/CMT-3209-rat-nhieu-net-khong-biet-ve-gi.md) | rất nhiều nét, không biết vẽ gì? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3210](../knowledge/comments-qltk/8300/CMT-3210-kiem-tra-mbbt-chinh-sink-cho-khop.md) | kiểm tra MBBT, chỉnh sink cho khớp! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3211](../knowledge/comments-qltk/8300/CMT-3211-vi-tri-vach-ngan-khong-khop-chau-sink.md) | vị trí vách ngăn không khớp chậu sink! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-3212](../knowledge/comments-qltk/8300/CMT-3212-canh-cua-khong-khop-mat-dung.md) | cánh cửa không khớp mặt đứng! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-3213](../knowledge/comments-qltk/8300/CMT-3213-gia-co-tran-de-lien-ket.md) | gia cố trần để liên kết! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
+| [CMT-3209](../knowledge/comments-qltk/8300/CMT-3209-rat-nhieu-net-khong-biet-ve-gi.md) | rất nhiều nét, không biết vẽ gì? | khac | DD | 457 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3210](../knowledge/comments-qltk/8300/CMT-3210-kiem-tra-mbbt-chinh-sink-cho-khop.md) | kiểm tra MBBT, chỉnh sink cho khớp! | khac | DD | 457 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3211](../knowledge/comments-qltk/8300/CMT-3211-vi-tri-vach-ngan-khong-khop-chau-sink.md) | vị trí vách ngăn không khớp chậu sink! | kich-thuoc | DD | 457 | NT | KTS | ai-giacong | nhap |
+| [CMT-3212](../knowledge/comments-qltk/8300/CMT-3212-canh-cua-khong-khop-mat-dung.md) | cánh cửa không khớp mặt đứng! | kich-thuoc | DD | 457 | NT | KTS | ai-giacong | nhap |
+| [CMT-3213](../knowledge/comments-qltk/8300/CMT-3213-gia-co-tran-de-lien-ket.md) | gia cố trần để liên kết! | fur-co-dinh, fur-roi | DD | 457 | CS | KTS | ai-giacong | nhap |
 | [CMT-3214](../knowledge/comments-qltk/8300/CMT-3214-khong-du-thong-tin-phai-cat-qua.md) | không đủ thông tin, phải cắt qua! | fur-co-dinh | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-3215](../knowledge/comments-qltk/8300/CMT-3215-mdf-chong-am.md) | MDF CHỐNG ẨM? | fur-co-dinh, wc, vat-lieu | DD |  | CS | KTS | ai-vatlieu | nhap |
 | [CMT-3216](../knowledge/comments-qltk/8300/CMT-3216-thieu-2-goi-nay.md) | thiếu 2 gối này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -1294,8 +1294,8 @@ Tổng: **7035** bản ghi.
 | [CMT-3232](../knowledge/comments-qltk/8300/CMT-3232-go-day-20-khoet-ranh-10x.md) | GỖ DÀY 20 KHOÉT RÃNH 10x... | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3233](../knowledge/comments-qltk/8300/CMT-3233-nem-600x600x80.md) | NỆM 600x600x80 | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-3234](../knowledge/comments-qltk/8300/CMT-3234-nem-600x1200x80.md) | NỆM 600x1200x80? | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5557](../knowledge/comments-qltk/8300/CMT-5557-dong-bo-size-chu.md) | đồng bộ size chữ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5558](../knowledge/comments-qltk/8300/CMT-5558-dong-bo-size-chu.md) | đồng bộ size chữ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5557](../knowledge/comments-qltk/8300/CMT-5557-dong-bo-size-chu.md) | đồng bộ size chữ! | fur-co-dinh | DD | 106 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5558](../knowledge/comments-qltk/8300/CMT-5558-dong-bo-size-chu.md) | đồng bộ size chữ! | fur-co-dinh | DD | 107 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5559](../knowledge/comments-qltk/8300/CMT-5559-nham-ma-so-voi-mo-ta-trong-ghi-chu.md) | nhầm mã số với mô tả trong ghi chú! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5560](../knowledge/comments-qltk/8300/CMT-5560-co-trien-khai-bep-khong.md) | có triển khai bếp không? | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-5561](../knowledge/comments-qltk/8300/CMT-5561-dong-bo-size-chu.md) | đồng bộ size chữ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
@@ -1332,26 +1332,26 @@ Tổng: **7035** bản ghi.
 | [CMT-5592](../knowledge/comments-qltk/8300/CMT-5592-voi-nay-cho-bep.md) | vòi này cho bếp! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-5593](../knowledge/comments-qltk/8300/CMT-5593-co-bon-dau-ma-khoet.md) | có bồn đâu mà khoét! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5594](../knowledge/comments-qltk/8300/CMT-5594-thung-rac-co-banh-xe.md) | THÙNG RÁC CÓ BÁNH XE | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5595](../knowledge/comments-qltk/8300/CMT-5595-hatch-sat-tuong.md) | hatch sát tường | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5596](../knowledge/comments-qltk/8300/CMT-5596-bo-sung-ghi-chu-tuong.md) | bổ sung ghi chú tường | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5597](../knowledge/comments-qltk/8300/CMT-5597-chia-thanh-4-1-modul-1000-theo-cad.md) | chia thành 4, 1 modul 1000 theo cad | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5598](../knowledge/comments-qltk/8300/CMT-5598-vach-kinh-kien-truc.md) | vách kính kiến trúc | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5599](../knowledge/comments-qltk/8300/CMT-5599-ron-3x3mm-cach-san-750.md) | ron 3x3mm cách sàn 750 | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5600](../knowledge/comments-qltk/8300/CMT-5600-ben-trong-ko-co-len.md) | bên trong ko có len | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5601](../knowledge/comments-qltk/8300/CMT-5601-bo-len-trong-nay.md) | bỏ len trong này | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5602](../knowledge/comments-qltk/8300/CMT-5602-bang-nhau.md) | bằng nhau | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5603](../knowledge/comments-qltk/8300/CMT-5603-tag-ma-theo-spec-thiet-bi-kiem-tra-kich-thuoc.md) | tag mã theo spec thiết bị, kiểm tra kích thước | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5604](../knowledge/comments-qltk/8300/CMT-5604-chinh-thay-toan-bo-vach.md) | chỉnh thấy toàn bộ vách | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5605](../knowledge/comments-qltk/8300/CMT-5605-them-ron-cho-vach-kinh.md) | thêm ron cho vách kính | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5606](../knowledge/comments-qltk/8300/CMT-5606-vi-tri-nay-nhin-xuyen-qua-hanh-lang.md) | vị trí này nhìn xuyên qua hành lang | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5607](../knowledge/comments-qltk/8300/CMT-5607-ron-kinh.md) | ron kính | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5608](../knowledge/comments-qltk/8300/CMT-5608-la-inox-5mm-ss-201.md) | la inox 5mm SS-201 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5609](../knowledge/comments-qltk/8300/CMT-5609-dim-o-tim-ron-va-ghi-chu.md) | dim ở tim ron và ghi chú | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5610](../knowledge/comments-qltk/8300/CMT-5610-hatch-cua-dong-mau-tuong.md) | hatch cửa đồng màu tường | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5611](../knowledge/comments-qltk/8300/CMT-5611-id-215-cua-di-1-canh-mo.md) | ID-215 cửa đi 1 cánh mở | cua | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5612](../knowledge/comments-qltk/8300/CMT-5612-hatch-cua-dong-mau-tuong.md) | hatch cửa đồng màu tường | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5613](../knowledge/comments-qltk/8300/CMT-5613-them-ron-3x3mm-noi-van-cach-san-750mm.md) | thêm ron 3x3mm nối ván, cách sàn 750mm | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5614](../knowledge/comments-qltk/8300/CMT-5614-id-215-cua-di-1-canh-mo.md) | ID-215 cửa đi 1 cánh mở | cua | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5595](../knowledge/comments-qltk/8300/CMT-5595-hatch-sat-tuong.md) | hatch sát tường | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5596](../knowledge/comments-qltk/8300/CMT-5596-bo-sung-ghi-chu-tuong.md) | bổ sung ghi chú tường | vat-lieu, ky-hieu-quy-uoc | DD | 103 | CS | KTV | luat-cung | nhap |
+| [CMT-5597](../knowledge/comments-qltk/8300/CMT-5597-chia-thanh-4-1-modul-1000-theo-cad.md) | chia thành 4, 1 modul 1000 theo cad | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5598](../knowledge/comments-qltk/8300/CMT-5598-vach-kinh-kien-truc.md) | vách kính kiến trúc | hien-trang | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5599](../knowledge/comments-qltk/8300/CMT-5599-ron-3x3mm-cach-san-750.md) | ron 3x3mm cách sàn 750 | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5600](../knowledge/comments-qltk/8300/CMT-5600-ben-trong-ko-co-len.md) | bên trong ko có len | san, vach | DD | 203 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5601](../knowledge/comments-qltk/8300/CMT-5601-bo-len-trong-nay.md) | bỏ len trong này | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5602](../knowledge/comments-qltk/8300/CMT-5602-bang-nhau.md) | bằng nhau | fur-co-dinh | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5603](../knowledge/comments-qltk/8300/CMT-5603-tag-ma-theo-spec-thiet-bi-kiem-tra-kich-thuoc.md) | tag mã theo spec thiết bị, kiểm tra kích thước | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5604](../knowledge/comments-qltk/8300/CMT-5604-chinh-thay-toan-bo-vach.md) | chỉnh thấy toàn bộ vách | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5605](../knowledge/comments-qltk/8300/CMT-5605-them-ron-cho-vach-kinh.md) | thêm ron cho vách kính | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5606](../knowledge/comments-qltk/8300/CMT-5606-vi-tri-nay-nhin-xuyen-qua-hanh-lang.md) | vị trí này nhìn xuyên qua hành lang | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5607](../knowledge/comments-qltk/8300/CMT-5607-ron-kinh.md) | ron kính | san, vach | DD | 203 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5608](../knowledge/comments-qltk/8300/CMT-5608-la-inox-5mm-ss-201.md) | la inox 5mm SS-201 | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5609](../knowledge/comments-qltk/8300/CMT-5609-dim-o-tim-ron-va-ghi-chu.md) | dim ở tim ron và ghi chú | san, vach | DD | 203 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5610](../knowledge/comments-qltk/8300/CMT-5610-hatch-cua-dong-mau-tuong.md) | hatch cửa đồng màu tường | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5611](../knowledge/comments-qltk/8300/CMT-5611-id-215-cua-di-1-canh-mo.md) | ID-215 cửa đi 1 cánh mở | cua | DD | 204 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5612](../knowledge/comments-qltk/8300/CMT-5612-hatch-cua-dong-mau-tuong.md) | hatch cửa đồng màu tường | khac | DD | 205 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5613](../knowledge/comments-qltk/8300/CMT-5613-them-ron-3x3mm-noi-van-cach-san-750mm.md) | thêm ron 3x3mm nối ván, cách sàn 750mm | fur-co-dinh, fur-roi | DD | 205 | CS | KTS | ai-giacong | nhap |
+| [CMT-5614](../knowledge/comments-qltk/8300/CMT-5614-id-215-cua-di-1-canh-mo.md) | ID-215 cửa đi 1 cánh mở | cua | DD | 205 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5615](../knowledge/comments-qltk/8300/CMT-5615-ko-co-tren-phoi-canh.md) | ko có trên phối cảnh | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5616](../knowledge/comments-qltk/8300/CMT-5616-ron-3x3mm.md) | ron 3x3mm | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5748](../knowledge/comments-qltk/8300/CMT-5748-kiem-tra-den-fur-khi-doi-layout.md) | kiểm tra đèn fur khi đổi layout! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -1380,117 +1380,117 @@ Tổng: **7035** bản ghi.
 | [CMT-5771](../knowledge/comments-qltk/8300/CMT-5771-5-khu-b-dan-trang-them-mb-md-note-detail-tuong-tu.md) | 5. KHU B : DÀN TRANG THÊM MB+MĐ ,NOTE DETAIL TƯƠNG TỰ KHU A | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5772](../knowledge/comments-qltk/8300/CMT-5772-ttnt-khu-cong-cong-tang-1.md) | TTNT KHU CÔNG CỘNG - TẦNG 1 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5773](../knowledge/comments-qltk/8300/CMT-5773-theo-hang-muc-hop-dong.md) | theo hạng mục Hợp đồng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5774](../knowledge/comments-qltk/8300/CMT-5774-ttnt-khu-cong-cong-tang-1.md) | TTNT KHU CÔNG CỘNG - TẦNG 1 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5775](../knowledge/comments-qltk/8300/CMT-5775-khu-b-cung-note-them-ghi-chu-dung-vi-tri.md) | KHU B CŨNG NOTE THÊM GHI CHÚ đúng vị trí | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5776](../knowledge/comments-qltk/8300/CMT-5776-chia-lai-ron-cho-da-st-104.md) | chia lại ron cho đá ST-104! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5777](../knowledge/comments-qltk/8300/CMT-5777-900-can-dim.md) | >=900 cần dim! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5778](../knowledge/comments-qltk/8300/CMT-5778-mirror-lai-binh-giong-canh-cua-id-101a.md) | mirror lại, binh giống cánh cửa ID-101a! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5779](../knowledge/comments-qltk/8300/CMT-5779-loi-vao-wc-nguoi-khuyet-tat.md) | LỐI VÀO WC NGƯỜI KHUYẾT TẬT | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5780](../knowledge/comments-qltk/8300/CMT-5780-khu-b-sai-truc-dinh-vi.md) | khu B sai trục định vị! | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5781](../knowledge/comments-qltk/8300/CMT-5781-ghi-chu-khong-co.md) | ghi chú không có! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5782](../knowledge/comments-qltk/8300/CMT-5782-thieu-ghi-chu-toan-bo-den.md) | thiếu ghi chú toàn bộ đèn! | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5783](../knowledge/comments-qltk/8300/CMT-5783-sai-ten-truc-va-sai-vi6-tri-truc.md) | sai tên trục và sai vi6 trí trục! | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5784](../knowledge/comments-qltk/8300/CMT-5784-nguoi-khuyet-tat.md) | NGƯỜI KHUYẾT TẬT | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5785](../knowledge/comments-qltk/8300/CMT-5785-ban-ve-chi-tiet-cua-dau-em.md) | bản vẽ Chi tiết cửa đâu em? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5786](../knowledge/comments-qltk/8300/CMT-5786-kiem-tra-co-thi-cong-tham-khong-van-co-ma-so-va-gh.md) | kiểm tra: có thi công thảm không? vẫn có mã số và ghi chú nếu không thi công! | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5787](../knowledge/comments-qltk/8300/CMT-5787-chau-cay-co-ve-tren-mb-thi-phai-ghi-chu.md) | chậu cây? có vẽ trên MB thì phải ghi chú! | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5788](../knowledge/comments-qltk/8300/CMT-5788-thieu-dim-kich-thuoc-tran.md) | thiếu dim kích thước trần? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5789](../knowledge/comments-qltk/8300/CMT-5789-kiem-tra-voi-chi-tiet-cua.md) | kiểm tra với chi tiết cửa! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5790](../knowledge/comments-qltk/8300/CMT-5790-ron-gi.md) | ron gì? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5791](../knowledge/comments-qltk/8300/CMT-5791-ron-noi-da.md) | ron nối đá | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5792](../knowledge/comments-qltk/8300/CMT-5792-ban-ve-f1-b-tu-101a-den-107-dau.md) | bản vẽ F1-B từ 101a đến 107 đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5774](../knowledge/comments-qltk/8300/CMT-5774-ttnt-khu-cong-cong-tang-1.md) | TTNT KHU CÔNG CỘNG - TẦNG 1 | khac | DD | 114 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5775](../knowledge/comments-qltk/8300/CMT-5775-khu-b-cung-note-them-ghi-chu-dung-vi-tri.md) | KHU B CŨNG NOTE THÊM GHI CHÚ đúng vị trí | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5776](../knowledge/comments-qltk/8300/CMT-5776-chia-lai-ron-cho-da-st-104.md) | chia lại ron cho đá ST-104! | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5777](../knowledge/comments-qltk/8300/CMT-5777-900-can-dim.md) | >=900 cần dim! | kich-thuoc | DD | 107 | CS | KTV | ai-giacong | nhap |
+| [CMT-5778](../knowledge/comments-qltk/8300/CMT-5778-mirror-lai-binh-giong-canh-cua-id-101a.md) | mirror lại, binh giống cánh cửa ID-101a! | fur-co-dinh | DD | 203 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5779](../knowledge/comments-qltk/8300/CMT-5779-loi-vao-wc-nguoi-khuyet-tat.md) | LỐI VÀO WC NGƯỜI KHUYẾT TẬT | wc, fur-co-dinh | DD | 204 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5780](../knowledge/comments-qltk/8300/CMT-5780-khu-b-sai-truc-dinh-vi.md) | khu B sai trục định vị! | dinh-vi | DD | 108 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5781](../knowledge/comments-qltk/8300/CMT-5781-ghi-chu-khong-co.md) | ghi chú không có! | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5782](../knowledge/comments-qltk/8300/CMT-5782-thieu-ghi-chu-toan-bo-den.md) | thiếu ghi chú toàn bộ đèn! | vat-lieu, ky-hieu-quy-uoc | DD | 111 | CS | KTV | luat-cung | nhap |
+| [CMT-5783](../knowledge/comments-qltk/8300/CMT-5783-sai-ten-truc-va-sai-vi6-tri-truc.md) | sai tên trục và sai vi6 trí trục! | dinh-vi | DD | 114 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5784](../knowledge/comments-qltk/8300/CMT-5784-nguoi-khuyet-tat.md) | NGƯỜI KHUYẾT TẬT | wc, fur-co-dinh | DD | 102 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5785](../knowledge/comments-qltk/8300/CMT-5785-ban-ve-chi-tiet-cua-dau-em.md) | bản vẽ Chi tiết cửa đâu em? | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5786](../knowledge/comments-qltk/8300/CMT-5786-kiem-tra-co-thi-cong-tham-khong-van-co-ma-so-va-gh.md) | kiểm tra: có thi công thảm không? vẫn có mã số và ghi chú nếu không thi công! | vat-lieu, ky-hieu-quy-uoc | DD | 106 | CS | KTV | luat-cung | nhap |
+| [CMT-5787](../knowledge/comments-qltk/8300/CMT-5787-chau-cay-co-ve-tren-mb-thi-phai-ghi-chu.md) | chậu cây? có vẽ trên MB thì phải ghi chú! | vat-lieu, ky-hieu-quy-uoc | DD | 106 | CS | KTV | luat-cung | nhap |
+| [CMT-5788](../knowledge/comments-qltk/8300/CMT-5788-thieu-dim-kich-thuoc-tran.md) | thiếu dim kích thước trần? | kich-thuoc | DD | 109 | CS | KTV | ai-giacong | nhap |
+| [CMT-5789](../knowledge/comments-qltk/8300/CMT-5789-kiem-tra-voi-chi-tiet-cua.md) | kiểm tra với chi tiết cửa! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5790](../knowledge/comments-qltk/8300/CMT-5790-ron-gi.md) | ron gì? | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5791](../knowledge/comments-qltk/8300/CMT-5791-ron-noi-da.md) | ron nối đá | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5792](../knowledge/comments-qltk/8300/CMT-5792-ban-ve-f1-b-tu-101a-den-107-dau.md) | bản vẽ F1-B từ 101a đến 107 đâu? | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5793](../knowledge/comments-qltk/8300/CMT-5793-ron-nhu-the-nao.md) | ron như thế nào? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5794](../knowledge/comments-qltk/8300/CMT-5794-ron-nay.md) | ron này? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5795](../knowledge/comments-qltk/8300/CMT-5795-ve-cuc-nay-la-cai-gi-o-dau-tren-md-mat-cat-3.md) | vẽ cục này là cái gì? ở đâu trên MĐ & mặt cắt 3? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5796](../knowledge/comments-qltk/8300/CMT-5796-nen-lam-thanh-1-mang-inox-1-5mm.md) | nên làm thành 1 máng inox 1.5mm! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5797](../knowledge/comments-qltk/8300/CMT-5797-2mm-hoan-thien-gi.md) | 2mm hoàn thiện gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5798](../knowledge/comments-qltk/8300/CMT-5798-len-chan-thut-vo-khoi-mat-kinh-mat-da-nen-cho-goc.md) | lên chân thụt vô khỏi mặt kính, mặt đá nên chỗ góc này SS-101 góc đứng và len chân không thể vẽ đi liền nhau! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5798](../knowledge/comments-qltk/8300/CMT-5798-len-chan-thut-vo-khoi-mat-kinh-mat-da-nen-cho-goc.md) | lên chân thụt vô khỏi mặt kính, mặt đá nên chỗ góc này SS-101 góc đứng và len chân không thể vẽ đi liền nhau! | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5799](../knowledge/comments-qltk/8300/CMT-5799-ron-noi-kinh.md) | ron nối kính? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5800](../knowledge/comments-qltk/8300/CMT-5800-kiem-tra-len-chan-o-dau-on-khong.md) | kiểm tra len chân ở đâu? ổn không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5801](../knowledge/comments-qltk/8300/CMT-5801-lien-ket-kinh-van-nen.md) | liên kết kính & ván nền? | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5802](../knowledge/comments-qltk/8300/CMT-5802-chi-tiet-cho-nay.md) | chi tiết chỗ này? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5802](../knowledge/comments-qltk/8300/CMT-5802-chi-tiet-cho-nay.md) | chi tiết chỗ này? | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5803](../knowledge/comments-qltk/8300/CMT-5803-dong-bo-van-nen-9mm-dau-can-12mm-nen-chon-cung-loa.md) | đồng bộ ván nền 9mm đâu cần 12mm! nên chọn cùng loại ván để dễ thi công! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5804](../knowledge/comments-qltk/8300/CMT-5804-ron-noi-laminate-noi-kieu-nao.md) | ron nối laminate? nối kiểu nào? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5805](../knowledge/comments-qltk/8300/CMT-5805-ron-noi-laminate.md) | ron nối laminate? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5806](../knowledge/comments-qltk/8300/CMT-5806-kich-thuoc-chac-khong-khop-voi-fur-chua.md) | kích thước chắc không? khớp với fur chưa? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5807](../knowledge/comments-qltk/8300/CMT-5807-ve-net-dut-cua-fur.md) | vẽ nét đứt của fur? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5808](../knowledge/comments-qltk/8300/CMT-5808-sau-lung-fur-co-can-dong-vach-ko.md) | sau lưng fur có cần đóng vách ko? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5804](../knowledge/comments-qltk/8300/CMT-5804-ron-noi-laminate-noi-kieu-nao.md) | ron nối laminate? nối kiểu nào? | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5805](../knowledge/comments-qltk/8300/CMT-5805-ron-noi-laminate.md) | ron nối laminate? | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5806](../knowledge/comments-qltk/8300/CMT-5806-kich-thuoc-chac-khong-khop-voi-fur-chua.md) | kích thước chắc không? khớp với fur chưa? | kich-thuoc | DD | 102 | NT | KTS | ai-giacong | nhap |
+| [CMT-5807](../knowledge/comments-qltk/8300/CMT-5807-ve-net-dut-cua-fur.md) | vẽ nét đứt của fur? | khac | DD | 102 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5808](../knowledge/comments-qltk/8300/CMT-5808-sau-lung-fur-co-can-dong-vach-ko.md) | sau lưng fur có cần đóng vách ko? | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5809](../knowledge/comments-qltk/8300/CMT-5809-den-bi-do-bong-tren-vach.md) | đèn bị đổ bóng trên vách! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5810](../knowledge/comments-qltk/8300/CMT-5810-xu-ly-chi-tiet-lung-tung-chap-va-laminate-khong-on.md) | xử lý chi tiết lung tung, chắp vá laminate không ổn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5811](../knowledge/comments-qltk/8300/CMT-5811-net-gi.md) | nét gì? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5812](../knowledge/comments-qltk/8300/CMT-5812-vat-goc-tranh-ben-tranh-me.md) | vát góc tránh bén, tránh mẻ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5813](../knowledge/comments-qltk/8300/CMT-5813-ron-o-dau.md) | ron ở đâu? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5814](../knowledge/comments-qltk/8300/CMT-5814-cao-do-hoan-thien.md) | cao độ hoàn thiện? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5815](../knowledge/comments-qltk/8300/CMT-5815-chua-du-thong-so-cao-do-tuong-ung-voi-chi-tiet-mat.md) | chưa đủ thông số cao độ tương ứng với chi tiết mặt cắt! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5816](../knowledge/comments-qltk/8300/CMT-5816-phai-cat-qua-day-moi-co-thong-so-kich-thuoc-that-d.md) | phải cắt qua đây mới có thông số, kích thước thật để thi công! | fur-co-dinh | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5817](../knowledge/comments-qltk/8300/CMT-5817-chon-vi-tri-cat-chi-tiet-co-kich-thuoc-that-moi-th.md) | chọn vị trí cắt chi tiết có kích thước thật mới thi công được! vẽ lại chi tiết cắt! | fur-co-dinh | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5818](../knowledge/comments-qltk/8300/CMT-5818-trien-khai-tang-2-gom-nhieu-khu-khong-chi-co-sanh.md) | triển khai Tầng 2 gồm nhiều khu, không chỉ có sảnh (theo hợp đồng)! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5811](../knowledge/comments-qltk/8300/CMT-5811-net-gi.md) | nét gì? | khac | DD | 105 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5812](../knowledge/comments-qltk/8300/CMT-5812-vat-goc-tranh-ben-tranh-me.md) | vát góc tránh bén, tránh mẻ! | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5813](../knowledge/comments-qltk/8300/CMT-5813-ron-o-dau.md) | ron ở đâu? | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5814](../knowledge/comments-qltk/8300/CMT-5814-cao-do-hoan-thien.md) | cao độ hoàn thiện? | tran, rem-tham | DD | 105 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5815](../knowledge/comments-qltk/8300/CMT-5815-chua-du-thong-so-cao-do-tuong-ung-voi-chi-tiet-mat.md) | chưa đủ thông số cao độ tương ứng với chi tiết mặt cắt! | tran, rem-tham | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5816](../knowledge/comments-qltk/8300/CMT-5816-phai-cat-qua-day-moi-co-thong-so-kich-thuoc-that-d.md) | phải cắt qua đây mới có thông số, kích thước thật để thi công! | fur-co-dinh | DD | 109 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5817](../knowledge/comments-qltk/8300/CMT-5817-chon-vi-tri-cat-chi-tiet-co-kich-thuoc-that-moi-th.md) | chọn vị trí cắt chi tiết có kích thước thật mới thi công được! vẽ lại chi tiết cắt! | fur-co-dinh | DD | 109 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5818](../knowledge/comments-qltk/8300/CMT-5818-trien-khai-tang-2-gom-nhieu-khu-khong-chi-co-sanh.md) | triển khai Tầng 2 gồm nhiều khu, không chỉ có sảnh (theo hợp đồng)! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5819](../knowledge/comments-qltk/8300/CMT-5819-khong-co-chenh-cote-bo-net-o-cua.md) | không có chênh cote, bỏ nét ở cửa! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5820](../knowledge/comments-qltk/8300/CMT-5820-khong-lat-san-an-vo-vach.md) | không lát sàn ăn vô vách! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5821](../knowledge/comments-qltk/8300/CMT-5821-them-ma-cho-tran-cnc.md) | thêm mã cho trần CNC | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-5822](../knowledge/comments-qltk/8300/CMT-5822-dat-them-ma-cho-tran-cnc.md) | đặt thêm mã cho trần CNC | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-5823](../knowledge/comments-qltk/8300/CMT-5823-co-ron-khong.md) | có ron không? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5824](../knowledge/comments-qltk/8300/CMT-5824-khong-khop-kich-thuoc-cua-trong-bang-thong-ke.md) | không khớp kích thước cửa trong bảng thống kê! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5825](../knowledge/comments-qltk/8300/CMT-5825-khong-tim-thay-p5-ban-ve-nay-la-chi-tiet-tran.md) | không tìm thấy P5? bản vẽ này là chi tiết trần! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5826](../knowledge/comments-qltk/8300/CMT-5826-kiem-tra-hatch-soc.md) | kiểm tra hatch sọc? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5827](../knowledge/comments-qltk/8300/CMT-5827-qua-kho-laminate-ron-noi.md) | quá khổ laminate, ron nối? | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5828](../knowledge/comments-qltk/8300/CMT-5828-nhich-vo-trong.md) | nhích vô trong! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5820](../knowledge/comments-qltk/8300/CMT-5820-khong-lat-san-an-vo-vach.md) | không lát sàn ăn vô vách! | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5821](../knowledge/comments-qltk/8300/CMT-5821-them-ma-cho-tran-cnc.md) | thêm mã cho trần CNC | fur-co-dinh | DD | 108 | KN | KTS | ai-giacong | nhap |
+| [CMT-5822](../knowledge/comments-qltk/8300/CMT-5822-dat-them-ma-cho-tran-cnc.md) | đặt thêm mã cho trần CNC | fur-co-dinh | DD | 109 | KN | KTS | ai-giacong | nhap |
+| [CMT-5823](../knowledge/comments-qltk/8300/CMT-5823-co-ron-khong.md) | có ron không? | san, vach | DD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5824](../knowledge/comments-qltk/8300/CMT-5824-khong-khop-kich-thuoc-cua-trong-bang-thong-ke.md) | không khớp kích thước cửa trong bảng thống kê! | kich-thuoc | DD | 204 | NT | KTS | ai-giacong | nhap |
+| [CMT-5825](../knowledge/comments-qltk/8300/CMT-5825-khong-tim-thay-p5-ban-ve-nay-la-chi-tiet-tran.md) | không tìm thấy P5? bản vẽ này là chi tiết trần! | khac | DD | 207 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5826](../knowledge/comments-qltk/8300/CMT-5826-kiem-tra-hatch-soc.md) | kiểm tra hatch sọc? | khac | DD | 207 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5827](../knowledge/comments-qltk/8300/CMT-5827-qua-kho-laminate-ron-noi.md) | quá khổ laminate, ron nối? | fur-co-dinh, fur-roi | DD | 210 | CS | KTS | ai-giacong | nhap |
+| [CMT-5828](../knowledge/comments-qltk/8300/CMT-5828-nhich-vo-trong.md) | nhích vô trong! | san, vach | DD | 212 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5829](../knowledge/comments-qltk/8300/CMT-5829-ve-cua-mo-khong-ve-cua-dong.md) | vẽ cửa mở, không vẽ cửa đóng! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5830](../knowledge/comments-qltk/8300/CMT-5830-khong-khop-kich-thuoc-cua-trong-bang-thong-ke.md) | không khớp kích thước cửa trong bảng thống kê! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5831](../knowledge/comments-qltk/8300/CMT-5831-khong-khop-kich-thuoc-cua-trong-bang-thong-ke.md) | không khớp kích thước cửa trong bảng thống kê! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5832](../knowledge/comments-qltk/8300/CMT-5832-chia-lai-ron-da.md) | chia lại ron đá! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5833](../knowledge/comments-qltk/8300/CMT-5833-kiem-tra-chi-tiet-binh-c11-giong-c6.md) | kiểm tra chi tiết binh C11 giống C6! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5834](../knowledge/comments-qltk/8300/CMT-5834-kiem-tra-chi-tiet-binh-c11-giong-c6.md) | kiểm tra chi tiết binh C11 giống C6! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5835](../knowledge/comments-qltk/8300/CMT-5835-kiem-tra-kich-thuoc-id-106-khong-khop-voi-ban-thon.md) | kiểm tra kích thước ID-106 không khớp với bản thống kê cửa! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5836](../knowledge/comments-qltk/8300/CMT-5836-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5837](../knowledge/comments-qltk/8300/CMT-5837-van-lot-su-dung-9mm.md) | ván lót sử dụng 9mm! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5838](../knowledge/comments-qltk/8300/CMT-5838-tran-nay-lam-mdf-cnc-chu-khong-lam-tung-thanh.md) | trần này làm MDF CNC, chứ không làm từng thanh! | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-5839](../knowledge/comments-qltk/8300/CMT-5839-nen-lam-thach-cao-son-nuoc.md) | nên làm thạch cao sơn nước! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5840](../knowledge/comments-qltk/8300/CMT-5840-mdf18mm-cnc.md) | MDF18mm, CNC! | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-5841](../knowledge/comments-qltk/8300/CMT-5841-doi-nguoc-mieng-gio-qua-ben-nay.md) | đổi ngược miệng gió qua bên này | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5842](../knowledge/comments-qltk/8300/CMT-5842-dong-bo-9mm.md) | đồng bộ 9mm | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5843](../knowledge/comments-qltk/8300/CMT-5843-cho-nay-2-mau-son-khong-nen-xu-ly-dong-mat-phang-m.md) | chỗ này 2 màu sơn, không nên xử lý đồng mặt phẳng, MDF nên lồi ra 2mm | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5844](../knowledge/comments-qltk/8300/CMT-5844-ghep-lai-nhu-1-chi-u-50x50-co-khe-den-nho-kiem-tra.md) | ghép lại như 1 chỉ U 50x50 có khe đèn, nhớ kiểm tra kích thước ray đèn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5845](../knowledge/comments-qltk/8300/CMT-5845-dim-nhu-nay-khong-du-de-thi-cong.md) | dim như này không đủ để thi công! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5846](../knowledge/comments-qltk/8300/CMT-5846-tran-lam-van-9mm.md) | trần làm ván 9mm! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5847](../knowledge/comments-qltk/8300/CMT-5847-cho-nay-hoan-thien-2-mau-dong-bo-chi-tiet-nhu-c5.md) | chỗ này hoàn thiện 2 màu? đồng bộ chi tiết như C5! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5848](../knowledge/comments-qltk/8300/CMT-5848-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5849](../knowledge/comments-qltk/8300/CMT-5849-tran-lam-day-9mm-khong-lam-day-12.md) | trần làm dày 9mm, không làm dày 12! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5850](../knowledge/comments-qltk/8300/CMT-5850-lam-thach-cao-son-nuoc-mau-xam-dam-luon-giong-chi.md) | làm thạch cao sơn nước màu xám đậm luôn! giống chi tiết C6 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5851](../knowledge/comments-qltk/8300/CMT-5851-dong-bo-voi-chi-tiet-c6.md) | đồng bộ với chi tiết C6 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5852](../knowledge/comments-qltk/8300/CMT-5852-dim-lai.md) | dim lại! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5853](../knowledge/comments-qltk/8300/CMT-5853-binh-dong-bo-lai-chi-tiet-nay.md) | binh đồng bộ lại chi tiết này! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5854](../knowledge/comments-qltk/8300/CMT-5854-2-vat-lieu-khac-nhau-nen-lo-xuong-1-xiu.md) | 2 vật liệu khác nhau, nên ló xuống 1 xíu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5830](../knowledge/comments-qltk/8300/CMT-5830-khong-khop-kich-thuoc-cua-trong-bang-thong-ke.md) | không khớp kích thước cửa trong bảng thống kê! | kich-thuoc | DD | 102 | NT | KTS | ai-giacong | nhap |
+| [CMT-5831](../knowledge/comments-qltk/8300/CMT-5831-khong-khop-kich-thuoc-cua-trong-bang-thong-ke.md) | không khớp kích thước cửa trong bảng thống kê! | kich-thuoc | DD | 103 | NT | KTS | ai-giacong | nhap |
+| [CMT-5832](../knowledge/comments-qltk/8300/CMT-5832-chia-lai-ron-da.md) | chia lại ron đá! | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5833](../knowledge/comments-qltk/8300/CMT-5833-kiem-tra-chi-tiet-binh-c11-giong-c6.md) | kiểm tra chi tiết binh C11 giống C6! | fur-co-dinh | DD | 108 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5834](../knowledge/comments-qltk/8300/CMT-5834-kiem-tra-chi-tiet-binh-c11-giong-c6.md) | kiểm tra chi tiết binh C11 giống C6! | fur-co-dinh | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5835](../knowledge/comments-qltk/8300/CMT-5835-kiem-tra-kich-thuoc-id-106-khong-khop-voi-ban-thon.md) | kiểm tra kích thước ID-106 không khớp với bản thống kê cửa! | kich-thuoc | DD | 201 | NT | KTS | ai-giacong | nhap |
+| [CMT-5836](../knowledge/comments-qltk/8300/CMT-5836-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 109 | CS | KTV | luat-cung | nhap |
+| [CMT-5837](../knowledge/comments-qltk/8300/CMT-5837-van-lot-su-dung-9mm.md) | ván lót sử dụng 9mm! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5838](../knowledge/comments-qltk/8300/CMT-5838-tran-nay-lam-mdf-cnc-chu-khong-lam-tung-thanh.md) | trần này làm MDF CNC, chứ không làm từng thanh! | fur-co-dinh | DD | 109 | KN | KTS | ai-giacong | nhap |
+| [CMT-5839](../knowledge/comments-qltk/8300/CMT-5839-nen-lam-thach-cao-son-nuoc.md) | nên làm thạch cao sơn nước! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5840](../knowledge/comments-qltk/8300/CMT-5840-mdf18mm-cnc.md) | MDF18mm, CNC! | fur-co-dinh | DD | 109 | KN | KTS | ai-giacong | nhap |
+| [CMT-5841](../knowledge/comments-qltk/8300/CMT-5841-doi-nguoc-mieng-gio-qua-ben-nay.md) | đổi ngược miệng gió qua bên này | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5842](../knowledge/comments-qltk/8300/CMT-5842-dong-bo-9mm.md) | đồng bộ 9mm | fur-co-dinh | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5843](../knowledge/comments-qltk/8300/CMT-5843-cho-nay-2-mau-son-khong-nen-xu-ly-dong-mat-phang-m.md) | chỗ này 2 màu sơn, không nên xử lý đồng mặt phẳng, MDF nên lồi ra 2mm | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5844](../knowledge/comments-qltk/8300/CMT-5844-ghep-lai-nhu-1-chi-u-50x50-co-khe-den-nho-kiem-tra.md) | ghép lại như 1 chỉ U 50x50 có khe đèn, nhớ kiểm tra kích thước ray đèn! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5845](../knowledge/comments-qltk/8300/CMT-5845-dim-nhu-nay-khong-du-de-thi-cong.md) | dim như này không đủ để thi công! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5846](../knowledge/comments-qltk/8300/CMT-5846-tran-lam-van-9mm.md) | trần làm ván 9mm! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5847](../knowledge/comments-qltk/8300/CMT-5847-cho-nay-hoan-thien-2-mau-dong-bo-chi-tiet-nhu-c5.md) | chỗ này hoàn thiện 2 màu? đồng bộ chi tiết như C5! | fur-co-dinh | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5848](../knowledge/comments-qltk/8300/CMT-5848-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 109 | CS | KTV | luat-cung | nhap |
+| [CMT-5849](../knowledge/comments-qltk/8300/CMT-5849-tran-lam-day-9mm-khong-lam-day-12.md) | trần làm dày 9mm, không làm dày 12! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5850](../knowledge/comments-qltk/8300/CMT-5850-lam-thach-cao-son-nuoc-mau-xam-dam-luon-giong-chi.md) | làm thạch cao sơn nước màu xám đậm luôn! giống chi tiết C6 | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5851](../knowledge/comments-qltk/8300/CMT-5851-dong-bo-voi-chi-tiet-c6.md) | đồng bộ với chi tiết C6 | fur-co-dinh | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5852](../knowledge/comments-qltk/8300/CMT-5852-dim-lai.md) | dim lại! | kich-thuoc | DD | 109 | CS | KTV | ai-giacong | nhap |
+| [CMT-5853](../knowledge/comments-qltk/8300/CMT-5853-binh-dong-bo-lai-chi-tiet-nay.md) | binh đồng bộ lại chi tiết này! | fur-co-dinh | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5854](../knowledge/comments-qltk/8300/CMT-5854-2-vat-lieu-khac-nhau-nen-lo-xuong-1-xiu.md) | 2 vật liệu khác nhau, nên ló xuống 1 xíu! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5855](../knowledge/comments-qltk/8300/CMT-5855-khong-khop-kich-thuoc-mb-md.md) | không khớp kích thước MB/ MĐ! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5856](../knowledge/comments-qltk/8300/CMT-5856-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5857](../knowledge/comments-qltk/8300/CMT-5857-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5858](../knowledge/comments-qltk/8300/CMT-5858-phong-thay-do-2.md) | PHÒNG THAY ĐỒ 2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5859](../knowledge/comments-qltk/8300/CMT-5859-phong-thay-do-1.md) | PHÒNG THAY ĐỒ 1 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5860](../knowledge/comments-qltk/8300/CMT-5860-thieu-ghi-chu-khong-biet-no-la-cai-gi.md) | thiếu ghi chú & không biết nó là cái gì? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5861](../knowledge/comments-qltk/8300/CMT-5861-nen-cau-tao-dong-bo-giong-nhau-su-dung-chung-chi-t.md) | nên cấu tạo đồng bộ giống nhau, sử dụng chung chi tiết trần! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5862](../knowledge/comments-qltk/8300/CMT-5862-kiem-tra-cao-do-khe-den-voi-chi-tiet-tran.md) | kiểm tra cao độ khe đèn với chi tiết trần! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5863](../knowledge/comments-qltk/8300/CMT-5863-van-phai-co-the-hien-khe-tran.md) | vẫn phải có thể hiện khe trần! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5864](../knowledge/comments-qltk/8300/CMT-5864-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5865](../knowledge/comments-qltk/8300/CMT-5865-them-ct-nay-giong-ct-c8-c12-nhung-co-hop-den-led-b.md) | Thêm CT này, giống ct C8/C12 nhưng có hộp đèn led bên trên, | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5866](../knowledge/comments-qltk/8300/CMT-5866-sai-vi-tri-truc.md) | sai vị trí trục! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5867](../knowledge/comments-qltk/8300/CMT-5867-them-ky-hieu-c4a-c4b-cho-tran-lam-cnc-c4-chi-de-ch.md) | thêm ký hiệu C4a, C4b cho trần lam CNC C4 chỉ để cho trần MDF trơn! | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-5868](../knowledge/comments-qltk/8300/CMT-5868-xem-comment-o-tang-2-dong-bo-chi-tiet.md) | xem comment ở tầng 2, đồng bộ chi tiết! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5869](../knowledge/comments-qltk/8300/CMT-5869-nhom-khong-phai-sat.md) | nhôm, không phải sắt! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5870](../knowledge/comments-qltk/8300/CMT-5870-nen-chon-quy-cach-dien-hinh-10x50.md) | nên chọn quy cách điển hình 10x50! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5871](../knowledge/comments-qltk/8300/CMT-5871-binh-lai-mdf-cnc.md) | binh lại MDF, CNC! | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-5872](../knowledge/comments-qltk/8300/CMT-5872-lam-cnc.md) | làm CNC | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-5873](../knowledge/comments-qltk/8300/CMT-5873-khong-khop.md) | không khớp? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5874](../knowledge/comments-qltk/8300/CMT-5874-khu-ngoai-troi-nen-khong-dung-lm-106-troi-bao-gia.md) | Khu ngoài trời nên không dùng LM-106 trời báo giá đổi lại MT-104 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5875](../knowledge/comments-qltk/8300/CMT-5875-nen-chon-quy-cach-profile-nhom-dien-hinh-cua-tran.md) | nên chọn quy cách profile nhôm điển hình của trần caro! | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
+| [CMT-5856](../knowledge/comments-qltk/8300/CMT-5856-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 403 | CS | KTV | luat-cung | nhap |
+| [CMT-5857](../knowledge/comments-qltk/8300/CMT-5857-khu-be-boi-ngoai-troi.md) | KHU BỂ BƠI NGOÀI TRỜI | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5858](../knowledge/comments-qltk/8300/CMT-5858-phong-thay-do-2.md) | PHÒNG THAY ĐỒ 2 | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5859](../knowledge/comments-qltk/8300/CMT-5859-phong-thay-do-1.md) | PHÒNG THAY ĐỒ 1 | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5860](../knowledge/comments-qltk/8300/CMT-5860-thieu-ghi-chu-khong-biet-no-la-cai-gi.md) | thiếu ghi chú & không biết nó là cái gì? | vat-lieu, ky-hieu-quy-uoc | DD | 106 | CS | KTV | luat-cung | nhap |
+| [CMT-5861](../knowledge/comments-qltk/8300/CMT-5861-nen-cau-tao-dong-bo-giong-nhau-su-dung-chung-chi-t.md) | nên cấu tạo đồng bộ giống nhau, sử dụng chung chi tiết trần! | fur-co-dinh | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5862](../knowledge/comments-qltk/8300/CMT-5862-kiem-tra-cao-do-khe-den-voi-chi-tiet-tran.md) | kiểm tra cao độ khe đèn với chi tiết trần! | tran, rem-tham | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5863](../knowledge/comments-qltk/8300/CMT-5863-van-phai-co-the-hien-khe-tran.md) | vẫn phải có thể hiện khe trần! | khac | DD | 113 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5864](../knowledge/comments-qltk/8300/CMT-5864-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 204 | CS | KTV | luat-cung | nhap |
+| [CMT-5865](../knowledge/comments-qltk/8300/CMT-5865-them-ct-nay-giong-ct-c8-c12-nhung-co-hop-den-led-b.md) | Thêm CT này, giống ct C8/C12 nhưng có hộp đèn led bên trên, | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5866](../knowledge/comments-qltk/8300/CMT-5866-sai-vi-tri-truc.md) | sai vị trí trục! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5867](../knowledge/comments-qltk/8300/CMT-5867-them-ky-hieu-c4a-c4b-cho-tran-lam-cnc-c4-chi-de-ch.md) | thêm ký hiệu C4a, C4b cho trần lam CNC C4 chỉ để cho trần MDF trơn! | fur-co-dinh | DD | 109 | KN | KTS | ai-giacong | nhap |
+| [CMT-5868](../knowledge/comments-qltk/8300/CMT-5868-xem-comment-o-tang-2-dong-bo-chi-tiet.md) | xem comment ở tầng 2, đồng bộ chi tiết! | fur-co-dinh | DD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5869](../knowledge/comments-qltk/8300/CMT-5869-nhom-khong-phai-sat.md) | nhôm, không phải sắt! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5870](../knowledge/comments-qltk/8300/CMT-5870-nen-chon-quy-cach-dien-hinh-10x50.md) | nên chọn quy cách điển hình 10x50! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5871](../knowledge/comments-qltk/8300/CMT-5871-binh-lai-mdf-cnc.md) | binh lại MDF, CNC! | fur-co-dinh | DD | 109 | KN | KTS | ai-giacong | nhap |
+| [CMT-5872](../knowledge/comments-qltk/8300/CMT-5872-lam-cnc.md) | làm CNC | fur-co-dinh | DD | 109 | KN | KTS | ai-giacong | nhap |
+| [CMT-5873](../knowledge/comments-qltk/8300/CMT-5873-khong-khop.md) | không khớp? | kich-thuoc | DD | 109 | NT | KTS | ai-giacong | nhap |
+| [CMT-5874](../knowledge/comments-qltk/8300/CMT-5874-khu-ngoai-troi-nen-khong-dung-lm-106-troi-bao-gia.md) | Khu ngoài trời nên không dùng LM-106 trời báo giá đổi lại MT-104 | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5875](../knowledge/comments-qltk/8300/CMT-5875-nen-chon-quy-cach-profile-nhom-dien-hinh-cua-tran.md) | nên chọn quy cách profile nhôm điển hình của trần caro! | fur-co-dinh | DD | 109 | KN | KTS | ai-giacong | nhap |
 | [CMT-5876](../knowledge/comments-qltk/8300/CMT-5876-cua-nay-chi-phu-hop-voi-1-cua-tu-khu-a-ra-be-boi-t.md) | cửa này chỉ phù hợp với 1 cửa từ khu A ra Bể bơi_Tầng 3 thêm mã số ID-106a | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5877](../knowledge/comments-qltk/8300/CMT-5877-cua-ra-khu-be-boi.md) | CỬA RA KHU BỂ BƠI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5878](../knowledge/comments-qltk/8300/CMT-5878-trong-phong.md) | TRONG PHÒNG | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5879](../knowledge/comments-qltk/8300/CMT-5879-phong-thay-do-1.md) | PHÒNG THAY ĐỒ 1 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5880](../knowledge/comments-qltk/8300/CMT-5880-cho-nay-kho-hieu.md) | chỗ này khó hiểu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5881](../knowledge/comments-qltk/8300/CMT-5881-vach-compact-ngan-lung-dung-khong.md) | vách compact ngăn lửng, đúng không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5882](../knowledge/comments-qltk/8300/CMT-5882-co-cnc-soc-lam-khong.md) | có CNC sọc lam không? | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-5883](../knowledge/comments-qltk/8300/CMT-5883-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5884](../knowledge/comments-qltk/8300/CMT-5884-khe-den-hep-ma-sau-qua.md) | khe đèn hẹp mà sâu quá! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5879](../knowledge/comments-qltk/8300/CMT-5879-phong-thay-do-1.md) | PHÒNG THAY ĐỒ 1 | khac | DD | 401.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5880](../knowledge/comments-qltk/8300/CMT-5880-cho-nay-kho-hieu.md) | chỗ này khó hiểu! | khac | DD | 401.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5881](../knowledge/comments-qltk/8300/CMT-5881-vach-compact-ngan-lung-dung-khong.md) | vách compact ngăn lửng, đúng không? | khac | DD | 401.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5882](../knowledge/comments-qltk/8300/CMT-5882-co-cnc-soc-lam-khong.md) | có CNC sọc lam không? | fur-co-dinh | DD | 401.3 | KN | KTS | ai-giacong | nhap |
+| [CMT-5883](../knowledge/comments-qltk/8300/CMT-5883-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 401.7 | CS | KTV | luat-cung | nhap |
+| [CMT-5884](../knowledge/comments-qltk/8300/CMT-5884-khe-den-hep-ma-sau-qua.md) | khe đèn hẹp mà sâu quá! | khac | DD | 401.8 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2318](../knowledge/comments-qltk/8320/CMT-2318-kiem-tra-sow-hop-dong-chia-hang-muc.md) | Kiểm tra SOW hợp đồng, chia hạng mục? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2319](../knowledge/comments-qltk/8320/CMT-2319-cua-thoat-hiem-thang-bo-tang.md) | CỬA THOÁT HIỂM THANG BỘ TẦNG.... | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2320](../knowledge/comments-qltk/8320/CMT-2320-cua-phong-dem-phong-rac-hanh-lang-tang.md) | CỬA PHÒNG ĐỆM, PHÒNG RÁC HÀNH LANG TẦNG... | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -1656,177 +1656,177 @@ Tổng: **7035** bản ghi.
 | [CMT-2529](../knowledge/comments-qltk/8320/CMT-2529-thieu-kich-thuoc-dim.md) | thiếu kích thước dim? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
 | [CMT-2530](../knowledge/comments-qltk/8320/CMT-2530-kiem-tra-vat-lieu.md) | kiểm tra vật liệu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2531](../knowledge/comments-qltk/8320/CMT-2531-mdung-d1-co-nhieu-ron-dung-mat-dung-d2-khong-co-ro.md) | MĐứng D1 có nhiều ron đứng, Mặt đứng D2 không có ron, 2 Mặt đứng đối diện nhau, ổn không? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4415](../knowledge/comments-qltk/8320/CMT-4415-kiem-tra-du-so-luong-ban-ve-truoc-khi-gui-cdt.md) | kiểm tra đủ số lượng bản vẽ, trước khi gửi CĐT! | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-4416](../knowledge/comments-qltk/8320/CMT-4416-phai-khop-khung-ten.md) | phải khớp khung tên! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4417](../knowledge/comments-qltk/8320/CMT-4417-khong-khop-tang-voi-khung-ten-ban-ve.md) | không khớp tầng với khung tên bản vẽ! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4418](../knowledge/comments-qltk/8320/CMT-4418-khong-su-dung-hatch-cheo-vi-hatch-cheo-la-ky-hieu.md) | không sử dụng hatch chéo! vì hatch chéo là ký hiệu đặc biệt sử dụng cho tường cắt! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4419](../knowledge/comments-qltk/8320/CMT-4419-khong-phai-canh-truot.md) | không phải cánh trượt! | cua | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4420](../knowledge/comments-qltk/8320/CMT-4420-de-trang-khong-hatch.md) | để trắng, không hatch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4421](../knowledge/comments-qltk/8320/CMT-4421-chinh-chung-cac-mb-de-trang-khong-hatch-cheo.md) | chỉnh chung các MB: để trắng, không hatch chéo! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4422](../knowledge/comments-qltk/8320/CMT-4422-khong-ve-cua-dong-net-chenh-cote-o-ngach-cua.md) | không vẽ cửa đóng, nét chênh cote ở ngạch cửa! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4423](../knowledge/comments-qltk/8320/CMT-4423-khong-ve-cua-dong-o-ngach-cua-chi-co-1-net-neu-co.md) | không vẽ cửa đóng, ở ngạch cửa chỉ có 1 nét nếu có chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4424](../knowledge/comments-qltk/8320/CMT-4424-khong-hatch.md) | không hatch | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4425](../knowledge/comments-qltk/8320/CMT-4425-khong-hatch.md) | không hatch | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4426](../knowledge/comments-qltk/8320/CMT-4426-gach-duoi-xau.md) | gạch đuổi xấu! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4427](../knowledge/comments-qltk/8320/CMT-4427-hoan-thien-ngach-cua.md) | hoàn thiện ngạch cửa? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4428](../knowledge/comments-qltk/8320/CMT-4428-can-nhac-bo-tri-quay-de-chan-ron-gach.md) | cân nhắc bố trí quầy để chẵn ron gạch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4429](../knowledge/comments-qltk/8320/CMT-4429-de-xuat-2-canh-duoc-khong-1-canh-op-da-se-nang-lam.md) | đề xuất 2 cánh được không? 1 cánh ốp đá sẽ nặng lắm! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4430](../knowledge/comments-qltk/8320/CMT-4430-khong-tag-o-day.md) | không tag ở đây! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4431](../knowledge/comments-qltk/8320/CMT-4431-doi-thang-hang-truc.md) | dời thẳng hàng trục! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4432](../knowledge/comments-qltk/8320/CMT-4432-chia-kich-thuoc-da-theo-module-de-co-nhieu-kich-th.md) | chia kích thước đá theo module để có nhiều kích thước lặp lại! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4433](../knowledge/comments-qltk/8320/CMT-4433-ghi-dong-bo-tang-1.md) | ghi đồng bộ TẦNG 1 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4434](../knowledge/comments-qltk/8320/CMT-4434-khong-khop.md) | không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4435](../knowledge/comments-qltk/8320/CMT-4435-ghi-chu-tieng-viet.md) | ghi chú tiếng Việt! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4436](../knowledge/comments-qltk/8320/CMT-4436-ron-vach-sau-phai-khop-voi-mat-dung-a1-1.md) | ron vách sau phải khớp với Mặt đứng A1.1 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4437](../knowledge/comments-qltk/8320/CMT-4437-ron-vach-den-hat-co-lien-quan-gi-den-tran-khong-sa.md) | ron vách, đèn hắt có liên quan gì đến trần không? sao thấy chia lung tung vậy! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4438](../knowledge/comments-qltk/8320/CMT-4438-nep-gi-hoan-thien-gi.md) | nẹp gì? hoàn thiện gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4439](../knowledge/comments-qltk/8320/CMT-4439-lay-view-rong-ra-het-1-cua-thang-may.md) | lấy view rộng ra hết 1 cửa thang máy! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4440](../knowledge/comments-qltk/8320/CMT-4440-chia-kich-thuoc-da-theo-module-de-co-nhieu-kich-th.md) | chia kích thước đá theo module để có nhiều kích thước lặp lại! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4441](../knowledge/comments-qltk/8320/CMT-4441-1800-cao-hon-dau-nguoi.md) | 1800, cao hơn đầu người! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4442](../knowledge/comments-qltk/8320/CMT-4442-ty-le-khong-giong-3d.md) | tỷ lệ không giống 3D | khac | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-4443](../knowledge/comments-qltk/8320/CMT-4443-nang-logo-cao-len.md) | nâng logo cao lên! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4444](../knowledge/comments-qltk/8320/CMT-4444-chia-kich-thuoc-da-theo-module-de-co-nhieu-kich-th.md) | chia kích thước đá theo module để có nhiều kích thước lặp lại! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4445](../knowledge/comments-qltk/8320/CMT-4445-binh-kich-thuoc-da-de-chia-it-hao-da-voi-kho-da-18.md) | binh kích thước đá để chia ít hao đá với khổ đá: 1800x2600 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4446](../knowledge/comments-qltk/8320/CMT-4446-co-thao-bo-phan-op-nay-cua-kien-truc-khong-khoanh.md) | có tháo bỏ phần ốp này của kiến trúc không? khoanh mây và ghi chú nếu có điều chỉnh! | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-4447](../knowledge/comments-qltk/8320/CMT-4447-truc-dinh-vi-kich-thuoc-tong.md) | trục định vị? kích thước tổng? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-4448](../knowledge/comments-qltk/8320/CMT-4448-da-co-mb-dinh-vi-o-trang-dau-roi-khong-can-lap-lai.md) | đã có MB định vị ở trang đầu rồi, không cần lặp lại ở đây! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4449](../knowledge/comments-qltk/8320/CMT-4449-dim-gi-150.md) | dim gì 150? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-4450](../knowledge/comments-qltk/8320/CMT-4450-duoi-nua-vien-giam-cong-cat-cach.md) | đuổi nửa viên giảm công cắt cạch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4451](../knowledge/comments-qltk/8320/CMT-4451-co-line-gi-o-tren-vach.md) | có line gì ở trên vách? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4452](../knowledge/comments-qltk/8320/CMT-4452-khong-khop-mb.md) | không khớp MB! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4453](../knowledge/comments-qltk/8320/CMT-4453-dieu-chinh-kien-truc.md) | ĐIỀU CHỈNH KIẾN TRÚC | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4454](../knowledge/comments-qltk/8320/CMT-4454-khong-dieu-chinh-thi-hatch-giong-mb-kien-truc.md) | không điều chỉnh thì hatch giống MB kiến trúc! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4455](../knowledge/comments-qltk/8320/CMT-4455-net-chenh-cote.md) | nét chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4456](../knowledge/comments-qltk/8320/CMT-4456-920-da-du-cho-toilet-neu-muon-rong-hon-thi-de-xuat.md) | 920 đã đủ cho toilet, nếu muốn rộng hơn thì đề xuất điều chỉnh tường kiến trúc! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4457](../knowledge/comments-qltk/8320/CMT-4457-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4458](../knowledge/comments-qltk/8320/CMT-4458-chenh-cote.md) | chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4459](../knowledge/comments-qltk/8320/CMT-4459-net-chenh-cote.md) | nét chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4460](../knowledge/comments-qltk/8320/CMT-4460-khong-hatch.md) | không hatch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4461](../knowledge/comments-qltk/8320/CMT-4461-khong-ve-cua-dong.md) | không vẽ cửa đóng! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4462](../knowledge/comments-qltk/8320/CMT-4462-duoi-o-day-phia-cua-dep-hon.md) | đuổi ở đây phía cửa đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4463](../knowledge/comments-qltk/8320/CMT-4463-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4464](../knowledge/comments-qltk/8320/CMT-4464-chuyen-qua-day-rong-hon.md) | chuyển qua đây, rộng hơn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4465](../knowledge/comments-qltk/8320/CMT-4465-ve-dam-hon-chi-ve-1-vong-tron-1250.md) | vẽ đậm hơn & chỉ vẽ 1 vòng tròn 1250 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4466](../knowledge/comments-qltk/8320/CMT-4466-binh-ben-wc-nu-luon.md) | binh = bên WC nữ luôn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4467](../knowledge/comments-qltk/8320/CMT-4467-khong-ve-cua-dong.md) | không vẽ cửa đóng! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4468](../knowledge/comments-qltk/8320/CMT-4468-vong-xe-quay-khong-duoc-can-tuong.md) | vòng xe quay không được cấn tường! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4469](../knowledge/comments-qltk/8320/CMT-4469-kiem-tra-tieu-chuan.md) | kiểm tra tiêu chuẩn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4470](../knowledge/comments-qltk/8320/CMT-4470-kiem-tra-ron-dung-khi-chinh-duoi-tren-mb.md) | kiểm tra ron đứng khi chỉnh đuổi trên MB! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4471](../knowledge/comments-qltk/8320/CMT-4471-can-thi-tang-cua-cao-len-de-trong-phia-tren-binh-n.md) | cần thì tăng cửa cao lên, để trống phía trên, binh như này sẽ rất khó liên kết! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-4472](../knowledge/comments-qltk/8320/CMT-4472-dong-bo-net.md) | đồng bộ nét! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4473](../knowledge/comments-qltk/8320/CMT-4473-bo-cuc-view-qua-2-ben-cho-ban-ve-thoang.md) | bố cục view qua 2 bên cho bản vẽ thoáng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4474](../knowledge/comments-qltk/8320/CMT-4474-so-hang-cac-mat-dung.md) | so hàng các mặt đứng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4475](../knowledge/comments-qltk/8320/CMT-4475-tl-03-la-gach-600x600-xem-ghi-chu.md) | TL-03 là gạch 600x600 (xem ghi chú) | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4476](../knowledge/comments-qltk/8320/CMT-4476-duoi-dong-bo-tu-tren-xuong.md) | đuổi đồng bộ từ trên xuống! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4477](../knowledge/comments-qltk/8320/CMT-4477-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4478](../knowledge/comments-qltk/8320/CMT-4478-cho-nay-trong-pham-vi-trien-khai.md) | chỗ này trong phạm vi triển khai? | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4479](../knowledge/comments-qltk/8320/CMT-4479-kiem-tra-kien-truc-cua-co-bi-lech-1-ben-khong-neu.md) | kiểm tra kiến trúc: cửa có bị lệch 1 bên không? nếu lệch thì đề xuất điều chỉnh cân đối! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4480](../knowledge/comments-qltk/8320/CMT-4480-ve-rieng-mb-dinh-vi-truoc-ban-ve-nay-bo-cac-mbdv-o.md) | vẽ riêng MB định vị trước bản vẽ này, bỏ các MBĐV ở bản vẽ MB triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4481](../knowledge/comments-qltk/8320/CMT-4481-hoan-thien-vach-2-ben.md) | hoàn thiện vách 2 bên? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4482](../knowledge/comments-qltk/8320/CMT-4482-50-nay-la-gi-sao-khong-thay-tren-mb-tran.md) | 50 này là gì? sao không thấy trên MB trần? | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4483](../knowledge/comments-qltk/8320/CMT-4483-kiem-tra-kien-truc-cua-co-bi-lech-khong.md) | kiểm tra kiến trúc: cửa có bị lệch không? | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4484](../knowledge/comments-qltk/8320/CMT-4484-ve-tu-c-05-de-co-chia-ron-vach-trong-doan-nay.md) | vẽ từ C/05 để có chia ron vách trong đoạn này! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4485](../knowledge/comments-qltk/8320/CMT-4485-dong-bo.md) | đồng bộ? | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4486](../knowledge/comments-qltk/8320/CMT-4486-kiem-tra-lai-mb-cua-co-bi-lech-khong.md) | kiểm tra lại MB cửa có bị lệch không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4487](../knowledge/comments-qltk/8320/CMT-4487-tang-2-hanh-lang.md) | TẦNG 2 - HÀNH LANG? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4488](../knowledge/comments-qltk/8320/CMT-4488-bo-mbdv-dan-cac-hinh-ve-ra.md) | bỏ MBĐV, dãn các hình vẽ ra! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4489](../knowledge/comments-qltk/8320/CMT-4489-mat-dung-co-ghi-df-04b.md) | mặt đứng có ghi DF-04B? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4490](../knowledge/comments-qltk/8320/CMT-4490-bo-mbdv-dan-cac-hinh-ve-ra.md) | bỏ MBĐV, dãn các hình vẽ ra! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4491](../knowledge/comments-qltk/8320/CMT-4491-xem-sanh-thang-may-1a-dien-hinh.md) | XEM SẢNH THANG MÁY 1A ĐIỂN HÌNH | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4492](../knowledge/comments-qltk/8320/CMT-4492-cao-do.md) | cao độ? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4493](../knowledge/comments-qltk/8320/CMT-4493-cua-ra-sanh-thang-may-1c.md) | CỬA RA SẢNH THANG MÁY 1C | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4494](../knowledge/comments-qltk/8320/CMT-4494-the-hien-dong-bo.md) | thể hiện đồng bộ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4495](../knowledge/comments-qltk/8320/CMT-4495-cua-ra-sanh-thang-may-1c.md) | CỬA RA SẢNH THANG MÁY 1C | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4496](../knowledge/comments-qltk/8320/CMT-4496-tren-mb-cho-nay-co-cua-2-canh.md) | trên MB, chỗ này có cửa 2 cánh! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4497](../knowledge/comments-qltk/8320/CMT-4497-tang-3-hanh-lang.md) | TẦNG 3 - HÀNH LANG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4498](../knowledge/comments-qltk/8320/CMT-4498-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4499](../knowledge/comments-qltk/8320/CMT-4499-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4500](../knowledge/comments-qltk/8320/CMT-4500-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4501](../knowledge/comments-qltk/8320/CMT-4501-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4502](../knowledge/comments-qltk/8320/CMT-4502-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4503](../knowledge/comments-qltk/8320/CMT-4503-cua-ra-sanh-thang-may-1d.md) | CỬA RA SẢNH THANG MÁY 1D | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4504](../knowledge/comments-qltk/8320/CMT-4504-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4505](../knowledge/comments-qltk/8320/CMT-4505-cua-ra-sanh-thang-may-1d.md) | CỬA RA SẢNH THANG MÁY 1D | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4506](../knowledge/comments-qltk/8320/CMT-4506-mb-co-cua-id-00-ra-thang-bo.md) | MB có cửa ID-00 ra thang bộ? | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-4507](../knowledge/comments-qltk/8320/CMT-4507-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4508](../knowledge/comments-qltk/8320/CMT-4508-the-hien-tran-dong-bo.md) | thể hiện trần đồng bộ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4509](../knowledge/comments-qltk/8320/CMT-4509-ban-ve-mbdv-1-100-rieng-cho-tang-2-21-dinh-vi-luon.md) | bản vẽ MBĐV 1/100 riêng cho tầng 2-21 ! định vị luôn hành lang & khu WC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4510](../knowledge/comments-qltk/8320/CMT-4510-dung-dat-trung-ten.md) | đừng đặt trùng tên! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4511](../knowledge/comments-qltk/8320/CMT-4511-chinh-net-truc-dong-bo.md) | chỉnh nét trục đồng bộ! | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4512](../knowledge/comments-qltk/8320/CMT-4512-xem-comment-thang-may-dien-hinh-1a-tang-1.md) | xem comment thang máy điển hình 1A - Tầng 1! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4513](../knowledge/comments-qltk/8320/CMT-4513-phai-khop-drawing-list.md) | phải khớp drawing list | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4514](../knowledge/comments-qltk/8320/CMT-4514-xem-comment-thang-may-dien-hinh-1a-tang-1.md) | xem comment thang máy điển hình 1A - Tầng 1! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4515](../knowledge/comments-qltk/8320/CMT-4515-xem-comment-thang-may-dien-hinh-1a-tang-1.md) | xem comment thang máy điển hình 1A - Tầng 1! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4516](../knowledge/comments-qltk/8320/CMT-4516-muon-dep-thi-duoi-giua-cua-muon-tiet-kiem-thi-duoi.md) | muốn đẹp thì đuổi giữa cửa, muốn tiết kiệm thì đuổi nửa viên! đuổi lưng chừng như này vừa xấu vừa hao gạch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4517](../knowledge/comments-qltk/8320/CMT-4517-xem-comment-thang-may-dien-hinh-1a-tang-1.md) | xem comment thang máy điển hình 1A - Tầng 1! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4518](../knowledge/comments-qltk/8320/CMT-4518-truc-dinh-vi-dau.md) | trục định vị đâu? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4519](../knowledge/comments-qltk/8320/CMT-4519-tuong-kien-truc-thi-hatch-giong-mb-kien-truc.md) | tường kiến trúc thì hatch giống MB kiến trúc! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4520](../knowledge/comments-qltk/8320/CMT-4520-tuong-id-de-xuat-xay-moi-thi-doi-ky-hieu-w1.md) | tường ID đề xuất xây mới thì đổi ký hiệu W1 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4521](../knowledge/comments-qltk/8320/CMT-4521-ve-net-chenh-cote.md) | vẽ nét chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4522](../knowledge/comments-qltk/8320/CMT-4522-ve-net-chenh-cote-neu-co.md) | vẽ nét chênh cote (nếu có) | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4523](../knowledge/comments-qltk/8320/CMT-4523-vach-kien-truc-dau-roi.md) | vách kiến trúc đâu rồi? | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-4524](../knowledge/comments-qltk/8320/CMT-4524-vach-khong-co-o-mb-kien-truc-la-vach-moi-phai-ky-h.md) | vách không có ở MB kiến trúc là vách mới, phải ký hiệu mới! vách kiến trúc bò đi, phải khoanh mây điều chỉnh! | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-4525](../knowledge/comments-qltk/8320/CMT-4525-binh-lai-chieu-mo-cua.md) | binh lại chiểu mở cửa! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4526](../knowledge/comments-qltk/8320/CMT-4526-tang-3-16-khu-wc-dien-hinh.md) | TẦNG 3-16_KHU WC ĐIỂN HÌNH | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4527](../knowledge/comments-qltk/8320/CMT-4527-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4528](../knowledge/comments-qltk/8320/CMT-4528-chenh-10mm-khong-can-vat.md) | chênh 10mm không cần vát! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4529](../knowledge/comments-qltk/8320/CMT-4529-ve-dung-mb-kien-truc-neu-khong-co-dieu-chinh.md) | vẽ đúng MB kiến trúc nếu không có điều chỉnh! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4530](../knowledge/comments-qltk/8320/CMT-4530-mbbt-wc-tang-3-12-14-16-4-11-13-dau-khong-thay.md) | MBBT WC tầng 3, 12, 14-16, 4-11, 13 đâu? không thấy? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4531](../knowledge/comments-qltk/8320/CMT-4531-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4532](../knowledge/comments-qltk/8320/CMT-4532-tang-3-16-khu-wc-dien-hinh.md) | TẦNG 3-16_KHU WC ĐIỂN HÌNH | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4533](../knowledge/comments-qltk/8320/CMT-4533-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4534](../knowledge/comments-qltk/8320/CMT-4534-binh-lai-chieu-mo-cua.md) | binh lại chiều mở cửa! | cua | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4535](../knowledge/comments-qltk/8320/CMT-4535-ve-dung-net-chenh-cote.md) | vẽ đúng nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4536](../knowledge/comments-qltk/8320/CMT-4536-tuong-khac-voi-mb-kien-truc-la-tuong-moi-ky-hieu-m.md) | tường khác với MB kiến trúc là tường mới! ký hiệu mới & khoanh mây điều chỉnh! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4537](../knowledge/comments-qltk/8320/CMT-4537-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4538](../knowledge/comments-qltk/8320/CMT-4538-chinh-theo-comment-wc-tang-3-12-14-16-4-11-13.md) | chỉnh theo comment WC tầng 3, 12, 14-16, 4-11, 13 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4539](../knowledge/comments-qltk/8320/CMT-4539-dim-vach-compact-2-ben-bang-nhau.md) | dim vách compact 2 bên bằng nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4540](../knowledge/comments-qltk/8320/CMT-4540-50-khong-du-gan-ban-le.md) | 50 không đủ gắn bản lề! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-4541](../knowledge/comments-qltk/8320/CMT-4541-dim-day-tuong-moi.md) | dim dày tường mới! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4542](../knowledge/comments-qltk/8320/CMT-4542-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4543](../knowledge/comments-qltk/8320/CMT-4543-chinh-theo-comment-wc-tang-3-12-14-16-4-11-13.md) | chỉnh theo comment WC tầng 3, 12, 14-16, 4-11, 13 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4544](../knowledge/comments-qltk/8320/CMT-4544-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4545](../knowledge/comments-qltk/8320/CMT-4545-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4546](../knowledge/comments-qltk/8320/CMT-4546-chinh-net-vach-dong-bo-dam-len.md) | chỉnh nét vách đồng bộ đậm lên! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4547](../knowledge/comments-qltk/8320/CMT-4547-bo-tri-qua-day-rong-va-dep-ne.md) | bố trí qua đây, rộng và đẹp nè! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4548](../knowledge/comments-qltk/8320/CMT-4548-binh-cua-wc-nhu-nay-lam-sao-su-dung.md) | binh cửa WC như này làm sao sử dụng? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4549](../knowledge/comments-qltk/8320/CMT-4549-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4550](../knowledge/comments-qltk/8320/CMT-4550-tl-03-la-gach-600x600.md) | TL-03 là gạch 600x600? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4551](../knowledge/comments-qltk/8320/CMT-4551-khong-lam-kieu-nay.md) | không làm kiểu này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4552](../knowledge/comments-qltk/8320/CMT-4552-khong-khop-mb-vach.md) | không khớp MB vách! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4553](../knowledge/comments-qltk/8320/CMT-4553-binh-lai-gach-vach.md) | binh lại gạch vách! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4554](../knowledge/comments-qltk/8320/CMT-4554-khong-thay-mbbt-co-sen-tam-nay.md) | không thấy MBBT có sen tắm này? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4555](../knowledge/comments-qltk/8320/CMT-4555-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4556](../knowledge/comments-qltk/8320/CMT-4556-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4557](../knowledge/comments-qltk/8320/CMT-4557-khong-binh-kieu-nay.md) | không binh kiểu này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4558](../knowledge/comments-qltk/8320/CMT-4558-chuyen-sa-qua-day.md) | chuyển SA-... qua đây! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4559](../knowledge/comments-qltk/8320/CMT-4559-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4560](../knowledge/comments-qltk/8320/CMT-4560-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4561](../knowledge/comments-qltk/8320/CMT-4561-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4562](../knowledge/comments-qltk/8320/CMT-4562-tang-17-21-hanh-lang-dien-hinh.md) | TẦNG 17-21_HÀNH LANG ĐIỂN HÌNH | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4563](../knowledge/comments-qltk/8320/CMT-4563-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4564](../knowledge/comments-qltk/8320/CMT-4564-tang-17-21-hanh-lang-dien-hinh.md) | TẦNG 17-21_HÀNH LANG ĐIỂN HÌNH | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4565](../knowledge/comments-qltk/8320/CMT-4565-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4566](../knowledge/comments-qltk/8320/CMT-4566-tang-17-21-hanh-lang-dien-hinh.md) | TẦNG 17-21_HÀNH LANG ĐIỂN HÌNH | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4567](../knowledge/comments-qltk/8320/CMT-4567-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4568](../knowledge/comments-qltk/8320/CMT-4568-tang-17-21-hanh-lang-dien-hinh.md) | TẦNG 17-21_HÀNH LANG ĐIỂN HÌNH | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4569](../knowledge/comments-qltk/8320/CMT-4569-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4570](../knowledge/comments-qltk/8320/CMT-4570-cua-ra-sanh-thang-may-1f.md) | CỬA RA SẢNH THANG MÁY 1F | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4571](../knowledge/comments-qltk/8320/CMT-4571-cua-ra-sanh-thang-may-1f.md) | CỬA RA SẢNH THANG MÁY 1F | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4572](../knowledge/comments-qltk/8320/CMT-4572-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4573](../knowledge/comments-qltk/8320/CMT-4573-tang-17-21-hanh-lang-dien-hinh.md) | TẦNG 17-21_HÀNH LANG ĐIỂN HÌNH | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4574](../knowledge/comments-qltk/8320/CMT-4574-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4575](../knowledge/comments-qltk/8320/CMT-4575-chenh-cote.md) | chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4576](../knowledge/comments-qltk/8320/CMT-4576-duoi-giua-cua.md) | đuổi giữa cửa! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4577](../knowledge/comments-qltk/8320/CMT-4577-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4578](../knowledge/comments-qltk/8320/CMT-4578-net-vach-dam-len.md) | nét vách đậm lên! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4579](../knowledge/comments-qltk/8320/CMT-4579-lo-giay-khong-de-sau-lung.md) | lô giấy không để sau lưng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4580](../knowledge/comments-qltk/8320/CMT-4580-op-gach.md) | ốp gạch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4581](../knowledge/comments-qltk/8320/CMT-4581-kiem-tra-kich-thuoc-gach-tl-03-600x600-chinh-ron-d.md) | kiểm tra kích thước gạch TL-03=600x600? chỉnh ron đuổi vách theo ron đuổi sàn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4582](../knowledge/comments-qltk/8320/CMT-4582-chinh-cac-ky-hieu-mat-dung-vach-dung-de-trung-lap.md) | chỉnh các ký hiệu Mặt đứng vách, đừng để trùng lặp! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4583](../knowledge/comments-qltk/8320/CMT-4583-binh-lai-kich-thuoc-chan-van.md) | binh lại kích thước chẵn ván! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4584](../knowledge/comments-qltk/8320/CMT-4584-binh-lai-theo-kich-thuoc-chinh-mb.md) | binh lại theo kích thước chỉnh MB! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4585](../knowledge/comments-qltk/8320/CMT-4585-binh-them-tu-de-do-mat-ban.md) | binh thêm tủ để đỡ mặt bàn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4415](../knowledge/comments-qltk/8320/CMT-4415-kiem-tra-du-so-luong-ban-ve-truoc-khi-gui-cdt.md) | kiểm tra đủ số lượng bản vẽ, trước khi gửi CĐT! | khung-ten, bia-danh-muc | DD | 201 | CS | Chủ trì | luat-cung | nhap |
+| [CMT-4416](../knowledge/comments-qltk/8320/CMT-4416-phai-khop-khung-ten.md) | phải khớp khung tên! | kich-thuoc | DD | 201 | NT | KTS | ai-giacong | nhap |
+| [CMT-4417](../knowledge/comments-qltk/8320/CMT-4417-khong-khop-tang-voi-khung-ten-ban-ve.md) | không khớp tầng với khung tên bản vẽ! | kich-thuoc | DD | 201 | NT | KTS | ai-giacong | nhap |
+| [CMT-4418](../knowledge/comments-qltk/8320/CMT-4418-khong-su-dung-hatch-cheo-vi-hatch-cheo-la-ky-hieu.md) | không sử dụng hatch chéo! vì hatch chéo là ký hiệu đặc biệt sử dụng cho tường cắt! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4419](../knowledge/comments-qltk/8320/CMT-4419-khong-phai-canh-truot.md) | không phải cánh trượt! | cua | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4420](../knowledge/comments-qltk/8320/CMT-4420-de-trang-khong-hatch.md) | để trắng, không hatch! | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4421](../knowledge/comments-qltk/8320/CMT-4421-chinh-chung-cac-mb-de-trang-khong-hatch-cheo.md) | chỉnh chung các MB: để trắng, không hatch chéo! | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4422](../knowledge/comments-qltk/8320/CMT-4422-khong-ve-cua-dong-net-chenh-cote-o-ngach-cua.md) | không vẽ cửa đóng, nét chênh cote ở ngạch cửa! | san | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4423](../knowledge/comments-qltk/8320/CMT-4423-khong-ve-cua-dong-o-ngach-cua-chi-co-1-net-neu-co.md) | không vẽ cửa đóng, ở ngạch cửa chỉ có 1 nét nếu có chênh cote! | san | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4424](../knowledge/comments-qltk/8320/CMT-4424-khong-hatch.md) | không hatch | san, vach | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4425](../knowledge/comments-qltk/8320/CMT-4425-khong-hatch.md) | không hatch | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4426](../knowledge/comments-qltk/8320/CMT-4426-gach-duoi-xau.md) | gạch đuổi xấu! | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4427](../knowledge/comments-qltk/8320/CMT-4427-hoan-thien-ngach-cua.md) | hoàn thiện ngạch cửa? | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4428](../knowledge/comments-qltk/8320/CMT-4428-can-nhac-bo-tri-quay-de-chan-ron-gach.md) | cân nhắc bố trí quầy để chẵn ron gạch! | san, vach | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4429](../knowledge/comments-qltk/8320/CMT-4429-de-xuat-2-canh-duoc-khong-1-canh-op-da-se-nang-lam.md) | đề xuất 2 cánh được không? 1 cánh ốp đá sẽ nặng lắm! | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4430](../knowledge/comments-qltk/8320/CMT-4430-khong-tag-o-day.md) | không tag ở đây! | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4431](../knowledge/comments-qltk/8320/CMT-4431-doi-thang-hang-truc.md) | dời thẳng hàng trục! | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4432](../knowledge/comments-qltk/8320/CMT-4432-chia-kich-thuoc-da-theo-module-de-co-nhieu-kich-th.md) | chia kích thước đá theo module để có nhiều kích thước lặp lại! | fur-co-dinh | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4433](../knowledge/comments-qltk/8320/CMT-4433-ghi-dong-bo-tang-1.md) | ghi đồng bộ TẦNG 1 | fur-co-dinh | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4434](../knowledge/comments-qltk/8320/CMT-4434-khong-khop.md) | không khớp! | kich-thuoc | DD | 202 | NT | KTS | ai-giacong | nhap |
+| [CMT-4435](../knowledge/comments-qltk/8320/CMT-4435-ghi-chu-tieng-viet.md) | ghi chú tiếng Việt! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4436](../knowledge/comments-qltk/8320/CMT-4436-ron-vach-sau-phai-khop-voi-mat-dung-a1-1.md) | ron vách sau phải khớp với Mặt đứng A1.1 | kich-thuoc | DD | 202 | NT | KTS | ai-giacong | nhap |
+| [CMT-4437](../knowledge/comments-qltk/8320/CMT-4437-ron-vach-den-hat-co-lien-quan-gi-den-tran-khong-sa.md) | ron vách, đèn hắt có liên quan gì đến trần không? sao thấy chia lung tung vậy! | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4438](../knowledge/comments-qltk/8320/CMT-4438-nep-gi-hoan-thien-gi.md) | nẹp gì? hoàn thiện gì? | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4439](../knowledge/comments-qltk/8320/CMT-4439-lay-view-rong-ra-het-1-cua-thang-may.md) | lấy view rộng ra hết 1 cửa thang máy! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4440](../knowledge/comments-qltk/8320/CMT-4440-chia-kich-thuoc-da-theo-module-de-co-nhieu-kich-th.md) | chia kích thước đá theo module để có nhiều kích thước lặp lại! | fur-co-dinh | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4441](../knowledge/comments-qltk/8320/CMT-4441-1800-cao-hon-dau-nguoi.md) | 1800, cao hơn đầu người! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4442](../knowledge/comments-qltk/8320/CMT-4442-ty-le-khong-giong-3d.md) | tỷ lệ không giống 3D | khac | DD | 202 | LR | KTS | ai-y-do | nhap |
+| [CMT-4443](../knowledge/comments-qltk/8320/CMT-4443-nang-logo-cao-len.md) | nâng logo cao lên! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4444](../knowledge/comments-qltk/8320/CMT-4444-chia-kich-thuoc-da-theo-module-de-co-nhieu-kich-th.md) | chia kích thước đá theo module để có nhiều kích thước lặp lại! | fur-co-dinh | DD | 203 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4445](../knowledge/comments-qltk/8320/CMT-4445-binh-kich-thuoc-da-de-chia-it-hao-da-voi-kho-da-18.md) | binh kích thước đá để chia ít hao đá với khổ đá: 1800x2600 | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4446](../knowledge/comments-qltk/8320/CMT-4446-co-thao-bo-phan-op-nay-cua-kien-truc-khong-khoanh.md) | có tháo bỏ phần ốp này của kiến trúc không? khoanh mây và ghi chú nếu có điều chỉnh! | vat-lieu, ky-hieu-quy-uoc | DD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-4447](../knowledge/comments-qltk/8320/CMT-4447-truc-dinh-vi-kich-thuoc-tong.md) | trục định vị? kích thước tổng? | kich-thuoc | DD | 101 | CS | KTV | ai-giacong | nhap |
+| [CMT-4448](../knowledge/comments-qltk/8320/CMT-4448-da-co-mb-dinh-vi-o-trang-dau-roi-khong-can-lap-lai.md) | đã có MB định vị ở trang đầu rồi, không cần lặp lại ở đây! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4449](../knowledge/comments-qltk/8320/CMT-4449-dim-gi-150.md) | dim gì 150? | kich-thuoc | DD | 102 | CS | KTV | ai-giacong | nhap |
+| [CMT-4450](../knowledge/comments-qltk/8320/CMT-4450-duoi-nua-vien-giam-cong-cat-cach.md) | đuổi nửa viên giảm công cắt cạch! | san, vach | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4451](../knowledge/comments-qltk/8320/CMT-4451-co-line-gi-o-tren-vach.md) | có line gì ở trên vách? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4452](../knowledge/comments-qltk/8320/CMT-4452-khong-khop-mb.md) | không khớp MB! | kich-thuoc | DD | 201 | NT | KTS | ai-giacong | nhap |
+| [CMT-4453](../knowledge/comments-qltk/8320/CMT-4453-dieu-chinh-kien-truc.md) | ĐIỀU CHỈNH KIẾN TRÚC | hien-trang | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4454](../knowledge/comments-qltk/8320/CMT-4454-khong-dieu-chinh-thi-hatch-giong-mb-kien-truc.md) | không điều chỉnh thì hatch giống MB kiến trúc! | hien-trang | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4455](../knowledge/comments-qltk/8320/CMT-4455-net-chenh-cote.md) | nét chênh cote? | san | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4456](../knowledge/comments-qltk/8320/CMT-4456-920-da-du-cho-toilet-neu-muon-rong-hon-thi-de-xuat.md) | 920 đã đủ cho toilet, nếu muốn rộng hơn thì đề xuất điều chỉnh tường kiến trúc! | hien-trang | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4457](../knowledge/comments-qltk/8320/CMT-4457-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4458](../knowledge/comments-qltk/8320/CMT-4458-chenh-cote.md) | chênh cote? | san | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4459](../knowledge/comments-qltk/8320/CMT-4459-net-chenh-cote.md) | nét chênh cote? | san | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4460](../knowledge/comments-qltk/8320/CMT-4460-khong-hatch.md) | không hatch! | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4461](../knowledge/comments-qltk/8320/CMT-4461-khong-ve-cua-dong.md) | không vẽ cửa đóng! | khac | DD | 102 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4462](../knowledge/comments-qltk/8320/CMT-4462-duoi-o-day-phia-cua-dep-hon.md) | đuổi ở đây phía cửa đẹp hơn! | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4463](../knowledge/comments-qltk/8320/CMT-4463-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4464](../knowledge/comments-qltk/8320/CMT-4464-chuyen-qua-day-rong-hon.md) | chuyển qua đây, rộng hơn! | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4465](../knowledge/comments-qltk/8320/CMT-4465-ve-dam-hon-chi-ve-1-vong-tron-1250.md) | vẽ đậm hơn & chỉ vẽ 1 vòng tròn 1250 | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4466](../knowledge/comments-qltk/8320/CMT-4466-binh-ben-wc-nu-luon.md) | binh = bên WC nữ luôn! | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4467](../knowledge/comments-qltk/8320/CMT-4467-khong-ve-cua-dong.md) | không vẽ cửa đóng! | khac | DD | 103 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4468](../knowledge/comments-qltk/8320/CMT-4468-vong-xe-quay-khong-duoc-can-tuong.md) | vòng xe quay không được cấn tường! | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4469](../knowledge/comments-qltk/8320/CMT-4469-kiem-tra-tieu-chuan.md) | kiểm tra tiêu chuẩn! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4470](../knowledge/comments-qltk/8320/CMT-4470-kiem-tra-ron-dung-khi-chinh-duoi-tren-mb.md) | kiểm tra ron đứng khi chỉnh đuổi trên MB! | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4471](../knowledge/comments-qltk/8320/CMT-4471-can-thi-tang-cua-cao-len-de-trong-phia-tren-binh-n.md) | cần thì tăng cửa cao lên, để trống phía trên, binh như này sẽ rất khó liên kết! | fur-co-dinh, fur-roi | DD | 201 | CS | KTS | ai-giacong | nhap |
+| [CMT-4472](../knowledge/comments-qltk/8320/CMT-4472-dong-bo-net.md) | đồng bộ nét! | fur-co-dinh | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4473](../knowledge/comments-qltk/8320/CMT-4473-bo-cuc-view-qua-2-ben-cho-ban-ve-thoang.md) | bố cục view qua 2 bên cho bản vẽ thoáng! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4474](../knowledge/comments-qltk/8320/CMT-4474-so-hang-cac-mat-dung.md) | so hàng các mặt đứng! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4475](../knowledge/comments-qltk/8320/CMT-4475-tl-03-la-gach-600x600-xem-ghi-chu.md) | TL-03 là gạch 600x600 (xem ghi chú) | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4476](../knowledge/comments-qltk/8320/CMT-4476-duoi-dong-bo-tu-tren-xuong.md) | đuổi đồng bộ từ trên xuống! | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4477](../knowledge/comments-qltk/8320/CMT-4477-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4478](../knowledge/comments-qltk/8320/CMT-4478-cho-nay-trong-pham-vi-trien-khai.md) | chỗ này trong phạm vi triển khai? | dinh-vi, hien-trang | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4479](../knowledge/comments-qltk/8320/CMT-4479-kiem-tra-kien-truc-cua-co-bi-lech-1-ben-khong-neu.md) | kiểm tra kiến trúc: cửa có bị lệch 1 bên không? nếu lệch thì đề xuất điều chỉnh cân đối! | hien-trang | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4480](../knowledge/comments-qltk/8320/CMT-4480-ve-rieng-mb-dinh-vi-truoc-ban-ve-nay-bo-cac-mbdv-o.md) | vẽ riêng MB định vị trước bản vẽ này, bỏ các MBĐV ở bản vẽ MB triển khai! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4481](../knowledge/comments-qltk/8320/CMT-4481-hoan-thien-vach-2-ben.md) | hoàn thiện vách 2 bên? | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4482](../knowledge/comments-qltk/8320/CMT-4482-50-nay-la-gi-sao-khong-thay-tren-mb-tran.md) | 50 này là gì? sao không thấy trên MB trần? | khac | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4483](../knowledge/comments-qltk/8320/CMT-4483-kiem-tra-kien-truc-cua-co-bi-lech-khong.md) | kiểm tra kiến trúc: cửa có bị lệch không? | hien-trang | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4484](../knowledge/comments-qltk/8320/CMT-4484-ve-tu-c-05-de-co-chia-ron-vach-trong-doan-nay.md) | vẽ từ C/05 để có chia ron vách trong đoạn này! | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4485](../knowledge/comments-qltk/8320/CMT-4485-dong-bo.md) | đồng bộ? | fur-co-dinh | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4486](../knowledge/comments-qltk/8320/CMT-4486-kiem-tra-lai-mb-cua-co-bi-lech-khong.md) | kiểm tra lại MB cửa có bị lệch không? | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4487](../knowledge/comments-qltk/8320/CMT-4487-tang-2-hanh-lang.md) | TẦNG 2 - HÀNH LANG? | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4488](../knowledge/comments-qltk/8320/CMT-4488-bo-mbdv-dan-cac-hinh-ve-ra.md) | bỏ MBĐV, dãn các hình vẽ ra! | bia-danh-muc | DD | 102 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4489](../knowledge/comments-qltk/8320/CMT-4489-mat-dung-co-ghi-df-04b.md) | mặt đứng có ghi DF-04B? | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4490](../knowledge/comments-qltk/8320/CMT-4490-bo-mbdv-dan-cac-hinh-ve-ra.md) | bỏ MBĐV, dãn các hình vẽ ra! | bia-danh-muc | DD | 103 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4491](../knowledge/comments-qltk/8320/CMT-4491-xem-sanh-thang-may-1a-dien-hinh.md) | XEM SẢNH THANG MÁY 1A ĐIỂN HÌNH | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4492](../knowledge/comments-qltk/8320/CMT-4492-cao-do.md) | cao độ? | tran, rem-tham | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4493](../knowledge/comments-qltk/8320/CMT-4493-cua-ra-sanh-thang-may-1c.md) | CỬA RA SẢNH THANG MÁY 1C | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4494](../knowledge/comments-qltk/8320/CMT-4494-the-hien-dong-bo.md) | thể hiện đồng bộ! | fur-co-dinh | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4495](../knowledge/comments-qltk/8320/CMT-4495-cua-ra-sanh-thang-may-1c.md) | CỬA RA SẢNH THANG MÁY 1C | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4496](../knowledge/comments-qltk/8320/CMT-4496-tren-mb-cho-nay-co-cua-2-canh.md) | trên MB, chỗ này có cửa 2 cánh! | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4497](../knowledge/comments-qltk/8320/CMT-4497-tang-3-hanh-lang.md) | TẦNG 3 - HÀNH LANG | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4498](../knowledge/comments-qltk/8320/CMT-4498-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD | 102 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4499](../knowledge/comments-qltk/8320/CMT-4499-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4500](../knowledge/comments-qltk/8320/CMT-4500-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD | 104 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4501](../knowledge/comments-qltk/8320/CMT-4501-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4502](../knowledge/comments-qltk/8320/CMT-4502-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4503](../knowledge/comments-qltk/8320/CMT-4503-cua-ra-sanh-thang-may-1d.md) | CỬA RA SẢNH THANG MÁY 1D | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4504](../knowledge/comments-qltk/8320/CMT-4504-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD | 203 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4505](../knowledge/comments-qltk/8320/CMT-4505-cua-ra-sanh-thang-may-1d.md) | CỬA RA SẢNH THANG MÁY 1D | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4506](../knowledge/comments-qltk/8320/CMT-4506-mb-co-cua-id-00-ra-thang-bo.md) | MB có cửa ID-00 ra thang bộ? | cua, vach | DD | 203 | CS | KTV | luat-cung | nhap |
+| [CMT-4507](../knowledge/comments-qltk/8320/CMT-4507-chinh-tuong-tu-tang-1-tang-2.md) | chỉnh tương tự Tầng 1, Tầng 2 | fur-co-dinh | DD | 204 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4508](../knowledge/comments-qltk/8320/CMT-4508-the-hien-tran-dong-bo.md) | thể hiện trần đồng bộ! | fur-co-dinh | DD | 204 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4509](../knowledge/comments-qltk/8320/CMT-4509-ban-ve-mbdv-1-100-rieng-cho-tang-2-21-dinh-vi-luon.md) | bản vẽ MBĐV 1/100 riêng cho tầng 2-21 ! định vị luôn hành lang & khu WC | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4510](../knowledge/comments-qltk/8320/CMT-4510-dung-dat-trung-ten.md) | đừng đặt trùng tên! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4511](../knowledge/comments-qltk/8320/CMT-4511-chinh-net-truc-dong-bo.md) | chỉnh nét trục đồng bộ! | dinh-vi | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4512](../knowledge/comments-qltk/8320/CMT-4512-xem-comment-thang-may-dien-hinh-1a-tang-1.md) | xem comment thang máy điển hình 1A - Tầng 1! | khac | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4513](../knowledge/comments-qltk/8320/CMT-4513-phai-khop-drawing-list.md) | phải khớp drawing list | kich-thuoc | DD | 101 | NT | KTS | ai-giacong | nhap |
+| [CMT-4514](../knowledge/comments-qltk/8320/CMT-4514-xem-comment-thang-may-dien-hinh-1a-tang-1.md) | xem comment thang máy điển hình 1A - Tầng 1! | khac | DD | 102 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4515](../knowledge/comments-qltk/8320/CMT-4515-xem-comment-thang-may-dien-hinh-1a-tang-1.md) | xem comment thang máy điển hình 1A - Tầng 1! | khac | DD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4516](../knowledge/comments-qltk/8320/CMT-4516-muon-dep-thi-duoi-giua-cua-muon-tiet-kiem-thi-duoi.md) | muốn đẹp thì đuổi giữa cửa, muốn tiết kiệm thì đuổi nửa viên! đuổi lưng chừng như này vừa xấu vừa hao gạch! | san, vach | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4517](../knowledge/comments-qltk/8320/CMT-4517-xem-comment-thang-may-dien-hinh-1a-tang-1.md) | xem comment thang máy điển hình 1A - Tầng 1! | khac | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4518](../knowledge/comments-qltk/8320/CMT-4518-truc-dinh-vi-dau.md) | trục định vị đâu? | dinh-vi | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4519](../knowledge/comments-qltk/8320/CMT-4519-tuong-kien-truc-thi-hatch-giong-mb-kien-truc.md) | tường kiến trúc thì hatch giống MB kiến trúc! | hien-trang | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4520](../knowledge/comments-qltk/8320/CMT-4520-tuong-id-de-xuat-xay-moi-thi-doi-ky-hieu-w1.md) | tường ID đề xuất xây mới thì đổi ký hiệu W1 | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4521](../knowledge/comments-qltk/8320/CMT-4521-ve-net-chenh-cote.md) | vẽ nét chênh cote? | san | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4522](../knowledge/comments-qltk/8320/CMT-4522-ve-net-chenh-cote-neu-co.md) | vẽ nét chênh cote (nếu có) | san | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4523](../knowledge/comments-qltk/8320/CMT-4523-vach-kien-truc-dau-roi.md) | vách kiến trúc đâu rồi? | cua, vach | DD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-4524](../knowledge/comments-qltk/8320/CMT-4524-vach-khong-co-o-mb-kien-truc-la-vach-moi-phai-ky-h.md) | vách không có ở MB kiến trúc là vách mới, phải ký hiệu mới! vách kiến trúc bò đi, phải khoanh mây điều chỉnh! | cua, vach | DD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-4525](../knowledge/comments-qltk/8320/CMT-4525-binh-lai-chieu-mo-cua.md) | binh lại chiểu mở cửa! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4526](../knowledge/comments-qltk/8320/CMT-4526-tang-3-16-khu-wc-dien-hinh.md) | TẦNG 3-16_KHU WC ĐIỂN HÌNH | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4527](../knowledge/comments-qltk/8320/CMT-4527-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4528](../knowledge/comments-qltk/8320/CMT-4528-chenh-10mm-khong-can-vat.md) | chênh 10mm không cần vát! | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4529](../knowledge/comments-qltk/8320/CMT-4529-ve-dung-mb-kien-truc-neu-khong-co-dieu-chinh.md) | vẽ đúng MB kiến trúc nếu không có điều chỉnh! | hien-trang | DD | 102 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4530](../knowledge/comments-qltk/8320/CMT-4530-mbbt-wc-tang-3-12-14-16-4-11-13-dau-khong-thay.md) | MBBT WC tầng 3, 12, 14-16, 4-11, 13 đâu? không thấy? | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4531](../knowledge/comments-qltk/8320/CMT-4531-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4532](../knowledge/comments-qltk/8320/CMT-4532-tang-3-16-khu-wc-dien-hinh.md) | TẦNG 3-16_KHU WC ĐIỂN HÌNH | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4533](../knowledge/comments-qltk/8320/CMT-4533-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4534](../knowledge/comments-qltk/8320/CMT-4534-binh-lai-chieu-mo-cua.md) | binh lại chiều mở cửa! | cua | DD | 104.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4535](../knowledge/comments-qltk/8320/CMT-4535-ve-dung-net-chenh-cote.md) | vẽ đúng nét chênh cote! | san | DD | 104.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4536](../knowledge/comments-qltk/8320/CMT-4536-tuong-khac-voi-mb-kien-truc-la-tuong-moi-ky-hieu-m.md) | tường khác với MB kiến trúc là tường mới! ký hiệu mới & khoanh mây điều chỉnh! | hien-trang | DD | 104.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4537](../knowledge/comments-qltk/8320/CMT-4537-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 104.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4538](../knowledge/comments-qltk/8320/CMT-4538-chinh-theo-comment-wc-tang-3-12-14-16-4-11-13.md) | chỉnh theo comment WC tầng 3, 12, 14-16, 4-11, 13 | fur-co-dinh | DD | 104.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4539](../knowledge/comments-qltk/8320/CMT-4539-dim-vach-compact-2-ben-bang-nhau.md) | dim vách compact 2 bên bằng nhau! | fur-co-dinh | DD | 104.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4540](../knowledge/comments-qltk/8320/CMT-4540-50-khong-du-gan-ban-le.md) | 50 không đủ gắn bản lề! | fur-co-dinh, fur-roi | DD | 104.1 | CS | KTS | ai-giacong | nhap |
+| [CMT-4541](../knowledge/comments-qltk/8320/CMT-4541-dim-day-tuong-moi.md) | dim dày tường mới! | khac | DD | 104.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4542](../knowledge/comments-qltk/8320/CMT-4542-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD | 104.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4543](../knowledge/comments-qltk/8320/CMT-4543-chinh-theo-comment-wc-tang-3-12-14-16-4-11-13.md) | chỉnh theo comment WC tầng 3, 12, 14-16, 4-11, 13 | fur-co-dinh | DD | 104.2 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4544](../knowledge/comments-qltk/8320/CMT-4544-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD | 104.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4545](../knowledge/comments-qltk/8320/CMT-4545-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD | 104.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4546](../knowledge/comments-qltk/8320/CMT-4546-chinh-net-vach-dong-bo-dam-len.md) | chỉnh nét vách đồng bộ đậm lên! | fur-co-dinh | DD | 104.3 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4547](../knowledge/comments-qltk/8320/CMT-4547-bo-tri-qua-day-rong-va-dep-ne.md) | bố trí qua đây, rộng và đẹp nè! | khac | DD | 104.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4548](../knowledge/comments-qltk/8320/CMT-4548-binh-cua-wc-nhu-nay-lam-sao-su-dung.md) | binh cửa WC như này làm sao sử dụng? | khac | DD | 104.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4549](../knowledge/comments-qltk/8320/CMT-4549-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD | 104.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4550](../knowledge/comments-qltk/8320/CMT-4550-tl-03-la-gach-600x600.md) | TL-03 là gạch 600x600? | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4551](../knowledge/comments-qltk/8320/CMT-4551-khong-lam-kieu-nay.md) | không làm kiểu này! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4552](../knowledge/comments-qltk/8320/CMT-4552-khong-khop-mb-vach.md) | không khớp MB vách! | kich-thuoc | DD | 201 | NT | KTS | ai-giacong | nhap |
+| [CMT-4553](../knowledge/comments-qltk/8320/CMT-4553-binh-lai-gach-vach.md) | binh lại gạch vách! | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4554](../knowledge/comments-qltk/8320/CMT-4554-khong-thay-mbbt-co-sen-tam-nay.md) | không thấy MBBT có sen tắm này? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4555](../knowledge/comments-qltk/8320/CMT-4555-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4556](../knowledge/comments-qltk/8320/CMT-4556-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4557](../knowledge/comments-qltk/8320/CMT-4557-khong-binh-kieu-nay.md) | không binh kiểu này! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4558](../knowledge/comments-qltk/8320/CMT-4558-chuyen-sa-qua-day.md) | chuyển SA-... qua đây! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4559](../knowledge/comments-qltk/8320/CMT-4559-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4560](../knowledge/comments-qltk/8320/CMT-4560-chinh-khop-tang-voi-drawinglist.md) | chỉnh khớp tầng với drawinglist | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4561](../knowledge/comments-qltk/8320/CMT-4561-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4562](../knowledge/comments-qltk/8320/CMT-4562-tang-17-21-hanh-lang-dien-hinh.md) | TẦNG 17-21_HÀNH LANG ĐIỂN HÌNH | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4563](../knowledge/comments-qltk/8320/CMT-4563-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4564](../knowledge/comments-qltk/8320/CMT-4564-tang-17-21-hanh-lang-dien-hinh.md) | TẦNG 17-21_HÀNH LANG ĐIỂN HÌNH | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4565](../knowledge/comments-qltk/8320/CMT-4565-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4566](../knowledge/comments-qltk/8320/CMT-4566-tang-17-21-hanh-lang-dien-hinh.md) | TẦNG 17-21_HÀNH LANG ĐIỂN HÌNH | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4567](../knowledge/comments-qltk/8320/CMT-4567-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4568](../knowledge/comments-qltk/8320/CMT-4568-tang-17-21-hanh-lang-dien-hinh.md) | TẦNG 17-21_HÀNH LANG ĐIỂN HÌNH | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4569](../knowledge/comments-qltk/8320/CMT-4569-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4570](../knowledge/comments-qltk/8320/CMT-4570-cua-ra-sanh-thang-may-1f.md) | CỬA RA SẢNH THANG MÁY 1F | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4571](../knowledge/comments-qltk/8320/CMT-4571-cua-ra-sanh-thang-may-1f.md) | CỬA RA SẢNH THANG MÁY 1F | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4572](../knowledge/comments-qltk/8320/CMT-4572-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4573](../knowledge/comments-qltk/8320/CMT-4573-tang-17-21-hanh-lang-dien-hinh.md) | TẦNG 17-21_HÀNH LANG ĐIỂN HÌNH | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4574](../knowledge/comments-qltk/8320/CMT-4574-chinh-theo-may-tang-kia.md) | chỉnh theo mấy tầng kia! | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4575](../knowledge/comments-qltk/8320/CMT-4575-chenh-cote.md) | chênh cote? | san | DD | 101.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4576](../knowledge/comments-qltk/8320/CMT-4576-duoi-giua-cua.md) | đuổi giữa cửa! | san, vach | DD | 102.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4577](../knowledge/comments-qltk/8320/CMT-4577-kiem-tra-kich-thuoc-gach-lat-san-gach-op-vach-wc.md) | kiểm tra kích thước gạch lát sàn, gạch ốp vách WC? | san, vach | DD | 102.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4578](../knowledge/comments-qltk/8320/CMT-4578-net-vach-dam-len.md) | nét vách đậm lên! | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4579](../knowledge/comments-qltk/8320/CMT-4579-lo-giay-khong-de-sau-lung.md) | lô giấy không để sau lưng! | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4580](../knowledge/comments-qltk/8320/CMT-4580-op-gach.md) | ốp gạch! | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4581](../knowledge/comments-qltk/8320/CMT-4581-kiem-tra-kich-thuoc-gach-tl-03-600x600-chinh-ron-d.md) | kiểm tra kích thước gạch TL-03=600x600? chỉnh ron đuổi vách theo ron đuổi sàn! | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4582](../knowledge/comments-qltk/8320/CMT-4582-chinh-cac-ky-hieu-mat-dung-vach-dung-de-trung-lap.md) | chỉnh các ký hiệu Mặt đứng vách, đừng để trùng lặp! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4583](../knowledge/comments-qltk/8320/CMT-4583-binh-lai-kich-thuoc-chan-van.md) | binh lại kích thước chẵn ván! | khac | DD | 101.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4584](../knowledge/comments-qltk/8320/CMT-4584-binh-lai-theo-kich-thuoc-chinh-mb.md) | binh lại theo kích thước chỉnh MB! | khac | DD | 101.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4585](../knowledge/comments-qltk/8320/CMT-4585-binh-them-tu-de-do-mat-ban.md) | binh thêm tủ để đỡ mặt bàn! | khac | DD | 101.2 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4586](../knowledge/comments-qltk/8320/CMT-4586-canh-lon-khong-mo-noi.md) | cánh lớn, không mở nổi! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4587](../knowledge/comments-qltk/8320/CMT-4587-can-tran-khong-mo-canh-duoc.md) | cấn trần, không mở cánh được! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4588](../knowledge/comments-qltk/8320/CMT-4588-binh-module-khong-binh-nhu-nay-duoc.md) | binh module, không binh như này được! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
@@ -1837,16 +1837,16 @@ Tổng: **7035** bản ghi.
 | [CMT-4593](../knowledge/comments-qltk/8320/CMT-4593-loi-hatch.md) | lỗi hatch | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-4594](../knowledge/comments-qltk/8320/CMT-4594-binh-lai-module.md) | binh lại module! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4595](../knowledge/comments-qltk/8320/CMT-4595-trong-day-dung-cai-gi-sao-khong-mo-canh-nho-o-giua.md) | trong đây đựng cái gì? sao không mở cánh nhỏ ở giữa thôi, fix 2 bên? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4596](../knowledge/comments-qltk/8320/CMT-4596-vong-tron-gi-vay.md) | vòng tròn gì vậy? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4597](../knowledge/comments-qltk/8320/CMT-4597-co-mo-canh-duoc-khong-neu-khong-thi-lam-guong-sat.md) | có mờ cánh được không? nếu không thì làm gương sát tường! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4598](../knowledge/comments-qltk/8320/CMT-4598-vat-nhu-nay-thi-khong-lam-canh-tu-duoc.md) | vát như này thì không làm cánh tủ được! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4599](../knowledge/comments-qltk/8320/CMT-4599-lay-kich-thuoc-theo-ghe-8361-da-kiem.md) | lấy kích thước theo ghế 8361 đã kiểm! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
+| [CMT-4596](../knowledge/comments-qltk/8320/CMT-4596-vong-tron-gi-vay.md) | vòng tròn gì vậy? | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4597](../knowledge/comments-qltk/8320/CMT-4597-co-mo-canh-duoc-khong-neu-khong-thi-lam-guong-sat.md) | có mờ cánh được không? nếu không thì làm gương sát tường! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4598](../knowledge/comments-qltk/8320/CMT-4598-vat-nhu-nay-thi-khong-lam-canh-tu-duoc.md) | vát như này thì không làm cánh tủ được! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4599](../knowledge/comments-qltk/8320/CMT-4599-lay-kich-thuoc-theo-ghe-8361-da-kiem.md) | lấy kích thước theo ghế 8361 đã kiểm! | fur-co-dinh, fur-roi | DD | 102 | LR | KTS | ai-y-do | nhap |
 | [CMT-4600](../knowledge/comments-qltk/8320/CMT-4600-2-dau-giong-nhau.md) | 2 đầu giống nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4601](../knowledge/comments-qltk/8320/CMT-4601-co-day-le-nhu-dau-kia.md) | có dây lé như đầu kia! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4602](../knowledge/comments-qltk/8320/CMT-4602-de-nem-vuong.md) | để nệm vuông! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-4603](../knowledge/comments-qltk/8320/CMT-4603-chinh-tuong-tu-lf-103a.md) | chỉnh tương tự LF-103a! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4604](../knowledge/comments-qltk/8320/CMT-4604-nem-lung-thang-khong-vat-huong-nay.md) | nệm lưng thẳng, không vát hướng này! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-4605](../knowledge/comments-qltk/8320/CMT-4605-mb-md-dau-co-tam-nay.md) | MB/MĐ đâu có tấm này? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4604](../knowledge/comments-qltk/8320/CMT-4604-nem-lung-thang-khong-vat-huong-nay.md) | nệm lưng thẳng, không vát hướng này! | fur-co-dinh, fur-roi | DD | 104 | LR | KTS | ai-y-do | nhap |
+| [CMT-4605](../knowledge/comments-qltk/8320/CMT-4605-mb-md-dau-co-tam-nay.md) | MB/MĐ đâu có tấm này? | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4606](../knowledge/comments-qltk/8320/CMT-4606-van-nhua-son.md) | VÁN NHỰA SƠN | fur-co-dinh, wc, vat-lieu | DD |  | CS | KTS | ai-vatlieu | nhap |
 | [CMT-4607](../knowledge/comments-qltk/8320/CMT-4607-quy-ve-cung-module-khop-voi-mb-layout-kiem-tra-cac.md) | quy về cùng module, khớp với MB layout! kiểm tra các cao độ với 3D? | khac | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-4608](../knowledge/comments-qltk/8320/CMT-4608-net-gi.md) | nét gì? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
@@ -2251,7 +2251,7 @@ Tổng: **7035** bản ghi.
 | [CMT-2041](../knowledge/comments-qltk/8332/CMT-2041-cao-do-hoan-thien.md) | cao độ? hoàn thiện? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2095](../knowledge/comments-qltk/8332/CMT-2095-bo-nay-chi-co-14-ban-ve.md) | bộ này chỉ có 14 bản vẽ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2096](../knowledge/comments-qltk/8332/CMT-2096-can-mat-dung-thay-vach-nay.md) | cần mặt đứng thấy vách này? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2097](../knowledge/comments-qltk/8332/CMT-2097-hatch-lai-van-go-doc-tam-san.md) | hatch lại vân gỗ dọc tấm sàn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2097](../knowledge/comments-qltk/8332/CMT-2097-hatch-lai-van-go-doc-tam-san.md) | hatch lại vân gỗ dọc tấm sàn! | san, vach | DD | 020 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-2098](../knowledge/comments-qltk/8332/CMT-2098-sofa-nay-sao-kich-thuoc-lon-qua.md) | sofa này sao kích thước lớn quá! | fur-roi, fur-co-dinh | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2099](../knowledge/comments-qltk/8332/CMT-2099-qua-kho-van-phai-co-ron-noi.md) | quá khổ ván, phải có ron nối! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-2100](../knowledge/comments-qltk/8332/CMT-2100-thieu-thanh-khung-do-di-ngang-qua.md) | thiếu thanh khung đố đi ngang qua! | cua | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
@@ -2572,28 +2572,28 @@ Tổng: **7035** bản ghi.
 | [CMT-5991](../knowledge/comments-qltk/8332/CMT-5991-ve-den-het-vach-loi-di.md) | vẽ đến hết vách lối đi! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-5992](../knowledge/comments-qltk/8332/CMT-5992-qua-kho-laminate-chinh-lai-tren-mb-kich-thuoc-vach.md) | quá khổ laminate, chỉnh lại trên MB kích thước vách! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-5993](../knowledge/comments-qltk/8332/CMT-5993-vach-kinh-cach-am-phai-chia-hop-vi-la-kinh-2-lop.md) | vách kính cách âm, phải chia hộp vì là kính 2 lớp! | vach | DD |  | LR | KTS | ai-vatlieu | nhap |
-| [CMT-1166](../knowledge/comments-qltk/8348/CMT-1166-kiem-tra-ten-chuc-nang-phong.md) | kiểm tra tên chức năng phòng? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1167](../knowledge/comments-qltk/8348/CMT-1167-bo-sung-vien-cho-tat-ca-ban-ve.md) | bổ sung viền cho tất cả bản vẽ | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1168](../knowledge/comments-qltk/8348/CMT-1168-dong-bo-hien-trang-hien-hua-hoac-kien-truc.md) | đồng bộ: hiện trạng/hiện hữa hoặc kiến trúc! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1169](../knowledge/comments-qltk/8348/CMT-1169-bo-sung-vien-cho-tat-ca-ban-ve.md) | bổ sung viền cho tất cả bản vẽ | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1170](../knowledge/comments-qltk/8348/CMT-1170-phong-thay-do.md) | - PHÒNG THAY ĐỒ | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1171](../knowledge/comments-qltk/8348/CMT-1171-su-dung-tieng-anh-hay-tieng-viet-dung-co-lan-lon-g.md) | Sử dụng tiếng Anh hay tiếng Việt? đừng có lẫn lộn! Ghi tiếng Việt cho chắc ăn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1172](../knowledge/comments-qltk/8348/CMT-1172-thieu-dim.md) | thiếu dim | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-1173](../knowledge/comments-qltk/8348/CMT-1173-guong-soi-nay-phai-gan-lien-voi-fur-khong-trien-kh.md) | gương soi này phải gắn liền với fur, không triển khai bên fitout được! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1174](../knowledge/comments-qltk/8348/CMT-1174-guong-soi-phai-tinh-la-fur-fit.md) | gương soi phải tính là fur fit! | fur-roi, fur-co-dinh | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1175](../knowledge/comments-qltk/8348/CMT-1175-khong-hatch-cheo-gay-nham-lan.md) | không hatch chéo gây nhầm lẫn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1176](../knowledge/comments-qltk/8348/CMT-1176-khong-khop.md) | không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-1177](../knowledge/comments-qltk/8348/CMT-1177-thu-pham-vi-gon-lai-nhu-cac-mb-kia.md) | thu phạm vi gọn lại như các MB kia! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1178](../knowledge/comments-qltk/8348/CMT-1178-hatch-dong-bo.md) | hatch đồng bộ | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1179](../knowledge/comments-qltk/8348/CMT-1179-thieu-mat-bang-dinh-vi.md) | thiếu mặt bằng định vị | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1180](../knowledge/comments-qltk/8348/CMT-1180-khong-co-gi-dac-biet-khong-can-ve-de-trien-khai-fu.md) | không có gì đặc biệt không cần vẽ, để triển khai fur! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1181](../knowledge/comments-qltk/8348/CMT-1181-chang-the-hieu-noi-muon-the-hien-cai-gi.md) | chẳng thể hiểu nổi muốn thể hiện cái gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1182](../knowledge/comments-qltk/8348/CMT-1182-phai-co-mbdv-thi-moi-biet-ve-md-o-dau.md) | phải có MBĐV thì mới biết vẽ MĐ ở đâu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1183](../knowledge/comments-qltk/8348/CMT-1183-ron-duoi-gach.md) | ron đuổi gạch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1184](../knowledge/comments-qltk/8348/CMT-1184-op-vach-khong-phai-lat-san.md) | ốp vách không phải lát sàn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1185](../knowledge/comments-qltk/8348/CMT-1185-kiem-tra-vat-lieu.md) | kiểm tra vật liệu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1186](../knowledge/comments-qltk/8348/CMT-1186-ty-le-3d-nay-tu-phai-cao-den-2100.md) | tỷ lệ 3D này, tủ phải cao đến 2100! | khac | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-1187](../knowledge/comments-qltk/8348/CMT-1187-ve-canh-cua-tu-gi-ky.md) | vẽ cánh cửa tủ gì kỳ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1166](../knowledge/comments-qltk/8348/CMT-1166-kiem-tra-ten-chuc-nang-phong.md) | kiểm tra tên chức năng phòng? | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1167](../knowledge/comments-qltk/8348/CMT-1167-bo-sung-vien-cho-tat-ca-ban-ve.md) | bổ sung viền cho tất cả bản vẽ | khac | DD | 102.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1168](../knowledge/comments-qltk/8348/CMT-1168-dong-bo-hien-trang-hien-hua-hoac-kien-truc.md) | đồng bộ: hiện trạng/hiện hữa hoặc kiến trúc! | hien-trang | DD | 102.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1169](../knowledge/comments-qltk/8348/CMT-1169-bo-sung-vien-cho-tat-ca-ban-ve.md) | bổ sung viền cho tất cả bản vẽ | khac | DD | 102.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1170](../knowledge/comments-qltk/8348/CMT-1170-phong-thay-do.md) | - PHÒNG THAY ĐỒ | khac | DD | 102.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1171](../knowledge/comments-qltk/8348/CMT-1171-su-dung-tieng-anh-hay-tieng-viet-dung-co-lan-lon-g.md) | Sử dụng tiếng Anh hay tiếng Việt? đừng có lẫn lộn! Ghi tiếng Việt cho chắc ăn! | khac | DD | 102.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1172](../knowledge/comments-qltk/8348/CMT-1172-thieu-dim.md) | thiếu dim | kich-thuoc | DD | 103.2 | CS | KTV | ai-giacong | nhap |
+| [CMT-1173](../knowledge/comments-qltk/8348/CMT-1173-guong-soi-nay-phai-gan-lien-voi-fur-khong-trien-kh.md) | gương soi này phải gắn liền với fur, không triển khai bên fitout được! | khac | DD | 103.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1174](../knowledge/comments-qltk/8348/CMT-1174-guong-soi-phai-tinh-la-fur-fit.md) | gương soi phải tính là fur fit! | fur-roi, fur-co-dinh | DD | 106.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1175](../knowledge/comments-qltk/8348/CMT-1175-khong-hatch-cheo-gay-nham-lan.md) | không hatch chéo gây nhầm lẫn! | san, vach | DD | 107.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1176](../knowledge/comments-qltk/8348/CMT-1176-khong-khop.md) | không khớp! | kich-thuoc | DD | 107.1 | NT | KTS | ai-giacong | nhap |
+| [CMT-1177](../knowledge/comments-qltk/8348/CMT-1177-thu-pham-vi-gon-lai-nhu-cac-mb-kia.md) | thu phạm vi gọn lại như các MB kia! | khac | DD | 107.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1178](../knowledge/comments-qltk/8348/CMT-1178-hatch-dong-bo.md) | hatch đồng bộ | fur-co-dinh | DD | 111 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1179](../knowledge/comments-qltk/8348/CMT-1179-thieu-mat-bang-dinh-vi.md) | thiếu mặt bằng định vị | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1180](../knowledge/comments-qltk/8348/CMT-1180-khong-co-gi-dac-biet-khong-can-ve-de-trien-khai-fu.md) | không có gì đặc biệt không cần vẽ, để triển khai fur! | khac | DD | 111 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1181](../knowledge/comments-qltk/8348/CMT-1181-chang-the-hieu-noi-muon-the-hien-cai-gi.md) | chẳng thể hiểu nổi muốn thể hiện cái gì? | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1182](../knowledge/comments-qltk/8348/CMT-1182-phai-co-mbdv-thi-moi-biet-ve-md-o-dau.md) | phải có MBĐV thì mới biết vẽ MĐ ở đâu! | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1183](../knowledge/comments-qltk/8348/CMT-1183-ron-duoi-gach.md) | ron đuổi gạch! | san, vach | DD | 111 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1184](../knowledge/comments-qltk/8348/CMT-1184-op-vach-khong-phai-lat-san.md) | ốp vách không phải lát sàn! | san, vach | DD | 111 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1185](../knowledge/comments-qltk/8348/CMT-1185-kiem-tra-vat-lieu.md) | kiểm tra vật liệu! | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1186](../knowledge/comments-qltk/8348/CMT-1186-ty-le-3d-nay-tu-phai-cao-den-2100.md) | tỷ lệ 3D này, tủ phải cao đến 2100! | khac | DD | 111 | LR | KTS | ai-y-do | nhap |
+| [CMT-1187](../knowledge/comments-qltk/8348/CMT-1187-ve-canh-cua-tu-gi-ky.md) | vẽ cánh cửa tủ gì kỳ! | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3006](../knowledge/comments-qltk/8348/CMT-3006-sf-01-tran-tha-600x600.md) | SF-01 TRẦN THẢ 600X600 | khac | SD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3007](../knowledge/comments-qltk/8348/CMT-3007-mt-01-sat-son-tinh-dien.md) | MT-01 Sắt sơn tĩnh điện | khac | SD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3008](../knowledge/comments-qltk/8348/CMT-3008-st-01-da-quartz.md) | ST-01 Đá QUARTZ | khac | SD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -2607,31 +2607,31 @@ Tổng: **7035** bản ghi.
 | [CMT-3016](../knowledge/comments-qltk/8348/CMT-3016-gl-01a-kinh-cach-am.md) | GL-01a Kính cách âm | vach | SD |  | LR | KTS | ai-vatlieu | nhap |
 | [CMT-3017](../knowledge/comments-qltk/8348/CMT-3017-gl-01-kinh-trong.md) | GL-01 Kính trong | san, vach | SD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-3018](../knowledge/comments-qltk/8348/CMT-3018-st-01-da-marble.md) | ST-01 Đá Marble | khac | SD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5617](../knowledge/comments-qltk/8348/CMT-5617-kiem-tra-thua-2-ban-ve.md) | kiểm tra: thừa 2 bản vẽ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5618](../knowledge/comments-qltk/8348/CMT-5618-neu-tach-rieng-hang-muc.md) | nếu tách riêng hạng mục! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5619](../knowledge/comments-qltk/8348/CMT-5619-dieu-chinh-cac-vi-tri-trien-khai-giong-cac-mat-ban.md) | điều chỉnh các vị trí triển khai giống các mặt bằng bên dưới | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5620](../knowledge/comments-qltk/8348/CMT-5620-bo-sung-du-ma-so-cua-neu-cua-kien-truc-khong-lam-t.md) | bổ sung đủ mã số cửa! nếu cửa kiến trúc không làm thì ghi ID-00 hoặc ghi chú cửa chờ thông tin! | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5621](../knowledge/comments-qltk/8348/CMT-5621-dieu-chinh-cac-vi-tri-trien-khai-giong-cac-mat-ban.md) | điều chỉnh các vị trí triển khai giống các mặt bằng bên dưới | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5622](../knowledge/comments-qltk/8348/CMT-5622-doi-hatch-khong-hatch-cheo-hatch-cheo-se-trung-nhi.md) | đổi hatch, không hatch chéo! hatch chéo sẽ trùng nhiều ký hiệu khác! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5623](../knowledge/comments-qltk/8348/CMT-5623-vach-kinh-cach-am.md) | VÀCH KÍNH CÁCH ÂM | vach | DD |  | LR | KTS | ai-vatlieu | nhap |
-| [CMT-5624](../knowledge/comments-qltk/8348/CMT-5624-tham-tam-600x600.md) | thảm tấm 600x600 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5625](../knowledge/comments-qltk/8348/CMT-5625-them-da-ngach-cua-va-nep-o-cac-vi-tri-da-giao-voi.md) | thêm đá ngạch cửa và nẹp ở các vị trí đá giao với thảm | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5626](../knowledge/comments-qltk/8348/CMT-5626-ko-co-da-ngach-cua-giua-tham-voi-tham.md) | ko có đá ngạch cửa giữa thảm với thảm | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5627](../knowledge/comments-qltk/8348/CMT-5627-doi-hatch-khong-hatch-cheo-hatch-cheo-se-trung-nhi.md) | đổi hatch, không hatch chéo! hatch chéo sẽ trùng nhiều ký hiệu khác! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5628](../knowledge/comments-qltk/8348/CMT-5628-ban-lam-viec-qua-lon-so-voi-3d.md) | bàn làm việc quá lớn so với 3D! | khac | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5629](../knowledge/comments-qltk/8348/CMT-5629-ty-le-ban-sofa-ve-qua-lon.md) | tỷ lệ bàn, sofa vẽ quá lớn! | fur-roi, fur-co-dinh | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5630](../knowledge/comments-qltk/8348/CMT-5630-tv-75-inch.md) | TV 75 INCH | dien, fur-co-dinh, vach | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5631](../knowledge/comments-qltk/8348/CMT-5631-ghe-khach.md) | GHẾ KHÁCH | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5632](../knowledge/comments-qltk/8348/CMT-5632-kiem-tra-da-dat-ten-fur-trong-spec-chua.md) | kiểm tra: đã đặt tên fur trong Spec chưa? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5633](../knowledge/comments-qltk/8348/CMT-5633-kiem-tra-kich-thuoc-vat-dung-o-phong-nay.md) | kiểm tra kích thước vật dụng ở phòng này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5634](../knowledge/comments-qltk/8348/CMT-5634-kiem-tra-cong-nang-tu-sau-qua-dung-gi.md) | kiểm tra công năng? tủ sâu quá, đựng gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5635](../knowledge/comments-qltk/8348/CMT-5635-tranh-giu-ban-se-dep-hon.md) | tranh giữ bàn sẽ đẹp hơn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5636](../knowledge/comments-qltk/8348/CMT-5636-doi-hatch-khong-hatch-cheo-hatch-cheo-se-trung-nhi.md) | đổi hatch, không hatch chéo! hatch chéo sẽ trùng nhiều ký hiệu khác! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5637](../knowledge/comments-qltk/8348/CMT-5637-to-xam-cac-phan-chua-trien-khai.md) | tô xám các phần chưa triển khai | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5638](../knowledge/comments-qltk/8348/CMT-5638-chinh-can-doi-voi-ban.md) | chỉnh cân đối với bàn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5639](../knowledge/comments-qltk/8348/CMT-5639-do-ngang-hoac-chi-vien-cua.md) | đố ngang hoặc chỉ viền cửa! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5640](../knowledge/comments-qltk/8348/CMT-5640-viet-bang-thi-la-kinh-son.md) | viết bảng thì là kính sơn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5641](../knowledge/comments-qltk/8348/CMT-5641-vach-kinh-cach-am.md) | VÀCH KÍNH CÁCH ÂM | vach | DD |  | LR | KTS | ai-vatlieu | nhap |
+| [CMT-5617](../knowledge/comments-qltk/8348/CMT-5617-kiem-tra-thua-2-ban-ve.md) | kiểm tra: thừa 2 bản vẽ! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5618](../knowledge/comments-qltk/8348/CMT-5618-neu-tach-rieng-hang-muc.md) | nếu tách riêng hạng mục! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5619](../knowledge/comments-qltk/8348/CMT-5619-dieu-chinh-cac-vi-tri-trien-khai-giong-cac-mat-ban.md) | điều chỉnh các vị trí triển khai giống các mặt bằng bên dưới | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5620](../knowledge/comments-qltk/8348/CMT-5620-bo-sung-du-ma-so-cua-neu-cua-kien-truc-khong-lam-t.md) | bổ sung đủ mã số cửa! nếu cửa kiến trúc không làm thì ghi ID-00 hoặc ghi chú cửa chờ thông tin! | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-5621](../knowledge/comments-qltk/8348/CMT-5621-dieu-chinh-cac-vi-tri-trien-khai-giong-cac-mat-ban.md) | điều chỉnh các vị trí triển khai giống các mặt bằng bên dưới | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5622](../knowledge/comments-qltk/8348/CMT-5622-doi-hatch-khong-hatch-cheo-hatch-cheo-se-trung-nhi.md) | đổi hatch, không hatch chéo! hatch chéo sẽ trùng nhiều ký hiệu khác! | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5623](../knowledge/comments-qltk/8348/CMT-5623-vach-kinh-cach-am.md) | VÀCH KÍNH CÁCH ÂM | vach | DD | 104 | LR | KTS | ai-vatlieu | nhap |
+| [CMT-5624](../knowledge/comments-qltk/8348/CMT-5624-tham-tam-600x600.md) | thảm tấm 600x600 | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5625](../knowledge/comments-qltk/8348/CMT-5625-them-da-ngach-cua-va-nep-o-cac-vi-tri-da-giao-voi.md) | thêm đá ngạch cửa và nẹp ở các vị trí đá giao với thảm | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5626](../knowledge/comments-qltk/8348/CMT-5626-ko-co-da-ngach-cua-giua-tham-voi-tham.md) | ko có đá ngạch cửa giữa thảm với thảm | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5627](../knowledge/comments-qltk/8348/CMT-5627-doi-hatch-khong-hatch-cheo-hatch-cheo-se-trung-nhi.md) | đổi hatch, không hatch chéo! hatch chéo sẽ trùng nhiều ký hiệu khác! | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5628](../knowledge/comments-qltk/8348/CMT-5628-ban-lam-viec-qua-lon-so-voi-3d.md) | bàn làm việc quá lớn so với 3D! | khac | DD | 107 | LR | KTS | ai-y-do | nhap |
+| [CMT-5629](../knowledge/comments-qltk/8348/CMT-5629-ty-le-ban-sofa-ve-qua-lon.md) | tỷ lệ bàn, sofa vẽ quá lớn! | fur-roi, fur-co-dinh | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5630](../knowledge/comments-qltk/8348/CMT-5630-tv-75-inch.md) | TV 75 INCH | dien, fur-co-dinh, vach | DD | 107 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5631](../knowledge/comments-qltk/8348/CMT-5631-ghe-khach.md) | GHẾ KHÁCH | fur-co-dinh, fur-roi | DD | 107 | LR | KTS | ai-y-do | nhap |
+| [CMT-5632](../knowledge/comments-qltk/8348/CMT-5632-kiem-tra-da-dat-ten-fur-trong-spec-chua.md) | kiểm tra: đã đặt tên fur trong Spec chưa? | vat-lieu, ky-hieu-quy-uoc | DD | 107 | CS | KTV | luat-cung | nhap |
+| [CMT-5633](../knowledge/comments-qltk/8348/CMT-5633-kiem-tra-kich-thuoc-vat-dung-o-phong-nay.md) | kiểm tra kích thước vật dụng ở phòng này! | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5634](../knowledge/comments-qltk/8348/CMT-5634-kiem-tra-cong-nang-tu-sau-qua-dung-gi.md) | kiểm tra công năng? tủ sâu quá, đựng gì? | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5635](../knowledge/comments-qltk/8348/CMT-5635-tranh-giu-ban-se-dep-hon.md) | tranh giữ bàn sẽ đẹp hơn! | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5636](../knowledge/comments-qltk/8348/CMT-5636-doi-hatch-khong-hatch-cheo-hatch-cheo-se-trung-nhi.md) | đổi hatch, không hatch chéo! hatch chéo sẽ trùng nhiều ký hiệu khác! | san, vach | DD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5637](../knowledge/comments-qltk/8348/CMT-5637-to-xam-cac-phan-chua-trien-khai.md) | tô xám các phần chưa triển khai | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5638](../knowledge/comments-qltk/8348/CMT-5638-chinh-can-doi-voi-ban.md) | chỉnh cân đối với bàn! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5639](../knowledge/comments-qltk/8348/CMT-5639-do-ngang-hoac-chi-vien-cua.md) | đố ngang hoặc chỉ viền cửa! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5640](../knowledge/comments-qltk/8348/CMT-5640-viet-bang-thi-la-kinh-son.md) | viết bảng thì là kính sơn! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5641](../knowledge/comments-qltk/8348/CMT-5641-vach-kinh-cach-am.md) | VÀCH KÍNH CÁCH ÂM | vach | DD | 201 | LR | KTS | ai-vatlieu | nhap |
 | [CMT-5642](../knowledge/comments-qltk/8348/CMT-5642-bo-sung-ghi-chu-sa-lm.md) | bổ sung ghi chú SA?; LM? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
 | [CMT-5643](../knowledge/comments-qltk/8348/CMT-5643-chia-them-tam-dung-de-giang-tu.md) | chia thêm tấm đứng để giằng tủ! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-5644](../knowledge/comments-qltk/8348/CMT-5644-cao-bang-dau-bang-viet.md) | cao bằng đầu bảng viết! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -2666,64 +2666,64 @@ Tổng: **7035** bản ghi.
 | [CMT-5673](../knowledge/comments-qltk/8348/CMT-5673-ban-phu-cao-600-650.md) | bàn phụ cao 600~650 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5674](../knowledge/comments-qltk/8348/CMT-5674-chinh-size-chu-de-xuong-dong-hop-ly.md) | chỉnh size chữ để xuống dòng hợp lý! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5675](../knowledge/comments-qltk/8348/CMT-5675-trong-ho-so-co-tang-1.md) | trong hồ sơ có tầng 1? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5676](../knowledge/comments-qltk/8348/CMT-5676-chi-co-33-ban-ve.md) | Chỉ có 33 bản vẽ? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5677](../knowledge/comments-qltk/8348/CMT-5677-thieu-so-12-13-16.md) | thiếu số: 12, 13, 16? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5678](../knowledge/comments-qltk/8348/CMT-5678-lien-quan-gi-toi-khu-van-phong-tren-mb-dinh-vi-kho.md) | liên quan gì tới khu văn phòng trên MB định vị không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5679](../knowledge/comments-qltk/8348/CMT-5679-o-dau-co-ten-nay.md) | ở đâu có tên này? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5680](../knowledge/comments-qltk/8348/CMT-5680-o-dau-ra-ten-nay.md) | ở đâu ra tên này? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5681](../knowledge/comments-qltk/8348/CMT-5681-tang-1-van-phong.md) | TẦNG 1 - VĂN PHÒNG? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5682](../knowledge/comments-qltk/8348/CMT-5682-phai-khop-ten-voi-mbdv.md) | phải khớp tên với MBĐV! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5683](../knowledge/comments-qltk/8348/CMT-5683-co-net-gi-nam-trong-tuong.md) | có nét gì nằm trong tường? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5684](../knowledge/comments-qltk/8348/CMT-5684-thieu-ghi-chu-ca-01-ca-02.md) | thiếu ghi chú CA-01; CA-02? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5685](../knowledge/comments-qltk/8348/CMT-5685-tang-1-van-phong.md) | TẦNG 1 - VĂN PHÒNG? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5686](../knowledge/comments-qltk/8348/CMT-5686-vach-san-tran.md) | VÁCH, SÀN, TRẦN | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5687](../knowledge/comments-qltk/8348/CMT-5687-nhich-len-dong-bo-voi-cac-mb-kia.md) | nhích lên, đồng bộ với các MB kia! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5688](../knowledge/comments-qltk/8348/CMT-5688-tang-1-van-phong.md) | TẦNG 1 - VĂN PHÒNG? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5689](../knowledge/comments-qltk/8348/CMT-5689-mat-bang-bo-tri-dau-chuc-nang-khu-nay-la-gi.md) | Mặt bằng bố trí đâu? Chức năng khu này là gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5690](../knowledge/comments-qltk/8348/CMT-5690-mat-bang-vach-cua-san-tran.md) | MẶT BẰNG VÁCH - CỬA - SÀN - TRẦN | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5691](../knowledge/comments-qltk/8348/CMT-5691-thieu-ghi-chu-ca-01.md) | thiếu ghi chú CA-01? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5692](../knowledge/comments-qltk/8348/CMT-5692-doi-duoi.md) | dời đuổi! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5693](../knowledge/comments-qltk/8348/CMT-5693-dong-bo-the-hien.md) | đồng bộ thể hiện! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5694](../knowledge/comments-qltk/8348/CMT-5694-sao-vach-hatch-khac-nhau.md) | sao vách hatch khác nhau? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5695](../knowledge/comments-qltk/8348/CMT-5695-c4-la-tran-mdf-lam-sao-son-nuoc-mdf-la-phai-tinh-n.md) | C4 là trần MDF làm sao sơn nước? MDF là phải tính nối ván quá khổ! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5696](../knowledge/comments-qltk/8348/CMT-5696-mb-dinh-vi-tren-tong-mat-bang-dau.md) | MB định vị trên Tổng mặt bằng đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5697](../knowledge/comments-qltk/8348/CMT-5697-phai-co-1-mb-kien-truc-de-de-xuat-thao-do-ban-ve-m.md) | phải có 1 MB kiến trúc để đề xuât tháo dỡ! bản vẽ MB vách/cửa là đã không còn tường vách này nữa! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5698](../knowledge/comments-qltk/8348/CMT-5698-bo-cuc-2-mb-vao-chung-1-ban-ve-giam-ban-ve.md) | bố cục 2 MB vào chung 1 bản vẽ! giảm bản vẽ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5699](../knowledge/comments-qltk/8348/CMT-5699-de-o-mb-kien-truc.md) | để ở MB kiến trúc! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5700](../knowledge/comments-qltk/8348/CMT-5700-gop-ban-ve.md) | gộp bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5701](../knowledge/comments-qltk/8348/CMT-5701-tach-rieng-lam-chi.md) | tách riêng làm chi! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5702](../knowledge/comments-qltk/8348/CMT-5702-gach-1200x600.md) | gạch 1200x600? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5703](../knowledge/comments-qltk/8348/CMT-5703-sao-khong-giong-nhau.md) | sao không giống nhau? | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5704](../knowledge/comments-qltk/8348/CMT-5704-sao-khong-sat-tuong.md) | sao không sát tường? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5705](../knowledge/comments-qltk/8348/CMT-5705-gop-ban-ve.md) | gộp bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5706](../knowledge/comments-qltk/8348/CMT-5706-doi-ten-chuyen-hinh-nay-bo-cuc-len-tren-de-a3-a4-a.md) | đổi tên chuyển hình này bố cục lên trên! để A3, A4, A5 liền với nhau! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5707](../knowledge/comments-qltk/8348/CMT-5707-sao-vach-nay-ky-hieu-khac-vay.md) | sao vách này ký hiệu khác vậy? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5708](../knowledge/comments-qltk/8348/CMT-5708-tran-mdf-thi-phai-noi-van-qua-kho-va-khong-son-nuo.md) | trần MDF thì phải nối ván quá khổ và không sơn nước! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5709](../knowledge/comments-qltk/8348/CMT-5709-chinh-theo-comment-tang-1.md) | chỉnh theo comment tầng 1! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5710](../knowledge/comments-qltk/8348/CMT-5710-tang-2-khu-sanh-thanh-may.md) | TẦNG 2 - KHU SẢNH THANH MÁY | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5711](../knowledge/comments-qltk/8348/CMT-5711-tang-2-khu-sanh-thanh-may.md) | TẦNG 2 - KHU SẢNH THANH MÁY | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5712](../knowledge/comments-qltk/8348/CMT-5712-tang-2-khu-hanh-lang.md) | TẦNG 2 - KHU HÀNH LANG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5713](../knowledge/comments-qltk/8348/CMT-5713-thieu-ghi-chu-cua.md) | thiếu ghi chú cửa? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5714](../knowledge/comments-qltk/8348/CMT-5714-tang-2-khu-hanh-lang.md) | TẦNG 2 - KHU HÀNH LANG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5715](../knowledge/comments-qltk/8348/CMT-5715-thieu-hoan-thien-san-thieu-ghi-chu.md) | thiếu hoàn thiện sàn? thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5716](../knowledge/comments-qltk/8348/CMT-5716-tang-2-khu-hanh-lang.md) | TẦNG 2 - KHU HÀNH LANG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5717](../knowledge/comments-qltk/8348/CMT-5717-tang-2-khu-wc.md) | TẦNG 2 - KHU WC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5718](../knowledge/comments-qltk/8348/CMT-5718-binh-lai-cua-vao.md) | binh lại cửa vào | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5719](../knowledge/comments-qltk/8348/CMT-5719-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5720](../knowledge/comments-qltk/8348/CMT-5720-do-doc-vao-phia-trong.md) | đổ dốc vào phía trong! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5721](../knowledge/comments-qltk/8348/CMT-5721-pheu-san.md) | phễu sàn? | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5722](../knowledge/comments-qltk/8348/CMT-5722-sai-ma-gach.md) | sai mã gạch? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5723](../knowledge/comments-qltk/8348/CMT-5723-tang-2-khu-wc.md) | TẦNG 2 - KHU WC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5724](../knowledge/comments-qltk/8348/CMT-5724-tang-2-khu-wc.md) | TẦNG 2 - KHU WC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5725](../knowledge/comments-qltk/8348/CMT-5725-dim-dinh-vi.md) | dim định vị? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5726](../knowledge/comments-qltk/8348/CMT-5726-lo-giay-khong-de-sau-lung.md) | lô giấy không để sau lưng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5727](../knowledge/comments-qltk/8348/CMT-5727-kho-su-dung-doi-vao-trong-hoac-giam-con-3.md) | khó sử dụng, dời vào trong hoặc giảm còn 3 | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5728](../knowledge/comments-qltk/8348/CMT-5728-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5729](../knowledge/comments-qltk/8348/CMT-5729-tang-2-khu-wc.md) | TẦNG 2 - KHU WC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5730](../knowledge/comments-qltk/8348/CMT-5730-tang-2-khu-wc.md) | TẦNG 2 - KHU WC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5731](../knowledge/comments-qltk/8348/CMT-5731-mat-bang-dinh-vi.md) | Mặt bằng định vị? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5732](../knowledge/comments-qltk/8348/CMT-5732-tot-nhat-binh-cua-wc-cao-dau-cua.md) | tốt nhất binh cửa WC cao = đầu cửa! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5733](../knowledge/comments-qltk/8348/CMT-5733-kiem-tra-kich-thuoc-cua-ty-le-xau-qua.md) | kiểm tra kích thước cửa, tỷ lệ xấu quá! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5676](../knowledge/comments-qltk/8348/CMT-5676-chi-co-33-ban-ve.md) | Chỉ có 33 bản vẽ? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5677](../knowledge/comments-qltk/8348/CMT-5677-thieu-so-12-13-16.md) | thiếu số: 12, 13, 16? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5678](../knowledge/comments-qltk/8348/CMT-5678-lien-quan-gi-toi-khu-van-phong-tren-mb-dinh-vi-kho.md) | liên quan gì tới khu văn phòng trên MB định vị không? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5679](../knowledge/comments-qltk/8348/CMT-5679-o-dau-co-ten-nay.md) | ở đâu có tên này? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5680](../knowledge/comments-qltk/8348/CMT-5680-o-dau-ra-ten-nay.md) | ở đâu ra tên này? | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5681](../knowledge/comments-qltk/8348/CMT-5681-tang-1-van-phong.md) | TẦNG 1 - VĂN PHÒNG? | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5682](../knowledge/comments-qltk/8348/CMT-5682-phai-khop-ten-voi-mbdv.md) | phải khớp tên với MBĐV! | kich-thuoc | DD | 102 | NT | KTS | ai-giacong | nhap |
+| [CMT-5683](../knowledge/comments-qltk/8348/CMT-5683-co-net-gi-nam-trong-tuong.md) | có nét gì nằm trong tường? | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5684](../knowledge/comments-qltk/8348/CMT-5684-thieu-ghi-chu-ca-01-ca-02.md) | thiếu ghi chú CA-01; CA-02? | vat-lieu, ky-hieu-quy-uoc | DD | 103 | CS | KTV | luat-cung | nhap |
+| [CMT-5685](../knowledge/comments-qltk/8348/CMT-5685-tang-1-van-phong.md) | TẦNG 1 - VĂN PHÒNG? | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5686](../knowledge/comments-qltk/8348/CMT-5686-vach-san-tran.md) | VÁCH, SÀN, TRẦN | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5687](../knowledge/comments-qltk/8348/CMT-5687-nhich-len-dong-bo-voi-cac-mb-kia.md) | nhích lên, đồng bộ với các MB kia! | fur-co-dinh | DD | 104 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5688](../knowledge/comments-qltk/8348/CMT-5688-tang-1-van-phong.md) | TẦNG 1 - VĂN PHÒNG? | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5689](../knowledge/comments-qltk/8348/CMT-5689-mat-bang-bo-tri-dau-chuc-nang-khu-nay-la-gi.md) | Mặt bằng bố trí đâu? Chức năng khu này là gì? | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5690](../knowledge/comments-qltk/8348/CMT-5690-mat-bang-vach-cua-san-tran.md) | MẶT BẰNG VÁCH - CỬA - SÀN - TRẦN | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5691](../knowledge/comments-qltk/8348/CMT-5691-thieu-ghi-chu-ca-01.md) | thiếu ghi chú CA-01? | vat-lieu, ky-hieu-quy-uoc | DD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-5692](../knowledge/comments-qltk/8348/CMT-5692-doi-duoi.md) | dời đuổi! | san, vach | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5693](../knowledge/comments-qltk/8348/CMT-5693-dong-bo-the-hien.md) | đồng bộ thể hiện! | fur-co-dinh | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5694](../knowledge/comments-qltk/8348/CMT-5694-sao-vach-hatch-khac-nhau.md) | sao vách hatch khác nhau? | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5695](../knowledge/comments-qltk/8348/CMT-5695-c4-la-tran-mdf-lam-sao-son-nuoc-mdf-la-phai-tinh-n.md) | C4 là trần MDF làm sao sơn nước? MDF là phải tính nối ván quá khổ! | fur-co-dinh, fur-roi | DD | 102 | CS | KTS | ai-giacong | nhap |
+| [CMT-5696](../knowledge/comments-qltk/8348/CMT-5696-mb-dinh-vi-tren-tong-mat-bang-dau.md) | MB định vị trên Tổng mặt bằng đâu? | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5697](../knowledge/comments-qltk/8348/CMT-5697-phai-co-1-mb-kien-truc-de-de-xuat-thao-do-ban-ve-m.md) | phải có 1 MB kiến trúc để đề xuât tháo dỡ! bản vẽ MB vách/cửa là đã không còn tường vách này nữa! | hien-trang | DD | 102 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5698](../knowledge/comments-qltk/8348/CMT-5698-bo-cuc-2-mb-vao-chung-1-ban-ve-giam-ban-ve.md) | bố cục 2 MB vào chung 1 bản vẽ! giảm bản vẽ! | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5699](../knowledge/comments-qltk/8348/CMT-5699-de-o-mb-kien-truc.md) | để ở MB kiến trúc! | hien-trang | DD | 102 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5700](../knowledge/comments-qltk/8348/CMT-5700-gop-ban-ve.md) | gộp bản vẽ! | bia-danh-muc | DD | 104 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5701](../knowledge/comments-qltk/8348/CMT-5701-tach-rieng-lam-chi.md) | tách riêng làm chi! | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5702](../knowledge/comments-qltk/8348/CMT-5702-gach-1200x600.md) | gạch 1200x600? | san, vach | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5703](../knowledge/comments-qltk/8348/CMT-5703-sao-khong-giong-nhau.md) | sao không giống nhau? | fur-co-dinh | DD | 107 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5704](../knowledge/comments-qltk/8348/CMT-5704-sao-khong-sat-tuong.md) | sao không sát tường? | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5705](../knowledge/comments-qltk/8348/CMT-5705-gop-ban-ve.md) | gộp bản vẽ! | bia-danh-muc | DD | 108 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5706](../knowledge/comments-qltk/8348/CMT-5706-doi-ten-chuyen-hinh-nay-bo-cuc-len-tren-de-a3-a4-a.md) | đổi tên chuyển hình này bố cục lên trên! để A3, A4, A5 liền với nhau! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5707](../knowledge/comments-qltk/8348/CMT-5707-sao-vach-nay-ky-hieu-khac-vay.md) | sao vách này ký hiệu khác vậy? | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5708](../knowledge/comments-qltk/8348/CMT-5708-tran-mdf-thi-phai-noi-van-qua-kho-va-khong-son-nuo.md) | trần MDF thì phải nối ván quá khổ và không sơn nước! | fur-co-dinh, fur-roi | DD | 102 | CS | KTS | ai-giacong | nhap |
+| [CMT-5709](../knowledge/comments-qltk/8348/CMT-5709-chinh-theo-comment-tang-1.md) | chỉnh theo comment tầng 1! | fur-co-dinh | DD | 102 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5710](../knowledge/comments-qltk/8348/CMT-5710-tang-2-khu-sanh-thanh-may.md) | TẦNG 2 - KHU SẢNH THANH MÁY | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5711](../knowledge/comments-qltk/8348/CMT-5711-tang-2-khu-sanh-thanh-may.md) | TẦNG 2 - KHU SẢNH THANH MÁY | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5712](../knowledge/comments-qltk/8348/CMT-5712-tang-2-khu-hanh-lang.md) | TẦNG 2 - KHU HÀNH LANG | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5713](../knowledge/comments-qltk/8348/CMT-5713-thieu-ghi-chu-cua.md) | thiếu ghi chú cửa? | vat-lieu, ky-hieu-quy-uoc | DD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-5714](../knowledge/comments-qltk/8348/CMT-5714-tang-2-khu-hanh-lang.md) | TẦNG 2 - KHU HÀNH LANG | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5715](../knowledge/comments-qltk/8348/CMT-5715-thieu-hoan-thien-san-thieu-ghi-chu.md) | thiếu hoàn thiện sàn? thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-5716](../knowledge/comments-qltk/8348/CMT-5716-tang-2-khu-hanh-lang.md) | TẦNG 2 - KHU HÀNH LANG | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5717](../knowledge/comments-qltk/8348/CMT-5717-tang-2-khu-wc.md) | TẦNG 2 - KHU WC | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5718](../knowledge/comments-qltk/8348/CMT-5718-binh-lai-cua-vao.md) | binh lại cửa vào | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5719](../knowledge/comments-qltk/8348/CMT-5719-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-5720](../knowledge/comments-qltk/8348/CMT-5720-do-doc-vao-phia-trong.md) | đổ dốc vào phía trong! | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5721](../knowledge/comments-qltk/8348/CMT-5721-pheu-san.md) | phễu sàn? | wc, san | DD | 102 | NT | KTS | ai-giacong | nhap |
+| [CMT-5722](../knowledge/comments-qltk/8348/CMT-5722-sai-ma-gach.md) | sai mã gạch? | san, vach | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5723](../knowledge/comments-qltk/8348/CMT-5723-tang-2-khu-wc.md) | TẦNG 2 - KHU WC | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5724](../knowledge/comments-qltk/8348/CMT-5724-tang-2-khu-wc.md) | TẦNG 2 - KHU WC | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5725](../knowledge/comments-qltk/8348/CMT-5725-dim-dinh-vi.md) | dim định vị? | kich-thuoc | DD | 103 | CS | KTV | ai-giacong | nhap |
+| [CMT-5726](../knowledge/comments-qltk/8348/CMT-5726-lo-giay-khong-de-sau-lung.md) | lô giấy không để sau lưng! | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5727](../knowledge/comments-qltk/8348/CMT-5727-kho-su-dung-doi-vao-trong-hoac-giam-con-3.md) | khó sử dụng, dời vào trong hoặc giảm còn 3 | san, vach | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5728](../knowledge/comments-qltk/8348/CMT-5728-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5729](../knowledge/comments-qltk/8348/CMT-5729-tang-2-khu-wc.md) | TẦNG 2 - KHU WC | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5730](../knowledge/comments-qltk/8348/CMT-5730-tang-2-khu-wc.md) | TẦNG 2 - KHU WC | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5731](../knowledge/comments-qltk/8348/CMT-5731-mat-bang-dinh-vi.md) | Mặt bằng định vị? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5732](../knowledge/comments-qltk/8348/CMT-5732-tot-nhat-binh-cua-wc-cao-dau-cua.md) | tốt nhất binh cửa WC cao = đầu cửa! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5733](../knowledge/comments-qltk/8348/CMT-5733-kiem-tra-kich-thuoc-cua-ty-le-xau-qua.md) | kiểm tra kích thước cửa, tỷ lệ xấu quá! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5734](../knowledge/comments-qltk/8348/CMT-5734-canh-day-khac-nhau.md) | cánh dày khác nhau? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5735](../knowledge/comments-qltk/8348/CMT-5735-xem-comment-j-102.md) | xem comment J-102! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5736](../knowledge/comments-qltk/8348/CMT-5736-tay-nam.md) | tay nắm? | cua | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
@@ -2753,35 +2753,35 @@ Tổng: **7035** bản ghi.
 | [CMT-6007](../knowledge/comments-qltk/8348/CMT-6007-cua-nhom-kinh-dan-decal-mo.md) | CỬA NHÔM KÍNH DÁN DECAL MỜ | khac | SD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4084](../knowledge/comments-qltk/8354/CMT-4084-phai-khop-voi-list-va-khung-ten.md) | phải khớp với list và khung tên! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-4085](../knowledge/comments-qltk/8354/CMT-4085-logo-khong-khop-khung-ten-ben-trong.md) | logo không khớp khung tên bên trong! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4086](../knowledge/comments-qltk/8354/CMT-4086-phai-khop.md) | phải khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4087](../knowledge/comments-qltk/8354/CMT-4087-mat-dung-b4-b5.md) | MẶT ĐỨNG B4, B5 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4088](../knowledge/comments-qltk/8354/CMT-4088-mat-dung-b6-b7-b8.md) | MẶT ĐỨNG B6, B7, B8 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4089](../knowledge/comments-qltk/8354/CMT-4089-khong-khop-bia.md) | không khớp bìa! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-4086](../knowledge/comments-qltk/8354/CMT-4086-phai-khop.md) | phải khớp! | kich-thuoc | DD | 204 | NT | KTS | ai-giacong | nhap |
+| [CMT-4087](../knowledge/comments-qltk/8354/CMT-4087-mat-dung-b4-b5.md) | MẶT ĐỨNG B4, B5 | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4088](../knowledge/comments-qltk/8354/CMT-4088-mat-dung-b6-b7-b8.md) | MẶT ĐỨNG B6, B7, B8 | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4089](../knowledge/comments-qltk/8354/CMT-4089-khong-khop-bia.md) | không khớp bìa! | kich-thuoc | DD | 204 | NT | KTS | ai-giacong | nhap |
 | [CMT-4090](../knowledge/comments-qltk/8354/CMT-4090-kiem-tra-chi-su-dung-khi-ho-so-thiet-ke-cua-ttta-p.md) | kiểm tra: chỉ sử dụng khi hồ sơ thiết kế của TTTA phát hành! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4091](../knowledge/comments-qltk/8354/CMT-4091-chang-thay-giong-ky-hieu-nao-tren-ban-ve.md) | chẳng thấy giống ký hiệu nào trên bản vẽ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4092](../knowledge/comments-qltk/8354/CMT-4092-hien-trang-la-vach-gi.md) | hiện trạng là vách gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4093](../knowledge/comments-qltk/8354/CMT-4093-luon-ve-cua-mo-de-thay-net-chenh-cote-neu-co.md) | luôn vẽ cửa mở để thấy nét chênh cote (nếu có)! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4094](../knowledge/comments-qltk/8354/CMT-4094-kiem-tra-ky-hieu-vach-lung-tung.md) | kiểm tra ký hiệu vách lung tung! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4095](../knowledge/comments-qltk/8354/CMT-4095-tren-mb-khong-thay-cot-nao-giong-ky-hieu-nay.md) | trên MB không thấy cột nào giống ký hiệu này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4096](../knowledge/comments-qltk/8354/CMT-4096-cote-goc-0-000-o-dau.md) | cote gốc +_0.000 ở đâu? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4097](../knowledge/comments-qltk/8354/CMT-4097-chan-500-duoc-khong.md) | chẵn 500 được không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4098](../knowledge/comments-qltk/8354/CMT-4098-nguoc-voi-ghi-chu.md) | ngược với ghi chú! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4099](../knowledge/comments-qltk/8354/CMT-4099-dat-dung-chuan-duoc.md) | đặt đúng chuẩn được! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4100](../knowledge/comments-qltk/8354/CMT-4100-thieu-rem-cu-01-cu-02-mat-dung-co.md) | thiếu rèm CU-01, CU-02!(mặt đứng có) | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4101](../knowledge/comments-qltk/8354/CMT-4101-tat-fur-de-thay-dim.md) | tắt fur để thấy dim! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4102](../knowledge/comments-qltk/8354/CMT-4102-tat-fur-de-khong-roi.md) | tắt fur để không rối! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4103](../knowledge/comments-qltk/8354/CMT-4103-tat-fur-tat-rem.md) | tắt fur, tắt rèm! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4104](../knowledge/comments-qltk/8354/CMT-4104-net-cat-tran-dam.md) | nét cắt trần đậm! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4105](../knowledge/comments-qltk/8354/CMT-4105-dim-gi-cong-lai-chi-2400.md) | dim gì? cộng lại chỉ 2400? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-4106](../knowledge/comments-qltk/8354/CMT-4106-chan-di-khong-co-anh-huong-gi.md) | chẵn đi, không có ảnh hưởng gì! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4107](../knowledge/comments-qltk/8354/CMT-4107-duoi-gach-tu-duoi-len-la-lung-trong-wc.md) | đuổi gạch từ dưới lên là lủng trong WC | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4108](../knowledge/comments-qltk/8354/CMT-4108-ve-canh-cua-mo-theo-quy-dinh-de-thay-chenh-cote-o.md) | vẽ cánh cửa mở theo quy định, để thấy chênh cote ở đâu! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4109](../knowledge/comments-qltk/8354/CMT-4109-ve-dam-net-tran.md) | vẽ đậm nét trần! | tran, den-chieu-sang, dieu-hoa | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4110](../knowledge/comments-qltk/8354/CMT-4110-chuyen-lo-giay-qua-vach-phai-bo-tri-dung-chuan.md) | chuyển lô giấy qua vách phải, bố trí đúng chuẩn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4111](../knowledge/comments-qltk/8354/CMT-4111-duoi-gach-op.md) | đuổi gạch ốp? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4112](../knowledge/comments-qltk/8354/CMT-4112-mat-dung-b4-b5.md) | MẶT ĐỨNG B4, B5 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4113](../knowledge/comments-qltk/8354/CMT-4113-duoi-gach-op.md) | đuổi gạch ốp? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4114](../knowledge/comments-qltk/8354/CMT-4114-kiem-tra-phai-khop-mb-kich-thuoc.md) | kiểm tra! phải khớp MB kích thước! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-4091](../knowledge/comments-qltk/8354/CMT-4091-chang-thay-giong-ky-hieu-nao-tren-ban-ve.md) | chẳng thấy giống ký hiệu nào trên bản vẽ! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4092](../knowledge/comments-qltk/8354/CMT-4092-hien-trang-la-vach-gi.md) | hiện trạng là vách gì? | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4093](../knowledge/comments-qltk/8354/CMT-4093-luon-ve-cua-mo-de-thay-net-chenh-cote-neu-co.md) | luôn vẽ cửa mở để thấy nét chênh cote (nếu có)! | san | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4094](../knowledge/comments-qltk/8354/CMT-4094-kiem-tra-ky-hieu-vach-lung-tung.md) | kiểm tra ký hiệu vách lung tung! | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4095](../knowledge/comments-qltk/8354/CMT-4095-tren-mb-khong-thay-cot-nao-giong-ky-hieu-nay.md) | trên MB không thấy cột nào giống ký hiệu này! | khac | DD | 102 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4096](../knowledge/comments-qltk/8354/CMT-4096-cote-goc-0-000-o-dau.md) | cote gốc +_0.000 ở đâu? | san | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4097](../knowledge/comments-qltk/8354/CMT-4097-chan-500-duoc-khong.md) | chẵn 500 được không? | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4098](../knowledge/comments-qltk/8354/CMT-4098-nguoc-voi-ghi-chu.md) | ngược với ghi chú! | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4099](../knowledge/comments-qltk/8354/CMT-4099-dat-dung-chuan-duoc.md) | đặt đúng chuẩn được! | khac | DD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4100](../knowledge/comments-qltk/8354/CMT-4100-thieu-rem-cu-01-cu-02-mat-dung-co.md) | thiếu rèm CU-01, CU-02!(mặt đứng có) | tran, rem-tham | DD | 104 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4101](../knowledge/comments-qltk/8354/CMT-4101-tat-fur-de-thay-dim.md) | tắt fur để thấy dim! | dinh-vi, tran | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4102](../knowledge/comments-qltk/8354/CMT-4102-tat-fur-de-khong-roi.md) | tắt fur để không rối! | dinh-vi, tran | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4103](../knowledge/comments-qltk/8354/CMT-4103-tat-fur-tat-rem.md) | tắt fur, tắt rèm! | dinh-vi, tran | DD | 107 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4104](../knowledge/comments-qltk/8354/CMT-4104-net-cat-tran-dam.md) | nét cắt trần đậm! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4105](../knowledge/comments-qltk/8354/CMT-4105-dim-gi-cong-lai-chi-2400.md) | dim gì? cộng lại chỉ 2400? | kich-thuoc | DD | 201 | CS | KTV | ai-giacong | nhap |
+| [CMT-4106](../knowledge/comments-qltk/8354/CMT-4106-chan-di-khong-co-anh-huong-gi.md) | chẵn đi, không có ảnh hưởng gì! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4107](../knowledge/comments-qltk/8354/CMT-4107-duoi-gach-tu-duoi-len-la-lung-trong-wc.md) | đuổi gạch từ dưới lên là lủng trong WC | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4108](../knowledge/comments-qltk/8354/CMT-4108-ve-canh-cua-mo-theo-quy-dinh-de-thay-chenh-cote-o.md) | vẽ cánh cửa mở theo quy định, để thấy chênh cote ở đâu! | san | DD | 203 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4109](../knowledge/comments-qltk/8354/CMT-4109-ve-dam-net-tran.md) | vẽ đậm nét trần! | tran, den-chieu-sang, dieu-hoa | DD | 203 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4110](../knowledge/comments-qltk/8354/CMT-4110-chuyen-lo-giay-qua-vach-phai-bo-tri-dung-chuan.md) | chuyển lô giấy qua vách phải, bố trí đúng chuẩn! | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4111](../knowledge/comments-qltk/8354/CMT-4111-duoi-gach-op.md) | đuổi gạch ốp? | san, vach | DD | 203 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4112](../knowledge/comments-qltk/8354/CMT-4112-mat-dung-b4-b5.md) | MẶT ĐỨNG B4, B5 | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4113](../knowledge/comments-qltk/8354/CMT-4113-duoi-gach-op.md) | đuổi gạch ốp? | san, vach | DD | 204 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4114](../knowledge/comments-qltk/8354/CMT-4114-kiem-tra-phai-khop-mb-kich-thuoc.md) | kiểm tra! phải khớp MB kích thước! | kich-thuoc | DD | 204 | NT | KTS | ai-giacong | nhap |
 | [CMT-1152](../knowledge/comments-qltk/8361/CMT-1152-hatch-khong-lam.md) | hatch không làm! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1153](../knowledge/comments-qltk/8361/CMT-1153-xoay-hatch-hanh-lang-lai.md) | xoay hatch hành lang lại! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1154](../knowledge/comments-qltk/8361/CMT-1154-chinh-wc-phong-benh-thanh-tl-02.md) | chỉnh WC phòng bệnh thành TL-02 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -2883,17 +2883,17 @@ Tổng: **7035** bản ghi.
 | [CMT-2992](../knowledge/comments-qltk/8361/CMT-2992-bo-hatch-chua-trang-nhu-ben-mb-tran-cho-do-roi.md) | bỏ hatch chừa trắng như bên MB trần, cho đỡ rối | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-2993](../knowledge/comments-qltk/8361/CMT-2993-may-cho-nay-la-gi-vay.md) | mấy chỗ này là gì vậy? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2994](../knowledge/comments-qltk/8361/CMT-2994-khong-hatch-chinh-cho-khop-voi-mb-tran-tang-4.md) | không hatch, chỉnh cho khớp với MB trần tầng 4! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2995](../knowledge/comments-qltk/8361/CMT-2995-kiem-soat-luon-khung-ten-tu-dau.md) | kiểm soát luôn khung tên từ đầu! | khung-ten, bia-danh-muc | CD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-2996](../knowledge/comments-qltk/8361/CMT-2996-nhap-2-mbbt-vat-dung-roi-va-lien-tuong-chung-1-ban.md) | nhập 2 MBBT vật dụng rời và liền tường chung 1 bản vẽ! vì có rất ít fur! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2997](../knowledge/comments-qltk/8361/CMT-2997-nhap-2-mbbt-vat-dung-roi-va-lien-tuong-chung-1-ban.md) | nhập 2 MBBT vật dụng rời và liền tường chung 1 bản vẽ! vì có rất ít fur! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2998](../knowledge/comments-qltk/8361/CMT-2998-fur-su-dung-tu-cong-trinh-cu.md) | fur sử dụng từ công trình cũ | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2999](../knowledge/comments-qltk/8361/CMT-2999-ghe-giang-vien.md) | ghế giảng viên | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-3000](../knowledge/comments-qltk/8361/CMT-3000-giong-ban-giang-vien-nha-thuoc-mo-phong.md) | giống bàn giảng viên (nhà thuốc mô phỏng) | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3001](../knowledge/comments-qltk/8361/CMT-3001-khong-thay-trong-ghi-chu.md) | không thấy trong ghi chú? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3002](../knowledge/comments-qltk/8361/CMT-3002-nhieu-khong-trung-ten-nen-tat-nhung-so-nay-di.md) | nhiếu khòng trùng tên, nên tắt những số này đi! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3003](../knowledge/comments-qltk/8361/CMT-3003-dat-luon-so-cho-ban-nay.md) | đặt luôn số cho bàn này! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3004](../knowledge/comments-qltk/8361/CMT-3004-2-ban-nay-co-giong-nhau-dau.md) | 2 bàn này có giống nhau đâu! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3005](../knowledge/comments-qltk/8361/CMT-3005-khong-thay-ghi-chu.md) | không thấy ghi chú? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2995](../knowledge/comments-qltk/8361/CMT-2995-kiem-soat-luon-khung-ten-tu-dau.md) | kiểm soát luôn khung tên từ đầu! | khung-ten, bia-danh-muc | CD | 104 | CS | Chủ trì | luat-cung | nhap |
+| [CMT-2996](../knowledge/comments-qltk/8361/CMT-2996-nhap-2-mbbt-vat-dung-roi-va-lien-tuong-chung-1-ban.md) | nhập 2 MBBT vật dụng rời và liền tường chung 1 bản vẽ! vì có rất ít fur! | khac | CD | 104 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2997](../knowledge/comments-qltk/8361/CMT-2997-nhap-2-mbbt-vat-dung-roi-va-lien-tuong-chung-1-ban.md) | nhập 2 MBBT vật dụng rời và liền tường chung 1 bản vẽ! vì có rất ít fur! | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2998](../knowledge/comments-qltk/8361/CMT-2998-fur-su-dung-tu-cong-trinh-cu.md) | fur sử dụng từ công trình cũ | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2999](../knowledge/comments-qltk/8361/CMT-2999-ghe-giang-vien.md) | ghế giảng viên | fur-co-dinh, fur-roi | CD | 103 | LR | KTS | ai-y-do | nhap |
+| [CMT-3000](../knowledge/comments-qltk/8361/CMT-3000-giong-ban-giang-vien-nha-thuoc-mo-phong.md) | giống bàn giảng viên (nhà thuốc mô phỏng) | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3001](../knowledge/comments-qltk/8361/CMT-3001-khong-thay-trong-ghi-chu.md) | không thấy trong ghi chú? | san, vach | CD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3002](../knowledge/comments-qltk/8361/CMT-3002-nhieu-khong-trung-ten-nen-tat-nhung-so-nay-di.md) | nhiếu khòng trùng tên, nên tắt những số này đi! | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3003](../knowledge/comments-qltk/8361/CMT-3003-dat-luon-so-cho-ban-nay.md) | đặt luôn số cho bàn này! | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3004](../knowledge/comments-qltk/8361/CMT-3004-2-ban-nay-co-giong-nhau-dau.md) | 2 bàn này có giống nhau đâu! | fur-co-dinh | CD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3005](../knowledge/comments-qltk/8361/CMT-3005-khong-thay-ghi-chu.md) | không thấy ghi chú? | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3019](../knowledge/comments-qltk/8361/CMT-3019-chia-deu-xuong-tran-dep-hon.md) | chia đều xương trần đẹp hơn | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-3020](../knowledge/comments-qltk/8361/CMT-3020-ghi-ro-den-cdt-cap.md) | ghi rõ đèn CĐT cấp! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3021](../knowledge/comments-qltk/8361/CMT-3021-bo-sung-them-ghi-chu-mieng-gio-hinh-chu-nhat.md) | bổ sung thêm ghi chú miệng gió hình chữ nhật! | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
@@ -3052,41 +3052,41 @@ Tổng: **7035** bản ghi.
 | [CMT-3471](../knowledge/comments-qltk/8361/CMT-3471-ve-ray-phai-dai-du-de-mo-canh.md) | vẽ ray phải dài đủ để mở cánh | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3472](../knowledge/comments-qltk/8361/CMT-3472-luu-y-phu-kien-cho-nhung-canh-cua-rong.md) | Lưu ý phụ kiện cho những cánh cửa rộng! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3473](../knowledge/comments-qltk/8361/CMT-3473-chinh-khop-tay-nam-mb-md.md) | chỉnh khớp tay nắm: MB & MĐ! | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3474](../knowledge/comments-qltk/8361/CMT-3474-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3475](../knowledge/comments-qltk/8361/CMT-3475-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3476](../knowledge/comments-qltk/8361/CMT-3476-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3477](../knowledge/comments-qltk/8361/CMT-3477-co-trien-khai-khong.md) | có triển khai không? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3478](../knowledge/comments-qltk/8361/CMT-3478-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3479](../knowledge/comments-qltk/8361/CMT-3479-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3474](../knowledge/comments-qltk/8361/CMT-3474-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3475](../knowledge/comments-qltk/8361/CMT-3475-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3476](../knowledge/comments-qltk/8361/CMT-3476-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 108 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3477](../knowledge/comments-qltk/8361/CMT-3477-co-trien-khai-khong.md) | có triển khai không? | khac | CD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3478](../knowledge/comments-qltk/8361/CMT-3478-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 108 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3479](../knowledge/comments-qltk/8361/CMT-3479-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-3480](../knowledge/comments-qltk/8361/CMT-3480-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3481](../knowledge/comments-qltk/8361/CMT-3481-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3482](../knowledge/comments-qltk/8361/CMT-3482-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3483](../knowledge/comments-qltk/8361/CMT-3483-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3484](../knowledge/comments-qltk/8361/CMT-3484-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3485](../knowledge/comments-qltk/8361/CMT-3485-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3486](../knowledge/comments-qltk/8361/CMT-3486-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3487](../knowledge/comments-qltk/8361/CMT-3487-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3488](../knowledge/comments-qltk/8361/CMT-3488-kiem-tra-net-bi-chong-lech.md) | kiểm tra nét bị chồng, lệch! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3489](../knowledge/comments-qltk/8361/CMT-3489-khong-ve-cua-dong.md) | không vẽ cửa đóng! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3490](../knowledge/comments-qltk/8361/CMT-3490-con-giu-san-rieng-khong.md) | còn giữ sàn riêng không? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3491](../knowledge/comments-qltk/8361/CMT-3491-khong-ve-cua-dong.md) | không vẽ cửa đóng! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3492](../knowledge/comments-qltk/8361/CMT-3492-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3493](../knowledge/comments-qltk/8361/CMT-3493-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3494](../knowledge/comments-qltk/8361/CMT-3494-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3495](../knowledge/comments-qltk/8361/CMT-3495-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3496](../knowledge/comments-qltk/8361/CMT-3496-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3497](../knowledge/comments-qltk/8361/CMT-3497-khong-lam-gi-het-thi-khoi-ve.md) | không làm gì hết thì khỏi vẽ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3498](../knowledge/comments-qltk/8361/CMT-3498-bo-sung-vat-lieu-vach-cua.md) | bổ sung vật liệu vách/cửa? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3499](../knowledge/comments-qltk/8361/CMT-3499-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3500](../knowledge/comments-qltk/8361/CMT-3500-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3501](../knowledge/comments-qltk/8361/CMT-3501-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3502](../knowledge/comments-qltk/8361/CMT-3502-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3503](../knowledge/comments-qltk/8361/CMT-3503-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3504](../knowledge/comments-qltk/8361/CMT-3504-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3505](../knowledge/comments-qltk/8361/CMT-3505-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3506](../knowledge/comments-qltk/8361/CMT-3506-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3507](../knowledge/comments-qltk/8361/CMT-3507-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3508](../knowledge/comments-qltk/8361/CMT-3508-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3481](../knowledge/comments-qltk/8361/CMT-3481-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3482](../knowledge/comments-qltk/8361/CMT-3482-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3483](../knowledge/comments-qltk/8361/CMT-3483-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3484](../knowledge/comments-qltk/8361/CMT-3484-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3485](../knowledge/comments-qltk/8361/CMT-3485-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 108 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3486](../knowledge/comments-qltk/8361/CMT-3486-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3487](../knowledge/comments-qltk/8361/CMT-3487-chinh-cua-mo-va-ngach-cua.md) | chỉnh cửa mở và ngạch cửa! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3488](../knowledge/comments-qltk/8361/CMT-3488-kiem-tra-net-bi-chong-lech.md) | kiểm tra nét bị chồng, lệch! | khac | CD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3489](../knowledge/comments-qltk/8361/CMT-3489-khong-ve-cua-dong.md) | không vẽ cửa đóng! | khac | CD | 109 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3490](../knowledge/comments-qltk/8361/CMT-3490-con-giu-san-rieng-khong.md) | còn giữ sàn riêng không? | khac | CD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3491](../knowledge/comments-qltk/8361/CMT-3491-khong-ve-cua-dong.md) | không vẽ cửa đóng! | khac | CD | 110 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3492](../knowledge/comments-qltk/8361/CMT-3492-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3493](../knowledge/comments-qltk/8361/CMT-3493-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3494](../knowledge/comments-qltk/8361/CMT-3494-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3495](../knowledge/comments-qltk/8361/CMT-3495-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3496](../knowledge/comments-qltk/8361/CMT-3496-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3497](../knowledge/comments-qltk/8361/CMT-3497-khong-lam-gi-het-thi-khoi-ve.md) | không làm gì hết thì khỏi vẽ! | khac | CD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3498](../knowledge/comments-qltk/8361/CMT-3498-bo-sung-vat-lieu-vach-cua.md) | bổ sung vật liệu vách/cửa? | khac | CD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3499](../knowledge/comments-qltk/8361/CMT-3499-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3500](../knowledge/comments-qltk/8361/CMT-3500-chinh-ngach-cua-khong-ve-cua-dong.md) | chỉnh ngạch cửa! không vẽ cửa đóng! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3501](../knowledge/comments-qltk/8361/CMT-3501-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3502](../knowledge/comments-qltk/8361/CMT-3502-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3503](../knowledge/comments-qltk/8361/CMT-3503-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3504](../knowledge/comments-qltk/8361/CMT-3504-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3505](../knowledge/comments-qltk/8361/CMT-3505-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3506](../knowledge/comments-qltk/8361/CMT-3506-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3507](../knowledge/comments-qltk/8361/CMT-3507-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3508](../knowledge/comments-qltk/8361/CMT-3508-co-chenh-cote-thi-moi-co-net-o-cua.md) | có chênh cote thì mới có nét ở cửa! | san | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-3509](../knowledge/comments-qltk/8361/CMT-3509-son-cung-mau-lm-04.md) | SƠN CÙNG MÀU LM-04 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3510](../knowledge/comments-qltk/8361/CMT-3510-binh-lai-kich-thuoc-ty-le.md) | binh lại kích thước tỷ lệ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3511](../knowledge/comments-qltk/8361/CMT-3511-hoan-thien-lm-08-truoc-khi-phu-guong-gl-05.md) | hoàn thiện LM-08 trước khi phủ gương GL-05 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -3230,7 +3230,7 @@ Tổng: **7035** bản ghi.
 | [CMT-3649](../knowledge/comments-qltk/8361/CMT-3649-khoa-lap-o-dau.md) | khóa lắp ở đâu? | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
 | [CMT-3650](../knowledge/comments-qltk/8361/CMT-3650-lam-chi-cua-don-gian.md) | làm chỉ cửa đơn giản! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3651](../knowledge/comments-qltk/8361/CMT-3651-giam-day-cua-46-duoc-khong.md) | giảm dày cửa 46 được không? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3652](../knowledge/comments-qltk/8361/CMT-3652-dim-gi.md) | dim gì? | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
+| [CMT-3652](../knowledge/comments-qltk/8361/CMT-3652-dim-gi.md) | dim gì? | kich-thuoc | CD | 502.11 | CS | KTV | ai-giacong | nhap |
 | [CMT-3653](../knowledge/comments-qltk/8361/CMT-3653-ray-toi-day-la-cua-khong-mo-ra-tiep-duoc.md) | ray tới đây là cửa không mở ra tiếp được! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3654](../knowledge/comments-qltk/8361/CMT-3654-vi-tri-lap-o-dau.md) | vị trí lắp ở đâu? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3655](../knowledge/comments-qltk/8361/CMT-3655-kich-thuoc-nay-la-chieu-dai-ray-khong-phai-o-cho.md) | kích thước này là chiều dài ray, không phải ô chờ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -3263,70 +3263,70 @@ Tổng: **7035** bản ghi.
 | [CMT-3682](../knowledge/comments-qltk/8361/CMT-3682-phai-co-tam-nay-moi-lien-ket-duoc.md) | phải có tấm này mới liên kết được! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-3683](../knowledge/comments-qltk/8361/CMT-3683-b-va-c-dung-chung.md) | B và C dùng chung | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3684](../knowledge/comments-qltk/8361/CMT-3684-900-dung-chuan-luon.md) | 900 đúng chuẩn luôn! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3685](../knowledge/comments-qltk/8361/CMT-3685-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-3686](../knowledge/comments-qltk/8361/CMT-3686-ghi-chu-khong-khop-voi-ban-ve.md) | ghi chú không khớp với bản vẽ! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-3687](../knowledge/comments-qltk/8361/CMT-3687-sao-co-cua-ma-xay-tuong-bit-lai-vay.md) | sao có cửa mà xây tường bít lại vậy? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3688](../knowledge/comments-qltk/8361/CMT-3688-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3689](../knowledge/comments-qltk/8361/CMT-3689-411a-module-1600mm.md) | 411a: module 1600mm | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3690](../knowledge/comments-qltk/8361/CMT-3690-thieu-ghi-chu.md) | thiếu ghi chú! | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-3691](../knowledge/comments-qltk/8361/CMT-3691-khong-khop-ghi-chu.md) | không khớp ghi chú! | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-3692](../knowledge/comments-qltk/8361/CMT-3692-ly-do-khoanh-may.md) | lý do khoanh mây? | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3693](../knowledge/comments-qltk/8361/CMT-3693-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3694](../knowledge/comments-qltk/8361/CMT-3694-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3695](../knowledge/comments-qltk/8361/CMT-3695-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-3696](../knowledge/comments-qltk/8361/CMT-3696-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3697](../knowledge/comments-qltk/8361/CMT-3697-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3685](../knowledge/comments-qltk/8361/CMT-3685-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-3686](../knowledge/comments-qltk/8361/CMT-3686-ghi-chu-khong-khop-voi-ban-ve.md) | ghi chú không khớp với bản vẽ! | kich-thuoc | CD | 101 | NT | KTS | ai-giacong | nhap |
+| [CMT-3687](../knowledge/comments-qltk/8361/CMT-3687-sao-co-cua-ma-xay-tuong-bit-lai-vay.md) | sao có cửa mà xây tường bít lại vậy? | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3688](../knowledge/comments-qltk/8361/CMT-3688-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3689](../knowledge/comments-qltk/8361/CMT-3689-411a-module-1600mm.md) | 411a: module 1600mm | fur-co-dinh | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3690](../knowledge/comments-qltk/8361/CMT-3690-thieu-ghi-chu.md) | thiếu ghi chú! | vat-lieu, ky-hieu-quy-uoc | CD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-3691](../knowledge/comments-qltk/8361/CMT-3691-khong-khop-ghi-chu.md) | không khớp ghi chú! | vat-lieu, ky-hieu-quy-uoc | CD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-3692](../knowledge/comments-qltk/8361/CMT-3692-ly-do-khoanh-may.md) | lý do khoanh mây? | hien-trang | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3693](../knowledge/comments-qltk/8361/CMT-3693-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3694](../knowledge/comments-qltk/8361/CMT-3694-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3695](../knowledge/comments-qltk/8361/CMT-3695-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-3696](../knowledge/comments-qltk/8361/CMT-3696-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3697](../knowledge/comments-qltk/8361/CMT-3697-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3698](../knowledge/comments-qltk/8361/CMT-3698-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3699](../knowledge/comments-qltk/8361/CMT-3699-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3700](../knowledge/comments-qltk/8361/CMT-3700-gi-ma-den-thui-vay.md) | gì mà đen thui vậy? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3701](../knowledge/comments-qltk/8361/CMT-3701-khong-khop-ban-ve.md) | không khớp bản vẽ! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-3702](../knowledge/comments-qltk/8361/CMT-3702-khong-khop-ghi-chu.md) | không khớp ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-3703](../knowledge/comments-qltk/8361/CMT-3703-khong-co-cai-nao-trong-ghi-chu-co.md) | không có cái nào trong ghi chú có? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3704](../knowledge/comments-qltk/8361/CMT-3704-binh-giong-nhau-luon-di-ghe-50-50-cho-do-kho.md) | binh giống nhau luôn đi! Ghế 50/50 cho đỡ khổ! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-3705](../knowledge/comments-qltk/8361/CMT-3705-ve-lam-chi-ty-le-to-cha-ba.md) | vẽ làm chi tỷ lệ to chà bá! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3706](../knowledge/comments-qltk/8361/CMT-3706-2-ban-nay-co-giong-nhau-dau-ma-cung-ma.md) | 2 bàn này có giống nhau đâu mà cùng mã? | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3707](../knowledge/comments-qltk/8361/CMT-3707-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3708](../knowledge/comments-qltk/8361/CMT-3708-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3709](../knowledge/comments-qltk/8361/CMT-3709-kiem-tra-tieu-chuan-ke-ban-an.md) | kiểm tra tiêu chuẩn kê bàn ăn! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3710](../knowledge/comments-qltk/8361/CMT-3710-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3711](../knowledge/comments-qltk/8361/CMT-3711-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3712](../knowledge/comments-qltk/8361/CMT-3712-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3713](../knowledge/comments-qltk/8361/CMT-3713-khong-khop-ghi-chu.md) | Không khớp ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-3714](../knowledge/comments-qltk/8361/CMT-3714-net-gi.md) | nét gì? | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-3715](../knowledge/comments-qltk/8361/CMT-3715-kiem-soat-net-ve.md) | kiểm soát nét vẽ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3716](../knowledge/comments-qltk/8361/CMT-3716-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3717](../knowledge/comments-qltk/8361/CMT-3717-sofa-khanh-tiet.md) | SOFA KHÁNH TIẾT | fur-roi, fur-co-dinh | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3718](../knowledge/comments-qltk/8361/CMT-3718-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-3719](../knowledge/comments-qltk/8361/CMT-3719-kich-thuoc-khong-giong-nhau-neu-tag-cung-ma-thi-ch.md) | Kích thước không giống nhau! nếu tag cùng mã thì chỉnh MB! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3720](../knowledge/comments-qltk/8361/CMT-3720-khong-giong-nhau.md) | không giống nhau! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3721](../knowledge/comments-qltk/8361/CMT-3721-vanity-hay-tu-cao.md) | vanity hay tủ cao? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3722](../knowledge/comments-qltk/8361/CMT-3722-kiem-tra-bo-sung-khop-ky-hieu-tag-va-bang-ghi-chu.md) | kiểm tra, bổ sung khớp ký hiệu tag và bảng ghi chú! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3723](../knowledge/comments-qltk/8361/CMT-3723-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3724](../knowledge/comments-qltk/8361/CMT-3724-dai-ngan-khac-nhau.md) | dài ngắn khác nhau! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3699](../knowledge/comments-qltk/8361/CMT-3699-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3700](../knowledge/comments-qltk/8361/CMT-3700-gi-ma-den-thui-vay.md) | gì mà đen thui vậy? | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3701](../knowledge/comments-qltk/8361/CMT-3701-khong-khop-ban-ve.md) | không khớp bản vẽ! | kich-thuoc | CD | 101 | NT | KTS | ai-giacong | nhap |
+| [CMT-3702](../knowledge/comments-qltk/8361/CMT-3702-khong-khop-ghi-chu.md) | không khớp ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-3703](../knowledge/comments-qltk/8361/CMT-3703-khong-co-cai-nao-trong-ghi-chu-co.md) | không có cái nào trong ghi chú có? | san, vach | CD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3704](../knowledge/comments-qltk/8361/CMT-3704-binh-giong-nhau-luon-di-ghe-50-50-cho-do-kho.md) | binh giống nhau luôn đi! Ghế 50/50 cho đỡ khổ! | fur-co-dinh, fur-roi | CD | 101 | LR | KTS | ai-y-do | nhap |
+| [CMT-3705](../knowledge/comments-qltk/8361/CMT-3705-ve-lam-chi-ty-le-to-cha-ba.md) | vẽ làm chi tỷ lệ to chà bá! | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3706](../knowledge/comments-qltk/8361/CMT-3706-2-ban-nay-co-giong-nhau-dau-ma-cung-ma.md) | 2 bàn này có giống nhau đâu mà cùng mã? | fur-co-dinh | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3707](../knowledge/comments-qltk/8361/CMT-3707-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3708](../knowledge/comments-qltk/8361/CMT-3708-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3709](../knowledge/comments-qltk/8361/CMT-3709-kiem-tra-tieu-chuan-ke-ban-an.md) | kiểm tra tiêu chuẩn kê bàn ăn! | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3710](../knowledge/comments-qltk/8361/CMT-3710-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3711](../knowledge/comments-qltk/8361/CMT-3711-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3712](../knowledge/comments-qltk/8361/CMT-3712-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3713](../knowledge/comments-qltk/8361/CMT-3713-khong-khop-ghi-chu.md) | Không khớp ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-3714](../knowledge/comments-qltk/8361/CMT-3714-net-gi.md) | nét gì? | khac | CD | 101 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-3715](../knowledge/comments-qltk/8361/CMT-3715-kiem-soat-net-ve.md) | kiểm soát nét vẽ! | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3716](../knowledge/comments-qltk/8361/CMT-3716-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3717](../knowledge/comments-qltk/8361/CMT-3717-sofa-khanh-tiet.md) | SOFA KHÁNH TIẾT | fur-roi, fur-co-dinh | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3718](../knowledge/comments-qltk/8361/CMT-3718-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 103 | CS | KTV | luat-cung | nhap |
+| [CMT-3719](../knowledge/comments-qltk/8361/CMT-3719-kich-thuoc-khong-giong-nhau-neu-tag-cung-ma-thi-ch.md) | Kích thước không giống nhau! nếu tag cùng mã thì chỉnh MB! | fur-co-dinh | CD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3720](../knowledge/comments-qltk/8361/CMT-3720-khong-giong-nhau.md) | không giống nhau! | fur-co-dinh | CD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3721](../knowledge/comments-qltk/8361/CMT-3721-vanity-hay-tu-cao.md) | vanity hay tủ cao? | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3722](../knowledge/comments-qltk/8361/CMT-3722-kiem-tra-bo-sung-khop-ky-hieu-tag-va-bang-ghi-chu.md) | kiểm tra, bổ sung khớp ký hiệu tag và bảng ghi chú! | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3723](../knowledge/comments-qltk/8361/CMT-3723-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3724](../knowledge/comments-qltk/8361/CMT-3724-dai-ngan-khac-nhau.md) | dài ngắn khác nhau! | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3725](../knowledge/comments-qltk/8361/CMT-3725-ty-le-phai-giong-nhau-de-so-sanh.md) | tỷ lệ phải giống nhau để so sánh! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3726](../knowledge/comments-qltk/8361/CMT-3726-kiem-tra-ky-hieu-1-2-bi-nguoc-voi-danh-so-tren-mb.md) | kiểm tra ký hiệu 1, 2 bị ngược với đánh số trên MB! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3727](../knowledge/comments-qltk/8361/CMT-3727-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3728](../knowledge/comments-qltk/8361/CMT-3728-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3729](../knowledge/comments-qltk/8361/CMT-3729-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3730](../knowledge/comments-qltk/8361/CMT-3730-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3731](../knowledge/comments-qltk/8361/CMT-3731-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3732](../knowledge/comments-qltk/8361/CMT-3732-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3733](../knowledge/comments-qltk/8361/CMT-3733-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3734](../knowledge/comments-qltk/8361/CMT-3734-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-3735](../knowledge/comments-qltk/8361/CMT-3735-khong-co-fur-trien-khai-thi-bo-ban-ve-nay-di.md) | không có fur triển khai thì bỏ bản vẽ này đi! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3736](../knowledge/comments-qltk/8361/CMT-3736-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3737](../knowledge/comments-qltk/8361/CMT-3737-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3738](../knowledge/comments-qltk/8361/CMT-3738-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3739](../knowledge/comments-qltk/8361/CMT-3739-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3740](../knowledge/comments-qltk/8361/CMT-3740-2-vanity-do-xung.md) | 2 vanity đố xứng! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3741](../knowledge/comments-qltk/8361/CMT-3741-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3742](../knowledge/comments-qltk/8361/CMT-3742-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3743](../knowledge/comments-qltk/8361/CMT-3743-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3744](../knowledge/comments-qltk/8361/CMT-3744-dau-phai-tu-cao.md) | đâu phải tủ cao? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3745](../knowledge/comments-qltk/8361/CMT-3745-kiem-tra-lai-j-608a-608b-608c.md) | kiểm tra lại J-608a, 608b, 608c! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3746](../knowledge/comments-qltk/8361/CMT-3746-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3727](../knowledge/comments-qltk/8361/CMT-3727-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3728](../knowledge/comments-qltk/8361/CMT-3728-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3729](../knowledge/comments-qltk/8361/CMT-3729-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3730](../knowledge/comments-qltk/8361/CMT-3730-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3731](../knowledge/comments-qltk/8361/CMT-3731-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3732](../knowledge/comments-qltk/8361/CMT-3732-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3733](../knowledge/comments-qltk/8361/CMT-3733-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 105 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3734](../knowledge/comments-qltk/8361/CMT-3734-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 105 | CS | KTV | luat-cung | nhap |
+| [CMT-3735](../knowledge/comments-qltk/8361/CMT-3735-khong-co-fur-trien-khai-thi-bo-ban-ve-nay-di.md) | không có fur triển khai thì bỏ bản vẽ này đi! | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3736](../knowledge/comments-qltk/8361/CMT-3736-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3737](../knowledge/comments-qltk/8361/CMT-3737-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3738](../knowledge/comments-qltk/8361/CMT-3738-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3739](../knowledge/comments-qltk/8361/CMT-3739-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3740](../knowledge/comments-qltk/8361/CMT-3740-2-vanity-do-xung.md) | 2 vanity đố xứng! | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3741](../knowledge/comments-qltk/8361/CMT-3741-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3742](../knowledge/comments-qltk/8361/CMT-3742-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3743](../knowledge/comments-qltk/8361/CMT-3743-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3744](../knowledge/comments-qltk/8361/CMT-3744-dau-phai-tu-cao.md) | đâu phải tủ cao? | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3745](../knowledge/comments-qltk/8361/CMT-3745-kiem-tra-lai-j-608a-608b-608c.md) | kiểm tra lại J-608a, 608b, 608c! | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3746](../knowledge/comments-qltk/8361/CMT-3746-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3747](../knowledge/comments-qltk/8361/CMT-3747-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-3748](../knowledge/comments-qltk/8361/CMT-3748-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-3748](../knowledge/comments-qltk/8361/CMT-3748-kiem-tra-ghi-chu-lai-cho-khop-voi-ban-ve.md) | kiểm tra ghi chú lại cho khớp với bản vẽ! | khac | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3749](../knowledge/comments-qltk/8361/CMT-3749-chia-module.md) | CHIA MODULE | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3750](../knowledge/comments-qltk/8361/CMT-3750-so-nay-chinh-xac-khong-gia-giam.md) | số này chính xác, không gia giảm! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-3751](../knowledge/comments-qltk/8361/CMT-3751-cai-nay-la-cai-gi-co-trien-khai-khong-neu-co-thiet.md) | cái này là cái gì, có triển khai không? nếu có thiết kế thì phải có đủ thông tin, không thể chỉ ghi vl hoàn th | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -3689,10 +3689,10 @@ Tổng: **7035** bản ghi.
 | [CMT-4139](../knowledge/comments-qltk/8361/CMT-4139-dong-bo-chia-hoc-tu-voi-lf-405b.md) | đồng bộ chia hộc tủ với LF-405b | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4140](../knowledge/comments-qltk/8361/CMT-4140-ten-phai-khop-voi-mbbt.md) | tên phải khớp với MBBT! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-4141](../knowledge/comments-qltk/8361/CMT-4141-3d-nho-cao.md) | 3D nhô cao | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-4164](../knowledge/comments-qltk/8361/CMT-4164-binh-dong-bo-sau-400mm.md) | binh đồng bộ sâu 400mm | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4165](../knowledge/comments-qltk/8361/CMT-4165-khong-khop-chi-tiet.md) | không khớp chi tiết! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4166](../knowledge/comments-qltk/8361/CMT-4166-tu-treo-ve-net-dut.md) | tủ treo vẽ nét đứt! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4167](../knowledge/comments-qltk/8361/CMT-4167-phong-gi-ghi-chu.md) | phòng gì? ghi chú! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4164](../knowledge/comments-qltk/8361/CMT-4164-binh-dong-bo-sau-400mm.md) | binh đồng bộ sâu 400mm | fur-co-dinh | CD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4165](../knowledge/comments-qltk/8361/CMT-4165-khong-khop-chi-tiet.md) | không khớp chi tiết! | kich-thuoc | CD | 101 | NT | KTS | ai-giacong | nhap |
+| [CMT-4166](../knowledge/comments-qltk/8361/CMT-4166-tu-treo-ve-net-dut.md) | tủ treo vẽ nét đứt! | khac | CD | 101 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4167](../knowledge/comments-qltk/8361/CMT-4167-phong-gi-ghi-chu.md) | phòng gì? ghi chú! | khac | CD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4168](../knowledge/comments-qltk/8361/CMT-4168-kiem-tra-de-net-depoint.md) | kiểm tra, để nét depoint! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4169](../knowledge/comments-qltk/8361/CMT-4169-kiem-tra-ke-lai-ban-ghe-dung-tieu-chuan-nha-an-day.md) | kiểm tra, kê lại bàn ghế đúng tiêu chuẩn nhà ăn! dãy ghế rất dài, người ngồi phía trong di chuyển ra được khôn | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-4170](../knowledge/comments-qltk/8361/CMT-4170-ko-can-tam-nen-cho-len-chan.md) | ko cần tấm nền cho len chân | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -3818,83 +3818,83 @@ Tổng: **7035** bản ghi.
 | [CMT-6079](../knowledge/comments-qltk/8361/CMT-6079-2-chi-tiet-nay-khac-vat-lieu.md) | 2 chi tiết này khác vật liệu! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6080](../knowledge/comments-qltk/8361/CMT-6080-thieu-ghi-chu-c9.md) | thiếu ghi chú C9? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
 | [CMT-6081](../knowledge/comments-qltk/8361/CMT-6081-kiem-tra-voi-chi-tiet-tran.md) | kiểm tra với chi tiết trần! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6082](../knowledge/comments-qltk/8361/CMT-6082-ly-do-khoang-may.md) | lý do khoang mây? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6083](../knowledge/comments-qltk/8361/CMT-6083-toan-bo-bo-ranh-giap-tran-khi-dan-giay.md) | toàn bộ bỏ rãnh giáp trần khi dán giấy | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6084](../knowledge/comments-qltk/8361/CMT-6084-lam-nguyen-khoi.md) | làm nguyên khối | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6085](../knowledge/comments-qltk/8361/CMT-6085-tam-thach-cao-day-12-5mm.md) | tấm thạch cao dày 12.5mm | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6086](../knowledge/comments-qltk/8361/CMT-6086-bo-nen-chi-can-1-lop-tc.md) | bỏ nền, chỉ cần 1 lớp tc | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6087](../knowledge/comments-qltk/8361/CMT-6087-hoan-thien-ron.md) | hoàn thiện ron? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6088](../knowledge/comments-qltk/8361/CMT-6088-canh-hong-hoan-thien-ntn.md) | cạnh hông hoàn thiện ntn? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6089](../knowledge/comments-qltk/8361/CMT-6089-dong-bo-chia-module-vach-chia-nhu-nay-la-lo-van-he.md) | đồng bộ chia module vách, chia như này là lỡ ván hết! có thể gia giảm kích thước tổng một xíu, an toàn khi lắp | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6090](../knowledge/comments-qltk/8361/CMT-6090-son-trang-ep-01.md) | sơn trắng EP-01 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6091](../knowledge/comments-qltk/8361/CMT-6091-khong-chia-deu-lo-kho-van.md) | không chia đều, lỡ khổ ván! | vach, san, vat-lieu | CD |  | CS | KTV | ai-vatlieu | nhap |
-| [CMT-6092](../knowledge/comments-qltk/8361/CMT-6092-ghi-chu-net-dut-la-cai-gi.md) | ghi chú nét đứt là cái gì? | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6093](../knowledge/comments-qltk/8361/CMT-6093-son-nuoc-ep-01-tren-mdf-a.md) | sơn nước EP-01 trên MDF à? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6094](../knowledge/comments-qltk/8361/CMT-6094-theo-mat-cat-2-thi-cho-nay-cung-la-mdf.md) | theo mặt cắt 2 thì chỗ này cũng là MDF? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6095](../knowledge/comments-qltk/8361/CMT-6095-theo-mat-cat-2-thi-cho-nay-cung-la-mdf-laminate.md) | theo mặt cắt 2 thì chỗ này cũng là MDF Laminate? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6096](../knowledge/comments-qltk/8361/CMT-6096-cat-4-qua-day-ne.md) | cắt 4 qua đây nè! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6097](../knowledge/comments-qltk/8361/CMT-6097-copy-mat-dung-chi-tiet-cua-moi-vao.md) | copy mặt đứng chi tiết cửa mới vào | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6098](../knowledge/comments-qltk/8361/CMT-6098-chia-lai-ron-van.md) | chia lại ron ván! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6099](../knowledge/comments-qltk/8361/CMT-6099-xem-comment-b1-301-2-b1-301-3.md) | xem comment B1.301.2; B1.301.3 | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6100](../knowledge/comments-qltk/8361/CMT-6100-copy-chi-tiet-mat-dung-cua-moi-vao-them-ma-cua.md) | copy chi tiết mặt đứng cửa mới vào, thêm mã cửa | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6101](../knowledge/comments-qltk/8361/CMT-6101-kiem-tra-ma-son-theo-mb-ht-vach-moi.md) | KIỂM TRA MÃ SƠN THEO MB HT VÁCH MỚI | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6102](../knowledge/comments-qltk/8361/CMT-6102-ghi-chu-net-dut.md) | ghi chú nét đứt? | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6103](../knowledge/comments-qltk/8361/CMT-6103-ve-thi-phai-hieu-va-ve-dung-khong-hieu-thi-bo-qua.md) | vẽ thì phải hiểu và vẽ đúng, không hiểu thì bỏ qua, đừng vẽ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6104](../knowledge/comments-qltk/8361/CMT-6104-khong-khop-mat-dung.md) | không khớp mặt đứng! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6105](../knowledge/comments-qltk/8361/CMT-6105-hoi-concept-co-phai-su-dung-oc-chan-bat-kinh-khong.md) | hởi Concept có phải sử dụng ốc chân bắt kính không? | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6106](../knowledge/comments-qltk/8361/CMT-6106-xem-lai-cau-tao.md) | xem lại cấu tạo! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6107](../knowledge/comments-qltk/8361/CMT-6107-ghep-da-mo-chim-5x5.md) | ghép đá mỏ chim 5x5 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6108](../knowledge/comments-qltk/8361/CMT-6108-toan-bo-mui-nhon-ghep-mo-chim.md) | toàn bộ mũi nhọn ghép mỏ chim | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6109](../knowledge/comments-qltk/8361/CMT-6109-cua-thuoc-thang-may-khong-tag-vat-lieu-ve-dung-hat.md) | cửa thuộc thang máy, không tag vật liệu! vẽ đúng, hatch đều hoặc để trắng! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6110](../knowledge/comments-qltk/8361/CMT-6110-so-khop-voi-mb-thang-may.md) | số khớp với MB thang máy! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6111](../knowledge/comments-qltk/8361/CMT-6111-2-so-nay-phai-khop-voi-nhau.md) | 2 số này phải khớp với nhau! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6112](../knowledge/comments-qltk/8361/CMT-6112-net-gi.md) | nét gì? | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6113](../knowledge/comments-qltk/8361/CMT-6113-sao-thang-co-2-lop-cua-vay.md) | sao thang có 2 lớp cửa vậy? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6114](../knowledge/comments-qltk/8361/CMT-6114-kiem-tra-tren-mb-co-thang-a-b-c-d-trien-khai-thang.md) | kiểm tra trên MB, có thang A, B, C, D triển khai thang nào, ghi lại cho đúng! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6115](../knowledge/comments-qltk/8361/CMT-6115-chinh-theo-b1-301-5.md) | chỉnh theo B1.301.5 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6116](../knowledge/comments-qltk/8361/CMT-6116-chinh-lai-toan-bo-la-kho-1200-con-lai-chia-deu-2-b.md) | chỉnh lại toàn bộ là khổ 1200, còn lại chia đều 2 bên | vach, san, vat-lieu | CD |  | CS | KTV | ai-vatlieu | nhap |
-| [CMT-6117](../knowledge/comments-qltk/8361/CMT-6117-don-ve-2-ben.md) | dồn +- về 2 bên | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6118](../knowledge/comments-qltk/8361/CMT-6118-ron-3x3.md) | ron 3x3 | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6119](../knowledge/comments-qltk/8361/CMT-6119-cnc-am-3mm.md) | CNC ÂM 3MM | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-6120](../knowledge/comments-qltk/8361/CMT-6120-chia-deu-lam-3.md) | CHIA ĐỀU LÀM 3 | vach, san, vat-lieu | CD |  | CS | KTV | ai-vatlieu | nhap |
-| [CMT-6121](../knowledge/comments-qltk/8361/CMT-6121-lam-ron-chia-doi.md) | LÀM RON CHIA ĐÔI | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6122](../knowledge/comments-qltk/8361/CMT-6122-bo-ron-da-ngang.md) | bỏ ron đá ngang | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6123](../knowledge/comments-qltk/8361/CMT-6123-them-ron-khi-qua-kho.md) | thêm ron khi quá khổ | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-6124](../knowledge/comments-qltk/8361/CMT-6124-tam-thach-cao-12-5mm.md) | tấm thạch cao 12.5mm | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6125](../knowledge/comments-qltk/8361/CMT-6125-bo-nen-sau-lop-thach-cao.md) | bỏ nền sau lớp thạch cao | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6126](../knowledge/comments-qltk/8361/CMT-6126-lam-tam-thach-cao-12-5mm.md) | làm tấm thạch cao 12.5mm | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6127](../knowledge/comments-qltk/8361/CMT-6127-u-inox-chup-ngoai-vach-thach-cao.md) | U inox chụp ngoài vách thạch cao | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6128](../knowledge/comments-qltk/8361/CMT-6128-nen-cemboard-9mm.md) | nền cemboard 9mm | fur-co-dinh, wc, vat-lieu | CD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-6129](../knowledge/comments-qltk/8361/CMT-6129-chinh-tuong-tu.md) | chỉnh tương tự | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6130](../knowledge/comments-qltk/8361/CMT-6130-1-lop-thach-cao-12-5mm.md) | 1 lớp thạch cao 12.5mm | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6131](../knowledge/comments-qltk/8361/CMT-6131-nen-cemboard-9mm.md) | nền cemboard 9mm | fur-co-dinh, wc, vat-lieu | CD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-6132](../knowledge/comments-qltk/8361/CMT-6132-mdf-cnc-am-3mm-son.md) | MDF CNC ÂM 3MM, SƠN | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-6133](../knowledge/comments-qltk/8361/CMT-6133-chia-deu-2-ben.md) | CHIA ĐỀU 2 BÊN | vach, san, vat-lieu | CD |  | CS | KTV | ai-vatlieu | nhap |
-| [CMT-6134](../knowledge/comments-qltk/8361/CMT-6134-toan-bo-lam-ron-3x3.md) | TOÀN BỘ LÀM RON 3X3 | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6135](../knowledge/comments-qltk/8361/CMT-6135-lam-ron-3x3.md) | LÀM RON 3X3 | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6136](../knowledge/comments-qltk/8361/CMT-6136-chia-tam-1200mm-het-don-ve-2-ben.md) | CHIA TẤM 1200MM HẾT, DỒN +- VỀ 2 BÊN | vach, san, vat-lieu | CD |  | CS | KTV | ai-vatlieu | nhap |
-| [CMT-6137](../knowledge/comments-qltk/8361/CMT-6137-lam-ron-3x3-het.md) | LÀM RON 3X3 HẾT | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6138](../knowledge/comments-qltk/8361/CMT-6138-chinh-y-tuong-tu.md) | CHỈNH Ý TƯƠNG TỰ | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6139](../knowledge/comments-qltk/8361/CMT-6139-vat-lieu-chu-so.md) | vật liệu chữ số? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6140](../knowledge/comments-qltk/8361/CMT-6140-hoan-thien-ron.md) | hoàn thiện ron? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6141](../knowledge/comments-qltk/8361/CMT-6141-khong-khop.md) | không khớp? | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6142](../knowledge/comments-qltk/8361/CMT-6142-cho-nay-la-cai-gi-ghi-chu.md) | chỗ này là cái gì? Ghi chú! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6143](../knowledge/comments-qltk/8361/CMT-6143-binh-module-kich-thuoc-chan-da.md) | binh module kích thước chẵn đá! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6144](../knowledge/comments-qltk/8361/CMT-6144-op-thang-xuong-san-cho-co-diem-tua-chiu-luc.md) | ốp thẳng xuống sàn cho có điểm tựa chịu lực! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6145](../knowledge/comments-qltk/8361/CMT-6145-chinh-cho-khop-sau-khi-sua-md.md) | chỉnh cho khớp sau khi sửa MĐ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6146](../knowledge/comments-qltk/8361/CMT-6146-chia-lai-ron.md) | chia lại ron! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6147](../knowledge/comments-qltk/8361/CMT-6147-dong-vach-thi-phai-tinh-ron-chan-van.md) | đóng vách thì phải tính ron chẵn ván! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6148](../knowledge/comments-qltk/8361/CMT-6148-thap-qua-di-dung-vai.md) | thấp quá đi đụng vai! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6149](../knowledge/comments-qltk/8361/CMT-6149-chia-lai-kho-da-can-doi-chon-module-theo-kho-da.md) | chia lại khổ đá cân đối! chọn module theo khổ đá! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6150](../knowledge/comments-qltk/8361/CMT-6150-2-dau-chot-so-le-ma-ron-gia-giam-cai-gi.md) | 2 đầu chốt số lẻ mà ron gia giảm cái gì? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6151](../knowledge/comments-qltk/8361/CMT-6151-so-chia-le-thi-khong-giia-giam-ron-duoc.md) | số chia lẻ thì không giia giảm ron được! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6152](../knowledge/comments-qltk/8361/CMT-6152-chot-3mm-ron-gia-giam-so-cuoi-cung.md) | chốt 3mm ron, gia giảm số cuối cùng! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6153](../knowledge/comments-qltk/8361/CMT-6153-khong-gia-giam-ron-duoc.md) | không gia giảm ron được! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6154](../knowledge/comments-qltk/8361/CMT-6154-ly-do-khoanh-may.md) | lý do khoanh mây? | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6155](../knowledge/comments-qltk/8361/CMT-6155-khong-ron-duoc.md) | không +- ron được! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6156](../knowledge/comments-qltk/8361/CMT-6156-net-gi.md) | nét gì? | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6157](../knowledge/comments-qltk/8361/CMT-6157-chia-lai-don-tam-le-qua-2-goc-khong-gia-giam-ron-3.md) | chia lại, dồn tấm lẻ +- qua 2 góc, không gia giảm ron 3mm! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6158](../knowledge/comments-qltk/8361/CMT-6158-uu-tien-chia-ron-deu-2-ben-cua.md) | ưu tiên chia ron đều 2 bên cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6082](../knowledge/comments-qltk/8361/CMT-6082-ly-do-khoang-may.md) | lý do khoang mây? | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6083](../knowledge/comments-qltk/8361/CMT-6083-toan-bo-bo-ranh-giap-tran-khi-dan-giay.md) | toàn bộ bỏ rãnh giáp trần khi dán giấy | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6084](../knowledge/comments-qltk/8361/CMT-6084-lam-nguyen-khoi.md) | làm nguyên khối | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6085](../knowledge/comments-qltk/8361/CMT-6085-tam-thach-cao-day-12-5mm.md) | tấm thạch cao dày 12.5mm | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6086](../knowledge/comments-qltk/8361/CMT-6086-bo-nen-chi-can-1-lop-tc.md) | bỏ nền, chỉ cần 1 lớp tc | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6087](../knowledge/comments-qltk/8361/CMT-6087-hoan-thien-ron.md) | hoàn thiện ron? | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6088](../knowledge/comments-qltk/8361/CMT-6088-canh-hong-hoan-thien-ntn.md) | cạnh hông hoàn thiện ntn? | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6089](../knowledge/comments-qltk/8361/CMT-6089-dong-bo-chia-module-vach-chia-nhu-nay-la-lo-van-he.md) | đồng bộ chia module vách, chia như này là lỡ ván hết! có thể gia giảm kích thước tổng một xíu, an toàn khi lắp | fur-co-dinh | CD | 110 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6090](../knowledge/comments-qltk/8361/CMT-6090-son-trang-ep-01.md) | sơn trắng EP-01 | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6091](../knowledge/comments-qltk/8361/CMT-6091-khong-chia-deu-lo-kho-van.md) | không chia đều, lỡ khổ ván! | vach, san, vat-lieu | CD | 110 | CS | KTV | ai-vatlieu | nhap |
+| [CMT-6092](../knowledge/comments-qltk/8361/CMT-6092-ghi-chu-net-dut-la-cai-gi.md) | ghi chú nét đứt là cái gì? | khac | CD | 110 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6093](../knowledge/comments-qltk/8361/CMT-6093-son-nuoc-ep-01-tren-mdf-a.md) | sơn nước EP-01 trên MDF à? | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6094](../knowledge/comments-qltk/8361/CMT-6094-theo-mat-cat-2-thi-cho-nay-cung-la-mdf.md) | theo mặt cắt 2 thì chỗ này cũng là MDF? | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6095](../knowledge/comments-qltk/8361/CMT-6095-theo-mat-cat-2-thi-cho-nay-cung-la-mdf-laminate.md) | theo mặt cắt 2 thì chỗ này cũng là MDF Laminate? | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6096](../knowledge/comments-qltk/8361/CMT-6096-cat-4-qua-day-ne.md) | cắt 4 qua đây nè! | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6097](../knowledge/comments-qltk/8361/CMT-6097-copy-mat-dung-chi-tiet-cua-moi-vao.md) | copy mặt đứng chi tiết cửa mới vào | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6098](../knowledge/comments-qltk/8361/CMT-6098-chia-lai-ron-van.md) | chia lại ron ván! | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6099](../knowledge/comments-qltk/8361/CMT-6099-xem-comment-b1-301-2-b1-301-3.md) | xem comment B1.301.2; B1.301.3 | khac | CD | 110 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6100](../knowledge/comments-qltk/8361/CMT-6100-copy-chi-tiet-mat-dung-cua-moi-vao-them-ma-cua.md) | copy chi tiết mặt đứng cửa mới vào, thêm mã cửa | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6101](../knowledge/comments-qltk/8361/CMT-6101-kiem-tra-ma-son-theo-mb-ht-vach-moi.md) | KIỂM TRA MÃ SƠN THEO MB HT VÁCH MỚI | khac | CD | 110 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6102](../knowledge/comments-qltk/8361/CMT-6102-ghi-chu-net-dut.md) | ghi chú nét đứt? | khac | CD | 110 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6103](../knowledge/comments-qltk/8361/CMT-6103-ve-thi-phai-hieu-va-ve-dung-khong-hieu-thi-bo-qua.md) | vẽ thì phải hiểu và vẽ đúng, không hiểu thì bỏ qua, đừng vẽ! | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6104](../knowledge/comments-qltk/8361/CMT-6104-khong-khop-mat-dung.md) | không khớp mặt đứng! | kich-thuoc | CD | 110 | NT | KTS | ai-giacong | nhap |
+| [CMT-6105](../knowledge/comments-qltk/8361/CMT-6105-hoi-concept-co-phai-su-dung-oc-chan-bat-kinh-khong.md) | hởi Concept có phải sử dụng ốc chân bắt kính không? | khac | CD | 110 | LR | KTS | ai-y-do | nhap |
+| [CMT-6106](../knowledge/comments-qltk/8361/CMT-6106-xem-lai-cau-tao.md) | xem lại cấu tạo! | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6107](../knowledge/comments-qltk/8361/CMT-6107-ghep-da-mo-chim-5x5.md) | ghép đá mỏ chim 5x5 | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6108](../knowledge/comments-qltk/8361/CMT-6108-toan-bo-mui-nhon-ghep-mo-chim.md) | toàn bộ mũi nhọn ghép mỏ chim | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6109](../knowledge/comments-qltk/8361/CMT-6109-cua-thuoc-thang-may-khong-tag-vat-lieu-ve-dung-hat.md) | cửa thuộc thang máy, không tag vật liệu! vẽ đúng, hatch đều hoặc để trắng! | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6110](../knowledge/comments-qltk/8361/CMT-6110-so-khop-voi-mb-thang-may.md) | số khớp với MB thang máy! | khac | CD | 110 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6111](../knowledge/comments-qltk/8361/CMT-6111-2-so-nay-phai-khop-voi-nhau.md) | 2 số này phải khớp với nhau! | kich-thuoc | CD | 110 | NT | KTS | ai-giacong | nhap |
+| [CMT-6112](../knowledge/comments-qltk/8361/CMT-6112-net-gi.md) | nét gì? | khac | CD | 110 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6113](../knowledge/comments-qltk/8361/CMT-6113-sao-thang-co-2-lop-cua-vay.md) | sao thang có 2 lớp cửa vậy? | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6114](../knowledge/comments-qltk/8361/CMT-6114-kiem-tra-tren-mb-co-thang-a-b-c-d-trien-khai-thang.md) | kiểm tra trên MB, có thang A, B, C, D triển khai thang nào, ghi lại cho đúng! | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6115](../knowledge/comments-qltk/8361/CMT-6115-chinh-theo-b1-301-5.md) | chỉnh theo B1.301.5 | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6116](../knowledge/comments-qltk/8361/CMT-6116-chinh-lai-toan-bo-la-kho-1200-con-lai-chia-deu-2-b.md) | chỉnh lại toàn bộ là khổ 1200, còn lại chia đều 2 bên | vach, san, vat-lieu | CD | 110 | CS | KTV | ai-vatlieu | nhap |
+| [CMT-6117](../knowledge/comments-qltk/8361/CMT-6117-don-ve-2-ben.md) | dồn +- về 2 bên | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6118](../knowledge/comments-qltk/8361/CMT-6118-ron-3x3.md) | ron 3x3 | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6119](../knowledge/comments-qltk/8361/CMT-6119-cnc-am-3mm.md) | CNC ÂM 3MM | fur-co-dinh | CD | 110 | KN | KTS | ai-giacong | nhap |
+| [CMT-6120](../knowledge/comments-qltk/8361/CMT-6120-chia-deu-lam-3.md) | CHIA ĐỀU LÀM 3 | vach, san, vat-lieu | CD | 110 | CS | KTV | ai-vatlieu | nhap |
+| [CMT-6121](../knowledge/comments-qltk/8361/CMT-6121-lam-ron-chia-doi.md) | LÀM RON CHIA ĐÔI | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6122](../knowledge/comments-qltk/8361/CMT-6122-bo-ron-da-ngang.md) | bỏ ron đá ngang | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6123](../knowledge/comments-qltk/8361/CMT-6123-them-ron-khi-qua-kho.md) | thêm ron khi quá khổ | fur-co-dinh, fur-roi | CD | 110 | CS | KTS | ai-giacong | nhap |
+| [CMT-6124](../knowledge/comments-qltk/8361/CMT-6124-tam-thach-cao-12-5mm.md) | tấm thạch cao 12.5mm | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6125](../knowledge/comments-qltk/8361/CMT-6125-bo-nen-sau-lop-thach-cao.md) | bỏ nền sau lớp thạch cao | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6126](../knowledge/comments-qltk/8361/CMT-6126-lam-tam-thach-cao-12-5mm.md) | làm tấm thạch cao 12.5mm | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6127](../knowledge/comments-qltk/8361/CMT-6127-u-inox-chup-ngoai-vach-thach-cao.md) | U inox chụp ngoài vách thạch cao | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6128](../knowledge/comments-qltk/8361/CMT-6128-nen-cemboard-9mm.md) | nền cemboard 9mm | fur-co-dinh, wc, vat-lieu | CD | 110 | CS | KTS | ai-vatlieu | nhap |
+| [CMT-6129](../knowledge/comments-qltk/8361/CMT-6129-chinh-tuong-tu.md) | chỉnh tương tự | fur-co-dinh | CD | 301.10 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6130](../knowledge/comments-qltk/8361/CMT-6130-1-lop-thach-cao-12-5mm.md) | 1 lớp thạch cao 12.5mm | khac | CD | 301.10 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6131](../knowledge/comments-qltk/8361/CMT-6131-nen-cemboard-9mm.md) | nền cemboard 9mm | fur-co-dinh, wc, vat-lieu | CD | 301.10 | CS | KTS | ai-vatlieu | nhap |
+| [CMT-6132](../knowledge/comments-qltk/8361/CMT-6132-mdf-cnc-am-3mm-son.md) | MDF CNC ÂM 3MM, SƠN | fur-co-dinh | CD | 301.12 | KN | KTS | ai-giacong | nhap |
+| [CMT-6133](../knowledge/comments-qltk/8361/CMT-6133-chia-deu-2-ben.md) | CHIA ĐỀU 2 BÊN | vach, san, vat-lieu | CD | 301.12 | CS | KTV | ai-vatlieu | nhap |
+| [CMT-6134](../knowledge/comments-qltk/8361/CMT-6134-toan-bo-lam-ron-3x3.md) | TOÀN BỘ LÀM RON 3X3 | san, vach | CD | 301.12 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6135](../knowledge/comments-qltk/8361/CMT-6135-lam-ron-3x3.md) | LÀM RON 3X3 | san, vach | CD | 301.12 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6136](../knowledge/comments-qltk/8361/CMT-6136-chia-tam-1200mm-het-don-ve-2-ben.md) | CHIA TẤM 1200MM HẾT, DỒN +- VỀ 2 BÊN | vach, san, vat-lieu | CD | 301.13 | CS | KTV | ai-vatlieu | nhap |
+| [CMT-6137](../knowledge/comments-qltk/8361/CMT-6137-lam-ron-3x3-het.md) | LÀM RON 3X3 HẾT | san, vach | CD | 301.13 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6138](../knowledge/comments-qltk/8361/CMT-6138-chinh-y-tuong-tu.md) | CHỈNH Ý TƯƠNG TỰ | khac | CD | 301.13 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6139](../knowledge/comments-qltk/8361/CMT-6139-vat-lieu-chu-so.md) | vật liệu chữ số? | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6140](../knowledge/comments-qltk/8361/CMT-6140-hoan-thien-ron.md) | hoàn thiện ron? | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6141](../knowledge/comments-qltk/8361/CMT-6141-khong-khop.md) | không khớp? | kich-thuoc | CD | 110 | NT | KTS | ai-giacong | nhap |
+| [CMT-6142](../knowledge/comments-qltk/8361/CMT-6142-cho-nay-la-cai-gi-ghi-chu.md) | chỗ này là cái gì? Ghi chú! | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6143](../knowledge/comments-qltk/8361/CMT-6143-binh-module-kich-thuoc-chan-da.md) | binh module kích thước chẵn đá! | fur-co-dinh | CD | 110 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6144](../knowledge/comments-qltk/8361/CMT-6144-op-thang-xuong-san-cho-co-diem-tua-chiu-luc.md) | ốp thẳng xuống sàn cho có điểm tựa chịu lực! | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6145](../knowledge/comments-qltk/8361/CMT-6145-chinh-cho-khop-sau-khi-sua-md.md) | chỉnh cho khớp sau khi sửa MĐ! | khac | CD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6146](../knowledge/comments-qltk/8361/CMT-6146-chia-lai-ron.md) | chia lại ron! | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6147](../knowledge/comments-qltk/8361/CMT-6147-dong-vach-thi-phai-tinh-ron-chan-van.md) | đóng vách thì phải tính ron chẵn ván! | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6148](../knowledge/comments-qltk/8361/CMT-6148-thap-qua-di-dung-vai.md) | thấp quá đi đụng vai! | khac | CD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6149](../knowledge/comments-qltk/8361/CMT-6149-chia-lai-kho-da-can-doi-chon-module-theo-kho-da.md) | chia lại khổ đá cân đối! chọn module theo khổ đá! | fur-co-dinh | CD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6150](../knowledge/comments-qltk/8361/CMT-6150-2-dau-chot-so-le-ma-ron-gia-giam-cai-gi.md) | 2 đầu chốt số lẻ mà ron gia giảm cái gì? | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6151](../knowledge/comments-qltk/8361/CMT-6151-so-chia-le-thi-khong-giia-giam-ron-duoc.md) | số chia lẻ thì không giia giảm ron được! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6152](../knowledge/comments-qltk/8361/CMT-6152-chot-3mm-ron-gia-giam-so-cuoi-cung.md) | chốt 3mm ron, gia giảm số cuối cùng! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6153](../knowledge/comments-qltk/8361/CMT-6153-khong-gia-giam-ron-duoc.md) | không gia giảm ron được! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6154](../knowledge/comments-qltk/8361/CMT-6154-ly-do-khoanh-may.md) | lý do khoanh mây? | hien-trang | CD | 109 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6155](../knowledge/comments-qltk/8361/CMT-6155-khong-ron-duoc.md) | không +- ron được! | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6156](../knowledge/comments-qltk/8361/CMT-6156-net-gi.md) | nét gì? | khac | CD | 110 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6157](../knowledge/comments-qltk/8361/CMT-6157-chia-lai-don-tam-le-qua-2-goc-khong-gia-giam-ron-3.md) | chia lại, dồn tấm lẻ +- qua 2 góc, không gia giảm ron 3mm! | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6158](../knowledge/comments-qltk/8361/CMT-6158-uu-tien-chia-ron-deu-2-ben-cua.md) | ưu tiên chia ron đều 2 bên cửa! | san, vach | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-6886](../knowledge/comments-qltk/8361/CMT-6886-phai-hoan-chinh-mat-nem-ngoi.md) | phải hoàn chỉnh mặt nệm ngồi! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-6887](../knowledge/comments-qltk/8361/CMT-6887-ve-day-le-phai-khop-mb-md-m-ben-chu.md) | vẽ dây lé phải khớp MB, MĐ, M Bên chứ! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-6888](../knowledge/comments-qltk/8361/CMT-6888-3d-mau-xanh.md) | 3D màu xanh? | khac | CD |  | LR | KTS | ai-y-do | nhap |
@@ -4091,9 +4091,9 @@ Tổng: **7035** bản ghi.
 | [CMT-1079](../knowledge/comments-qltk/8364/CMT-1079-nhich-sat-vo-cua.md) | nhích sát vô cửa! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1080](../knowledge/comments-qltk/8364/CMT-1080-dim-kich-thuoc-cua-noi-that.md) | dim kích thước cửa nội thất! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1081](../knowledge/comments-qltk/8364/CMT-1081-ve-dung-net-o-vi-tri-chenh-cote.md) | vẽ đúng nét ở vị trí chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-1082](../knowledge/comments-qltk/8364/CMT-1082-rem-o-day-lam-sao-keo-qua-duoc-cua-nay.md) | rèm ở đây, làm sao kéo qua được cửa này? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1083](../knowledge/comments-qltk/8364/CMT-1083-binh-lai-khong-de-vanity-sat-vach-kinh.md) | binh lại, không để vanity sát vách kính! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-1084](../knowledge/comments-qltk/8364/CMT-1084-tu-lanh-canh-mo-nguoc.md) | tủ lạnh cánh mở ngược! | cua | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-1082](../knowledge/comments-qltk/8364/CMT-1082-rem-o-day-lam-sao-keo-qua-duoc-cua-nay.md) | rèm ở đây, làm sao kéo qua được cửa này? | tran, rem-tham | DD | 400 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1083](../knowledge/comments-qltk/8364/CMT-1083-binh-lai-khong-de-vanity-sat-vach-kinh.md) | binh lại, không để vanity sát vách kính! | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-1084](../knowledge/comments-qltk/8364/CMT-1084-tu-lanh-canh-mo-nguoc.md) | tủ lạnh cánh mở ngược! | cua | DD | 400 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-1085](../knowledge/comments-qltk/8364/CMT-1085-binh-lai-rem-ban-se-anh-huong-den-den.md) | binh lại rèm, bàn sẽ ảnh hưởng đến đèn! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-1086](../knowledge/comments-qltk/8364/CMT-1086-khong-khop-mat-dung-vach.md) | không khớp mặt đứng vách! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-1087](../knowledge/comments-qltk/8364/CMT-1087-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC? | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
@@ -4183,37 +4183,37 @@ Tổng: **7035** bản ghi.
 | [CMT-2241](../knowledge/comments-qltk/8364/CMT-2241-wp-104a-giay-dan-tuong-in.md) | WP-104A GIẤY DÁN TƯỜNG IN | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2242](../knowledge/comments-qltk/8364/CMT-2242-wp-104-giay-dan-tuong-in.md) | WP-104 GIẤY DÁN TƯỜNG IN | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2243](../knowledge/comments-qltk/8364/CMT-2243-ep-103-son-nuoc-xanh-reu.md) | EP-103 SƠN NƯỚC XANH RÊU | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2835](../knowledge/comments-qltk/8364/CMT-2835-bi-nhay-so-thu-tu-ho-so-chi-co-22-ban-ve.md) | bị nhảy số thứ tự, hồ sơ chỉ có 22 bản vẽ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2836](../knowledge/comments-qltk/8364/CMT-2836-kiem-tra-sao-co-2-truc-c.md) | kiểm tra sao có 2 trục C? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2837](../knowledge/comments-qltk/8364/CMT-2837-chinh-truc-c-va-truc-c.md) | chỉnh trục C và trục C*! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2838](../knowledge/comments-qltk/8364/CMT-2838-dim-gi.md) | dim gì? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-2839](../knowledge/comments-qltk/8364/CMT-2839-dim-khop-kich-thuoc-cua-id-01.md) | dim khớp kích thước cửa ID-01 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-2840](../knowledge/comments-qltk/8364/CMT-2840-kiem-tra-sao-co-2-truc-c.md) | kiểm tra sao có 2 trục C? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2835](../knowledge/comments-qltk/8364/CMT-2835-bi-nhay-so-thu-tu-ho-so-chi-co-22-ban-ve.md) | bị nhảy số thứ tự, hồ sơ chỉ có 22 bản vẽ! | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2836](../knowledge/comments-qltk/8364/CMT-2836-kiem-tra-sao-co-2-truc-c.md) | kiểm tra sao có 2 trục C? | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2837](../knowledge/comments-qltk/8364/CMT-2837-chinh-truc-c-va-truc-c.md) | chỉnh trục C và trục C*! | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2838](../knowledge/comments-qltk/8364/CMT-2838-dim-gi.md) | dim gì? | kich-thuoc | DD | 101 | CS | KTV | ai-giacong | nhap |
+| [CMT-2839](../knowledge/comments-qltk/8364/CMT-2839-dim-khop-kich-thuoc-cua-id-01.md) | dim khớp kích thước cửa ID-01 | kich-thuoc | DD | 101 | NT | KTS | ai-giacong | nhap |
+| [CMT-2840](../knowledge/comments-qltk/8364/CMT-2840-kiem-tra-sao-co-2-truc-c.md) | kiểm tra sao có 2 trục C? | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2841](../knowledge/comments-qltk/8364/CMT-2841-ghi-chu-thieu-w3-thua-w4.md) | ghi chú thiếu W3, thừa W4! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2842](../knowledge/comments-qltk/8364/CMT-2842-kiem-tra-cho-nay-co-op-vach-trang-tri-khong.md) | kiểm tra chỗ này có ốp vách trang trí không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2843](../knowledge/comments-qltk/8364/CMT-2843-kiem-tra-sao-co-2-truc-c.md) | kiểm tra sao có 2 trục C? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2844](../knowledge/comments-qltk/8364/CMT-2844-dim-vach-lam-moi.md) | dim vách làm mới! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-2845](../knowledge/comments-qltk/8364/CMT-2845-khong-khop-mat-dung-a3.md) | không khớp Mặt đứng A3 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-2846](../knowledge/comments-qltk/8364/CMT-2846-dau-phai-tranh-neu-la-den-thi-phai-co-o-mb-den-vac.md) | đâu phải tranh, nếu là đèn thì phải có ở MB đèn vách! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2847](../knowledge/comments-qltk/8364/CMT-2847-khong-tag-tran-o-mat-dung-vach.md) | không tag trần ở mặt đứng vách! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2848](../knowledge/comments-qltk/8364/CMT-2848-keo-dai-ve-du-mat-dung-dem-mbdv-xuong-goc-trai-ben.md) | kéo dài vẽ đủ Mặt đứng, đem MBĐV xuống góc trái bên dưới như Mặt đứng A1 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2849](../knowledge/comments-qltk/8364/CMT-2849-bo-cuc-lai-ban-ve.md) | bố cục lại bản vẽ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2850](../knowledge/comments-qltk/8364/CMT-2850-kiem-tra-aw-01-khong-phai-tranh.md) | kiểm tra AW-01 không phải tranh! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2851](../knowledge/comments-qltk/8364/CMT-2851-bo-cuc-lai-ban-ve-de-vach-trang-tri-lien-tuc-chuye.md) | bố cục lại bản vẽ để vách trang trí liên tục chuyển MB định vị xuống dưới góc trái! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2852](../knowledge/comments-qltk/8364/CMT-2852-loi-di-noi-that.md) | LỐI ĐI NỘI THẦT | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-2853](../knowledge/comments-qltk/8364/CMT-2853-co-2-den-vach-lt-01a-lt-01b.md) | có 2 đèn vách LT-01a & LT-01b? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2854](../knowledge/comments-qltk/8364/CMT-2854-ve-net-dut.md) | vẽ nét đứt | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-2855](../knowledge/comments-qltk/8364/CMT-2855-bo-cuc-lai-ban-ve-de-vach-trang-tri-lien-tuc-chuye.md) | bố cục lại bản vẽ để vách trang trí liên tục chuyển MB định vị xuống dưới góc trái! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2856](../knowledge/comments-qltk/8364/CMT-2856-thieu-dau-dinh-vi-a4.md) | thiếu dấu định vị A4! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-2857](../knowledge/comments-qltk/8364/CMT-2857-khong-khop-ma-so.md) | không khớp mã số | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-2846](../knowledge/comments-qltk/8364/CMT-2846-dau-phai-tranh-neu-la-den-thi-phai-co-o-mb-den-vac.md) | đâu phải tranh, nếu là đèn thì phải có ở MB đèn vách! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2847](../knowledge/comments-qltk/8364/CMT-2847-khong-tag-tran-o-mat-dung-vach.md) | không tag trần ở mặt đứng vách! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2848](../knowledge/comments-qltk/8364/CMT-2848-keo-dai-ve-du-mat-dung-dem-mbdv-xuong-goc-trai-ben.md) | kéo dài vẽ đủ Mặt đứng, đem MBĐV xuống góc trái bên dưới như Mặt đứng A1 | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2849](../knowledge/comments-qltk/8364/CMT-2849-bo-cuc-lai-ban-ve.md) | bố cục lại bản vẽ! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2850](../knowledge/comments-qltk/8364/CMT-2850-kiem-tra-aw-01-khong-phai-tranh.md) | kiểm tra AW-01 không phải tranh! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2851](../knowledge/comments-qltk/8364/CMT-2851-bo-cuc-lai-ban-ve-de-vach-trang-tri-lien-tuc-chuye.md) | bố cục lại bản vẽ để vách trang trí liên tục chuyển MB định vị xuống dưới góc trái! | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2852](../knowledge/comments-qltk/8364/CMT-2852-loi-di-noi-that.md) | LỐI ĐI NỘI THẦT | fur-co-dinh, fur-roi | DD | 203 | LR | KTS | ai-y-do | nhap |
+| [CMT-2853](../knowledge/comments-qltk/8364/CMT-2853-co-2-den-vach-lt-01a-lt-01b.md) | có 2 đèn vách LT-01a & LT-01b? | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2854](../knowledge/comments-qltk/8364/CMT-2854-ve-net-dut.md) | vẽ nét đứt | khac | DD | 204 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-2855](../knowledge/comments-qltk/8364/CMT-2855-bo-cuc-lai-ban-ve-de-vach-trang-tri-lien-tuc-chuye.md) | bố cục lại bản vẽ để vách trang trí liên tục chuyển MB định vị xuống dưới góc trái! | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2856](../knowledge/comments-qltk/8364/CMT-2856-thieu-dau-dinh-vi-a4.md) | thiếu dấu định vị A4! | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-2857](../knowledge/comments-qltk/8364/CMT-2857-khong-khop-ma-so.md) | không khớp mã số | kich-thuoc | DD | 204 | NT | KTS | ai-giacong | nhap |
 | [CMT-4611](../knowledge/comments-qltk/8364/CMT-4611-ho-so-thiet-ke-ky-thuat-thi-cong.md) | HỒ SƠ THIẾT KẾ KỸ THUẬT THI CÔNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4612](../knowledge/comments-qltk/8364/CMT-4612-dong-bo-voi-muc-200.md) | đồng bộ với mục 200 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4612](../knowledge/comments-qltk/8364/CMT-4612-dong-bo-voi-muc-200.md) | đồng bộ với mục 200 | fur-co-dinh | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4613](../knowledge/comments-qltk/8364/CMT-4613-chua-trang-vi-co-trien-khai-san-bo-net-vi-khong-co.md) | chừa trắng vì có triển khai sàn, bỏ nét vì không có chênh cote, không hatch xám! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-4614](../knowledge/comments-qltk/8364/CMT-4614-chua-trang-khong-hatch-xam.md) | chừa trắng, không hatch xám! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-4615](../knowledge/comments-qltk/8364/CMT-4615-co-trien-khai-khong-hatch-toi.md) | có triển khai, không hatch tối! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-4616](../knowledge/comments-qltk/8364/CMT-4616-chinh-dim-chan-so-bo-nhung-so-dinh-vi-thua.md) | chỉnh dim chẵn số, bỏ những số định vị thừa! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-4617](../knowledge/comments-qltk/8364/CMT-4617-chia-moi-noi-laminate.md) | chia mối nối laminate? | vach, san, vat-lieu | DD |  | CS | KTV | ai-vatlieu | nhap |
-| [CMT-4618](../knowledge/comments-qltk/8364/CMT-4618-arwork-ve-net-dut.md) | Arwork vẽ nét đứt! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4617](../knowledge/comments-qltk/8364/CMT-4617-chia-moi-noi-laminate.md) | chia mối nối laminate? | vach, san, vat-lieu | DD | 203 | CS | KTV | ai-vatlieu | nhap |
+| [CMT-4618](../knowledge/comments-qltk/8364/CMT-4618-arwork-ve-net-dut.md) | Arwork vẽ nét đứt! | khac | DD | 204 | KN | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-4619](../knowledge/comments-qltk/8364/CMT-4619-khong-du-cho-xe-lan-can-mo-rong.md) | không đủ cho xe lăn, cần mở rộng! | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4620](../knowledge/comments-qltk/8364/CMT-4620-mat-bang-kich-thuoc.md) | MẶT BẰNG KÍCH THƯỚC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4621](../knowledge/comments-qltk/8364/CMT-4621-dim-cua-co-trien-khai.md) | dim cửa có triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -4263,150 +4263,150 @@ Tổng: **7035** bản ghi.
 | [CMT-4665](../knowledge/comments-qltk/8364/CMT-4665-wc-phong-1903-accessible.md) | WC PHÒNG 1903 (ACCESSIBLE) | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4666](../knowledge/comments-qltk/8364/CMT-4666-accessible.md) | (ACCESSIBLE) | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4667](../knowledge/comments-qltk/8364/CMT-4667-khong-tim-thay-id-07-o-khu-luu-tru.md) | không tìm thấy ID-07 ở Khu lưu trú! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4668](../knowledge/comments-qltk/8364/CMT-4668-300-chi-tiet-vach-san-tran.md) | 300 - CHI TIẾT VÁCH, SÀN, TRẦN | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4669](../knowledge/comments-qltk/8364/CMT-4669-400-chi-tiet-ve-sinh-cong-cong.md) | 400 - CHI TIẾT VỆ SINH CÔNG CỘNG | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4670](../knowledge/comments-qltk/8364/CMT-4670-500-chi-tiet-cua.md) | 500 - CHI TIẾT CỬA | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4668](../knowledge/comments-qltk/8364/CMT-4668-300-chi-tiet-vach-san-tran.md) | 300 - CHI TIẾT VÁCH, SÀN, TRẦN | khac | CD | 416 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4669](../knowledge/comments-qltk/8364/CMT-4669-400-chi-tiet-ve-sinh-cong-cong.md) | 400 - CHI TIẾT VỆ SINH CÔNG CỘNG | khac | CD | 416 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4670](../knowledge/comments-qltk/8364/CMT-4670-500-chi-tiet-cua.md) | 500 - CHI TIẾT CỬA | khac | CD | 416 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4671](../knowledge/comments-qltk/8364/CMT-4671-bo-ho-so-nay-logo-bia-va-logo-trong-khung-ten-khac.md) | bộ hồ sơ này logo bìa và logo trong khung tên khác nhau? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4672](../knowledge/comments-qltk/8364/CMT-4672-kiem-tra-nhan-su-khong-phu-hop-logo-tttc.md) | kiểm tra nhân sự không phù hợp logo TTTC? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4673](../knowledge/comments-qltk/8364/CMT-4673-dan-giay-thoi-ma-co-gi-dau-de-trich-chi-tiet.md) | dán giấy thôi mà, có gì đâu để trích chi tiết? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4672](../knowledge/comments-qltk/8364/CMT-4672-kiem-tra-nhan-su-khong-phu-hop-logo-tttc.md) | kiểm tra nhân sự không phù hợp logo TTTC? | khac | CD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4673](../knowledge/comments-qltk/8364/CMT-4673-dan-giay-thoi-ma-co-gi-dau-de-trich-chi-tiet.md) | dán giấy thôi mà, có gì đâu để trích chi tiết? | khac | CD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4674](../knowledge/comments-qltk/8364/CMT-4674-kich-thuoc-khong-khop-chi-tiet-trien-khai.md) | kích thước không khớp chi tiết triển khai! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4675](../knowledge/comments-qltk/8364/CMT-4675-tat-fur.md) | tắt fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4676](../knowledge/comments-qltk/8364/CMT-4676-tay-nam-khong-khop.md) | tay nắm không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4677](../knowledge/comments-qltk/8364/CMT-4677-khong-khop.md) | không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4678](../knowledge/comments-qltk/8364/CMT-4678-len-chan-dung-o-day-a.md) | len chân dừng ở đây à? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4679](../knowledge/comments-qltk/8364/CMT-4679-mat-dung-o-day-cung-dan-giay.md) | mặt đứng ở đây cũng dán giấy! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4680](../knowledge/comments-qltk/8364/CMT-4680-lam-vach-thach-cao-dan-giay-khong-lam-plywood.md) | làm vách thạch cao dán giấy! không làm plywood! | fur-co-dinh, wc, vat-lieu | DD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-4681](../knowledge/comments-qltk/8364/CMT-4681-khong-the-hieu-noi-ve-gi.md) | không thể hiểu nổi vẽ gì! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4682](../knowledge/comments-qltk/8364/CMT-4682-o-dau-ra-mat-cat-nay.md) | ở đâu ra mặt cắt này? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4683](../knowledge/comments-qltk/8364/CMT-4683-khong-khop-mat-dung-mat-cat.md) | không khớp Mặt đứng, Mặt cắt! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4684](../knowledge/comments-qltk/8364/CMT-4684-den-hat-bi-do-bong.md) | đèn hắt bị đỗ bóng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4685](../knowledge/comments-qltk/8364/CMT-4685-khong-dat-den-o-goc.md) | không đặt đèn ở góc! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4686](../knowledge/comments-qltk/8364/CMT-4686-nguoc-hinh-voi-view-cat.md) | ngược hình với view cắt? | fur-co-dinh | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4687](../knowledge/comments-qltk/8364/CMT-4687-cat-c1-nhu-nay-khong-the-nao-hieu-noi.md) | cắt C1 như này không thể nào hiểu nổi! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4688](../knowledge/comments-qltk/8364/CMT-4688-nhua-dan-gia-may.md) | NHỰA ĐAN GIẢ MÂY | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4689](../knowledge/comments-qltk/8364/CMT-4689-cat-1-chi-tiet-c1-la-da-co-c2-trong-do.md) | cắt 1 chi tiết C1 là đã có C2 trong đó! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4690](../knowledge/comments-qltk/8364/CMT-4690-den-bi-do-bong-den.md) | đèn BỊ đổ bóng đen! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4691](../knowledge/comments-qltk/8364/CMT-4691-chi-tiet-dien-hinh-lay-trong-thu-vien.md) | chi tiết điển hình lấy trong thư viện! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4692](../knowledge/comments-qltk/8364/CMT-4692-nhua-dan-gia-may.md) | NHỰA ĐAN GIẢ MÂY | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4693](../knowledge/comments-qltk/8364/CMT-4693-dong-bo-cach-ghi.md) | đồng bộ cách ghi! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4694](../knowledge/comments-qltk/8364/CMT-4694-cac-o-tran-phai-binh-chia-theo-kich-thuoc-module-c.md) | - các ô trần phải binh chia theo kích thước module, chứ không thể kích thước lẻ từng ô như này được! - dim từ  | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-4695](../knowledge/comments-qltk/8364/CMT-4695-add-hinh-1-tam-nhua-dan.md) | add hình 1 tấm nhựa đan! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4696](../knowledge/comments-qltk/8364/CMT-4696-tam-1-2050x2065-tam-2-500x1200-tam-3-600x-3050-tam.md) | - tấm 1: 2050x2065 - tấm 2: 500x1200 - tấm 3: 600x 3050 - tấm 4: 600x2300 - tấm 5: 750x2665 - tấm 6: 750x2065 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4697](../knowledge/comments-qltk/8364/CMT-4697-kich-thuoc-dong-bo-va-phai-khop-voi-mb-kich-thuoc.md) | kích thước đồng bộ và phải khớp với MB kích thước! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4698](../knowledge/comments-qltk/8364/CMT-4698-bo-cuc-nhich-xuong-phia-duoi-giay-con-rong.md) | bố cục nhích xuống, phía dưới giấy còn rộng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4699](../knowledge/comments-qltk/8364/CMT-4699-ty-le-3d.md) | tỷ lệ 3D? | khac | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-4700](../knowledge/comments-qltk/8364/CMT-4700-kiem-tra-nhan-su-khong-phu-hop-voi-logo-tttc.md) | kiểm tra nhân sự không phù hợp với logo TTTC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4701](../knowledge/comments-qltk/8364/CMT-4701-chi-tiet-nay-co-gi-dau-de-phong-to-ve-khong-dung-c.md) | chi tiết này có gì đâu để phóng to, vẽ không đúng, còn mất thời gian! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4702](../knowledge/comments-qltk/8364/CMT-4702-kich-thuoc-khong-khop-voi-mat-dung.md) | kích thước không khớp với mặt đứng? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4703](../knowledge/comments-qltk/8364/CMT-4703-phan-bo-xuong-vach-thach-cao.md) | phân bố xương vách thạch cao! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-4704](../knowledge/comments-qltk/8364/CMT-4704-phan-bo-xuong-vach-op-da.md) | phân bố xương vách ốp đá? | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-4705](../knowledge/comments-qltk/8364/CMT-4705-dan-giay-thi-op-vach-khung-xuong-thach-cao-1-mat.md) | dán giấy thì ốp vách khung xương thạch cao 1 mặt! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-4706](../knowledge/comments-qltk/8364/CMT-4706-khong-khop-mat-bang-kich-thuoc.md) | không khớp mặt bằng kích thước? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4707](../knowledge/comments-qltk/8364/CMT-4707-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-4708](../knowledge/comments-qltk/8364/CMT-4708-vap-chan-chia-lai-khong-dua-chan-ra.md) | vấp chân! chia lại, không đưa chân ra! | vach, san, vat-lieu | DD |  | CS | KTV | ai-vatlieu | nhap |
-| [CMT-4709](../knowledge/comments-qltk/8364/CMT-4709-cau-tao-khong-on-binh-lai.md) | cấu tạo không ổn! binh lại! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4710](../knowledge/comments-qltk/8364/CMT-4710-tat-ca-nhung-khung-nay-de-tham-gia-tham-my-khong-v.md) | tất cả những khung này đề tham gia thẩm mỹ, không vẽ như này được! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4711](../knowledge/comments-qltk/8364/CMT-4711-dong-bo-net-ve-lung-tung-qua.md) | đồng bộ nét, vẽ lung tung quá! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4712](../knowledge/comments-qltk/8364/CMT-4712-vach-nay-co-the-dan-giay-truc-tiep-vao-tuong-to-tr.md) | vách này có thể dán giấy trực tiếp vào tường tô trát phẳng, không cần ốp vách MDF! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4713](../knowledge/comments-qltk/8364/CMT-4713-xuong-sat-30x50-lam-gi-co-quy-cach.md) | xương sắt 30x50 làm gì có quy cách! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-4714](../knowledge/comments-qltk/8364/CMT-4714-dim-gi.md) | dim gì? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-4715](../knowledge/comments-qltk/8364/CMT-4715-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-4716](../knowledge/comments-qltk/8364/CMT-4716-can-co-ron-la-inox.md) | cần có ron la inox! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4717](../knowledge/comments-qltk/8364/CMT-4717-tran-lam-thach-cao-9mm-khong-lam-12-5mm.md) | trần làm thạch cao 9mm, không làm 12.5mm! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4718](../knowledge/comments-qltk/8364/CMT-4718-dong-bo-size-chu.md) | đồng bộ size chữ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4719](../knowledge/comments-qltk/8364/CMT-4719-ve-theo-cau-tao-thu-vien-khong-ve-linh-tinh.md) | vẽ theo cấu tạo thư viện, không vẽ linh tinh! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4720](../knowledge/comments-qltk/8364/CMT-4720-thach-cao-bo-cong.md) | THẠCH CAO BO CONG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4721](../knowledge/comments-qltk/8364/CMT-4721-mirror-hinh-lai-moi-khop-view-cat-tren-mb.md) | mirror hình lại mới khớp view cắt trên MB! | fur-co-dinh | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4722](../knowledge/comments-qltk/8364/CMT-4722-add-them-dong-500-chi-tiet-cua.md) | ADD THÊM DÒNG 500 - CHI TIẾT CỬA | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4723](../knowledge/comments-qltk/8364/CMT-4723-xoa-nhung-net-to-vang-xoa-nhung-net-gach-cheo.md) | - Xóa những nét tô vàng - Xóa những nét gạch chéo | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4724](../knowledge/comments-qltk/8364/CMT-4724-cap-nhat-lai-logo-ttta.md) | CẬP NHẬT LẠI LOGO TTTA | revision | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4725](../knowledge/comments-qltk/8364/CMT-4725-sua-lai-ten-giam-doc-bo-chu-kts-thoi.md) | SỬA LẠI TÊN GIÁM ĐỐC BỎ CHỮ KTS THÔI | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4726](../knowledge/comments-qltk/8364/CMT-4726-xoa-ghi-chu-o-mb-nay.md) | XÓA GHI CHÚ Ở MB NÀY | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4727](../knowledge/comments-qltk/8364/CMT-4727-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-4728](../knowledge/comments-qltk/8364/CMT-4728-module-3-la-module-nao-o-chi-tiet-vach-co-module-a.md) | module 3 là module nào? ở Chi tiết vách có module A, B, C? chẳng thấy chỗ nào khớp với chi tiết! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4729](../knowledge/comments-qltk/8364/CMT-4729-keo-view-ra-het-module.md) | kéo view ra hết module | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4730](../knowledge/comments-qltk/8364/CMT-4730-kiem-tra-cua-nhom-kinh-wc.md) | kiểm tra cửa nhôm kính WC? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4731](../knowledge/comments-qltk/8364/CMT-4731-chinh-den-vao-giua-ron-da.md) | chỉnh đèn vào giữa ron đá! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4732](../knowledge/comments-qltk/8364/CMT-4732-chia-ron-da-nhu-ct-vach-br-p1.md) | chia ron đá như CT vách BR-P1! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4733](../knowledge/comments-qltk/8364/CMT-4733-50-nay-o-dau-tren-m-dung.md) | 50 này ở đâu trên M Đứng? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4734](../knowledge/comments-qltk/8364/CMT-4734-ron-nay-o-dau-tren-m-dung.md) | ron này ở đâu trên M Đứng? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4735](../knowledge/comments-qltk/8364/CMT-4735-khong-khop-m-cat-4.md) | không khớp M cắt 4! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4736](../knowledge/comments-qltk/8364/CMT-4736-o-dau-tren-mat-dung-khong-hieu-noi-ve-gi.md) | ở đâu trên Mặt đứng? không hiểu nổi vẽ gì! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4737](../knowledge/comments-qltk/8364/CMT-4737-khong-khop.md) | không khớp? | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4738](../knowledge/comments-qltk/8364/CMT-4738-dan-giay-chi-cau-tao-1-lop-thach-cao-12mm.md) | dán giấy chỉ cấu tạo 1 lớp thạch cao 12mm! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4739](../knowledge/comments-qltk/8364/CMT-4739-kiem-tra-ty-le-khong-can-ve-ty-le-1-2.md) | kiểm tra tỷ lệ, không cần vẽ tỷ lệ 1/2! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4740](../knowledge/comments-qltk/8364/CMT-4740-dim-ben-chi-tiet-phong-lon.md) | dim bên chi tiết phóng lớn! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4741](../knowledge/comments-qltk/8364/CMT-4741-kiem-tra-cua-kinh-wc.md) | kiểm tra: cửa kính WC? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4742](../knowledge/comments-qltk/8364/CMT-4742-phong-lon-thi-phai-dim-chi-tiet.md) | phóng lớn thì phải dim chi tiết! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4743](../knowledge/comments-qltk/8364/CMT-4743-ve-ky-thuat-ma-chang-hieu-noi-muon-ve-cai-gi.md) | vẽ kỹ thuật mà chẳng hiểu nổi muốn vẽ cái gì? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4744](../knowledge/comments-qltk/8364/CMT-4744-chia-lai-module-tren-mat-dung-trien-khai-lai-khong.md) | chia lại module trên Mặt đứng & triển khai lại! Không vẽ module lung tung! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4745](../knowledge/comments-qltk/8364/CMT-4745-vi-du-1-cach-chia-module-a-750x700-b-150x700-c-800.md) | ví dụ: 1 cách chia module a= 750x700 b= 150x700 c= 800x700 d= 150x1750 (bọc vải) e= 150x1050 (bọc vải) f= 1600 | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4746](../knowledge/comments-qltk/8364/CMT-4746-dim-tim-toi-tim-khong-dim-ron-ghi-chu-ron-10mm-kic.md) | dim tim tới tim, không dim ron, ghi chú ron 10mm! kích thước các ô chia càng lặp lại càng nhiều càng tốt! | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-4747](../knowledge/comments-qltk/8364/CMT-4747-cat-ben-la-cat-gi.md) | cắt bên là cắt gì? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4748](../knowledge/comments-qltk/8364/CMT-4748-ve-gi.md) | vẽ gì? | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4749](../knowledge/comments-qltk/8364/CMT-4749-dan-giay-chi-cau-tao-vach-thach-cao-day-12mm-boc-v.md) | dán giấy: chỉ cấu tạo vách thạch cao dày 12mm bọc vải tấm nhỏ: ván nền MDF 6mm+MDF 6mm, lót mút bọc vải | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4750](../knowledge/comments-qltk/8364/CMT-4750-1-lop-thach-cao-9mm-dan-giay-wp-107.md) | 1 lớp thạch cao 9mm + dán giấy WP-107 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4751](../knowledge/comments-qltk/8364/CMT-4751-mb-cho-xem-mdung-nen-xem-mb-la-khong-thay.md) | MB chờ xem MĐứng nên xem MB là không thấy! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4752](../knowledge/comments-qltk/8364/CMT-4752-khong-khop-cua-id-09.md) | không khớp cửa ID-09! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4753](../knowledge/comments-qltk/8364/CMT-4753-khong-khop-vach-br-p1.md) | không khớp vách BR-P1 | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4754](../knowledge/comments-qltk/8364/CMT-4754-495-chi-tiet-br-p2-mat-cat-1.md) | =495 (Chi tiết BR-P2/Mặt cắt 1) | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4755](../knowledge/comments-qltk/8364/CMT-4755-khong-thay-len-chan-gach-tren-hinh.md) | không thấy len chân gạch trên hình! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4756](../knowledge/comments-qltk/8364/CMT-4756-br-f3-br-f4-br-f5.md) | BR-F3, BR-F4, BR-F5 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4757](../knowledge/comments-qltk/8364/CMT-4757-khong-khop-ky-hieu-voi-mbht-san.md) | không khớp ký hiệu với MBHT sàn! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4758](../knowledge/comments-qltk/8364/CMT-4758-chi-tiet-gi-la-vay.md) | chi tiết gì lạ vậy? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4759](../knowledge/comments-qltk/8364/CMT-4759-khong-khop-cao-do-mb-tran.md) | không khớp cao độ MB trần? | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4760](../knowledge/comments-qltk/8364/CMT-4760-2-chi-tiet-c1-c2-co-lien-quan-so-hang-cao-do.md) | 2 chi tiết C1 & C2 có liên quan! so hàng cao độ! | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4761](../knowledge/comments-qltk/8364/CMT-4761-khong-biet-ve-ct-nay-o-dau-chang-thay-khop-gi-voi.md) | không biết vẽ CT này ở đâu? chẳng thấy khớp gì với MB trần! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4762](../knowledge/comments-qltk/8364/CMT-4762-br-c1-br-c2-br-c3-br-c4.md) | BR-C1, BR-C2, BR-C3, BR-C4 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4763](../knowledge/comments-qltk/8364/CMT-4763-khong-khop-ky-hieu-tren-mb-tran.md) | không khớp ký hiệu trên MB trần! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4764](../knowledge/comments-qltk/8364/CMT-4764-vong-1525mm-khong-duoc-dung-bon-cau.md) | vòng 1525mm không được đụng bồn cầu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4765](../knowledge/comments-qltk/8364/CMT-4765-ve-voi-nuoc-gan-o-dau.md) | vẽ vòi nước gắn ở đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4766](../knowledge/comments-qltk/8364/CMT-4766-chinh-kich-thuoc-chan-va-dong-bo.md) | chỉnh kích thước chẵn và đồng bộ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4767](../knowledge/comments-qltk/8364/CMT-4767-net-gi.md) | nét gì? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4768](../knowledge/comments-qltk/8364/CMT-4768-doi-duoi.md) | dời đuổi! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4769](../knowledge/comments-qltk/8364/CMT-4769-them-duoi.md) | thêm đuổi! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4770](../knowledge/comments-qltk/8364/CMT-4770-kiem-tra-ghi-chu.md) | kiểm tra ghi chú! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4771](../knowledge/comments-qltk/8364/CMT-4771-sao-vach-nay-full-tran-full-san.md) | sao vách này full trần full sàn? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4772](../knowledge/comments-qltk/8364/CMT-4772-kiem-tra-sao-doi-cua-wc-thanh-cua-nhom-kinh.md) | kiểm tra: sao đổi cửa WC thành cửa nhôm kính? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4773](../knowledge/comments-qltk/8364/CMT-4773-chinh-lai-sau-khi-chinh-kich-thuoc-mb.md) | chỉnh lại sau khi chỉnh kích thước MB! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4774](../knowledge/comments-qltk/8364/CMT-4774-sao-vach-nay-full-tran-full-san.md) | sao vách này full trần full sàn? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4775](../knowledge/comments-qltk/8364/CMT-4775-cua-wc-khong-co-thanh-chan.md) | cửa WC không có thanh chắn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4776](../knowledge/comments-qltk/8364/CMT-4776-cua-kho-khong-co-thanh-chan.md) | cửa kho không có thanh chắn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4777](../knowledge/comments-qltk/8364/CMT-4777-chinh-huong-view-tren-mb-de-khop-voi-f1.md) | chỉnh hướng view trên MB để khớp với F1! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4778](../knowledge/comments-qltk/8364/CMT-4778-khong-thay-gym-f4-tren-mb.md) | không thấy GYM-F4 trên MB! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4779](../knowledge/comments-qltk/8364/CMT-4779-khong-khop-mb.md) | không khớp MB? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4780](../knowledge/comments-qltk/8364/CMT-4780-chinh-huong-view.md) | chỉnh hướng view! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4781](../knowledge/comments-qltk/8364/CMT-4781-mirror-hinh-lai-hoac-chinh-huong-view-tren-mb-de-k.md) | mirror hình lại hoặc chỉnh hướng view trên MB để khớp với C1! | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4782](../knowledge/comments-qltk/8364/CMT-4782-khong-khop.md) | không khớp | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4783](../knowledge/comments-qltk/8364/CMT-4783-mirror-hinh-lai-moi-khop-view-cat.md) | mirror hình lại mới khớp view cắt! | fur-co-dinh | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4784](../knowledge/comments-qltk/8364/CMT-4784-son-nuoc-thi-dong-thach-cao.md) | sơn nước thì đóng thạch cao! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4785](../knowledge/comments-qltk/8364/CMT-4785-chinh-mb-layout-2400-thi-khoi-noi-van.md) | chỉnh MB layout 2400, thì khỏi nối ván! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-4786](../knowledge/comments-qltk/8364/CMT-4786-khong-khop.md) | không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4787](../knowledge/comments-qltk/8364/CMT-4787-hatch-phai-giong-nhau.md) | hatch phải giống nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4788](../knowledge/comments-qltk/8364/CMT-4788-mirror-hinh-lai-moi-khop-view-cat.md) | mirror hình lại mới khớp view cắt! | fur-co-dinh | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4789](../knowledge/comments-qltk/8364/CMT-4789-co-gi-dau-de-ve-chi-tiet.md) | có gì đâu để vẽ chi tiết? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4790](../knowledge/comments-qltk/8364/CMT-4790-khong-khop-mat-cat-1.md) | không khớp Mặt cắt 1? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4791](../knowledge/comments-qltk/8364/CMT-4791-qua-kho-van.md) | quá khổ ván! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-4792](../knowledge/comments-qltk/8364/CMT-4792-chi-tiet-cau-tao-lam.md) | chi tiết cấu tạo lam! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4793](../knowledge/comments-qltk/8364/CMT-4793-khong-lip-goc-melamine-lip-goc-melamine-se-bi-me-c.md) | - không lip góc melamine! (lip góc melamine sẽ bị mẻ) cạnh 50 dán chỉ nhựa! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4794](../knowledge/comments-qltk/8364/CMT-4794-thanh-lien-ket-can-doi-vach.md) | thanh liên kết cân đối vách! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-4795](../knowledge/comments-qltk/8364/CMT-4795-chi-tiet-khong-dung-ve-lai-chi-tiet.md) | Chi tiết không đúng, vẽ lại chi tiết! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4796](../knowledge/comments-qltk/8364/CMT-4796-hoac-doi-phuong-an-vat-lieu-khac-go-veneer-laminat.md) | hoặc đổi phương án vật liệu khác (gỗ, veneer, laminate...) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4797](../knowledge/comments-qltk/8364/CMT-4797-da-chinh-kich-thuoc-tren-mb-chua.md) | đã chỉnh kích thước trên MB chưa? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4798](../knowledge/comments-qltk/8364/CMT-4798-cua-wc-khong-co-thanh-chan.md) | cửa WC không có thanh chắn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4799](../knowledge/comments-qltk/8364/CMT-4799-ky-hieu-khong-khop-mb-chinh-o-day-hoac-chinh-tren.md) | ký hiệu không khớp MB, (chỉnh ở đây hoặc chỉnh trên MB)! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4800](../knowledge/comments-qltk/8364/CMT-4800-thieu-bang-ghi-chu-vat-lieu.md) | thiếu bảng ghi chú vật liệu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4801](../knowledge/comments-qltk/8364/CMT-4801-den-bi-do-bonh-den-xoay-lai-den-nam-ngang.md) | đèn bị đổ bónh đen! xoay lại đèn nằm ngang! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4802](../knowledge/comments-qltk/8364/CMT-4802-giong-nhau-thi-ghi-dong-bo.md) | giống nhau thì ghi đồng bộ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4803](../knowledge/comments-qltk/8364/CMT-4803-sao-khong-sap-xep-bo-cuc-c1-c2-c3-c4-c5-theo-thu-t.md) | sao không sắp xếp bố cục C1, C2, C3, C4, C5 theo thứ tự? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4804](../knowledge/comments-qltk/8364/CMT-4804-mirror-hinh-lai-moi-khop-view-mb.md) | mirror hình lại mới khớp view MB! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4805](../knowledge/comments-qltk/8364/CMT-4805-cho-nay-la-vach-kinh-chinh-ky-hieu-view-tren-mb-de.md) | chỗ này là vách kính, chỉnh ký hiệu view trên MB để khớp chi tiết! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4806](../knowledge/comments-qltk/8364/CMT-4806-ky-hieu-khong-khop-mb-chinh-o-day-hoac-chinh-tren.md) | ký hiệu không khớp MB, (chỉnh ở đây hoặc chỉnh trên MB)! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4807](../knowledge/comments-qltk/8364/CMT-4807-khong-khop-mb-tran-khong-khop-chi-tiet-vach-spa-p3.md) | không khớp MB trần, không khớp chi tiết vách SPA-P3! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4808](../knowledge/comments-qltk/8364/CMT-4808-khi-nao-lam-v-nhua-30x30-khi-nao-lam-v-luoi.md) | khi nào làm V nhựa 30x30? khi nào làm V lưới? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4809](../knowledge/comments-qltk/8364/CMT-4809-thieu-bang-ghi-chu-vat-lieu.md) | thiếu bảng ghi chú vật liệu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4810](../knowledge/comments-qltk/8364/CMT-4810-dan-ban-ve-tham-chieu.md) | dẫn bản vẽ tham chiếu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4811](../knowledge/comments-qltk/8364/CMT-4811-cao-do.md) | cao độ? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4675](../knowledge/comments-qltk/8364/CMT-4675-tat-fur.md) | tắt fur! | dinh-vi, tran | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4676](../knowledge/comments-qltk/8364/CMT-4676-tay-nam-khong-khop.md) | tay nắm không khớp! | kich-thuoc | DD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-4677](../knowledge/comments-qltk/8364/CMT-4677-khong-khop.md) | không khớp! | kich-thuoc | DD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-4678](../knowledge/comments-qltk/8364/CMT-4678-len-chan-dung-o-day-a.md) | len chân dừng ở đây à? | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4679](../knowledge/comments-qltk/8364/CMT-4679-mat-dung-o-day-cung-dan-giay.md) | mặt đứng ở đây cũng dán giấy! | khac | DD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4680](../knowledge/comments-qltk/8364/CMT-4680-lam-vach-thach-cao-dan-giay-khong-lam-plywood.md) | làm vách thạch cao dán giấy! không làm plywood! | fur-co-dinh, wc, vat-lieu | DD | 302.2 | CS | KTS | ai-vatlieu | nhap |
+| [CMT-4681](../knowledge/comments-qltk/8364/CMT-4681-khong-the-hieu-noi-ve-gi.md) | không thể hiểu nổi vẽ gì! | khac | DD | 302.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4682](../knowledge/comments-qltk/8364/CMT-4682-o-dau-ra-mat-cat-nay.md) | ở đâu ra mặt cắt này? | khac | DD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4683](../knowledge/comments-qltk/8364/CMT-4683-khong-khop-mat-dung-mat-cat.md) | không khớp Mặt đứng, Mặt cắt! | kich-thuoc | DD | 302.3 | NT | KTS | ai-giacong | nhap |
+| [CMT-4684](../knowledge/comments-qltk/8364/CMT-4684-den-hat-bi-do-bong.md) | đèn hắt bị đỗ bóng! | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4685](../knowledge/comments-qltk/8364/CMT-4685-khong-dat-den-o-goc.md) | không đặt đèn ở góc! | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4686](../knowledge/comments-qltk/8364/CMT-4686-nguoc-hinh-voi-view-cat.md) | ngược hình với view cắt? | fur-co-dinh | DD | 106 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4687](../knowledge/comments-qltk/8364/CMT-4687-cat-c1-nhu-nay-khong-the-nao-hieu-noi.md) | cắt C1 như này không thể nào hiểu nổi! | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4688](../knowledge/comments-qltk/8364/CMT-4688-nhua-dan-gia-may.md) | NHỰA ĐAN GIẢ MÂY | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4689](../knowledge/comments-qltk/8364/CMT-4689-cat-1-chi-tiet-c1-la-da-co-c2-trong-do.md) | cắt 1 chi tiết C1 là đã có C2 trong đó! | san, vach | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4690](../knowledge/comments-qltk/8364/CMT-4690-den-bi-do-bong-den.md) | đèn BỊ đổ bóng đen! | khac | DD | 304.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4691](../knowledge/comments-qltk/8364/CMT-4691-chi-tiet-dien-hinh-lay-trong-thu-vien.md) | chi tiết điển hình lấy trong thư viện! | san, vach | DD | 304.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4692](../knowledge/comments-qltk/8364/CMT-4692-nhua-dan-gia-may.md) | NHỰA ĐAN GIẢ MÂY | khac | DD | 304.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4693](../knowledge/comments-qltk/8364/CMT-4693-dong-bo-cach-ghi.md) | đồng bộ cách ghi! | fur-co-dinh | DD | 304.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4694](../knowledge/comments-qltk/8364/CMT-4694-cac-o-tran-phai-binh-chia-theo-kich-thuoc-module-c.md) | - các ô trần phải binh chia theo kích thước module, chứ không thể kích thước lẻ từng ô như này được! - dim từ  | kich-thuoc | DD | 304.2 | CS | KTV | ai-giacong | nhap |
+| [CMT-4695](../knowledge/comments-qltk/8364/CMT-4695-add-hinh-1-tam-nhua-dan.md) | add hình 1 tấm nhựa đan! | khac | DD | 304.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4696](../knowledge/comments-qltk/8364/CMT-4696-tam-1-2050x2065-tam-2-500x1200-tam-3-600x-3050-tam.md) | - tấm 1: 2050x2065 - tấm 2: 500x1200 - tấm 3: 600x 3050 - tấm 4: 600x2300 - tấm 5: 750x2665 - tấm 6: 750x2065 | khac | DD | 304.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4697](../knowledge/comments-qltk/8364/CMT-4697-kich-thuoc-dong-bo-va-phai-khop-voi-mb-kich-thuoc.md) | kích thước đồng bộ và phải khớp với MB kích thước! | kich-thuoc | DD | 302.1 | NT | KTS | ai-giacong | nhap |
+| [CMT-4698](../knowledge/comments-qltk/8364/CMT-4698-bo-cuc-nhich-xuong-phia-duoi-giay-con-rong.md) | bố cục nhích xuống, phía dưới giấy còn rộng! | khac | DD | 302.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4699](../knowledge/comments-qltk/8364/CMT-4699-ty-le-3d.md) | tỷ lệ 3D? | khac | DD | 302.1 | LR | KTS | ai-y-do | nhap |
+| [CMT-4700](../knowledge/comments-qltk/8364/CMT-4700-kiem-tra-nhan-su-khong-phu-hop-voi-logo-tttc.md) | kiểm tra nhân sự không phù hợp với logo TTTC | khac | DD | 302.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4701](../knowledge/comments-qltk/8364/CMT-4701-chi-tiet-nay-co-gi-dau-de-phong-to-ve-khong-dung-c.md) | chi tiết này có gì đâu để phóng to, vẽ không đúng, còn mất thời gian! | khac | DD | 302.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4702](../knowledge/comments-qltk/8364/CMT-4702-kich-thuoc-khong-khop-voi-mat-dung.md) | kích thước không khớp với mặt đứng? | kich-thuoc | DD | 302.1 | NT | KTS | ai-giacong | nhap |
+| [CMT-4703](../knowledge/comments-qltk/8364/CMT-4703-phan-bo-xuong-vach-thach-cao.md) | phân bố xương vách thạch cao! | fur-co-dinh, fur-roi | DD | 302.1 | CS | KTS | ai-giacong | nhap |
+| [CMT-4704](../knowledge/comments-qltk/8364/CMT-4704-phan-bo-xuong-vach-op-da.md) | phân bố xương vách ốp đá? | fur-co-dinh, fur-roi | DD | 302.1 | CS | KTS | ai-giacong | nhap |
+| [CMT-4705](../knowledge/comments-qltk/8364/CMT-4705-dan-giay-thi-op-vach-khung-xuong-thach-cao-1-mat.md) | dán giấy thì ốp vách khung xương thạch cao 1 mặt! | fur-co-dinh, fur-roi | DD | 302.1 | CS | KTS | ai-giacong | nhap |
+| [CMT-4706](../knowledge/comments-qltk/8364/CMT-4706-khong-khop-mat-bang-kich-thuoc.md) | không khớp mặt bằng kích thước? | kich-thuoc | DD | 302.2 | NT | KTS | ai-giacong | nhap |
+| [CMT-4707](../knowledge/comments-qltk/8364/CMT-4707-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 302.2 | CS | KTV | luat-cung | nhap |
+| [CMT-4708](../knowledge/comments-qltk/8364/CMT-4708-vap-chan-chia-lai-khong-dua-chan-ra.md) | vấp chân! chia lại, không đưa chân ra! | vach, san, vat-lieu | DD | 302.2 | CS | KTV | ai-vatlieu | nhap |
+| [CMT-4709](../knowledge/comments-qltk/8364/CMT-4709-cau-tao-khong-on-binh-lai.md) | cấu tạo không ổn! binh lại! | khac | DD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4710](../knowledge/comments-qltk/8364/CMT-4710-tat-ca-nhung-khung-nay-de-tham-gia-tham-my-khong-v.md) | tất cả những khung này đề tham gia thẩm mỹ, không vẽ như này được! | khac | DD | 302.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4711](../knowledge/comments-qltk/8364/CMT-4711-dong-bo-net-ve-lung-tung-qua.md) | đồng bộ nét, vẽ lung tung quá! | fur-co-dinh | DD | 302.2 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4712](../knowledge/comments-qltk/8364/CMT-4712-vach-nay-co-the-dan-giay-truc-tiep-vao-tuong-to-tr.md) | vách này có thể dán giấy trực tiếp vào tường tô trát phẳng, không cần ốp vách MDF! | khac | DD | 302.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4713](../knowledge/comments-qltk/8364/CMT-4713-xuong-sat-30x50-lam-gi-co-quy-cach.md) | xương sắt 30x50 làm gì có quy cách! | fur-co-dinh, fur-roi | DD | 302.3 | CS | KTS | ai-giacong | nhap |
+| [CMT-4714](../knowledge/comments-qltk/8364/CMT-4714-dim-gi.md) | dim gì? | kich-thuoc | DD | 303 | CS | KTV | ai-giacong | nhap |
+| [CMT-4715](../knowledge/comments-qltk/8364/CMT-4715-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 303 | CS | KTV | luat-cung | nhap |
+| [CMT-4716](../knowledge/comments-qltk/8364/CMT-4716-can-co-ron-la-inox.md) | cần có ron la inox! | san, vach | DD | 303 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4717](../knowledge/comments-qltk/8364/CMT-4717-tran-lam-thach-cao-9mm-khong-lam-12-5mm.md) | trần làm thạch cao 9mm, không làm 12.5mm! | khac | DD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4718](../knowledge/comments-qltk/8364/CMT-4718-dong-bo-size-chu.md) | đồng bộ size chữ! | fur-co-dinh | DD | 304 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4719](../knowledge/comments-qltk/8364/CMT-4719-ve-theo-cau-tao-thu-vien-khong-ve-linh-tinh.md) | vẽ theo cấu tạo thư viện, không vẽ linh tinh! | khac | DD | 304 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4720](../knowledge/comments-qltk/8364/CMT-4720-thach-cao-bo-cong.md) | THẠCH CAO BO CONG | khac | DD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4721](../knowledge/comments-qltk/8364/CMT-4721-mirror-hinh-lai-moi-khop-view-cat-tren-mb.md) | mirror hình lại mới khớp view cắt trên MB! | fur-co-dinh | DD | 304 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4722](../knowledge/comments-qltk/8364/CMT-4722-add-them-dong-500-chi-tiet-cua.md) | ADD THÊM DÒNG 500 - CHI TIẾT CỬA | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4723](../knowledge/comments-qltk/8364/CMT-4723-xoa-nhung-net-to-vang-xoa-nhung-net-gach-cheo.md) | - Xóa những nét tô vàng - Xóa những nét gạch chéo | san, vach | CD | 100 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4724](../knowledge/comments-qltk/8364/CMT-4724-cap-nhat-lai-logo-ttta.md) | CẬP NHẬT LẠI LOGO TTTA | revision | CD | 100 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4725](../knowledge/comments-qltk/8364/CMT-4725-sua-lai-ten-giam-doc-bo-chu-kts-thoi.md) | SỬA LẠI TÊN GIÁM ĐỐC BỎ CHỮ KTS THÔI | khac | CD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4726](../knowledge/comments-qltk/8364/CMT-4726-xoa-ghi-chu-o-mb-nay.md) | XÓA GHI CHÚ Ở MB NÀY | khac | CD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4727](../knowledge/comments-qltk/8364/CMT-4727-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 304 | CS | KTV | luat-cung | nhap |
+| [CMT-4728](../knowledge/comments-qltk/8364/CMT-4728-module-3-la-module-nao-o-chi-tiet-vach-co-module-a.md) | module 3 là module nào? ở Chi tiết vách có module A, B, C? chẳng thấy chỗ nào khớp với chi tiết! | fur-co-dinh | CD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4729](../knowledge/comments-qltk/8364/CMT-4729-keo-view-ra-het-module.md) | kéo view ra hết module | fur-co-dinh | CD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4730](../knowledge/comments-qltk/8364/CMT-4730-kiem-tra-cua-nhom-kinh-wc.md) | kiểm tra cửa nhôm kính WC? | khac | CD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4731](../knowledge/comments-qltk/8364/CMT-4731-chinh-den-vao-giua-ron-da.md) | chỉnh đèn vào giữa ron đá! | san, vach | CD | 205 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4732](../knowledge/comments-qltk/8364/CMT-4732-chia-ron-da-nhu-ct-vach-br-p1.md) | chia ron đá như CT vách BR-P1! | san, vach | CD | 205 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4733](../knowledge/comments-qltk/8364/CMT-4733-50-nay-o-dau-tren-m-dung.md) | 50 này ở đâu trên M Đứng? | khac | CD | 302.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4734](../knowledge/comments-qltk/8364/CMT-4734-ron-nay-o-dau-tren-m-dung.md) | ron này ở đâu trên M Đứng? | san, vach | CD | 302.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4735](../knowledge/comments-qltk/8364/CMT-4735-khong-khop-m-cat-4.md) | không khớp M cắt 4! | kich-thuoc | CD | 302.1 | NT | KTS | ai-giacong | nhap |
+| [CMT-4736](../knowledge/comments-qltk/8364/CMT-4736-o-dau-tren-mat-dung-khong-hieu-noi-ve-gi.md) | ở đâu trên Mặt đứng? không hiểu nổi vẽ gì! | khac | CD | 302 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4737](../knowledge/comments-qltk/8364/CMT-4737-khong-khop.md) | không khớp? | kich-thuoc | CD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-4738](../knowledge/comments-qltk/8364/CMT-4738-dan-giay-chi-cau-tao-1-lop-thach-cao-12mm.md) | dán giấy chỉ cấu tạo 1 lớp thạch cao 12mm! | khac | CD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4739](../knowledge/comments-qltk/8364/CMT-4739-kiem-tra-ty-le-khong-can-ve-ty-le-1-2.md) | kiểm tra tỷ lệ, không cần vẽ tỷ lệ 1/2! | khac | CD | 302.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4740](../knowledge/comments-qltk/8364/CMT-4740-dim-ben-chi-tiet-phong-lon.md) | dim bên chi tiết phóng lớn! | khac | CD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4741](../knowledge/comments-qltk/8364/CMT-4741-kiem-tra-cua-kinh-wc.md) | kiểm tra: cửa kính WC? | khac | CD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4742](../knowledge/comments-qltk/8364/CMT-4742-phong-lon-thi-phai-dim-chi-tiet.md) | phóng lớn thì phải dim chi tiết! | khac | CD | 302.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4743](../knowledge/comments-qltk/8364/CMT-4743-ve-ky-thuat-ma-chang-hieu-noi-muon-ve-cai-gi.md) | vẽ kỹ thuật mà chẳng hiểu nổi muốn vẽ cái gì? | khac | CD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4744](../knowledge/comments-qltk/8364/CMT-4744-chia-lai-module-tren-mat-dung-trien-khai-lai-khong.md) | chia lại module trên Mặt đứng & triển khai lại! Không vẽ module lung tung! | khac | CD | 302 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4745](../knowledge/comments-qltk/8364/CMT-4745-vi-du-1-cach-chia-module-a-750x700-b-150x700-c-800.md) | ví dụ: 1 cách chia module a= 750x700 b= 150x700 c= 800x700 d= 150x1750 (bọc vải) e= 150x1050 (bọc vải) f= 1600 | fur-co-dinh | CD | 302 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4746](../knowledge/comments-qltk/8364/CMT-4746-dim-tim-toi-tim-khong-dim-ron-ghi-chu-ron-10mm-kic.md) | dim tim tới tim, không dim ron, ghi chú ron 10mm! kích thước các ô chia càng lặp lại càng nhiều càng tốt! | kich-thuoc | CD | 302 | CS | KTV | ai-giacong | nhap |
+| [CMT-4747](../knowledge/comments-qltk/8364/CMT-4747-cat-ben-la-cat-gi.md) | cắt bên là cắt gì? | khac | CD | 302.4 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4748](../knowledge/comments-qltk/8364/CMT-4748-ve-gi.md) | vẽ gì? | khac | CD | 302.4 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4749](../knowledge/comments-qltk/8364/CMT-4749-dan-giay-chi-cau-tao-vach-thach-cao-day-12mm-boc-v.md) | dán giấy: chỉ cấu tạo vách thạch cao dày 12mm bọc vải tấm nhỏ: ván nền MDF 6mm+MDF 6mm, lót mút bọc vải | khac | CD | 302.4 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4750](../knowledge/comments-qltk/8364/CMT-4750-1-lop-thach-cao-9mm-dan-giay-wp-107.md) | 1 lớp thạch cao 9mm + dán giấy WP-107 | khac | CD | 302.4 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4751](../knowledge/comments-qltk/8364/CMT-4751-mb-cho-xem-mdung-nen-xem-mb-la-khong-thay.md) | MB chờ xem MĐứng nên xem MB là không thấy! | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4752](../knowledge/comments-qltk/8364/CMT-4752-khong-khop-cua-id-09.md) | không khớp cửa ID-09! | kich-thuoc | CD | 303 | NT | KTS | ai-giacong | nhap |
+| [CMT-4753](../knowledge/comments-qltk/8364/CMT-4753-khong-khop-vach-br-p1.md) | không khớp vách BR-P1 | kich-thuoc | CD | 303 | NT | KTS | ai-giacong | nhap |
+| [CMT-4754](../knowledge/comments-qltk/8364/CMT-4754-495-chi-tiet-br-p2-mat-cat-1.md) | =495 (Chi tiết BR-P2/Mặt cắt 1) | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4755](../knowledge/comments-qltk/8364/CMT-4755-khong-thay-len-chan-gach-tren-hinh.md) | không thấy len chân gạch trên hình! | san, vach | CD | 303.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4756](../knowledge/comments-qltk/8364/CMT-4756-br-f3-br-f4-br-f5.md) | BR-F3, BR-F4, BR-F5 | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4757](../knowledge/comments-qltk/8364/CMT-4757-khong-khop-ky-hieu-voi-mbht-san.md) | không khớp ký hiệu với MBHT sàn! | kich-thuoc | CD | 303.1 | NT | KTS | ai-giacong | nhap |
+| [CMT-4758](../knowledge/comments-qltk/8364/CMT-4758-chi-tiet-gi-la-vay.md) | chi tiết gì lạ vậy? | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4759](../knowledge/comments-qltk/8364/CMT-4759-khong-khop-cao-do-mb-tran.md) | không khớp cao độ MB trần? | kich-thuoc | CD | 304 | NT | KTS | ai-giacong | nhap |
+| [CMT-4760](../knowledge/comments-qltk/8364/CMT-4760-2-chi-tiet-c1-c2-co-lien-quan-so-hang-cao-do.md) | 2 chi tiết C1 & C2 có liên quan! so hàng cao độ! | tran, rem-tham | CD | 304 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4761](../knowledge/comments-qltk/8364/CMT-4761-khong-biet-ve-ct-nay-o-dau-chang-thay-khop-gi-voi.md) | không biết vẽ CT này ở đâu? chẳng thấy khớp gì với MB trần! | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4762](../knowledge/comments-qltk/8364/CMT-4762-br-c1-br-c2-br-c3-br-c4.md) | BR-C1, BR-C2, BR-C3, BR-C4 | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4763](../knowledge/comments-qltk/8364/CMT-4763-khong-khop-ky-hieu-tren-mb-tran.md) | không khớp ký hiệu trên MB trần! | kich-thuoc | CD | 304 | NT | KTS | ai-giacong | nhap |
+| [CMT-4764](../knowledge/comments-qltk/8364/CMT-4764-vong-1525mm-khong-duoc-dung-bon-cau.md) | vòng 1525mm không được đụng bồn cầu! | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4765](../knowledge/comments-qltk/8364/CMT-4765-ve-voi-nuoc-gan-o-dau.md) | vẽ vòi nước gắn ở đâu? | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4766](../knowledge/comments-qltk/8364/CMT-4766-chinh-kich-thuoc-chan-va-dong-bo.md) | chỉnh kích thước chẵn và đồng bộ! | fur-co-dinh | DD | 402 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4767](../knowledge/comments-qltk/8364/CMT-4767-net-gi.md) | nét gì? | khac | DD | 404 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4768](../knowledge/comments-qltk/8364/CMT-4768-doi-duoi.md) | dời đuổi! | san, vach | DD | 404 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4769](../knowledge/comments-qltk/8364/CMT-4769-them-duoi.md) | thêm đuổi! | san, vach | DD | 404 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4770](../knowledge/comments-qltk/8364/CMT-4770-kiem-tra-ghi-chu.md) | kiểm tra ghi chú! | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4771](../knowledge/comments-qltk/8364/CMT-4771-sao-vach-nay-full-tran-full-san.md) | sao vách này full trần full sàn? | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4772](../knowledge/comments-qltk/8364/CMT-4772-kiem-tra-sao-doi-cua-wc-thanh-cua-nhom-kinh.md) | kiểm tra: sao đổi cửa WC thành cửa nhôm kính? | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4773](../knowledge/comments-qltk/8364/CMT-4773-chinh-lai-sau-khi-chinh-kich-thuoc-mb.md) | chỉnh lại sau khi chỉnh kích thước MB! | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4774](../knowledge/comments-qltk/8364/CMT-4774-sao-vach-nay-full-tran-full-san.md) | sao vách này full trần full sàn? | khac | DD | 410 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4775](../knowledge/comments-qltk/8364/CMT-4775-cua-wc-khong-co-thanh-chan.md) | cửa WC không có thanh chắn! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4776](../knowledge/comments-qltk/8364/CMT-4776-cua-kho-khong-co-thanh-chan.md) | cửa kho không có thanh chắn! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4777](../knowledge/comments-qltk/8364/CMT-4777-chinh-huong-view-tren-mb-de-khop-voi-f1.md) | chỉnh hướng view trên MB để khớp với F1! | khac | DD | 303 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4778](../knowledge/comments-qltk/8364/CMT-4778-khong-thay-gym-f4-tren-mb.md) | không thấy GYM-F4 trên MB! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4779](../knowledge/comments-qltk/8364/CMT-4779-khong-khop-mb.md) | không khớp MB? | kich-thuoc | DD | 303 | NT | KTS | ai-giacong | nhap |
+| [CMT-4780](../knowledge/comments-qltk/8364/CMT-4780-chinh-huong-view.md) | chỉnh hướng view! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4781](../knowledge/comments-qltk/8364/CMT-4781-mirror-hinh-lai-hoac-chinh-huong-view-tren-mb-de-k.md) | mirror hình lại hoặc chỉnh hướng view trên MB để khớp với C1! | khac | DD | 304 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4782](../knowledge/comments-qltk/8364/CMT-4782-khong-khop.md) | không khớp | kich-thuoc | DD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-4783](../knowledge/comments-qltk/8364/CMT-4783-mirror-hinh-lai-moi-khop-view-cat.md) | mirror hình lại mới khớp view cắt! | fur-co-dinh | DD | 302 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4784](../knowledge/comments-qltk/8364/CMT-4784-son-nuoc-thi-dong-thach-cao.md) | sơn nước thì đóng thạch cao! | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4785](../knowledge/comments-qltk/8364/CMT-4785-chinh-mb-layout-2400-thi-khoi-noi-van.md) | chỉnh MB layout 2400, thì khỏi nối ván! | fur-co-dinh, fur-roi | DD | 302 | CS | KTS | ai-giacong | nhap |
+| [CMT-4786](../knowledge/comments-qltk/8364/CMT-4786-khong-khop.md) | không khớp! | kich-thuoc | DD | 302.1 | NT | KTS | ai-giacong | nhap |
+| [CMT-4787](../knowledge/comments-qltk/8364/CMT-4787-hatch-phai-giong-nhau.md) | hatch phải giống nhau! | fur-co-dinh | DD | 302.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4788](../knowledge/comments-qltk/8364/CMT-4788-mirror-hinh-lai-moi-khop-view-cat.md) | mirror hình lại mới khớp view cắt! | fur-co-dinh | DD | 302.1 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4789](../knowledge/comments-qltk/8364/CMT-4789-co-gi-dau-de-ve-chi-tiet.md) | có gì đâu để vẽ chi tiết? | khac | DD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4790](../knowledge/comments-qltk/8364/CMT-4790-khong-khop-mat-cat-1.md) | không khớp Mặt cắt 1? | kich-thuoc | DD | 302.3 | NT | KTS | ai-giacong | nhap |
+| [CMT-4791](../knowledge/comments-qltk/8364/CMT-4791-qua-kho-van.md) | quá khổ ván! | fur-co-dinh, fur-roi | DD | 302.3 | CS | KTS | ai-giacong | nhap |
+| [CMT-4792](../knowledge/comments-qltk/8364/CMT-4792-chi-tiet-cau-tao-lam.md) | chi tiết cấu tạo lam! | khac | DD | 302.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4793](../knowledge/comments-qltk/8364/CMT-4793-khong-lip-goc-melamine-lip-goc-melamine-se-bi-me-c.md) | - không lip góc melamine! (lip góc melamine sẽ bị mẻ) cạnh 50 dán chỉ nhựa! | khac | DD | 302.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4794](../knowledge/comments-qltk/8364/CMT-4794-thanh-lien-ket-can-doi-vach.md) | thanh liên kết cân đối vách! | fur-co-dinh, fur-roi | DD | 302.3 | CS | KTS | ai-giacong | nhap |
+| [CMT-4795](../knowledge/comments-qltk/8364/CMT-4795-chi-tiet-khong-dung-ve-lai-chi-tiet.md) | Chi tiết không đúng, vẽ lại chi tiết! | khac | DD | 302.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4796](../knowledge/comments-qltk/8364/CMT-4796-hoac-doi-phuong-an-vat-lieu-khac-go-veneer-laminat.md) | hoặc đổi phương án vật liệu khác (gỗ, veneer, laminate...) | khac | DD | 302.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4797](../knowledge/comments-qltk/8364/CMT-4797-da-chinh-kich-thuoc-tren-mb-chua.md) | đã chỉnh kích thước trên MB chưa? | khac | DD | 302.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4798](../knowledge/comments-qltk/8364/CMT-4798-cua-wc-khong-co-thanh-chan.md) | cửa WC không có thanh chắn! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4799](../knowledge/comments-qltk/8364/CMT-4799-ky-hieu-khong-khop-mb-chinh-o-day-hoac-chinh-tren.md) | ký hiệu không khớp MB, (chỉnh ở đây hoặc chỉnh trên MB)! | kich-thuoc | DD | 303 | NT | KTS | ai-giacong | nhap |
+| [CMT-4800](../knowledge/comments-qltk/8364/CMT-4800-thieu-bang-ghi-chu-vat-lieu.md) | thiếu bảng ghi chú vật liệu? | khac | DD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4801](../knowledge/comments-qltk/8364/CMT-4801-den-bi-do-bonh-den-xoay-lai-den-nam-ngang.md) | đèn bị đổ bónh đen! xoay lại đèn nằm ngang! | khac | DD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4802](../knowledge/comments-qltk/8364/CMT-4802-giong-nhau-thi-ghi-dong-bo.md) | giống nhau thì ghi đồng bộ! | fur-co-dinh | DD | 304 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4803](../knowledge/comments-qltk/8364/CMT-4803-sao-khong-sap-xep-bo-cuc-c1-c2-c3-c4-c5-theo-thu-t.md) | sao không sắp xếp bố cục C1, C2, C3, C4, C5 theo thứ tự? | khac | DD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4804](../knowledge/comments-qltk/8364/CMT-4804-mirror-hinh-lai-moi-khop-view-mb.md) | mirror hình lại mới khớp view MB! | khac | DD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4805](../knowledge/comments-qltk/8364/CMT-4805-cho-nay-la-vach-kinh-chinh-ky-hieu-view-tren-mb-de.md) | chỗ này là vách kính, chỉnh ký hiệu view trên MB để khớp chi tiết! | khac | DD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4806](../knowledge/comments-qltk/8364/CMT-4806-ky-hieu-khong-khop-mb-chinh-o-day-hoac-chinh-tren.md) | ký hiệu không khớp MB, (chỉnh ở đây hoặc chỉnh trên MB)! | kich-thuoc | DD | 304 | NT | KTS | ai-giacong | nhap |
+| [CMT-4807](../knowledge/comments-qltk/8364/CMT-4807-khong-khop-mb-tran-khong-khop-chi-tiet-vach-spa-p3.md) | không khớp MB trần, không khớp chi tiết vách SPA-P3! | kich-thuoc | DD | 304 | NT | KTS | ai-giacong | nhap |
+| [CMT-4808](../knowledge/comments-qltk/8364/CMT-4808-khi-nao-lam-v-nhua-30x30-khi-nao-lam-v-luoi.md) | khi nào làm V nhựa 30x30? khi nào làm V lưới? | khac | DD | 304.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4809](../knowledge/comments-qltk/8364/CMT-4809-thieu-bang-ghi-chu-vat-lieu.md) | thiếu bảng ghi chú vật liệu? | khac | DD | 304.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4810](../knowledge/comments-qltk/8364/CMT-4810-dan-ban-ve-tham-chieu.md) | dẫn bản vẽ tham chiếu! | khac | DD | 304.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4811](../knowledge/comments-qltk/8364/CMT-4811-cao-do.md) | cao độ? | tran, rem-tham | DD | 304.1 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4832](../knowledge/comments-qltk/8364/CMT-4832-cho-nay-tren-mat-dung-dau.md) | chỗ này trên Mặt đứng đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4833](../knowledge/comments-qltk/8364/CMT-4833-tren-mb-o-day-la-2590.md) | trên MB, ở đây là 2590? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4834](../knowledge/comments-qltk/8364/CMT-4834-con-thiet-bi-bep-o-day.md) | còn thiết bị bếp ở đây? | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
@@ -4505,7 +4505,7 @@ Tổng: **7035** bản ghi.
 | [CMT-4927](../knowledge/comments-qltk/8364/CMT-4927-de-tiet-kiem-van-khong-ve-chieu-van-laminate-ben-t.md) | để tiết kiệm ván, không vẽ chiều vân laminate bên trong tủ! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-4928](../knowledge/comments-qltk/8364/CMT-4928-chua-khoang-ho-20-de-lap-dat.md) | chừa khoảng hở 20 để lắp đặt! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-4929](../knowledge/comments-qltk/8364/CMT-4929-su-dung-mdf-chong-am.md) | SỬ DỤNG MDF CHỐNG ẨM | fur-co-dinh, wc, vat-lieu | DD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-4930](../knowledge/comments-qltk/8364/CMT-4930-furniture-khong-su-dung-bang-quy-uoc-nay.md) | furniture không sử dụng bảng quy ước này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4930](../knowledge/comments-qltk/8364/CMT-4930-furniture-khong-su-dung-bang-quy-uoc-nay.md) | furniture không sử dụng bảng quy ước này! | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4931](../knowledge/comments-qltk/8364/CMT-4931-khu-tien-ich-cong-cong.md) | KHU TIỆN ÍCH & CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4932](../knowledge/comments-qltk/8364/CMT-4932-lb-lf-11a-ban-vuong-ngoai-troi.md) | LB/LF-11a BÀN VUÔNG NGOÀI TRỜI | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4933](../knowledge/comments-qltk/8364/CMT-4933-ten-phai-khop-mbbt.md) | tên phải khớp MBBT | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
@@ -4540,34 +4540,34 @@ Tổng: **7035** bản ghi.
 | [CMT-4962](../knowledge/comments-qltk/8364/CMT-4962-bang-nhau.md) | bằng nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4963](../knowledge/comments-qltk/8364/CMT-4963-o-dau-ma-thap-nhu-nay-khong-tim-thay-tren-3d.md) | ở đâu mà thấp như này? Không tìm thấy trên 3D! | khac | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-4964](../knowledge/comments-qltk/8364/CMT-4964-ghe-nay-toan-bo-lam-bang-go.md) | ghế này toàn bộ làm bằng gỗ! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-4965](../knowledge/comments-qltk/8364/CMT-4965-do-cua-phu-gach-op-wc.md) | đố cửa phủ gạch ốp WC! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4966](../knowledge/comments-qltk/8364/CMT-4966-chinh-dung-do-cua-net-chenh-cote-de-mb-lat-gach-du.md) | chỉnh đúng đố cửa, nét chênh cote để MB lát gạch đúng! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4967](../knowledge/comments-qltk/8364/CMT-4967-o-ngach-cua-chi-co-1-net-chenh-cote.md) | ở ngạch cửa chỉ có 1 nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4968](../knowledge/comments-qltk/8364/CMT-4968-duoi-lai-san-de-mat-dung-khong-bi-lo-gach.md) | đuổi lại sàn để Mặt đứng không bị lỡ gạch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4969](../knowledge/comments-qltk/8364/CMT-4969-truc-dinh-vi-d.md) | trục định vị D? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4970](../knowledge/comments-qltk/8364/CMT-4970-duoi-theo-ron-san.md) | ĐUỔI THEO RON SÀN | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4971](../knowledge/comments-qltk/8364/CMT-4971-keo-view-ra-thay-tuong.md) | kéo view ra thấy tường! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4972](../knowledge/comments-qltk/8364/CMT-4972-op-bi-lo-gach-chinh-lai-duoi-san.md) | ốp bị lỡ gạch, chỉnh lại đuổi sàn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4973](../knowledge/comments-qltk/8364/CMT-4973-truc-dinh-vi-d.md) | trục định vị D? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4974](../knowledge/comments-qltk/8364/CMT-4974-chinh-lai-duoi-san-de-op-vach-dep.md) | chỉnh lại đuổi sàn, để ốp vách đẹp! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4975](../knowledge/comments-qltk/8364/CMT-4975-keo-view-ra-thay-tuong.md) | kéo view ra thấy tường! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4976](../knowledge/comments-qltk/8364/CMT-4976-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4977](../knowledge/comments-qltk/8364/CMT-4977-keo-view-ra-thay-tuong.md) | kéo view ra thấy tường! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4978](../knowledge/comments-qltk/8364/CMT-4978-bo-ron-dung.md) | bỏ ron đứng! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4979](../knowledge/comments-qltk/8364/CMT-4979-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4980](../knowledge/comments-qltk/8364/CMT-4980-chinh-ve-trung-ron-gach.md) | chỉnh về trùng ron gạch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4981](../knowledge/comments-qltk/8364/CMT-4981-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4982](../knowledge/comments-qltk/8364/CMT-4982-chinh-ngay-ron-gach.md) | chỉnh ngay ron gạch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4983](../knowledge/comments-qltk/8364/CMT-4983-truc-dinh-vi-d.md) | trục định vị D? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4984](../knowledge/comments-qltk/8364/CMT-4984-thanh-dai-600mm-lap-cao-900mm.md) | thanh dài 600mm, lắp cao 900mm | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4985](../knowledge/comments-qltk/8364/CMT-4985-thanh-ben-hong-dai-1000mm-lap-cao-750.md) | thanh bên hông dài 1000mm lắp cao 750 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4986](../knowledge/comments-qltk/8364/CMT-4986-chinh-kich-thuoc-neu-lap-2-thanh-tay-vin-roi.md) | chỉnh kích thước, nếu lắp 2 thanh tay vịn rời! | cau-thang | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-4987](../knowledge/comments-qltk/8364/CMT-4987-bo-vien-duoi-nay.md) | bỏ viên đuổi này! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4988](../knowledge/comments-qltk/8364/CMT-4988-bo-ron-dung-nay.md) | bỏ ron đứng này! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4989](../knowledge/comments-qltk/8364/CMT-4989-truc-dinh-vi-d.md) | trục định vị D? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-4990](../knowledge/comments-qltk/8364/CMT-4990-thanh-ben-hong-dai-1000mm-lap-cao-750.md) | thanh bên hông dài 1000mm lắp cao 750 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4991](../knowledge/comments-qltk/8364/CMT-4991-thanh-sau-lung-dai-600mm-lap-cao-900.md) | thanh sau lưng dài 600mm lắp cao 900 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-4992](../knowledge/comments-qltk/8364/CMT-4992-keo-view-ra-thay-tuong.md) | kéo view ra thấy tường! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4965](../knowledge/comments-qltk/8364/CMT-4965-do-cua-phu-gach-op-wc.md) | đố cửa phủ gạch ốp WC! | san, vach | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4966](../knowledge/comments-qltk/8364/CMT-4966-chinh-dung-do-cua-net-chenh-cote-de-mb-lat-gach-du.md) | chỉnh đúng đố cửa, nét chênh cote để MB lát gạch đúng! | san | DD | 402 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4967](../knowledge/comments-qltk/8364/CMT-4967-o-ngach-cua-chi-co-1-net-chenh-cote.md) | ở ngạch cửa chỉ có 1 nét chênh cote! | san | DD | 404 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4968](../knowledge/comments-qltk/8364/CMT-4968-duoi-lai-san-de-mat-dung-khong-bi-lo-gach.md) | đuổi lại sàn để Mặt đứng không bị lỡ gạch! | san, vach | DD | 404 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4969](../knowledge/comments-qltk/8364/CMT-4969-truc-dinh-vi-d.md) | trục định vị D? | dinh-vi | DD | 405 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4970](../knowledge/comments-qltk/8364/CMT-4970-duoi-theo-ron-san.md) | ĐUỔI THEO RON SÀN | san, vach | DD | 405 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4971](../knowledge/comments-qltk/8364/CMT-4971-keo-view-ra-thay-tuong.md) | kéo view ra thấy tường! | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4972](../knowledge/comments-qltk/8364/CMT-4972-op-bi-lo-gach-chinh-lai-duoi-san.md) | ốp bị lỡ gạch, chỉnh lại đuổi sàn! | san, vach | DD | 405 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4973](../knowledge/comments-qltk/8364/CMT-4973-truc-dinh-vi-d.md) | trục định vị D? | dinh-vi | DD | 406 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4974](../knowledge/comments-qltk/8364/CMT-4974-chinh-lai-duoi-san-de-op-vach-dep.md) | chỉnh lại đuổi sàn, để ốp vách đẹp! | san, vach | DD | 406 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4975](../knowledge/comments-qltk/8364/CMT-4975-keo-view-ra-thay-tuong.md) | kéo view ra thấy tường! | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4976](../knowledge/comments-qltk/8364/CMT-4976-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 407 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4977](../knowledge/comments-qltk/8364/CMT-4977-keo-view-ra-thay-tuong.md) | kéo view ra thấy tường! | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4978](../knowledge/comments-qltk/8364/CMT-4978-bo-ron-dung.md) | bỏ ron đứng! | san, vach | DD | 408 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4979](../knowledge/comments-qltk/8364/CMT-4979-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 409 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4980](../knowledge/comments-qltk/8364/CMT-4980-chinh-ve-trung-ron-gach.md) | chỉnh về trùng ron gạch! | san, vach | DD | 409 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4981](../knowledge/comments-qltk/8364/CMT-4981-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 410 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4982](../knowledge/comments-qltk/8364/CMT-4982-chinh-ngay-ron-gach.md) | chỉnh ngay ron gạch! | san, vach | DD | 410 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4983](../knowledge/comments-qltk/8364/CMT-4983-truc-dinh-vi-d.md) | trục định vị D? | dinh-vi | DD | 411 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4984](../knowledge/comments-qltk/8364/CMT-4984-thanh-dai-600mm-lap-cao-900mm.md) | thanh dài 600mm, lắp cao 900mm | khac | DD | 411 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4985](../knowledge/comments-qltk/8364/CMT-4985-thanh-ben-hong-dai-1000mm-lap-cao-750.md) | thanh bên hông dài 1000mm lắp cao 750 | khac | DD | 411 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4986](../knowledge/comments-qltk/8364/CMT-4986-chinh-kich-thuoc-neu-lap-2-thanh-tay-vin-roi.md) | chỉnh kích thước, nếu lắp 2 thanh tay vịn rời! | cau-thang | DD | 411 | NT | KTS | ai-giacong | nhap |
+| [CMT-4987](../knowledge/comments-qltk/8364/CMT-4987-bo-vien-duoi-nay.md) | bỏ viên đuổi này! | san, vach | DD | 411 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4988](../knowledge/comments-qltk/8364/CMT-4988-bo-ron-dung-nay.md) | bỏ ron đứng này! | san, vach | DD | 411 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4989](../knowledge/comments-qltk/8364/CMT-4989-truc-dinh-vi-d.md) | trục định vị D? | dinh-vi | DD | 412 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-4990](../knowledge/comments-qltk/8364/CMT-4990-thanh-ben-hong-dai-1000mm-lap-cao-750.md) | thanh bên hông dài 1000mm lắp cao 750 | khac | DD | 412 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4991](../knowledge/comments-qltk/8364/CMT-4991-thanh-sau-lung-dai-600mm-lap-cao-900.md) | thanh sau lưng dài 600mm lắp cao 900 | khac | DD | 412 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-4992](../knowledge/comments-qltk/8364/CMT-4992-keo-view-ra-thay-tuong.md) | kéo view ra thấy tường! | khac | DD | 412 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4993](../knowledge/comments-qltk/8364/CMT-4993-kiem-tra-ky-hieu-khop-voi-mbbt.md) | kiểm tra ký hiệu khớp với MBBT? | khac | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-4994](../knowledge/comments-qltk/8364/CMT-4994-muc-dich-concept-la-lam-vach-bang-nhau-de-2-giuong.md) | mục đích Concept là làm vách bằng nhau, để 2 giường đơn, hoặc 1 giường đôi đều được! | khac | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-4995](../knowledge/comments-qltk/8364/CMT-4995-3d-khong-bo-tron-goc.md) | 3D: không bo tròn góc! | khac | DD |  | LR | KTS | ai-y-do | nhap |
@@ -4696,175 +4696,175 @@ Tổng: **7035** bản ghi.
 | [CMT-5118](../knowledge/comments-qltk/8364/CMT-5118-add-hinh-3d.md) | add hình 3D | khac | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-5119](../knowledge/comments-qltk/8364/CMT-5119-can-dim.md) | cần dim | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
 | [CMT-5120](../knowledge/comments-qltk/8364/CMT-5120-kiem-tra-quay-cao-1050-ghe-phai-cao-720-750.md) | kiểm tra: quầy cao 1050, ghế phải cao 720~750! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5121](../knowledge/comments-qltk/8364/CMT-5121-khong-khop-chi-tiet-cua.md) | không khớp chi tiết cửa! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5122](../knowledge/comments-qltk/8364/CMT-5122-chinh-theo-comment-cua-sanh-don.md) | chỉnh theo comment cửa Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5123](../knowledge/comments-qltk/8364/CMT-5123-chinh-theo-tuong-tu.md) | chỉnh theo tương tự! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5124](../knowledge/comments-qltk/8364/CMT-5124-ve-chi-tiet-cat-qua-thanh-lam.md) | vẽ chi tiết cắt qua thanh lam! | fur-co-dinh | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5125](../knowledge/comments-qltk/8364/CMT-5125-theo-quy-uoc-ky-hieu-o-trang-dau.md) | theo quy ước ký hiệu ở trang đầu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5126](../knowledge/comments-qltk/8364/CMT-5126-cua-nhu-nay-khoa-gan-o-dau.md) | cửa như này, khóa gắn ở đâu? | fur-co-dinh | DD |  | LR | KTS | ai-giacong | nhap |
-| [CMT-5127](../knowledge/comments-qltk/8364/CMT-5127-thanh-dung-khong-noi.md) | thanh đứng không nối! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5128](../knowledge/comments-qltk/8364/CMT-5128-cat-chi-tiet-thanh-lam-chinh-mat-dung-cua-cho-khop.md) | cắt chi tiết thanh lam? chỉnh mặt đứng cửa cho khớp! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5129](../knowledge/comments-qltk/8364/CMT-5129-chinh-theo-comment-id-09.md) | chỉnh theo comment ID-09 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5130](../knowledge/comments-qltk/8364/CMT-5130-chinh-theo-comment-id-09.md) | chỉnh theo comment ID-09 | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5131](../knowledge/comments-qltk/8364/CMT-5131-chinh-theo-comment-cua-id-10-sanh-don.md) | chỉnh theo comment cửa ID-10 Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5132](../knowledge/comments-qltk/8364/CMT-5132-chinh-theo-comment-cua-id-10a-sanh-don.md) | chỉnh theo comment cửa ID-10a Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5133](../knowledge/comments-qltk/8364/CMT-5133-ron-hoan-thien.md) | ron? hoàn thiện? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5134](../knowledge/comments-qltk/8364/CMT-5134-trong-hoc-chua-vndd.md) | trong hốc chứa VNDĐ! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5135](../knowledge/comments-qltk/8364/CMT-5135-kiem-tra-duong-ray-vndd-can-cua-mo.md) | kiểm tra: đường ray VNDĐ cấn cửa mở! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5136](../knowledge/comments-qltk/8364/CMT-5136-khong-khop.md) | không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5137](../knowledge/comments-qltk/8364/CMT-5137-dim-gi.md) | dim gì? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5138](../knowledge/comments-qltk/8364/CMT-5138-khong-khop-bang-thong-ke.md) | không khớp bảng thống kê! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5139](../knowledge/comments-qltk/8364/CMT-5139-kiem-tra-cua-nay-phai-la-cua-giau-khung-hoan-thien.md) | kiểm tra: cửa này phải là cửa giấu khung hoàn thiện bọc vải! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5140](../knowledge/comments-qltk/8364/CMT-5140-chinh-theo-comment-cua-sanh-don.md) | chỉnh theo comment cửa Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5141](../knowledge/comments-qltk/8364/CMT-5141-chinh-theo-comment-cua-id-10-sanh-don.md) | chỉnh theo comment cửa ID-10 Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5142](../knowledge/comments-qltk/8364/CMT-5142-chinh-theo-comment-cua-id-10a-sanh-don.md) | chỉnh theo comment cửa ID-10a Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5143](../knowledge/comments-qltk/8364/CMT-5143-chinh-theo-comment-cua-sanh-don.md) | chỉnh theo comment cửa Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5144](../knowledge/comments-qltk/8364/CMT-5144-chinh-theo-comment-cua-sanh-don.md) | chỉnh theo comment cửa Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5145](../knowledge/comments-qltk/8364/CMT-5145-chinh-theo-comment-cua-sanh-don.md) | chỉnh theo comment cửa Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5146](../knowledge/comments-qltk/8364/CMT-5146-chinh-theo-comment-cua-id-10-sanh-don.md) | chỉnh theo comment cửa ID-10_Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5147](../knowledge/comments-qltk/8364/CMT-5147-phu-kien-chuyen-dung-cua-nhom-kinh.md) | PHỤ KIỆN CHUYÊN DỤNG CỬA NHÔM KÍNH | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5148](../knowledge/comments-qltk/8364/CMT-5148-profile-dinh-hinh.md) | PROFILE ĐỊNH HÌNH | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-5149](../knowledge/comments-qltk/8364/CMT-5149-kinh-trong-8mm-cuong-luc.md) | KÍNH TRONG 8mm CƯỜNG LỰC | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5121](../knowledge/comments-qltk/8364/CMT-5121-khong-khop-chi-tiet-cua.md) | không khớp chi tiết cửa! | kich-thuoc | DD | 500 | NT | KTS | ai-giacong | nhap |
+| [CMT-5122](../knowledge/comments-qltk/8364/CMT-5122-chinh-theo-comment-cua-sanh-don.md) | chỉnh theo comment cửa Sảnh đón! | fur-co-dinh | DD | 500.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5123](../knowledge/comments-qltk/8364/CMT-5123-chinh-theo-tuong-tu.md) | chỉnh theo tương tự! | khac | DD | 500.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5124](../knowledge/comments-qltk/8364/CMT-5124-ve-chi-tiet-cat-qua-thanh-lam.md) | vẽ chi tiết cắt qua thanh lam! | fur-co-dinh | DD | 501 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5125](../knowledge/comments-qltk/8364/CMT-5125-theo-quy-uoc-ky-hieu-o-trang-dau.md) | theo quy ước ký hiệu ở trang đầu! | khac | DD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5126](../knowledge/comments-qltk/8364/CMT-5126-cua-nhu-nay-khoa-gan-o-dau.md) | cửa như này, khóa gắn ở đâu? | fur-co-dinh | DD | 501 | LR | KTS | ai-giacong | nhap |
+| [CMT-5127](../knowledge/comments-qltk/8364/CMT-5127-thanh-dung-khong-noi.md) | thanh đứng không nối! | khac | DD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5128](../knowledge/comments-qltk/8364/CMT-5128-cat-chi-tiet-thanh-lam-chinh-mat-dung-cua-cho-khop.md) | cắt chi tiết thanh lam? chỉnh mặt đứng cửa cho khớp! | khac | DD | 502 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5129](../knowledge/comments-qltk/8364/CMT-5129-chinh-theo-comment-id-09.md) | chỉnh theo comment ID-09 | fur-co-dinh | DD | 503 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5130](../knowledge/comments-qltk/8364/CMT-5130-chinh-theo-comment-id-09.md) | chỉnh theo comment ID-09 | fur-co-dinh | DD | 504 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5131](../knowledge/comments-qltk/8364/CMT-5131-chinh-theo-comment-cua-id-10-sanh-don.md) | chỉnh theo comment cửa ID-10 Sảnh đón! | fur-co-dinh | DD | 505 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5132](../knowledge/comments-qltk/8364/CMT-5132-chinh-theo-comment-cua-id-10a-sanh-don.md) | chỉnh theo comment cửa ID-10a Sảnh đón! | fur-co-dinh | DD | 506 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5133](../knowledge/comments-qltk/8364/CMT-5133-ron-hoan-thien.md) | ron? hoàn thiện? | san, vach | DD | 507 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5134](../knowledge/comments-qltk/8364/CMT-5134-trong-hoc-chua-vndd.md) | trong hốc chứa VNDĐ! | san, vach | DD | 507 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5135](../knowledge/comments-qltk/8364/CMT-5135-kiem-tra-duong-ray-vndd-can-cua-mo.md) | kiểm tra: đường ray VNDĐ cấn cửa mở! | khac | DD | 507 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5136](../knowledge/comments-qltk/8364/CMT-5136-khong-khop.md) | không khớp! | kich-thuoc | DD | 507 | NT | KTS | ai-giacong | nhap |
+| [CMT-5137](../knowledge/comments-qltk/8364/CMT-5137-dim-gi.md) | dim gì? | kich-thuoc | DD | 507 | CS | KTV | ai-giacong | nhap |
+| [CMT-5138](../knowledge/comments-qltk/8364/CMT-5138-khong-khop-bang-thong-ke.md) | không khớp bảng thống kê! | kich-thuoc | DD | 507 | NT | KTS | ai-giacong | nhap |
+| [CMT-5139](../knowledge/comments-qltk/8364/CMT-5139-kiem-tra-cua-nay-phai-la-cua-giau-khung-hoan-thien.md) | kiểm tra: cửa này phải là cửa giấu khung hoàn thiện bọc vải! | khac | DD | 508 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5140](../knowledge/comments-qltk/8364/CMT-5140-chinh-theo-comment-cua-sanh-don.md) | chỉnh theo comment cửa Sảnh đón! | fur-co-dinh | DD | 500 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5141](../knowledge/comments-qltk/8364/CMT-5141-chinh-theo-comment-cua-id-10-sanh-don.md) | chỉnh theo comment cửa ID-10 Sảnh đón! | fur-co-dinh | DD | 501 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5142](../knowledge/comments-qltk/8364/CMT-5142-chinh-theo-comment-cua-id-10a-sanh-don.md) | chỉnh theo comment cửa ID-10a Sảnh đón! | fur-co-dinh | DD | 502 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5143](../knowledge/comments-qltk/8364/CMT-5143-chinh-theo-comment-cua-sanh-don.md) | chỉnh theo comment cửa Sảnh đón! | fur-co-dinh | DD | 500 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5144](../knowledge/comments-qltk/8364/CMT-5144-chinh-theo-comment-cua-sanh-don.md) | chỉnh theo comment cửa Sảnh đón! | fur-co-dinh | DD | 501 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5145](../knowledge/comments-qltk/8364/CMT-5145-chinh-theo-comment-cua-sanh-don.md) | chỉnh theo comment cửa Sảnh đón! | fur-co-dinh | DD | 502 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5146](../knowledge/comments-qltk/8364/CMT-5146-chinh-theo-comment-cua-id-10-sanh-don.md) | chỉnh theo comment cửa ID-10_Sảnh đón! | fur-co-dinh | DD | 500 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5147](../knowledge/comments-qltk/8364/CMT-5147-phu-kien-chuyen-dung-cua-nhom-kinh.md) | PHỤ KIỆN CHUYÊN DỤNG CỬA NHÔM KÍNH | khac | DD | 500 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5148](../knowledge/comments-qltk/8364/CMT-5148-profile-dinh-hinh.md) | PROFILE ĐỊNH HÌNH | fur-co-dinh | DD | 500 | KN | KTS | ai-giacong | nhap |
+| [CMT-5149](../knowledge/comments-qltk/8364/CMT-5149-kinh-trong-8mm-cuong-luc.md) | KÍNH TRONG 8mm CƯỜNG LỰC | san, vach | DD | 500 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5150](../knowledge/comments-qltk/8364/CMT-5150-chinh-theo-comment-cua-id-10-sanh-don.md) | chỉnh theo comment cửa ID-10_Sảnh đón! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5151](../knowledge/comments-qltk/8364/CMT-5151-tang-26-rooftop-bar.md) | TẦNG 26-ROOFTOP BAR? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5152](../knowledge/comments-qltk/8364/CMT-5152-kiem-tra-ma-cua-tren-mb-cua.md) | kiểm tra mã cửa trên MB cửa! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5153](../knowledge/comments-qltk/8364/CMT-5153-da-co-spec-khong-can-ghi-phu-kien-ky-de-khi-can-th.md) | đã có SPEC, không cần ghi phụ kiện kỹ, để khi cần thay đổi, bản vẽ không bị ảnh hưởng! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5154](../knowledge/comments-qltk/8364/CMT-5154-cua-compact-co-bo-phu-kien-rieng.md) | cửa compact: có bộ phụ kiện riêng! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5155](../knowledge/comments-qltk/8364/CMT-5155-cua-giau-khung.md) | (CỬA GIẤU KHUNG) | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5156](../knowledge/comments-qltk/8364/CMT-5156-kiem-tra-phu-kien-khoa-lap-duoc-voi-tay-nam-nay-kh.md) | kiểm tra phụ kiện khóa lắp được với tay nắm này không? | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
-| [CMT-5157](../knowledge/comments-qltk/8364/CMT-5157-tay-nam-push-pull.md) | tay nắm PUSH-PULL | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5158](../knowledge/comments-qltk/8364/CMT-5158-doc-lai-quy-uoc-ky-hieu-o-trang-dau.md) | đọc lại quy ước ký hiệu ở trang đầu! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5159](../knowledge/comments-qltk/8364/CMT-5159-moi-ben-1-lop-nhu-cua-id-10.md) | mỗi bên 1 lớp như cửa ID-10! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5160](../knowledge/comments-qltk/8364/CMT-5160-ve-dung-hoac-ve-theo-spec-phu-kien-da-chon.md) | vẽ đúng hoặc vẽ theo SPEC phụ kiện đã chọn! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5161](../knowledge/comments-qltk/8364/CMT-5161-doc-lai-quy-uoc-ky-hieu-o-trang-dau.md) | đọc lại quy ước ký hiệu ở trang đầu! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5162](../knowledge/comments-qltk/8364/CMT-5162-moi-ben-1-lop-nhu-cua-id-10.md) | mỗi bên 1 lớp như cửa ID-10! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5163](../knowledge/comments-qltk/8364/CMT-5163-doc-lai-quy-uoc-ky-hieu-o-trang-dau.md) | đọc lại quy ước ký hiệu ở trang đầu! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5164](../knowledge/comments-qltk/8364/CMT-5164-kiem-tra-phu-kien.md) | kiểm tra phụ kiện? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5165](../knowledge/comments-qltk/8364/CMT-5165-kiem-tra-mb-cua-cua-nay-mo-ra-ben-ngoai.md) | kiểm tra MB cửa: cửa này mở ra bên ngoài? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5166](../knowledge/comments-qltk/8364/CMT-5166-trong.md) | TRONG | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5167](../knowledge/comments-qltk/8364/CMT-5167-kiem-tra-so-luong-ban-ve-dang-la-60-thieu-dau-4-to.md) | kiểm tra: số lượng bản vẽ đang là 60? thiếu đâu 4 tờ? | khung-ten, bia-danh-muc | CD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-5168](../knowledge/comments-qltk/8364/CMT-5168-kien-truc-chua-co-thi-khong-ve.md) | kiến trúc chưa có thì không vẽ! | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5169](../knowledge/comments-qltk/8364/CMT-5169-w1-tuong-xay-noi-that.md) | W1: TƯỜNG XÂY NỘI THẤT | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5170](../knowledge/comments-qltk/8364/CMT-5170-hatch-khac-tuong-kien-truc.md) | hatch khác tường kiến trúc! | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5171](../knowledge/comments-qltk/8364/CMT-5171-hatch-khac-tuong-kien-truc-hatch-cheo-2-chieu.md) | hatch khác tường kiến trúc (hatch chéo 2 chiều)! | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5172](../knowledge/comments-qltk/8364/CMT-5172-chinh-chan-vien-gach.md) | chỉnh chẵn viên gạch! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5173](../knowledge/comments-qltk/8364/CMT-5173-doi-ban-sau-khi-chinh-gach-san.md) | dời bàn sau khi chỉnh gạch sàn! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5174](../knowledge/comments-qltk/8364/CMT-5174-khong-khop-chi-tiet-vach.md) | không khớp chi tiết vách! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5175](../knowledge/comments-qltk/8364/CMT-5175-kiem-tra-dieu-chinh-theo-fur.md) | kiểm tra điều chỉnh theo fur! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5176](../knowledge/comments-qltk/8364/CMT-5176-kiem-tra-dieu-chinh-theo-fur.md) | kiểm tra điều chỉnh theo fur! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5177](../knowledge/comments-qltk/8364/CMT-5177-bac-cap.md) | bậc cấp? | cau-thang | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5178](../knowledge/comments-qltk/8364/CMT-5178-co-the-bo-mat-dung-nay-neu-ve-thi-phai-ve-dung-va.md) | có thể bỏ Mặt đứng này, nếu vẽ thì phải vẽ đúng và đủ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5179](../knowledge/comments-qltk/8364/CMT-5179-keo-rong-view-toi-cua.md) | kéo rộng view tới cửa! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5180](../knowledge/comments-qltk/8364/CMT-5180-ve-khong-khop-com-nhieu-lan-roi.md) | vẽ không khớp, com. nhiều lần rồi! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5181](../knowledge/comments-qltk/8364/CMT-5181-khong-ve-cua-dong.md) | không vẽ cửa đóng! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5182](../knowledge/comments-qltk/8364/CMT-5182-cat-sai-vi-tri-voi-chi-tiet-trien-khai.md) | cắt sai vị trí với Chi tiết triển khai! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5183](../knowledge/comments-qltk/8364/CMT-5183-len-chan-dung-o-dau.md) | len chân dừng ở đâu? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5184](../knowledge/comments-qltk/8364/CMT-5184-can-dim.md) | cần dim | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5185](../knowledge/comments-qltk/8364/CMT-5185-cat-qua-cua.md) | cắt qua cửa? | fur-co-dinh | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5186](../knowledge/comments-qltk/8364/CMT-5186-net-thay-tam-dem-khong-phai-lo-trong.md) | nét thấy! tấm đệm, không phải lỗ trống! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5187](../knowledge/comments-qltk/8364/CMT-5187-khong-co-trong-list.md) | không có trong list? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5188](../knowledge/comments-qltk/8364/CMT-5188-khong-co-trong-list.md) | không có trong list? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5189](../knowledge/comments-qltk/8364/CMT-5189-khong-co-trong-list.md) | không có trong list? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5190](../knowledge/comments-qltk/8364/CMT-5190-khong-khop-chi-tiet.md) | không khớp chi tiết? | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5191](../knowledge/comments-qltk/8364/CMT-5191-dan-khit-nhu-nay-thi-dau-can-lop-laminate.md) | đan khít như này thì đâu cần lớp laminate! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5192](../knowledge/comments-qltk/8364/CMT-5192-chinh-kich-thuoc-de-chan-module-tam-quay-lai-chinh.md) | chỉnh kích thước để chẵn module tấm! quay lại chỉnh MB trần tổng, MB kích thước trần! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5193](../knowledge/comments-qltk/8364/CMT-5193-khong-khop.md) | không khớp? | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5194](../knowledge/comments-qltk/8364/CMT-5194-pheu-san-dau.md) | phễu sàn đâu? | wc, san | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5195](../knowledge/comments-qltk/8364/CMT-5195-bo-tri-lai-pheu-san-thoat-nuoc-vao-huong-trong.md) | bố trí lại phễu sàn thoát nước vào hướng trong! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5196](../knowledge/comments-qltk/8364/CMT-5196-chi-1-net-chenh-cote.md) | chỉ 1 nét chênh cote! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5197](../knowledge/comments-qltk/8364/CMT-5197-cao-do-san-co-thay-doi-chinh-cao-do-wc-cho-khop.md) | cao độ sàn có thay đổi, chỉnh cao độ WC cho khớp! | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5198](../knowledge/comments-qltk/8364/CMT-5198-duoi-khong-khop-san.md) | đuổi không khớp sàn! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5199](../knowledge/comments-qltk/8364/CMT-5199-duoi-khong-khop-san.md) | đuổi không khớp sàn! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5200](../knowledge/comments-qltk/8364/CMT-5200-ve-dung-1-net-chenh-cote.md) | vẽ đúng 1 nét chênh cote! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5201](../knowledge/comments-qltk/8364/CMT-5201-bo-vien-duoi-nay.md) | bỏ viên đuổi này! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5202](../knowledge/comments-qltk/8364/CMT-5202-duoi-1-diem-de-vach-trung-ron-vi-khong-ve-mat-dung.md) | đuổi 1 điểm để vách trùng ron, vì không vẽ mặt đứng hướng này nên không thấy ron vách bị lệch. làm ơn chỉnh th | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5203](../knowledge/comments-qltk/8364/CMT-5203-pheu-san-dau.md) | phễu sàn đâu? | wc, san | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5204](../knowledge/comments-qltk/8364/CMT-5204-cao-do-san-co-thay-doi-chinh-cao-do-wc-cho-khop.md) | cao độ sàn có thay đổi, chỉnh cao độ WC cho khớp! | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5205](../knowledge/comments-qltk/8364/CMT-5205-khong-khop-m-dung-a6.md) | không khớp M Đứng A6? | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5206](../knowledge/comments-qltk/8364/CMT-5206-khong-khop-m-dung-a5.md) | không khớp M Đứng A5? | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5207](../knowledge/comments-qltk/8364/CMT-5207-dim-gi.md) | dim gì? | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5208](../knowledge/comments-qltk/8364/CMT-5208-1-net-chenh-cote.md) | 1 nét chênh cote! | san | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5209](../knowledge/comments-qltk/8364/CMT-5209-kiem-lan-1-chi-da-com-khong-ghi-mo-ta-trong-bang-t.md) | kiểm lần 1, Chị đã com. không ghi mô tả trong bảng thống kê, để xem SPEC, sao mình vẫn cứ ghi vậy em, cái này  | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5210](../knowledge/comments-qltk/8364/CMT-5210-dim-de-lam-ngach-cua.md) | dim để làm ngạch cửa! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5211](../knowledge/comments-qltk/8364/CMT-5211-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5212](../knowledge/comments-qltk/8364/CMT-5212-pheu-san.md) | phễu sàn? | wc, san | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5213](../knowledge/comments-qltk/8364/CMT-5213-thieu-ky-hieu-chi-tiet-f1-f3.md) | thiếu ký hiệu chi tiết F1, F3? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5214](../knowledge/comments-qltk/8364/CMT-5214-nguoc-huong-voi-chi-tiet-trien-khai.md) | ngược hướng với Chi tiết triển khai! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5215](../knowledge/comments-qltk/8364/CMT-5215-ve-rem.md) | vẽ rèm? | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5216](../knowledge/comments-qltk/8364/CMT-5216-kiem-tra-cong-nang-tu-dung-gi-de-chia-cho-phu-hop.md) | kiểm tra công năng, tủ đựng gì để chia cho phù hợp, cánh tủ nhỏ lại! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5217](../knowledge/comments-qltk/8364/CMT-5217-chon-quy-cach-20x40-25x50-hoac-30x60.md) | chọn quy cách 20x40, 25x50, hoặc 30x60 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5218](../knowledge/comments-qltk/8364/CMT-5218-lam-khung-guong-sat-len-chan.md) | làm khung gương sát len chân! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5219](../knowledge/comments-qltk/8364/CMT-5219-ve-lai-cho-khop-mb-md.md) | vẽ lại cho khớp MB&MĐ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5220](../knowledge/comments-qltk/8364/CMT-5220-co-kich-thuoc-khop-voi-mb.md) | có kích thước, khớp với MB! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5221](../knowledge/comments-qltk/8364/CMT-5221-khong-tim-thay-ky-hieu-f1-f3-tren-mb.md) | không tìm thấy ký hiệu F1, F3 trên MB? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5222](../knowledge/comments-qltk/8364/CMT-5222-ve-lai-cho-dung-chi-tiet-rem.md) | vẽ lại cho đúng chi tiết rèm! | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5223](../knowledge/comments-qltk/8364/CMT-5223-thieu-ghi-chu-c1-ep-102-bl-101.md) | thiếu ghi chú C1? EP-102? BL-101? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5224](../knowledge/comments-qltk/8364/CMT-5224-gach-op-khong-khop-ron-san.md) | gạch ốp không khớp ron sàn! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5225](../knowledge/comments-qltk/8364/CMT-5225-da-co-spec-khong-mo-ta-o-day.md) | đã có SPEC, không mô tả ở đây! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5226](../knowledge/comments-qltk/8364/CMT-5226-ve-rem.md) | vẽ rèm! | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5227](../knowledge/comments-qltk/8364/CMT-5227-3d-vach-kinh-lon-co-rem.md) | 3D: vách kính lớn & có rèm! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5228](../knowledge/comments-qltk/8364/CMT-5228-net-nay-muon-ve-gi.md) | nét này muốn vẽ gì? | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5229](../knowledge/comments-qltk/8364/CMT-5229-3d-phia-nay-khong-co-vach-kinh.md) | 3D: phía này không có vách kính! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5230](../knowledge/comments-qltk/8364/CMT-5230-kiem-tra-bo-tri-rem.md) | kiểm tra bố trí rèm? | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5231](../knowledge/comments-qltk/8364/CMT-5231-chinh-kich-thuoc-dinh-vi-den-nan-lai-duong-cong-tr.md) | chỉnh kích thước định vị đèn, nắn lại đường cong trần cho phù hợp! | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5232](../knowledge/comments-qltk/8364/CMT-5232-kich-thuoc-cong-lai-o-cac-mb-phai-khop.md) | kích thước cộng lại ở các MB phải khớp! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5233](../knowledge/comments-qltk/8364/CMT-5233-kiem-tra-hoc-rem.md) | kiểm tra hốc rèm? | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5234](../knowledge/comments-qltk/8364/CMT-5234-kiem-tra-co-rem-khong.md) | kiểm tra có rèm không? | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5235](../knowledge/comments-qltk/8364/CMT-5235-khong-khop.md) | không khớp! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5236](../knowledge/comments-qltk/8364/CMT-5236-rem-cuon-khong-phai-rem-keo.md) | rèm cuốn không phải rèm kéo! | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5237](../knowledge/comments-qltk/8364/CMT-5237-khong-khop-chi-tiet-vach-trien-khai.md) | không khớp Chi tiết vách triển khai! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-5153](../knowledge/comments-qltk/8364/CMT-5153-da-co-spec-khong-can-ghi-phu-kien-ky-de-khi-can-th.md) | đã có SPEC, không cần ghi phụ kiện kỹ, để khi cần thay đổi, bản vẽ không bị ảnh hưởng! | khac | CD | 500.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5154](../knowledge/comments-qltk/8364/CMT-5154-cua-compact-co-bo-phu-kien-rieng.md) | cửa compact: có bộ phụ kiện riêng! | khac | CD | 500.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5155](../knowledge/comments-qltk/8364/CMT-5155-cua-giau-khung.md) | (CỬA GIẤU KHUNG) | khac | CD | 500 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5156](../knowledge/comments-qltk/8364/CMT-5156-kiem-tra-phu-kien-khoa-lap-duoc-voi-tay-nam-nay-kh.md) | kiểm tra phụ kiện khóa lắp được với tay nắm này không? | fur-co-dinh | CD | 500 | LR | KTS | ai-giacong | nhap |
+| [CMT-5157](../knowledge/comments-qltk/8364/CMT-5157-tay-nam-push-pull.md) | tay nắm PUSH-PULL | cua | CD | 500 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5158](../knowledge/comments-qltk/8364/CMT-5158-doc-lai-quy-uoc-ky-hieu-o-trang-dau.md) | đọc lại quy ước ký hiệu ở trang đầu! | khac | CD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5159](../knowledge/comments-qltk/8364/CMT-5159-moi-ben-1-lop-nhu-cua-id-10.md) | mỗi bên 1 lớp như cửa ID-10! | khac | CD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5160](../knowledge/comments-qltk/8364/CMT-5160-ve-dung-hoac-ve-theo-spec-phu-kien-da-chon.md) | vẽ đúng hoặc vẽ theo SPEC phụ kiện đã chọn! | khac | CD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5161](../knowledge/comments-qltk/8364/CMT-5161-doc-lai-quy-uoc-ky-hieu-o-trang-dau.md) | đọc lại quy ước ký hiệu ở trang đầu! | khac | CD | 502 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5162](../knowledge/comments-qltk/8364/CMT-5162-moi-ben-1-lop-nhu-cua-id-10.md) | mỗi bên 1 lớp như cửa ID-10! | khac | CD | 502 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5163](../knowledge/comments-qltk/8364/CMT-5163-doc-lai-quy-uoc-ky-hieu-o-trang-dau.md) | đọc lại quy ước ký hiệu ở trang đầu! | khac | CD | 503 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5164](../knowledge/comments-qltk/8364/CMT-5164-kiem-tra-phu-kien.md) | kiểm tra phụ kiện? | khac | CD | 504 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5165](../knowledge/comments-qltk/8364/CMT-5165-kiem-tra-mb-cua-cua-nay-mo-ra-ben-ngoai.md) | kiểm tra MB cửa: cửa này mở ra bên ngoài? | khac | CD | 504 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5166](../knowledge/comments-qltk/8364/CMT-5166-trong.md) | TRONG | san, vach | CD | 504 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5167](../knowledge/comments-qltk/8364/CMT-5167-kiem-tra-so-luong-ban-ve-dang-la-60-thieu-dau-4-to.md) | kiểm tra: số lượng bản vẽ đang là 60? thiếu đâu 4 tờ? | khung-ten, bia-danh-muc | CD | 302.2 | CS | Chủ trì | luat-cung | nhap |
+| [CMT-5168](../knowledge/comments-qltk/8364/CMT-5168-kien-truc-chua-co-thi-khong-ve.md) | kiến trúc chưa có thì không vẽ! | hien-trang | CD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5169](../knowledge/comments-qltk/8364/CMT-5169-w1-tuong-xay-noi-that.md) | W1: TƯỜNG XÂY NỘI THẤT | khac | CD | 302.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5170](../knowledge/comments-qltk/8364/CMT-5170-hatch-khac-tuong-kien-truc.md) | hatch khác tường kiến trúc! | hien-trang | CD | 302.3 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5171](../knowledge/comments-qltk/8364/CMT-5171-hatch-khac-tuong-kien-truc-hatch-cheo-2-chieu.md) | hatch khác tường kiến trúc (hatch chéo 2 chiều)! | hien-trang | CD | 302.3 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5172](../knowledge/comments-qltk/8364/CMT-5172-chinh-chan-vien-gach.md) | chỉnh chẵn viên gạch! | san, vach | CD | 303.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5173](../knowledge/comments-qltk/8364/CMT-5173-doi-ban-sau-khi-chinh-gach-san.md) | dời bàn sau khi chỉnh gạch sàn! | san, vach | CD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5174](../knowledge/comments-qltk/8364/CMT-5174-khong-khop-chi-tiet-vach.md) | không khớp chi tiết vách! | kich-thuoc | CD | 401 | NT | KTS | ai-giacong | nhap |
+| [CMT-5175](../knowledge/comments-qltk/8364/CMT-5175-kiem-tra-dieu-chinh-theo-fur.md) | kiểm tra điều chỉnh theo fur! | khac | CD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5176](../knowledge/comments-qltk/8364/CMT-5176-kiem-tra-dieu-chinh-theo-fur.md) | kiểm tra điều chỉnh theo fur! | khac | CD | 205 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5177](../knowledge/comments-qltk/8364/CMT-5177-bac-cap.md) | bậc cấp? | cau-thang | CD | 207 | NT | KTS | ai-giacong | nhap |
+| [CMT-5178](../knowledge/comments-qltk/8364/CMT-5178-co-the-bo-mat-dung-nay-neu-ve-thi-phai-ve-dung-va.md) | có thể bỏ Mặt đứng này, nếu vẽ thì phải vẽ đúng và đủ! | khac | CD | 207 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5179](../knowledge/comments-qltk/8364/CMT-5179-keo-rong-view-toi-cua.md) | kéo rộng view tới cửa! | khac | CD | 207 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5180](../knowledge/comments-qltk/8364/CMT-5180-ve-khong-khop-com-nhieu-lan-roi.md) | vẽ không khớp, com. nhiều lần rồi! | kich-thuoc | CD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-5181](../knowledge/comments-qltk/8364/CMT-5181-khong-ve-cua-dong.md) | không vẽ cửa đóng! | khac | CD | 302.1 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5182](../knowledge/comments-qltk/8364/CMT-5182-cat-sai-vi-tri-voi-chi-tiet-trien-khai.md) | cắt sai vị trí với Chi tiết triển khai! | khac | CD | 302.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5183](../knowledge/comments-qltk/8364/CMT-5183-len-chan-dung-o-dau.md) | len chân dừng ở đâu? | khac | CD | 302.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5184](../knowledge/comments-qltk/8364/CMT-5184-can-dim.md) | cần dim | kich-thuoc | CD | 302 | CS | KTV | ai-giacong | nhap |
+| [CMT-5185](../knowledge/comments-qltk/8364/CMT-5185-cat-qua-cua.md) | cắt qua cửa? | fur-co-dinh | CD | 302.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5186](../knowledge/comments-qltk/8364/CMT-5186-net-thay-tam-dem-khong-phai-lo-trong.md) | nét thấy! tấm đệm, không phải lỗ trống! | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5187](../knowledge/comments-qltk/8364/CMT-5187-khong-co-trong-list.md) | không có trong list? | san, vach | CD | 304 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5188](../knowledge/comments-qltk/8364/CMT-5188-khong-co-trong-list.md) | không có trong list? | san, vach | CD | 304.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5189](../knowledge/comments-qltk/8364/CMT-5189-khong-co-trong-list.md) | không có trong list? | san, vach | CD | 304.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5190](../knowledge/comments-qltk/8364/CMT-5190-khong-khop-chi-tiet.md) | không khớp chi tiết? | kich-thuoc | CD | 106 | NT | KTS | ai-giacong | nhap |
+| [CMT-5191](../knowledge/comments-qltk/8364/CMT-5191-dan-khit-nhu-nay-thi-dau-can-lop-laminate.md) | đan khít như này thì đâu cần lớp laminate! | khac | CD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5192](../knowledge/comments-qltk/8364/CMT-5192-chinh-kich-thuoc-de-chan-module-tam-quay-lai-chinh.md) | chỉnh kích thước để chẵn module tấm! quay lại chỉnh MB trần tổng, MB kích thước trần! | fur-co-dinh | CD | 106 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5193](../knowledge/comments-qltk/8364/CMT-5193-khong-khop.md) | không khớp? | kich-thuoc | CD | 304.4 | NT | KTS | ai-giacong | nhap |
+| [CMT-5194](../knowledge/comments-qltk/8364/CMT-5194-pheu-san-dau.md) | phễu sàn đâu? | wc, san | CD | 402 | NT | KTS | ai-giacong | nhap |
+| [CMT-5195](../knowledge/comments-qltk/8364/CMT-5195-bo-tri-lai-pheu-san-thoat-nuoc-vao-huong-trong.md) | bố trí lại phễu sàn thoát nước vào hướng trong! | san, vach | CD | 402 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5196](../knowledge/comments-qltk/8364/CMT-5196-chi-1-net-chenh-cote.md) | chỉ 1 nét chênh cote! | san | CD | 402 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5197](../knowledge/comments-qltk/8364/CMT-5197-cao-do-san-co-thay-doi-chinh-cao-do-wc-cho-khop.md) | cao độ sàn có thay đổi, chỉnh cao độ WC cho khớp! | tran, rem-tham | CD | 402 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5198](../knowledge/comments-qltk/8364/CMT-5198-duoi-khong-khop-san.md) | đuổi không khớp sàn! | kich-thuoc | CD | 404 | NT | KTS | ai-giacong | nhap |
+| [CMT-5199](../knowledge/comments-qltk/8364/CMT-5199-duoi-khong-khop-san.md) | đuổi không khớp sàn! | kich-thuoc | CD | 405 | NT | KTS | ai-giacong | nhap |
+| [CMT-5200](../knowledge/comments-qltk/8364/CMT-5200-ve-dung-1-net-chenh-cote.md) | vẽ đúng 1 nét chênh cote! | san | CD | 409 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5201](../knowledge/comments-qltk/8364/CMT-5201-bo-vien-duoi-nay.md) | bỏ viên đuổi này! | san, vach | CD | 409 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5202](../knowledge/comments-qltk/8364/CMT-5202-duoi-1-diem-de-vach-trung-ron-vi-khong-ve-mat-dung.md) | đuổi 1 điểm để vách trùng ron, vì không vẽ mặt đứng hướng này nên không thấy ron vách bị lệch. làm ơn chỉnh th | san, vach | CD | 409 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5203](../knowledge/comments-qltk/8364/CMT-5203-pheu-san-dau.md) | phễu sàn đâu? | wc, san | CD | 409 | NT | KTS | ai-giacong | nhap |
+| [CMT-5204](../knowledge/comments-qltk/8364/CMT-5204-cao-do-san-co-thay-doi-chinh-cao-do-wc-cho-khop.md) | cao độ sàn có thay đổi, chỉnh cao độ WC cho khớp! | tran, rem-tham | CD | 409 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5205](../knowledge/comments-qltk/8364/CMT-5205-khong-khop-m-dung-a6.md) | không khớp M Đứng A6? | kich-thuoc | CD | 411 | NT | KTS | ai-giacong | nhap |
+| [CMT-5206](../knowledge/comments-qltk/8364/CMT-5206-khong-khop-m-dung-a5.md) | không khớp M Đứng A5? | kich-thuoc | CD | 412 | NT | KTS | ai-giacong | nhap |
+| [CMT-5207](../knowledge/comments-qltk/8364/CMT-5207-dim-gi.md) | dim gì? | kich-thuoc | CD | 413 | CS | KTV | ai-giacong | nhap |
+| [CMT-5208](../knowledge/comments-qltk/8364/CMT-5208-1-net-chenh-cote.md) | 1 nét chênh cote! | san | CD | 414 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5209](../knowledge/comments-qltk/8364/CMT-5209-kiem-lan-1-chi-da-com-khong-ghi-mo-ta-trong-bang-t.md) | kiểm lần 1, Chị đã com. không ghi mô tả trong bảng thống kê, để xem SPEC, sao mình vẫn cứ ghi vậy em, cái này  | san, vach | CD | 500.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5210](../knowledge/comments-qltk/8364/CMT-5210-dim-de-lam-ngach-cua.md) | dim để làm ngạch cửa! | san, vach | CD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5211](../knowledge/comments-qltk/8364/CMT-5211-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 301 | CS | KTV | luat-cung | nhap |
+| [CMT-5212](../knowledge/comments-qltk/8364/CMT-5212-pheu-san.md) | phễu sàn? | wc, san | CD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-5213](../knowledge/comments-qltk/8364/CMT-5213-thieu-ky-hieu-chi-tiet-f1-f3.md) | thiếu ký hiệu chi tiết F1, F3? | khac | CD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5214](../knowledge/comments-qltk/8364/CMT-5214-nguoc-huong-voi-chi-tiet-trien-khai.md) | ngược hướng với Chi tiết triển khai! | khac | CD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5215](../knowledge/comments-qltk/8364/CMT-5215-ve-rem.md) | vẽ rèm? | tran, rem-tham | CD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5216](../knowledge/comments-qltk/8364/CMT-5216-kiem-tra-cong-nang-tu-dung-gi-de-chia-cho-phu-hop.md) | kiểm tra công năng, tủ đựng gì để chia cho phù hợp, cánh tủ nhỏ lại! | khac | CD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5217](../knowledge/comments-qltk/8364/CMT-5217-chon-quy-cach-20x40-25x50-hoac-30x60.md) | chọn quy cách 20x40, 25x50, hoặc 30x60 | khac | CD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5218](../knowledge/comments-qltk/8364/CMT-5218-lam-khung-guong-sat-len-chan.md) | làm khung gương sát len chân! | khac | CD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5219](../knowledge/comments-qltk/8364/CMT-5219-ve-lai-cho-khop-mb-md.md) | vẽ lại cho khớp MB&MĐ! | khac | CD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5220](../knowledge/comments-qltk/8364/CMT-5220-co-kich-thuoc-khop-voi-mb.md) | có kích thước, khớp với MB! | khac | CD | 302 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5221](../knowledge/comments-qltk/8364/CMT-5221-khong-tim-thay-ky-hieu-f1-f3-tren-mb.md) | không tìm thấy ký hiệu F1, F3 trên MB? | khac | CD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5222](../knowledge/comments-qltk/8364/CMT-5222-ve-lai-cho-dung-chi-tiet-rem.md) | vẽ lại cho đúng chi tiết rèm! | tran, rem-tham | CD | 303 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5223](../knowledge/comments-qltk/8364/CMT-5223-thieu-ghi-chu-c1-ep-102-bl-101.md) | thiếu ghi chú C1? EP-102? BL-101? | vat-lieu, ky-hieu-quy-uoc | CD | 303 | CS | KTV | luat-cung | nhap |
+| [CMT-5224](../knowledge/comments-qltk/8364/CMT-5224-gach-op-khong-khop-ron-san.md) | gạch ốp không khớp ron sàn! | kich-thuoc | CD | 402 | NT | KTS | ai-giacong | nhap |
+| [CMT-5225](../knowledge/comments-qltk/8364/CMT-5225-da-co-spec-khong-mo-ta-o-day.md) | đã có SPEC, không mô tả ở đây! | khac | CD | 500 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5226](../knowledge/comments-qltk/8364/CMT-5226-ve-rem.md) | vẽ rèm! | tran, rem-tham | CD | 104 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5227](../knowledge/comments-qltk/8364/CMT-5227-3d-vach-kinh-lon-co-rem.md) | 3D: vách kính lớn & có rèm! | khac | CD | 104 | LR | KTS | ai-y-do | nhap |
+| [CMT-5228](../knowledge/comments-qltk/8364/CMT-5228-net-nay-muon-ve-gi.md) | nét này muốn vẽ gì? | khac | CD | 104 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5229](../knowledge/comments-qltk/8364/CMT-5229-3d-phia-nay-khong-co-vach-kinh.md) | 3D: phía này không có vách kính! | khac | CD | 104 | LR | KTS | ai-y-do | nhap |
+| [CMT-5230](../knowledge/comments-qltk/8364/CMT-5230-kiem-tra-bo-tri-rem.md) | kiểm tra bố trí rèm? | tran, rem-tham | CD | 105 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5231](../knowledge/comments-qltk/8364/CMT-5231-chinh-kich-thuoc-dinh-vi-den-nan-lai-duong-cong-tr.md) | chỉnh kích thước định vị đèn, nắn lại đường cong trần cho phù hợp! | kich-thuoc | CD | 107 | CS | KTV | ai-giacong | nhap |
+| [CMT-5232](../knowledge/comments-qltk/8364/CMT-5232-kich-thuoc-cong-lai-o-cac-mb-phai-khop.md) | kích thước cộng lại ở các MB phải khớp! | kich-thuoc | CD | 109 | NT | KTS | ai-giacong | nhap |
+| [CMT-5233](../knowledge/comments-qltk/8364/CMT-5233-kiem-tra-hoc-rem.md) | kiểm tra hốc rèm? | tran, rem-tham | CD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5234](../knowledge/comments-qltk/8364/CMT-5234-kiem-tra-co-rem-khong.md) | kiểm tra có rèm không? | tran, rem-tham | CD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5235](../knowledge/comments-qltk/8364/CMT-5235-khong-khop.md) | không khớp! | kich-thuoc | CD | 202 | NT | KTS | ai-giacong | nhap |
+| [CMT-5236](../knowledge/comments-qltk/8364/CMT-5236-rem-cuon-khong-phai-rem-keo.md) | rèm cuốn không phải rèm kéo! | tran, rem-tham | CD | 304 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5237](../knowledge/comments-qltk/8364/CMT-5237-khong-khop-chi-tiet-vach-trien-khai.md) | không khớp Chi tiết vách triển khai! | kich-thuoc | CD | 401 | NT | KTS | ai-giacong | nhap |
 | [CMT-5238](../knowledge/comments-qltk/8364/CMT-5238-khong-khop-chi-tiet-trien-khai.md) | không khớp Chi tiết triển khai! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5239](../knowledge/comments-qltk/8364/CMT-5239-tat-het-thang-nguoi-trong-ban-ve-trien-khai.md) | tắt hết thằng người trong bản vẽ triển khai! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5240](../knowledge/comments-qltk/8364/CMT-5240-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5241](../knowledge/comments-qltk/8364/CMT-5241-kiem-tra-cap-nhat-fur-trien-khai.md) | kiểm tra cập nhật fur triển khai! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5242](../knowledge/comments-qltk/8364/CMT-5242-tat-het-thang-nguoi-trong-ban-ve-trien-khai.md) | tắt hết thằng người trong bản vẽ triển khai! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5243](../knowledge/comments-qltk/8364/CMT-5243-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5244](../knowledge/comments-qltk/8364/CMT-5244-ky-hieu-dinh-vi-cat-chi-tiet-tran.md) | ký hiệu định vị cắt chi tiết trần? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5245](../knowledge/comments-qltk/8364/CMT-5245-tat-het-thang-nguoi-trong-ban-ve-trien-khai.md) | tắt hết thằng người trong bản vẽ triển khai! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5246](../knowledge/comments-qltk/8364/CMT-5246-tat-het-thang-nguoi-trong-ban-ve-trien-khai.md) | tắt hết thằng người trong bản vẽ triển khai! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5247](../knowledge/comments-qltk/8364/CMT-5247-tat-rem.md) | tắt rèm! | dinh-vi, tran | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5248](../knowledge/comments-qltk/8364/CMT-5248-dim-gi.md) | dim gì? | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5249](../knowledge/comments-qltk/8364/CMT-5249-tat-rem.md) | tắt rèm! | dinh-vi, tran | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5250](../knowledge/comments-qltk/8364/CMT-5250-tat-rem.md) | tắt rèm! | dinh-vi, tran | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5251](../knowledge/comments-qltk/8364/CMT-5251-tat-het-thang-nguoi-trong-ban-ve-trien-khai.md) | tắt hết thằng người trong bản vẽ triển khai! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5252](../knowledge/comments-qltk/8364/CMT-5252-3d-hoa-van-khong-phai-ron.md) | 3D: hoa văn, không phải ron! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5253](../knowledge/comments-qltk/8364/CMT-5253-co-led-hat-2-ben.md) | có led hắt 2 bên! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5254](../knowledge/comments-qltk/8364/CMT-5254-3d-cua-giau-khung.md) | 3D: cửa giấu khung! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5255](../knowledge/comments-qltk/8364/CMT-5255-hanh-lang-noi-that.md) | HÀNH LANG NỘI THẤT | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5256](../knowledge/comments-qltk/8364/CMT-5256-ve-dung-cua-truot-am-trong-vach-phai-khop-mb.md) | Vẽ đúng cửa trượt âm trong vách (phải khớp MB) | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5257](../knowledge/comments-qltk/8364/CMT-5257-khong-khop-voi-chi-tiet-trien-khai.md) | không khớp với chi tiết triển khai! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5258](../knowledge/comments-qltk/8364/CMT-5258-hanh-lang-noi-that.md) | HÀNH LANG NỘI THẤT | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5259](../knowledge/comments-qltk/8364/CMT-5259-hanh-lang-noi-that.md) | HÀNH LANG NỘI THẤT | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5260](../knowledge/comments-qltk/8364/CMT-5260-chi-tiet-trien-khai-khong-khop-mb-md.md) | chi tiết triển khai không khớp MB/MĐ! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5261](../knowledge/comments-qltk/8364/CMT-5261-lam-sao-co-2-xuong-nay-comment-roi-ma-sao-khong-ch.md) | làm sao có 2 xương này? comment rồi mà sao không chịu sửa? | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5262](../knowledge/comments-qltk/8364/CMT-5262-chang-the-hieu-ve-gi.md) | chẳng thể hiểu vẽ gì! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5263](../knowledge/comments-qltk/8364/CMT-5263-lam-sao-op-thach-cao-duoc-nhu-nay.md) | làm sao ốp thạch cao được như này? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5264](../knowledge/comments-qltk/8364/CMT-5264-xem-comment-ban-ve-o-tren.md) | xem comment bản vẽ ở trên! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5265](../knowledge/comments-qltk/8364/CMT-5265-thieu-ghi-chu-vat-lieu.md) | thiếu ghi chú vật liệu? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5266](../knowledge/comments-qltk/8364/CMT-5266-khong-tim-thay-ky-hieu-c1-c2-c3-c4-c5-c6-nao-tren.md) | không tìm thấy ký hiệu C1, C2, C3, C4, C5, C6 nào trên MB trần! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5267](../knowledge/comments-qltk/8364/CMT-5267-hat-bi-do-bong-den-len-tran.md) | hắt bị đổ bóng đen lên trần! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5268](../knowledge/comments-qltk/8364/CMT-5268-chinh-den-nan-ngang.md) | chỉnh đèn nằn ngang | tran, den-chieu-sang, dieu-hoa | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5269](../knowledge/comments-qltk/8364/CMT-5269-kiem-tra-mb-tran.md) | kiểm tra MB trần! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5270](../knowledge/comments-qltk/8364/CMT-5270-phai-co-cao-do-tran-trong-moi-chi-tiet-de-kiem-soa.md) | phải có cao độ trần trong mỗi chi tiết để kiểm soát! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5271](../knowledge/comments-qltk/8364/CMT-5271-thieu-ghi-chu-vat-lieu.md) | thiếu ghi chú vật liệu? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-5272](../knowledge/comments-qltk/8364/CMT-5272-khong-tim-thay-ky-hieu-c1-c2-c3-c4-c5-c6-nao-tren.md) | không tìm thấy ký hiệu C1, C2, C3, C4, C5, C6 nào trên MB trần! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5273](../knowledge/comments-qltk/8364/CMT-5273-chinh-vi-tri-pheu-san.md) | chỉnh vị trí phễu sàn! | wc, san | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5274](../knowledge/comments-qltk/8364/CMT-5274-khong-on-duoi-lai.md) | không ổn, đuổi lại! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5275](../knowledge/comments-qltk/8364/CMT-5275-chinh-vi-tri-pheu-san.md) | chỉnh vị trí phễu sàn! | wc, san | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5276](../knowledge/comments-qltk/8364/CMT-5276-dong-bo-tat-ca-cua-wc-cao-2000.md) | đồng bộ tất cả cửa WC cao 2000 | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5277](../knowledge/comments-qltk/8364/CMT-5277-duoi-lai-sau-khi-chinh-san.md) | đuổi lại sau khi chỉnh sàn! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5278](../knowledge/comments-qltk/8364/CMT-5278-chan-gach-bo-ron-dung.md) | chẵn gạch, bỏ ron đứng! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5279](../knowledge/comments-qltk/8364/CMT-5279-ray-am-trong-vach.md) | ray âm trong vách! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5280](../knowledge/comments-qltk/8364/CMT-5280-dong-bo-cach-ghi-phu-kien-theo-quy-dinh-khong-ghi.md) | đồng bộ cách ghi phụ kiện theo quy định: không ghi ký hiệu, không mô tả chi tiết, vì đã có trong SPEC, Khi SPE | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5281](../knowledge/comments-qltk/8364/CMT-5281-thuc-hien-theo-comment-giai-doan-1.md) | thực hiện theo comment giai đoạn 1! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5239](../knowledge/comments-qltk/8364/CMT-5239-tat-het-thang-nguoi-trong-ban-ve-trien-khai.md) | tắt hết thằng người trong bản vẽ triển khai! | san, vach | CD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5240](../knowledge/comments-qltk/8364/CMT-5240-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 401 | CS | KTV | luat-cung | nhap |
+| [CMT-5241](../knowledge/comments-qltk/8364/CMT-5241-kiem-tra-cap-nhat-fur-trien-khai.md) | kiểm tra cập nhật fur triển khai! | khac | CD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5242](../knowledge/comments-qltk/8364/CMT-5242-tat-het-thang-nguoi-trong-ban-ve-trien-khai.md) | tắt hết thằng người trong bản vẽ triển khai! | san, vach | CD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5243](../knowledge/comments-qltk/8364/CMT-5243-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 105 | CS | KTV | luat-cung | nhap |
+| [CMT-5244](../knowledge/comments-qltk/8364/CMT-5244-ky-hieu-dinh-vi-cat-chi-tiet-tran.md) | ký hiệu định vị cắt chi tiết trần? | khac | CD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5245](../knowledge/comments-qltk/8364/CMT-5245-tat-het-thang-nguoi-trong-ban-ve-trien-khai.md) | tắt hết thằng người trong bản vẽ triển khai! | san, vach | CD | 108 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5246](../knowledge/comments-qltk/8364/CMT-5246-tat-het-thang-nguoi-trong-ban-ve-trien-khai.md) | tắt hết thằng người trong bản vẽ triển khai! | san, vach | CD | 109 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5247](../knowledge/comments-qltk/8364/CMT-5247-tat-rem.md) | tắt rèm! | dinh-vi, tran | CD | 110 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5248](../knowledge/comments-qltk/8364/CMT-5248-dim-gi.md) | dim gì? | kich-thuoc | CD | 110 | CS | KTV | ai-giacong | nhap |
+| [CMT-5249](../knowledge/comments-qltk/8364/CMT-5249-tat-rem.md) | tắt rèm! | dinh-vi, tran | CD | 111 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5250](../knowledge/comments-qltk/8364/CMT-5250-tat-rem.md) | tắt rèm! | dinh-vi, tran | CD | 112 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5251](../knowledge/comments-qltk/8364/CMT-5251-tat-het-thang-nguoi-trong-ban-ve-trien-khai.md) | tắt hết thằng người trong bản vẽ triển khai! | san, vach | CD | 113 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5252](../knowledge/comments-qltk/8364/CMT-5252-3d-hoa-van-khong-phai-ron.md) | 3D: hoa văn, không phải ron! | khac | CD | 201 | LR | KTS | ai-y-do | nhap |
+| [CMT-5253](../knowledge/comments-qltk/8364/CMT-5253-co-led-hat-2-ben.md) | có led hắt 2 bên! | khac | CD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5254](../knowledge/comments-qltk/8364/CMT-5254-3d-cua-giau-khung.md) | 3D: cửa giấu khung! | khac | CD | 201 | LR | KTS | ai-y-do | nhap |
+| [CMT-5255](../knowledge/comments-qltk/8364/CMT-5255-hanh-lang-noi-that.md) | HÀNH LANG NỘI THẤT | khac | CD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5256](../knowledge/comments-qltk/8364/CMT-5256-ve-dung-cua-truot-am-trong-vach-phai-khop-mb.md) | Vẽ đúng cửa trượt âm trong vách (phải khớp MB) | kich-thuoc | CD | 201 | NT | KTS | ai-giacong | nhap |
+| [CMT-5257](../knowledge/comments-qltk/8364/CMT-5257-khong-khop-voi-chi-tiet-trien-khai.md) | không khớp với chi tiết triển khai! | kich-thuoc | CD | 201 | NT | KTS | ai-giacong | nhap |
+| [CMT-5258](../knowledge/comments-qltk/8364/CMT-5258-hanh-lang-noi-that.md) | HÀNH LANG NỘI THẤT | khac | CD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5259](../knowledge/comments-qltk/8364/CMT-5259-hanh-lang-noi-that.md) | HÀNH LANG NỘI THẤT | khac | CD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5260](../knowledge/comments-qltk/8364/CMT-5260-chi-tiet-trien-khai-khong-khop-mb-md.md) | chi tiết triển khai không khớp MB/MĐ! | kich-thuoc | CD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-5261](../knowledge/comments-qltk/8364/CMT-5261-lam-sao-co-2-xuong-nay-comment-roi-ma-sao-khong-ch.md) | làm sao có 2 xương này? comment rồi mà sao không chịu sửa? | fur-co-dinh, fur-roi | CD | 302 | CS | KTS | ai-giacong | nhap |
+| [CMT-5262](../knowledge/comments-qltk/8364/CMT-5262-chang-the-hieu-ve-gi.md) | chẳng thể hiểu vẽ gì! | khac | CD | 302 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5263](../knowledge/comments-qltk/8364/CMT-5263-lam-sao-op-thach-cao-duoc-nhu-nay.md) | làm sao ốp thạch cao được như này? | khac | CD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5264](../knowledge/comments-qltk/8364/CMT-5264-xem-comment-ban-ve-o-tren.md) | xem comment bản vẽ ở trên! | khac | CD | 302 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5265](../knowledge/comments-qltk/8364/CMT-5265-thieu-ghi-chu-vat-lieu.md) | thiếu ghi chú vật liệu? | vat-lieu, ky-hieu-quy-uoc | CD | 304 | CS | KTV | luat-cung | nhap |
+| [CMT-5266](../knowledge/comments-qltk/8364/CMT-5266-khong-tim-thay-ky-hieu-c1-c2-c3-c4-c5-c6-nao-tren.md) | không tìm thấy ký hiệu C1, C2, C3, C4, C5, C6 nào trên MB trần! | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5267](../knowledge/comments-qltk/8364/CMT-5267-hat-bi-do-bong-den-len-tran.md) | hắt bị đổ bóng đen lên trần! | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5268](../knowledge/comments-qltk/8364/CMT-5268-chinh-den-nan-ngang.md) | chỉnh đèn nằn ngang | tran, den-chieu-sang, dieu-hoa | CD | 304 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5269](../knowledge/comments-qltk/8364/CMT-5269-kiem-tra-mb-tran.md) | kiểm tra MB trần! | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5270](../knowledge/comments-qltk/8364/CMT-5270-phai-co-cao-do-tran-trong-moi-chi-tiet-de-kiem-soa.md) | phải có cao độ trần trong mỗi chi tiết để kiểm soát! | san, vach | CD | 304 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5271](../knowledge/comments-qltk/8364/CMT-5271-thieu-ghi-chu-vat-lieu.md) | thiếu ghi chú vật liệu? | vat-lieu, ky-hieu-quy-uoc | CD | 304.1 | CS | KTV | luat-cung | nhap |
+| [CMT-5272](../knowledge/comments-qltk/8364/CMT-5272-khong-tim-thay-ky-hieu-c1-c2-c3-c4-c5-c6-nao-tren.md) | không tìm thấy ký hiệu C1, C2, C3, C4, C5, C6 nào trên MB trần! | khac | CD | 304.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5273](../knowledge/comments-qltk/8364/CMT-5273-chinh-vi-tri-pheu-san.md) | chỉnh vị trí phễu sàn! | wc, san | CD | 401 | NT | KTS | ai-giacong | nhap |
+| [CMT-5274](../knowledge/comments-qltk/8364/CMT-5274-khong-on-duoi-lai.md) | không ổn, đuổi lại! | san, vach | CD | 402 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5275](../knowledge/comments-qltk/8364/CMT-5275-chinh-vi-tri-pheu-san.md) | chỉnh vị trí phễu sàn! | wc, san | CD | 402 | NT | KTS | ai-giacong | nhap |
+| [CMT-5276](../knowledge/comments-qltk/8364/CMT-5276-dong-bo-tat-ca-cua-wc-cao-2000.md) | đồng bộ tất cả cửa WC cao 2000 | fur-co-dinh | CD | 403 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5277](../knowledge/comments-qltk/8364/CMT-5277-duoi-lai-sau-khi-chinh-san.md) | đuổi lại sau khi chỉnh sàn! | san, vach | CD | 405 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5278](../knowledge/comments-qltk/8364/CMT-5278-chan-gach-bo-ron-dung.md) | chẵn gạch, bỏ ron đứng! | san, vach | CD | 409 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5279](../knowledge/comments-qltk/8364/CMT-5279-ray-am-trong-vach.md) | ray âm trong vách! | san, vach | CD | 500 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5280](../knowledge/comments-qltk/8364/CMT-5280-dong-bo-cach-ghi-phu-kien-theo-quy-dinh-khong-ghi.md) | đồng bộ cách ghi phụ kiện theo quy định: không ghi ký hiệu, không mô tả chi tiết, vì đã có trong SPEC, Khi SPE | san, vach | CD | 500 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5281](../knowledge/comments-qltk/8364/CMT-5281-thuc-hien-theo-comment-giai-doan-1.md) | thực hiện theo comment giai đoạn 1! | khac | CD | 500 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5282](../knowledge/comments-qltk/8364/CMT-5282-su-gap-go-giua-ban-sac-kien-truc-truyen-thong-va-t.md) | SỰ GẶP GỠ GIỮA BẢN SẮC KIẾN TRÚC TRUYỀN THỐNG VÀ TƯ DUY THIẾT KẾ THÍCH ỨNG VỚI KHÍ HẬU | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5283](../knowledge/comments-qltk/8364/CMT-5283-khong-khop-so-ban-ve-trong-ho-so-chi-co-27-tim-coi.md) | không khớp số bản vẽ trong hồ sơ chỉ có 27! tìm coi ở đâu? | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-5284](../knowledge/comments-qltk/8364/CMT-5284-cho-nay-la-cai-gi.md) | chỗ này là cái gì? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5285](../knowledge/comments-qltk/8364/CMT-5285-khong-khop-mat-dung-vach-a2.md) | không khớp mặt đứng vách A2! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-5286](../knowledge/comments-qltk/8364/CMT-5286-cac-mb-ve-thay-luon-thang-may-chi-hatch-toi.md) | các MB vẽ thấy luôn thang máy, chỉ hatch tối! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5287](../knowledge/comments-qltk/8364/CMT-5287-khong-hieu-vach-cho-nay-la-cai-gi-khong-thay-o-mb.md) | không hiểu vách chỗ này là cái gì? không thấy ở MB vách! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5288](../knowledge/comments-qltk/8364/CMT-5288-bat-phu-mai-che-di-dong-fa-105.md) | BẠT PHỦ MÁI CHE DI ĐỘNG? FA-105 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5289](../knowledge/comments-qltk/8364/CMT-5289-khong-khop-mat-dung-vach-a2.md) | không khớp mặt đứng vách A2! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-5288](../knowledge/comments-qltk/8364/CMT-5288-bat-phu-mai-che-di-dong-fa-105.md) | BẠT PHỦ MÁI CHE DI ĐỘNG? FA-105 | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5289](../knowledge/comments-qltk/8364/CMT-5289-khong-khop-mat-dung-vach-a2.md) | không khớp mặt đứng vách A2! | kich-thuoc | CD | 303 | NT | KTS | ai-giacong | nhap |
 | [CMT-5290](../knowledge/comments-qltk/8364/CMT-5290-ghi-chu-tl-107-tl-110.md) | Ghi chú TL-107? TL-110? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5291](../knowledge/comments-qltk/8364/CMT-5291-khong-gach-cheo.md) | không gạch chéo! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5292](../knowledge/comments-qltk/8364/CMT-5292-kiem-tra-mb-tran.md) | kiểm tra MB trần! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -4873,132 +4873,132 @@ Tổng: **7035** bản ghi.
 | [CMT-5295](../knowledge/comments-qltk/8364/CMT-5295-mat-nay-bang-voi-mat-op-da-phai-ho-vach-de-di-day.md) | mặt này bằng với mặt ốp đá! phải hở vách, để đi dây điện! | dien, fur-co-dinh, vach | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5296](../knowledge/comments-qltk/8364/CMT-5296-vi-tri-xuong-de-neo-da.md) | vị trí xương để neo đá! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-5297](../knowledge/comments-qltk/8364/CMT-5297-doi-pheu-san-doc-nuoc-khong-do-ve-huong-cua.md) | dời phễu sàn, dốc nước không đổ về hướng cửa! | wc, san | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5298](../knowledge/comments-qltk/8364/CMT-5298-do-cua-phu-qua-gach-op.md) | đố cửa phủ qua gạch ốp! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5298](../knowledge/comments-qltk/8364/CMT-5298-do-cua-phu-qua-gach-op.md) | đố cửa phủ qua gạch ốp! | san, vach | CD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5299](../knowledge/comments-qltk/8364/CMT-5299-khong-khop-mdung-a4.md) | không khớp Mđứng A4 | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-5300](../knowledge/comments-qltk/8364/CMT-5300-lap-noi-hay-am-tran.md) | lắp nổi hay âm trần? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5301](../knowledge/comments-qltk/8364/CMT-5301-phu-kien-chuyen-dung-cua-cua-nhom-kinh.md) | phụ kiện chuyên dụng của cửa nhôm kính! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5302](../knowledge/comments-qltk/8364/CMT-5302-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5303](../knowledge/comments-qltk/8364/CMT-5303-chinh-vo-dung-ron-da.md) | chỉnh vô đúng ron đá! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5304](../knowledge/comments-qltk/8364/CMT-5304-kiem-tra-tl-06-khong-khop-voi-quay-nen-lat-tat-ca.md) | kiểm tra TL-06 không khớp với quầy, nên lát tất cả TL-101 | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5305](../knowledge/comments-qltk/8364/CMT-5305-kiem-tra-kich-thuoc-voi-quay-buffet.md) | kiểm tra kích thước với quầy buffet! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5301](../knowledge/comments-qltk/8364/CMT-5301-phu-kien-chuyen-dung-cua-cua-nhom-kinh.md) | phụ kiện chuyên dụng của cửa nhôm kính! | khac | CD | 500 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5302](../knowledge/comments-qltk/8364/CMT-5302-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD | 500 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5303](../knowledge/comments-qltk/8364/CMT-5303-chinh-vo-dung-ron-da.md) | chỉnh vô đúng ron đá! | san, vach | CD | 303 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5304](../knowledge/comments-qltk/8364/CMT-5304-kiem-tra-tl-06-khong-khop-voi-quay-nen-lat-tat-ca.md) | kiểm tra TL-06 không khớp với quầy, nên lát tất cả TL-101 | kich-thuoc | CD | 303 | NT | KTS | ai-giacong | nhap |
+| [CMT-5305](../knowledge/comments-qltk/8364/CMT-5305-kiem-tra-kich-thuoc-voi-quay-buffet.md) | kiểm tra kích thước với quầy buffet! | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5306](../knowledge/comments-qltk/8364/CMT-5306-kiem-tra-tl-06-khong-khop-voi-quay-nen-lat-tat-ca.md) | kiểm tra TL-06 không khớp với quầy, nên lát tất cả sàn bằng gạch TL-101 | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5307](../knowledge/comments-qltk/8364/CMT-5307-3d-khong-thut-vo.md) | 3D không thụt vô! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5308](../knowledge/comments-qltk/8364/CMT-5308-thanh-lam-va-de-co-lech-nhau-khong-bao-nhieu.md) | thanh lam và đế có lệch nhau không? bao nhiêu? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5309](../knowledge/comments-qltk/8364/CMT-5309-lam-gi-co-thanh-nay.md) | làm gì có thanh này! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5310](../knowledge/comments-qltk/8364/CMT-5310-khong-chua-du-de-phia-nay-di-vap-chan.md) | không chừa dư đế phía này, đi vấp chân! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5311](../knowledge/comments-qltk/8364/CMT-5311-thanh-lam-mdf-dong-hop-100x100-khong-can-loi-sat.md) | thanh lam MDF đóng hộp 100x100 không cần lõi sắt! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5312](../knowledge/comments-qltk/8364/CMT-5312-nhin-thay-nen-phai-chia-dep-co-hoan-thien.md) | nhìn thấy nên phải chia đẹp & có hoàn thiện? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5313](../knowledge/comments-qltk/8364/CMT-5313-xuong-ngang-o-vi-tri-noi-tam-2400.md) | xương ngang ở vị trí nối tấm=2400 | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5314](../knowledge/comments-qltk/8364/CMT-5314-su-dung-xuong-nhom-vach-thach-cao-khong-ve-xuong-s.md) | sử dụng xương nhôm vách thạch cao! không vẽ xương sắt! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5315](../knowledge/comments-qltk/8364/CMT-5315-den-bi-do-bong-den.md) | đèn bị đổ bóng đen! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5316](../knowledge/comments-qltk/8364/CMT-5316-ve-lai-chi-tiet-hat-den-tran.md) | vẽ lại chi tiết hắt đèn trần! | tran, den-chieu-sang, dieu-hoa | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5317](../knowledge/comments-qltk/8364/CMT-5317-tinh-de-tat-ca-module-tam-bang-nhau-khong-ghi-eq.md) | tính để tất cả module tấm bằng nhau! không ghi EQ! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5318](../knowledge/comments-qltk/8364/CMT-5318-cat-qua.md) | cắt qua! | fur-co-dinh | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5319](../knowledge/comments-qltk/8364/CMT-5319-kich-thuoc-chang-khop-gi-ca.md) | kích thước chẳng khớp gì cả! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5320](../knowledge/comments-qltk/8364/CMT-5320-duoi-khong-khop-san.md) | đuổi không khớp sàn! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5321](../knowledge/comments-qltk/8364/CMT-5321-mat-dung-a3-a4.md) | MẶT ĐỨNG A3, A4 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5322](../knowledge/comments-qltk/8364/CMT-5322-mat-dung-a10-a11.md) | MẶT ĐỨNG A10, A11 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5323](../knowledge/comments-qltk/8364/CMT-5323-mat-dung-a12-a13.md) | MẶT ĐỨNG A12, A13 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5324](../knowledge/comments-qltk/8364/CMT-5324-chinh-theo-comment-sanh-chinh-tang-1.md) | chỉnh theo comment Sảnh chính Tầng 1 | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5325](../knowledge/comments-qltk/8364/CMT-5325-gop-lai-con-2-ban-drawing-list-thoi.md) | gộp lại còn 2 bản drawing list thôi! | bia-danh-muc | CD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5326](../knowledge/comments-qltk/8364/CMT-5326-trong-ho-so-chi-co-50-ban-ve-kiem-tra-mat-o-dau.md) | trong hồ sơ chỉ có 50 bản vẽ, kiểm tra mất ở đâu? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5327](../knowledge/comments-qltk/8364/CMT-5327-khong-co-trong-bang-thong-ke.md) | không có trong bảng thống kê! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5328](../knowledge/comments-qltk/8364/CMT-5328-mb-kien-truc-chi-ve-phan-vach-hoan-thien-tho-khong.md) | MB kiến trúc chỉ vẽ phần vách hoàn thiện thô, không vẽ những phần ốp vách do nội thất thiết kế. (vách có ký hi | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5329](../knowledge/comments-qltk/8364/CMT-5329-hom-truoc-tham-500x500-thi-khong-ve-luoi-caro-sao.md) | hôm trước thảm 500x500 thì không vẽ lưới caro, sao giờ đổi thảm cuộn vẽ lưới caro làm chi? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5330](../knowledge/comments-qltk/8364/CMT-5330-kiem-tra-hoan-thien-san-sanh-thang-may.md) | kiểm tra hoàn thiện sàn sảnh thang máy? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5331](../knowledge/comments-qltk/8364/CMT-5331-cho-nay-co-dong-tran-khong-tat-cua-vndd-di-ky-hieu.md) | chỗ này có đóng trần không? tắt cửa VNDĐ đi, ký hiệu trần vô! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5332](../knowledge/comments-qltk/8364/CMT-5332-dong-vach-roi-khong-hatch-tran-vo-day.md) | đóng vách rồi, không hatch trần vô đây! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5333](../knowledge/comments-qltk/8364/CMT-5333-bo-tri-lai-den-hoi-concept.md) | bố trí lại đèn (hỏi Concept)! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5334](../knowledge/comments-qltk/8364/CMT-5334-theo-duong-thang-hang-voi-den-dung-dim-ma-trot-quo.md) | theo đường thẳng hàng với đèn, đừng dim mà trớt quớt! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5335](../knowledge/comments-qltk/8364/CMT-5335-thang-hang-thi-3-so-nay-phai-bang-nhau.md) | thẳng hàng thì 3 số này phải bằng nhau! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5336](../knowledge/comments-qltk/8364/CMT-5336-tong-hang-nay-la-so-chan-ma.md) | tổng hàng này là số chẵn mà! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5337](../knowledge/comments-qltk/8364/CMT-5337-a-b-c-la-cai-gi-vay-khong-the-nao-hieu-noi.md) | A, B, C là cái gì vậy? không thể nào hiểu nổi! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5338](../knowledge/comments-qltk/8364/CMT-5338-tinh-chia-module-nhu-nay-dung-khong-ghi-ro-module.md) | tính chia module như này đúng không? ghi rõ MODULE A, ... viết chữ nhỏ lại! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5339](../knowledge/comments-qltk/8364/CMT-5339-kiem-tra-kich-thuoc-voi-module-trien-khai.md) | kiểm tra kích thước với module triển khai! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5340](../knowledge/comments-qltk/8364/CMT-5340-dim-gi.md) | dim gì? | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5341](../knowledge/comments-qltk/8364/CMT-5341-kiem-tra-chieu-cao-thuc-te-cua-cua-thang-may-de-ch.md) | kiểm tra chiều cao thực tế của cửa thang máy để chia ron theo 3D! và xác định chiều cao cửa vào phòng hội nghị | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5342](../knowledge/comments-qltk/8364/CMT-5342-chia-ron-da-doc.md) | chia ron đá dọc! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5343](../knowledge/comments-qltk/8364/CMT-5343-thang-may-tang-nay-chia-ron-khac.md) | thang máy tầng này chia ron khác! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5344](../knowledge/comments-qltk/8364/CMT-5344-3d-op-bang-mat-da.md) | 3D ốp bằng mặt đá! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5345](../knowledge/comments-qltk/8364/CMT-5345-3d-op-bang-mat-da.md) | 3D ốp bằng mặt đá! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5346](../knowledge/comments-qltk/8364/CMT-5346-tuong-xay-dau-phai-be-tong.md) | tường xây, đâu phải bê tông? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5347](../knowledge/comments-qltk/8364/CMT-5347-chia-lai-3-tam.md) | chia lại 3 tấm! | vach, san, vat-lieu | CD |  | CS | KTV | ai-vatlieu | nhap |
-| [CMT-5348](../knowledge/comments-qltk/8364/CMT-5348-kiem-tra-chinh-kich-thuoc-tren-md-cho-khop-vi-co-c.md) | kiểm tra, chỉnh kích thước trên MĐ cho khớp, vì có các biến thể module 1A, 1B... nên không sử dụng ký hiệu này | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5349](../knowledge/comments-qltk/8364/CMT-5349-kiem-tra-3d-va-mb-hoan-thien-san-cua-tang-nay.md) | kiểm tra 3D và MB hoàn thiện sàn của tầng này! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-5350](../knowledge/comments-qltk/8364/CMT-5350-tham-cuon-hay-tham-tam.md) | thảm cuộn hay thảm tấm? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5351](../knowledge/comments-qltk/8364/CMT-5351-gach.md) | GẠCH | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5352](../knowledge/comments-qltk/8364/CMT-5352-ve-cho-dung-neu-chua-chuan-bi-thi-dot-nay-dung-gia.md) | vẽ cho đúng, nếu chưa chuẩn bị thì đợt này đừng giao chi tiết, để bổ sung sau! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5353](../knowledge/comments-qltk/8364/CMT-5353-den-bi-do-bong-den-len-tran-khong-ve-den-hat-kieu.md) | đèn bị đổ bóng đen lên trần, không vẽ đèn hắt kiểu này! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5354](../knowledge/comments-qltk/8364/CMT-5354-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5355](../knowledge/comments-qltk/8364/CMT-5355-dim-gi.md) | dim gì? | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5356](../knowledge/comments-qltk/8364/CMT-5356-kich-thuoc-tong.md) | kích thước tổng? | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-5357](../knowledge/comments-qltk/8364/CMT-5357-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5358](../knowledge/comments-qltk/8364/CMT-5358-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5359](../knowledge/comments-qltk/8364/CMT-5359-mo-ra-ngoai-khong-thay-ban-le.md) | mở ra ngoài, không thấy bản lề! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5360](../knowledge/comments-qltk/8364/CMT-5360-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5361](../knowledge/comments-qltk/8364/CMT-5361-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5362](../knowledge/comments-qltk/8364/CMT-5362-hop-xa-bong-cao-qua.md) | hộp xà bông cao quá! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5363](../knowledge/comments-qltk/8364/CMT-5363-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5364](../knowledge/comments-qltk/8364/CMT-5364-vach-full-tran-full-san-a.md) | vách full trần, full sàn à? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5365](../knowledge/comments-qltk/8364/CMT-5365-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5366](../knowledge/comments-qltk/8364/CMT-5366-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5367](../knowledge/comments-qltk/8364/CMT-5367-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5368](../knowledge/comments-qltk/8364/CMT-5368-phia-mat-ngoai-cao-den-3000.md) | phía mặt ngoài cao đến 3000! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5369](../knowledge/comments-qltk/8364/CMT-5369-chinh-theo-comment-lan-1.md) | chỉnh theo comment lần 1! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5370](../knowledge/comments-qltk/8364/CMT-5370-thong-ke-ban-ve-khong-phai-thong-ke-cua.md) | thống kê bản vẽ, không phải thống kê cửa! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5371](../knowledge/comments-qltk/8364/CMT-5371-tong-so-ban-ve-la-36-kiem-tra-mat-dau-2-ban-ve.md) | tổng số bản vẽ là 36, kiểm tra mất đâu 2 bản vẽ? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5372](../knowledge/comments-qltk/8364/CMT-5372-thong-ke-ban-ve-khong-phai-thong-ke-cua.md) | thống kê bản vẽ, không phải thống kê cửa! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5373](../knowledge/comments-qltk/8364/CMT-5373-phu-kien-chuyen-dung-cua-cua-nhom-kinh.md) | phụ kiện chuyên dụng của cửa nhôm kính! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5374](../knowledge/comments-qltk/8364/CMT-5374-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5375](../knowledge/comments-qltk/8364/CMT-5375-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5376](../knowledge/comments-qltk/8364/CMT-5376-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5377](../knowledge/comments-qltk/8364/CMT-5377-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5378](../knowledge/comments-qltk/8364/CMT-5378-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5379](../knowledge/comments-qltk/8364/CMT-5379-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5380](../knowledge/comments-qltk/8364/CMT-5380-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5381](../knowledge/comments-qltk/8364/CMT-5381-sao-ban-le-chi-ve-1-ben.md) | sao bản lề chỉ vẽ 1 bên? | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5382](../knowledge/comments-qltk/8364/CMT-5382-khoa-san.md) | khóa sàn? | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
-| [CMT-5383](../knowledge/comments-qltk/8364/CMT-5383-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5384](../knowledge/comments-qltk/8364/CMT-5384-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5385](../knowledge/comments-qltk/8364/CMT-5385-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5386](../knowledge/comments-qltk/8364/CMT-5386-ghi-dung-khong-ghi-lung-tung.md) | ghi đúng, không ghi lung tung! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5387](../knowledge/comments-qltk/8364/CMT-5387-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5388](../knowledge/comments-qltk/8364/CMT-5388-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5389](../knowledge/comments-qltk/8364/CMT-5389-phia-ve-sinh-co-lop-gach-op-vach.md) | phía vệ sinh có lớp gạch ốp vách! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5390](../knowledge/comments-qltk/8364/CMT-5390-phong-kho-khong-phai-ve-sinh-hay-hanh-lang.md) | phòng kho, không phải vệ sinh hay hành lang! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5307](../knowledge/comments-qltk/8364/CMT-5307-3d-khong-thut-vo.md) | 3D không thụt vô! | khac | CD | 302.1 | LR | KTS | ai-y-do | nhap |
+| [CMT-5308](../knowledge/comments-qltk/8364/CMT-5308-thanh-lam-va-de-co-lech-nhau-khong-bao-nhieu.md) | thanh lam và đế có lệch nhau không? bao nhiêu? | khac | CD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5309](../knowledge/comments-qltk/8364/CMT-5309-lam-gi-co-thanh-nay.md) | làm gì có thanh này! | khac | CD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5310](../knowledge/comments-qltk/8364/CMT-5310-khong-chua-du-de-phia-nay-di-vap-chan.md) | không chừa dư đế phía này, đi vấp chân! | khac | CD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5311](../knowledge/comments-qltk/8364/CMT-5311-thanh-lam-mdf-dong-hop-100x100-khong-can-loi-sat.md) | thanh lam MDF đóng hộp 100x100 không cần lõi sắt! | khac | CD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5312](../knowledge/comments-qltk/8364/CMT-5312-nhin-thay-nen-phai-chia-dep-co-hoan-thien.md) | nhìn thấy nên phải chia đẹp & có hoàn thiện? | khac | CD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5313](../knowledge/comments-qltk/8364/CMT-5313-xuong-ngang-o-vi-tri-noi-tam-2400.md) | xương ngang ở vị trí nối tấm=2400 | fur-co-dinh, fur-roi | CD | 302.3 | CS | KTS | ai-giacong | nhap |
+| [CMT-5314](../knowledge/comments-qltk/8364/CMT-5314-su-dung-xuong-nhom-vach-thach-cao-khong-ve-xuong-s.md) | sử dụng xương nhôm vách thạch cao! không vẽ xương sắt! | fur-co-dinh, fur-roi | CD | 302.3 | CS | KTS | ai-giacong | nhap |
+| [CMT-5315](../knowledge/comments-qltk/8364/CMT-5315-den-bi-do-bong-den.md) | đèn bị đổ bóng đen! | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5316](../knowledge/comments-qltk/8364/CMT-5316-ve-lai-chi-tiet-hat-den-tran.md) | vẽ lại chi tiết hắt đèn trần! | tran, den-chieu-sang, dieu-hoa | CD | 304 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5317](../knowledge/comments-qltk/8364/CMT-5317-tinh-de-tat-ca-module-tam-bang-nhau-khong-ghi-eq.md) | tính để tất cả module tấm bằng nhau! không ghi EQ! | fur-co-dinh | CD | 305 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5318](../knowledge/comments-qltk/8364/CMT-5318-cat-qua.md) | cắt qua! | fur-co-dinh | CD | 306 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5319](../knowledge/comments-qltk/8364/CMT-5319-kich-thuoc-chang-khop-gi-ca.md) | kích thước chẳng khớp gì cả! | khac | CD | 306 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5320](../knowledge/comments-qltk/8364/CMT-5320-duoi-khong-khop-san.md) | đuổi không khớp sàn! | kich-thuoc | CD | 405 | NT | KTS | ai-giacong | nhap |
+| [CMT-5321](../knowledge/comments-qltk/8364/CMT-5321-mat-dung-a3-a4.md) | MẶT ĐỨNG A3, A4 | khac | CD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5322](../knowledge/comments-qltk/8364/CMT-5322-mat-dung-a10-a11.md) | MẶT ĐỨNG A10, A11 | khac | CD | 411 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5323](../knowledge/comments-qltk/8364/CMT-5323-mat-dung-a12-a13.md) | MẶT ĐỨNG A12, A13 | khac | CD | 412 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5324](../knowledge/comments-qltk/8364/CMT-5324-chinh-theo-comment-sanh-chinh-tang-1.md) | chỉnh theo comment Sảnh chính Tầng 1 | fur-co-dinh | CD | 500 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5325](../knowledge/comments-qltk/8364/CMT-5325-gop-lai-con-2-ban-drawing-list-thoi.md) | gộp lại còn 2 bản drawing list thôi! | bia-danh-muc | CD | 506 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5326](../knowledge/comments-qltk/8364/CMT-5326-trong-ho-so-chi-co-50-ban-ve-kiem-tra-mat-o-dau.md) | trong hồ sơ chỉ có 50 bản vẽ, kiểm tra mất ở đâu? | san, vach | CD | 506 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5327](../knowledge/comments-qltk/8364/CMT-5327-khong-co-trong-bang-thong-ke.md) | không có trong bảng thống kê! | san, vach | CD | 506 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5328](../knowledge/comments-qltk/8364/CMT-5328-mb-kien-truc-chi-ve-phan-vach-hoan-thien-tho-khong.md) | MB kiến trúc chỉ vẽ phần vách hoàn thiện thô, không vẽ những phần ốp vách do nội thất thiết kế. (vách có ký hi | hien-trang | CD | 400 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5329](../knowledge/comments-qltk/8364/CMT-5329-hom-truoc-tham-500x500-thi-khong-ve-luoi-caro-sao.md) | hôm trước thảm 500x500 thì không vẽ lưới caro, sao giờ đổi thảm cuộn vẽ lưới caro làm chi? | san, vach | CD | 400 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5330](../knowledge/comments-qltk/8364/CMT-5330-kiem-tra-hoan-thien-san-sanh-thang-may.md) | kiểm tra hoàn thiện sàn sảnh thang máy? | khac | CD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5331](../knowledge/comments-qltk/8364/CMT-5331-cho-nay-co-dong-tran-khong-tat-cua-vndd-di-ky-hieu.md) | chỗ này có đóng trần không? tắt cửa VNDĐ đi, ký hiệu trần vô! | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5332](../knowledge/comments-qltk/8364/CMT-5332-dong-vach-roi-khong-hatch-tran-vo-day.md) | đóng vách rồi, không hatch trần vô đây! | san, vach | CD | 304 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5333](../knowledge/comments-qltk/8364/CMT-5333-bo-tri-lai-den-hoi-concept.md) | bố trí lại đèn (hỏi Concept)! | khac | CD | 107 | LR | KTS | ai-y-do | nhap |
+| [CMT-5334](../knowledge/comments-qltk/8364/CMT-5334-theo-duong-thang-hang-voi-den-dung-dim-ma-trot-quo.md) | theo đường thẳng hàng với đèn, đừng dim mà trớt quớt! | khac | CD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5335](../knowledge/comments-qltk/8364/CMT-5335-thang-hang-thi-3-so-nay-phai-bang-nhau.md) | thẳng hàng thì 3 số này phải bằng nhau! | fur-co-dinh | CD | 111 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5336](../knowledge/comments-qltk/8364/CMT-5336-tong-hang-nay-la-so-chan-ma.md) | tổng hàng này là số chẵn mà! | khac | CD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5337](../knowledge/comments-qltk/8364/CMT-5337-a-b-c-la-cai-gi-vay-khong-the-nao-hieu-noi.md) | A, B, C là cái gì vậy? không thể nào hiểu nổi! | khac | CD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5338](../knowledge/comments-qltk/8364/CMT-5338-tinh-chia-module-nhu-nay-dung-khong-ghi-ro-module.md) | tính chia module như này đúng không? ghi rõ MODULE A, ... viết chữ nhỏ lại! | fur-co-dinh | CD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5339](../knowledge/comments-qltk/8364/CMT-5339-kiem-tra-kich-thuoc-voi-module-trien-khai.md) | kiểm tra kích thước với module triển khai! | fur-co-dinh | CD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5340](../knowledge/comments-qltk/8364/CMT-5340-dim-gi.md) | dim gì? | kich-thuoc | CD | 205 | CS | KTV | ai-giacong | nhap |
+| [CMT-5341](../knowledge/comments-qltk/8364/CMT-5341-kiem-tra-chieu-cao-thuc-te-cua-cua-thang-may-de-ch.md) | kiểm tra chiều cao thực tế của cửa thang máy để chia ron theo 3D! và xác định chiều cao cửa vào phòng hội nghị | khac | CD | 205 | LR | KTS | ai-y-do | nhap |
+| [CMT-5342](../knowledge/comments-qltk/8364/CMT-5342-chia-ron-da-doc.md) | chia ron đá dọc! | san, vach | CD | 205 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5343](../knowledge/comments-qltk/8364/CMT-5343-thang-may-tang-nay-chia-ron-khac.md) | thang máy tầng này chia ron khác! | san, vach | CD | 302.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5344](../knowledge/comments-qltk/8364/CMT-5344-3d-op-bang-mat-da.md) | 3D ốp bằng mặt đá! | khac | CD | 302.1 | LR | KTS | ai-y-do | nhap |
+| [CMT-5345](../knowledge/comments-qltk/8364/CMT-5345-3d-op-bang-mat-da.md) | 3D ốp bằng mặt đá! | khac | CD | 302.1 | LR | KTS | ai-y-do | nhap |
+| [CMT-5346](../knowledge/comments-qltk/8364/CMT-5346-tuong-xay-dau-phai-be-tong.md) | tường xây, đâu phải bê tông? | khac | CD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5347](../knowledge/comments-qltk/8364/CMT-5347-chia-lai-3-tam.md) | chia lại 3 tấm! | vach, san, vat-lieu | CD | 302 | CS | KTV | ai-vatlieu | nhap |
+| [CMT-5348](../knowledge/comments-qltk/8364/CMT-5348-kiem-tra-chinh-kich-thuoc-tren-md-cho-khop-vi-co-c.md) | kiểm tra, chỉnh kích thước trên MĐ cho khớp, vì có các biến thể module 1A, 1B... nên không sử dụng ký hiệu này | fur-co-dinh | CD | 302 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5349](../knowledge/comments-qltk/8364/CMT-5349-kiem-tra-3d-va-mb-hoan-thien-san-cua-tang-nay.md) | kiểm tra 3D và MB hoàn thiện sàn của tầng này! | khac | CD | 303 | LR | KTS | ai-y-do | nhap |
+| [CMT-5350](../knowledge/comments-qltk/8364/CMT-5350-tham-cuon-hay-tham-tam.md) | thảm cuộn hay thảm tấm? | san, vach | CD | 303 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5351](../knowledge/comments-qltk/8364/CMT-5351-gach.md) | GẠCH | san, vach | CD | 303.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5352](../knowledge/comments-qltk/8364/CMT-5352-ve-cho-dung-neu-chua-chuan-bi-thi-dot-nay-dung-gia.md) | vẽ cho đúng, nếu chưa chuẩn bị thì đợt này đừng giao chi tiết, để bổ sung sau! | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5353](../knowledge/comments-qltk/8364/CMT-5353-den-bi-do-bong-den-len-tran-khong-ve-den-hat-kieu.md) | đèn bị đổ bóng đen lên trần, không vẽ đèn hắt kiểu này! | khac | CD | 304 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5354](../knowledge/comments-qltk/8364/CMT-5354-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5355](../knowledge/comments-qltk/8364/CMT-5355-dim-gi.md) | dim gì? | kich-thuoc | CD | 401 | CS | KTV | ai-giacong | nhap |
+| [CMT-5356](../knowledge/comments-qltk/8364/CMT-5356-kich-thuoc-tong.md) | kích thước tổng? | kich-thuoc | CD | 401 | CS | KTV | ai-giacong | nhap |
+| [CMT-5357](../knowledge/comments-qltk/8364/CMT-5357-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5358](../knowledge/comments-qltk/8364/CMT-5358-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD | 403 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5359](../knowledge/comments-qltk/8364/CMT-5359-mo-ra-ngoai-khong-thay-ban-le.md) | mở ra ngoài, không thấy bản lề! | fur-co-dinh, fur-roi | CD | 403 | CS | KTS | ai-giacong | nhap |
+| [CMT-5360](../knowledge/comments-qltk/8364/CMT-5360-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD | 404 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5361](../knowledge/comments-qltk/8364/CMT-5361-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5362](../knowledge/comments-qltk/8364/CMT-5362-hop-xa-bong-cao-qua.md) | hộp xà bông cao quá! | khac | CD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5363](../knowledge/comments-qltk/8364/CMT-5363-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5364](../knowledge/comments-qltk/8364/CMT-5364-vach-full-tran-full-san-a.md) | vách full trần, full sàn à? | khac | CD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5365](../knowledge/comments-qltk/8364/CMT-5365-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD | 408 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5366](../knowledge/comments-qltk/8364/CMT-5366-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD | 411 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5367](../knowledge/comments-qltk/8364/CMT-5367-tu-vanity-guong.md) | TỦ VANITY + GƯƠNG | khac | CD | 412 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5368](../knowledge/comments-qltk/8364/CMT-5368-phia-mat-ngoai-cao-den-3000.md) | phía mặt ngoài cao đến 3000! | khac | CD | 500 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5369](../knowledge/comments-qltk/8364/CMT-5369-chinh-theo-comment-lan-1.md) | chỉnh theo comment lần 1! | fur-co-dinh | CD | 500 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5370](../knowledge/comments-qltk/8364/CMT-5370-thong-ke-ban-ve-khong-phai-thong-ke-cua.md) | thống kê bản vẽ, không phải thống kê cửa! | khac | CD | 503 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5371](../knowledge/comments-qltk/8364/CMT-5371-tong-so-ban-ve-la-36-kiem-tra-mat-dau-2-ban-ve.md) | tổng số bản vẽ là 36, kiểm tra mất đâu 2 bản vẽ? | khac | CD | 505 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5372](../knowledge/comments-qltk/8364/CMT-5372-thong-ke-ban-ve-khong-phai-thong-ke-cua.md) | thống kê bản vẽ, không phải thống kê cửa! | khac | CD | 505 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5373](../knowledge/comments-qltk/8364/CMT-5373-phu-kien-chuyen-dung-cua-cua-nhom-kinh.md) | phụ kiện chuyên dụng của cửa nhôm kính! | khac | CD | 500 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5374](../knowledge/comments-qltk/8364/CMT-5374-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD | 500 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5375](../knowledge/comments-qltk/8364/CMT-5375-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD | 500 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5376](../knowledge/comments-qltk/8364/CMT-5376-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD | 500 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5377](../knowledge/comments-qltk/8364/CMT-5377-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD | 500 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5378](../knowledge/comments-qltk/8364/CMT-5378-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD | 500 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5379](../knowledge/comments-qltk/8364/CMT-5379-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD | 500 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5380](../knowledge/comments-qltk/8364/CMT-5380-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD | 500 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5381](../knowledge/comments-qltk/8364/CMT-5381-sao-ban-le-chi-ve-1-ben.md) | sao bản lề chỉ vẽ 1 bên? | fur-co-dinh, fur-roi | CD | 500 | CS | KTS | ai-giacong | nhap |
+| [CMT-5382](../knowledge/comments-qltk/8364/CMT-5382-khoa-san.md) | khóa sàn? | fur-co-dinh | CD | 500 | LR | KTS | ai-giacong | nhap |
+| [CMT-5383](../knowledge/comments-qltk/8364/CMT-5383-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD | 500 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5384](../knowledge/comments-qltk/8364/CMT-5384-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD | 500.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5385](../knowledge/comments-qltk/8364/CMT-5385-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD | 500.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5386](../knowledge/comments-qltk/8364/CMT-5386-ghi-dung-khong-ghi-lung-tung.md) | ghi đúng, không ghi lung tung! | khac | CD | 500.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5387](../knowledge/comments-qltk/8364/CMT-5387-dong-bo-lap-tay-nam-1000.md) | đồng bộ lắp tay nắm 1000 | cua | CD | 500.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5388](../knowledge/comments-qltk/8364/CMT-5388-chinh-theo-comment-da-comment.md) | chỉnh theo comment đã comment! | fur-co-dinh | CD | 500.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5389](../knowledge/comments-qltk/8364/CMT-5389-phia-ve-sinh-co-lop-gach-op-vach.md) | phía vệ sinh có lớp gạch ốp vách! | san, vach | CD | 501 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5390](../knowledge/comments-qltk/8364/CMT-5390-phong-kho-khong-phai-ve-sinh-hay-hanh-lang.md) | phòng kho, không phải vệ sinh hay hành lang! | khac | CD | 502 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5391](../knowledge/comments-qltk/8364/CMT-5391-tay-nam-khoa-chuyen-dung-cho-bo-cua-nhom-kinh.md) | tay nắm & khóa chuyên dụng cho bộ cửa nhôm-kính! | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
-| [CMT-5392](../knowledge/comments-qltk/8364/CMT-5392-giay-dan-tuong-dan-trum-qua.md) | giấy dán tường dán trùm qua! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5393](../knowledge/comments-qltk/8364/CMT-5393-ben-trong.md) | BÊN TRONG | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5394](../knowledge/comments-qltk/8364/CMT-5394-ben-trong-la-kho-khong-can-tao-ron.md) | bên trong là kho không cần tạo ron! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5395](../knowledge/comments-qltk/8364/CMT-5395-ben-trong.md) | BÊN TRONG | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5396](../knowledge/comments-qltk/8364/CMT-5396-khong-khop-mat-cat.md) | không khớp mặt cắt! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5397](../knowledge/comments-qltk/8364/CMT-5397-chan-o-day-cua-khong-day-vo-het-duoc-ve-thi-phai-v.md) | chặn ở đây cửa không đẩy vô hết được! vẽ thì phải vẽ cho đúng! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5398](../knowledge/comments-qltk/8364/CMT-5398-xung-quanh-dong-nep-khung-bao-do-cua-khong-xuyen-q.md) | xung quanh đóng nẹp khung bao, đố cửa không xuyên qua đây được! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5399](../knowledge/comments-qltk/8364/CMT-5399-sao-chi-tiet-ve-noi.md) | sao chi tiết vẽ nổi! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5400](../knowledge/comments-qltk/8364/CMT-5400-dong-bo-voi-id-09b.md) | đồng bộ với ID-09b? | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5401](../knowledge/comments-qltk/8364/CMT-5401-hop-den-led-xem-vach.md) | HỘP ĐÈN LED (xem vách?) | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5402](../knowledge/comments-qltk/8364/CMT-5402-khac-ron-lam-chi.md) | khấc ron làm chi? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5403](../knowledge/comments-qltk/8364/CMT-5403-kiem-tra-lai-cau-tao.md) | kiểm tra lại cấu tạo! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5404](../knowledge/comments-qltk/8364/CMT-5404-xung-quanh-dong-nep-khung-bao-do-cua-khong-xuyen-q.md) | xung quanh đóng nẹp khung bao, đố cửa không xuyên qua đây được! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5405](../knowledge/comments-qltk/8364/CMT-5405-xem-comment-id-09.md) | xem comment ID-09! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5406](../knowledge/comments-qltk/8364/CMT-5406-dong-bo-voi-id-09.md) | đồng bộ với ID-09? | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5407](../knowledge/comments-qltk/8364/CMT-5407-cui-cho-noi-hay-am.md) | cùi chỏ nổi hay âm? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5408](../knowledge/comments-qltk/8364/CMT-5408-cau-tao-day-46-nhu-nay-khong-gan-duoc-ban-le-san.md) | cấu tạo dày 46 như này, không gắn được bản lề sàn! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5409](../knowledge/comments-qltk/8364/CMT-5409-ban-le-san-khe-ho-nay-phai-du-lon-cua-moi-xoay-duo.md) | bản lề sàn khe hở này phải đủ lớn, cửa mới xoay được! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5410](../knowledge/comments-qltk/8364/CMT-5410-khong-gan-duoc-ban-le-san.md) | không gắn được bản lề sàn! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5411](../knowledge/comments-qltk/8364/CMT-5411-co-lot-mut-khong.md) | có lót mút không? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5412](../knowledge/comments-qltk/8364/CMT-5412-qua-kho-van.md) | quá khổ ván! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5413](../knowledge/comments-qltk/8364/CMT-5413-khong-lam-ban-le-san-lam-ban-le-la-cau-tao-cua-gia.md) | không làm bản lề sàn, làm bản lề lá, cấu tạo cửa giấu khung! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5414](../knowledge/comments-qltk/8364/CMT-5414-cau-tao-nhu-nay-khong-gan-duoc-ban-le-san.md) | cấu tạo như này, không gắn được bản lề sàn! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-5415](../knowledge/comments-qltk/8364/CMT-5415-tam-compact-12mm-khong-khac-ron-nay-duoc-dau.md) | tấm compact 12mm, không khấc ron này được đâu! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-5416](../knowledge/comments-qltk/8364/CMT-5416-cua-khong-dung-dat.md) | cửa không đụng đất! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5417](../knowledge/comments-qltk/8364/CMT-5417-kiem-tra-cao-do-tran.md) | kiểm tra cao độ trần! | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5418](../knowledge/comments-qltk/8364/CMT-5418-cho-nay-co-cua-id-11-ve-dung-chi-tiet-cua-xem-dong.md) | chỗ này có cửa ID-11, vẽ đúng chi tiết cửa xem đóng được không? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5392](../knowledge/comments-qltk/8364/CMT-5392-giay-dan-tuong-dan-trum-qua.md) | giấy dán tường dán trùm qua! | khac | CD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5393](../knowledge/comments-qltk/8364/CMT-5393-ben-trong.md) | BÊN TRONG | san, vach | CD | 501 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5394](../knowledge/comments-qltk/8364/CMT-5394-ben-trong-la-kho-khong-can-tao-ron.md) | bên trong là kho không cần tạo ron! | san, vach | CD | 501 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5395](../knowledge/comments-qltk/8364/CMT-5395-ben-trong.md) | BÊN TRONG | san, vach | CD | 502 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5396](../knowledge/comments-qltk/8364/CMT-5396-khong-khop-mat-cat.md) | không khớp mặt cắt! | kich-thuoc | CD | 502 | NT | KTS | ai-giacong | nhap |
+| [CMT-5397](../knowledge/comments-qltk/8364/CMT-5397-chan-o-day-cua-khong-day-vo-het-duoc-ve-thi-phai-v.md) | chặn ở đây cửa không đẩy vô hết được! vẽ thì phải vẽ cho đúng! | khac | CD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5398](../knowledge/comments-qltk/8364/CMT-5398-xung-quanh-dong-nep-khung-bao-do-cua-khong-xuyen-q.md) | xung quanh đóng nẹp khung bao, đố cửa không xuyên qua đây được! | khac | CD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5399](../knowledge/comments-qltk/8364/CMT-5399-sao-chi-tiet-ve-noi.md) | sao chi tiết vẽ nổi! | khac | CD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5400](../knowledge/comments-qltk/8364/CMT-5400-dong-bo-voi-id-09b.md) | đồng bộ với ID-09b? | fur-co-dinh | CD | 501 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5401](../knowledge/comments-qltk/8364/CMT-5401-hop-den-led-xem-vach.md) | HỘP ĐÈN LED (xem vách?) | khac | CD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5402](../knowledge/comments-qltk/8364/CMT-5402-khac-ron-lam-chi.md) | khấc ron làm chi? | san, vach | CD | 501 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5403](../knowledge/comments-qltk/8364/CMT-5403-kiem-tra-lai-cau-tao.md) | kiểm tra lại cấu tạo! | khac | CD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5404](../knowledge/comments-qltk/8364/CMT-5404-xung-quanh-dong-nep-khung-bao-do-cua-khong-xuyen-q.md) | xung quanh đóng nẹp khung bao, đố cửa không xuyên qua đây được! | khac | CD | 503 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5405](../knowledge/comments-qltk/8364/CMT-5405-xem-comment-id-09.md) | xem comment ID-09! | khac | CD | 503 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5406](../knowledge/comments-qltk/8364/CMT-5406-dong-bo-voi-id-09.md) | đồng bộ với ID-09? | fur-co-dinh | CD | 503 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5407](../knowledge/comments-qltk/8364/CMT-5407-cui-cho-noi-hay-am.md) | cùi chỏ nổi hay âm? | khac | CD | 503 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5408](../knowledge/comments-qltk/8364/CMT-5408-cau-tao-day-46-nhu-nay-khong-gan-duoc-ban-le-san.md) | cấu tạo dày 46 như này, không gắn được bản lề sàn! | fur-co-dinh, fur-roi | CD | 506 | CS | KTS | ai-giacong | nhap |
+| [CMT-5409](../knowledge/comments-qltk/8364/CMT-5409-ban-le-san-khe-ho-nay-phai-du-lon-cua-moi-xoay-duo.md) | bản lề sàn khe hở này phải đủ lớn, cửa mới xoay được! | fur-co-dinh, fur-roi | CD | 506 | CS | KTS | ai-giacong | nhap |
+| [CMT-5410](../knowledge/comments-qltk/8364/CMT-5410-khong-gan-duoc-ban-le-san.md) | không gắn được bản lề sàn! | fur-co-dinh, fur-roi | CD | 506 | CS | KTS | ai-giacong | nhap |
+| [CMT-5411](../knowledge/comments-qltk/8364/CMT-5411-co-lot-mut-khong.md) | có lót mút không? | khac | CD | 506 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5412](../knowledge/comments-qltk/8364/CMT-5412-qua-kho-van.md) | quá khổ ván! | fur-co-dinh, fur-roi | CD | 506 | CS | KTS | ai-giacong | nhap |
+| [CMT-5413](../knowledge/comments-qltk/8364/CMT-5413-khong-lam-ban-le-san-lam-ban-le-la-cau-tao-cua-gia.md) | không làm bản lề sàn, làm bản lề lá, cấu tạo cửa giấu khung! | fur-co-dinh, fur-roi | CD | 507 | CS | KTS | ai-giacong | nhap |
+| [CMT-5414](../knowledge/comments-qltk/8364/CMT-5414-cau-tao-nhu-nay-khong-gan-duoc-ban-le-san.md) | cấu tạo như này, không gắn được bản lề sàn! | fur-co-dinh, fur-roi | CD | 507 | CS | KTS | ai-giacong | nhap |
+| [CMT-5415](../knowledge/comments-qltk/8364/CMT-5415-tam-compact-12mm-khong-khac-ron-nay-duoc-dau.md) | tấm compact 12mm, không khấc ron này được đâu! | san, vach | CD | 505 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-5416](../knowledge/comments-qltk/8364/CMT-5416-cua-khong-dung-dat.md) | cửa không đụng đất! | khac | CD | 505 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5417](../knowledge/comments-qltk/8364/CMT-5417-kiem-tra-cao-do-tran.md) | kiểm tra cao độ trần! | tran, rem-tham | CD | 505 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5418](../knowledge/comments-qltk/8364/CMT-5418-cho-nay-co-cua-id-11-ve-dung-chi-tiet-cua-xem-dong.md) | chỗ này có cửa ID-11, vẽ đúng chi tiết cửa xem đóng được không? | khac | CD | 508 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5419](../knowledge/comments-qltk/8364/CMT-5419-tong-cong-54-ban-ve-kiem-tra-mat-dau-1-ban-roi.md) | tổng cộng 54 bản vẽ, kiểm tra mất đâu 1 bản rồi! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5420](../knowledge/comments-qltk/8364/CMT-5420-dim-lech-va-khong-khop-kich-thuoc-trien-khai.md) | dim lệch và không khớp kích thước triển khai! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-5421](../knowledge/comments-qltk/8364/CMT-5421-chinh-khop-voi-chi-tiet-trien-khai.md) | chỉnh khớp với chi tiết triển khai! | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5420](../knowledge/comments-qltk/8364/CMT-5420-dim-lech-va-khong-khop-kich-thuoc-trien-khai.md) | dim lệch và không khớp kích thước triển khai! | kich-thuoc | CD | 401 | NT | KTS | ai-giacong | nhap |
+| [CMT-5421](../knowledge/comments-qltk/8364/CMT-5421-chinh-khop-voi-chi-tiet-trien-khai.md) | chỉnh khớp với chi tiết triển khai! | khac | CD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5422](../knowledge/comments-qltk/8364/CMT-5422-chinh-theo-ban-ve-fitout-da-kiem.md) | chỉnh theo bản vẽ fitout đã kiểm! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5423](../knowledge/comments-qltk/8364/CMT-5423-chinh-theo-ban-ve-fitout-da-kiem.md) | chỉnh theo bản vẽ fitout đã kiểm! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5423](../knowledge/comments-qltk/8364/CMT-5423-chinh-theo-ban-ve-fitout-da-kiem.md) | chỉnh theo bản vẽ fitout đã kiểm! | khac | CD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5424](../knowledge/comments-qltk/8364/CMT-5424-net-gi.md) | nét gì? | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-5425](../knowledge/comments-qltk/8364/CMT-5425-khong-chiu-lam-tam-phang-thi-xu-ly-2-vat-lieu-chon.md) | không chịu làm tấm phẳng, thì xử lý 2 vật liệu chồng lên nhau như thế nào? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5426](../knowledge/comments-qltk/8364/CMT-5426-kiem-tra-dieu-chinh-kich-thuoc-tren-mbbt-cho-khop.md) | kiểm tra: điều chỉnh kích thước trên MBBT cho khớp chi tiết quầy triển khai! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -5080,11 +5080,11 @@ Tổng: **7035** bản ghi.
 | [CMT-5502](../knowledge/comments-qltk/8364/CMT-5502-comment-nhu-j-02.md) | comment như J-02! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5503](../knowledge/comments-qltk/8364/CMT-5503-dong-bo-kich-thuoc-guong.md) | đồng bộ kích thước gương! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5504](../knowledge/comments-qltk/8364/CMT-5504-ve-xref-de-chi-can-thay-doi-thi-tat-ca-kich-thuoc.md) | vẽ xref để chỉ cần thay đổi thì tất cả kích thước đồng bộ theo! hiện tại có nhiều kích thước rất lung tung! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5505](../knowledge/comments-qltk/8364/CMT-5505-ho-so-chi-co-32-trang-kiem-tra-xem-lech-o-dau.md) | hồ sơ chỉ có 32 trang, kiểm tra xem lệch ở đâu? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5506](../knowledge/comments-qltk/8364/CMT-5506-tang-5-co-trien-khai-nha-hang-khong.md) | tầng 5 có triển khai Nhà hàng không? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5507](../knowledge/comments-qltk/8364/CMT-5507-chinh-dong-bo-theo-comment-ben-fitout.md) | chỉnh đồng bộ theo comment bên fitout! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5505](../knowledge/comments-qltk/8364/CMT-5505-ho-so-chi-co-32-trang-kiem-tra-xem-lech-o-dau.md) | hồ sơ chỉ có 32 trang, kiểm tra xem lệch ở đâu? | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5506](../knowledge/comments-qltk/8364/CMT-5506-tang-5-co-trien-khai-nha-hang-khong.md) | tầng 5 có triển khai Nhà hàng không? | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5507](../knowledge/comments-qltk/8364/CMT-5507-chinh-dong-bo-theo-comment-ben-fitout.md) | chỉnh đồng bộ theo comment bên fitout! | fur-co-dinh | CD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5508](../knowledge/comments-qltk/8364/CMT-5508-chinh-dong-bo-theo-comment-ben-fitout.md) | chỉnh đồng bộ theo comment bên fitout! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-5509](../knowledge/comments-qltk/8364/CMT-5509-chinh-dong-bo-theo-comment-ben-fitout.md) | chỉnh đồng bộ theo comment bên fitout! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-5509](../knowledge/comments-qltk/8364/CMT-5509-chinh-dong-bo-theo-comment-ben-fitout.md) | chỉnh đồng bộ theo comment bên fitout! | fur-co-dinh | CD | 400 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5510](../knowledge/comments-qltk/8364/CMT-5510-phai-bo-dau-nhu-mb-vi-ong-sat-chay-ngang-qua.md) | phải bo đầu như MB vì ống sắt chạy ngang qua! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5511](../knowledge/comments-qltk/8364/CMT-5511-noi-vai-giong-nhau.md) | nối vải giống nhau? | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-5512](../knowledge/comments-qltk/8364/CMT-5512-giam-kich-thuoc-vi-ghe-nay-khong-co-goi-chinh-lai.md) | giảm kích thước vì ghế này không có gối, chỉnh lại dáng ghế! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
@@ -5228,30 +5228,30 @@ Tổng: **7035** bản ghi.
 | [CMT-6252](../knowledge/comments-qltk/8364/CMT-6252-ve-lien-ket-khong-the-nao-hieu-noi.md) | vẽ liên kết không thể nào hiểu nổi! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-6253](../knowledge/comments-qltk/8364/CMT-6253-doi-chu-c-cho-khop-hinh.md) | đổi chữ C cho khớp hình | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6254](../knowledge/comments-qltk/8364/CMT-6254-chi-tiet-nho-cau-tao-lam-go-ghep-nguyen-khoi.md) | chi tiết nhỏ, cấu tạo làm gỗ ghép nguyên khối! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6255](../knowledge/comments-qltk/8364/CMT-6255-chinh-ten-truc.md) | chỉnh tên trục! | dinh-vi | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6256](../knowledge/comments-qltk/8364/CMT-6256-tat-lop-op-trang-tri-w3-dim-vach-kien-truc-chua-op.md) | tắt lớp ốp trang trí W3, dim vách kiến trúc (chưa ốp) | cua, vach | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6257](../knowledge/comments-qltk/8364/CMT-6257-keo-ra-het-vach-trang-tri.md) | kéo ra hết vách trang trí! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6258](../knowledge/comments-qltk/8364/CMT-6258-w0b-vach-kinh-kien-truc.md) | W0b: VÁCH KÍNH KIẾN TRÚC | cua, vach | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6259](../knowledge/comments-qltk/8364/CMT-6259-khong-lam-shadow-line-mau-den-khong-lam-shadow-lin.md) | không làm shadow line màu đen! không làm shadow line 25! chọn loại theo quy cách có sẵn: màu nhôm. | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6260](../knowledge/comments-qltk/8364/CMT-6260-kiem-tra-voi-chi-tiet-vach-p1.md) | kiểm tra với Chi tiết vách P1! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6261](../knowledge/comments-qltk/8364/CMT-6261-3d-khong-phai-sk-03.md) | 3D: không phải SK-03! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6262](../knowledge/comments-qltk/8364/CMT-6262-kien-truc.md) | KIẾN TRÚC | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6263](../knowledge/comments-qltk/8364/CMT-6263-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6264](../knowledge/comments-qltk/8364/CMT-6264-gop-chung-ban-ve-voi-mat-dung-a5-a6.md) | gộp chung bản vẽ với mặt đứng A5 & A6 | bia-danh-muc | CD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6265](../knowledge/comments-qltk/8364/CMT-6265-gop-ban-ve-voi-mat-dung-a5-giam-bot-ban-ve-nay.md) | gộp bản vẽ với mặt đứng A5, giảm bớt bản vẽ này! | bia-danh-muc | CD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6266](../knowledge/comments-qltk/8364/CMT-6266-phai-tinh-de-giau-cua-thang-may-khi-mo-khong-bi-lo.md) | phải tính để giấu cửa thang máy, khi mở không bị ló ra! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6267](../knowledge/comments-qltk/8364/CMT-6267-phan-nay-co-bang-dien-op-phai-co-xuong.md) | phần này có bảng điện, ốp phải có xương! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-6268](../knowledge/comments-qltk/8364/CMT-6268-xuong-khong-ngam-vo-be-tong-duoc.md) | xương không ngàm vô bê tông được! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-6269](../knowledge/comments-qltk/8364/CMT-6269-ve-cung-ty-le-1-25-nhu-mat-cat-1-luon.md) | vẽ cùng tỷ lệ 1/25 như mặt cắt 1 luôn! | fur-co-dinh | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6270](../knowledge/comments-qltk/8364/CMT-6270-ve-nhu-nay-thi-cua-thang-may-khong-mo-ra-het-duoc.md) | vẽ như này, thì cửa thang máy không mở ra hết được! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6271](../knowledge/comments-qltk/8364/CMT-6271-ron-am-dau.md) | ron âm đâu? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6272](../knowledge/comments-qltk/8364/CMT-6272-hoan-thien-ron.md) | hoàn thiện ron? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6273](../knowledge/comments-qltk/8364/CMT-6273-gop-chi-tiet-tran-qua-day-giam-bot-ban-ve.md) | gộp chi tiết trần qua đây, giảm bớt bản vẽ! | bia-danh-muc | CD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6274](../knowledge/comments-qltk/8364/CMT-6274-vat-dau-len-chan-gach.md) | vát đầu len chân gạch! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6275](../knowledge/comments-qltk/8364/CMT-6275-cua-phong-luu-tru.md) | CỬA PHÒNG LƯU TRÚ | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6276](../knowledge/comments-qltk/8364/CMT-6276-giam-ty-le-1-5-chi-tiet-khong-co-gi-can-de-ve-1-2.md) | giảm tỷ lệ 1/5, chi tiết không có gì cần để vẽ 1/2! | fur-co-dinh | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6277](../knowledge/comments-qltk/8364/CMT-6277-chon-quy-cach-shadow-line-co-san.md) | chọn quy cách shadow line có sẵn! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6278](../knowledge/comments-qltk/8364/CMT-6278-gop-chung-voi-chi-tiet-san-giam-ban-ve-nay.md) | gộp chung với chi tiết sàn, giảm bản vẽ này! | bia-danh-muc | CD |  | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6255](../knowledge/comments-qltk/8364/CMT-6255-chinh-ten-truc.md) | chỉnh tên trục! | dinh-vi | CD | 100 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6256](../knowledge/comments-qltk/8364/CMT-6256-tat-lop-op-trang-tri-w3-dim-vach-kien-truc-chua-op.md) | tắt lớp ốp trang trí W3, dim vách kiến trúc (chưa ốp) | cua, vach | CD | 101 | CS | KTV | luat-cung | nhap |
+| [CMT-6257](../knowledge/comments-qltk/8364/CMT-6257-keo-ra-het-vach-trang-tri.md) | kéo ra hết vách trang trí! | khac | CD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6258](../knowledge/comments-qltk/8364/CMT-6258-w0b-vach-kinh-kien-truc.md) | W0b: VÁCH KÍNH KIẾN TRÚC | cua, vach | CD | 302 | CS | KTV | luat-cung | nhap |
+| [CMT-6259](../knowledge/comments-qltk/8364/CMT-6259-khong-lam-shadow-line-mau-den-khong-lam-shadow-lin.md) | không làm shadow line màu đen! không làm shadow line 25! chọn loại theo quy cách có sẵn: màu nhôm. | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6260](../knowledge/comments-qltk/8364/CMT-6260-kiem-tra-voi-chi-tiet-vach-p1.md) | kiểm tra với Chi tiết vách P1! | khac | CD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6261](../knowledge/comments-qltk/8364/CMT-6261-3d-khong-phai-sk-03.md) | 3D: không phải SK-03! | khac | CD | 203 | LR | KTS | ai-y-do | nhap |
+| [CMT-6262](../knowledge/comments-qltk/8364/CMT-6262-kien-truc.md) | KIẾN TRÚC | hien-trang | CD | 204 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6263](../knowledge/comments-qltk/8364/CMT-6263-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | CD | 204 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6264](../knowledge/comments-qltk/8364/CMT-6264-gop-chung-ban-ve-voi-mat-dung-a5-a6.md) | gộp chung bản vẽ với mặt đứng A5 & A6 | bia-danh-muc | CD | 205 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6265](../knowledge/comments-qltk/8364/CMT-6265-gop-ban-ve-voi-mat-dung-a5-giam-bot-ban-ve-nay.md) | gộp bản vẽ với mặt đứng A5, giảm bớt bản vẽ này! | bia-danh-muc | CD | 206 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6266](../knowledge/comments-qltk/8364/CMT-6266-phai-tinh-de-giau-cua-thang-may-khi-mo-khong-bi-lo.md) | phải tính để giấu cửa thang máy, khi mở không bị ló ra! | khac | CD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6267](../knowledge/comments-qltk/8364/CMT-6267-phan-nay-co-bang-dien-op-phai-co-xuong.md) | phần này có bảng điện, ốp phải có xương! | fur-co-dinh, fur-roi | CD | 302.2 | CS | KTS | ai-giacong | nhap |
+| [CMT-6268](../knowledge/comments-qltk/8364/CMT-6268-xuong-khong-ngam-vo-be-tong-duoc.md) | xương không ngàm vô bê tông được! | fur-co-dinh, fur-roi | CD | 302.2 | CS | KTS | ai-giacong | nhap |
+| [CMT-6269](../knowledge/comments-qltk/8364/CMT-6269-ve-cung-ty-le-1-25-nhu-mat-cat-1-luon.md) | vẽ cùng tỷ lệ 1/25 như mặt cắt 1 luôn! | fur-co-dinh | CD | 302.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6270](../knowledge/comments-qltk/8364/CMT-6270-ve-nhu-nay-thi-cua-thang-may-khong-mo-ra-het-duoc.md) | vẽ như này, thì cửa thang máy không mở ra hết được! | khac | CD | 302.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6271](../knowledge/comments-qltk/8364/CMT-6271-ron-am-dau.md) | ron âm đâu? | san, vach | CD | 302.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6272](../knowledge/comments-qltk/8364/CMT-6272-hoan-thien-ron.md) | hoàn thiện ron? | san, vach | CD | 302.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6273](../knowledge/comments-qltk/8364/CMT-6273-gop-chi-tiet-tran-qua-day-giam-bot-ban-ve.md) | gộp chi tiết trần qua đây, giảm bớt bản vẽ! | bia-danh-muc | CD | 303 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6274](../knowledge/comments-qltk/8364/CMT-6274-vat-dau-len-chan-gach.md) | vát đầu len chân gạch! | san, vach | CD | 303 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6275](../knowledge/comments-qltk/8364/CMT-6275-cua-phong-luu-tru.md) | CỬA PHÒNG LƯU TRÚ | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6276](../knowledge/comments-qltk/8364/CMT-6276-giam-ty-le-1-5-chi-tiet-khong-co-gi-can-de-ve-1-2.md) | giảm tỷ lệ 1/5, chi tiết không có gì cần để vẽ 1/2! | fur-co-dinh | CD | 303 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6277](../knowledge/comments-qltk/8364/CMT-6277-chon-quy-cach-shadow-line-co-san.md) | chọn quy cách shadow line có sẵn! | khac | CD | 304 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6278](../knowledge/comments-qltk/8364/CMT-6278-gop-chung-voi-chi-tiet-san-giam-ban-ve-nay.md) | gộp chung với chi tiết sàn, giảm bản vẽ này! | bia-danh-muc | CD | 304 | KN | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6279](../knowledge/comments-qltk/8364/CMT-6279-vach-gi-ghi-chu-neu-khong-thuoc-kien-truc-thi-o-mb.md) | vách gì ghi chú? nếu không thuộc kiến trúc thì ở MB này tắt đi! | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
 | [CMT-6280](../knowledge/comments-qltk/8364/CMT-6280-khung-bao-cua-trum-het-vach.md) | khung bao cửa trùm hết vách! | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-6281](../knowledge/comments-qltk/8364/CMT-6281-1-net-do-vach-kinh-nhu-mb-kien-truc.md) | 1 nét đố vách kính như MB kiến trúc! | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
@@ -5325,309 +5325,309 @@ Tổng: **7035** bản ghi.
 | [CMT-6349](../knowledge/comments-qltk/8364/CMT-6349-de-xuat-chinh-tu-mb-kien-truc-de-chan-gach-op.md) | đề xuất chỉnh từ MB kiến trúc để chẵn gạch ốp! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6350](../knowledge/comments-qltk/8364/CMT-6350-sai-ron-dung-khong-khop-san.md) | sai ron đứng, không khớp sàn! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-6351](../knowledge/comments-qltk/8364/CMT-6351-ve-khong-khop-ben-om-ben-map.md) | vẽ không khớp! bên ốm, bên mập! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6352](../knowledge/comments-qltk/8364/CMT-6352-200-mat-dung-khu-sanh-chinh-tang-1.md) | 200 - MẶT ĐỨNG KHU SẢNH CHÍNH - TẦNG 1 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6353](../knowledge/comments-qltk/8364/CMT-6353-100-mat-bang-khu-sanh-chinh-tang-1.md) | 100 - MẶT BẰNG KHU SẢNH CHÍNH - TẦNG 1 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6354](../knowledge/comments-qltk/8364/CMT-6354-400-ve-sinh-cong-cong-sanh-chinh-tang-1.md) | 400 - VỆ SINH CÔNG CỘNG SẢNH CHÍNH - TẦNG 1 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6355](../knowledge/comments-qltk/8364/CMT-6355-tat-phan-op-vach-khong-thuoc-kien-truc.md) | tắt phần ốp vách không thuộc kiến trúc! | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6356](../knowledge/comments-qltk/8364/CMT-6356-chi-co-1-net-chenh-cote.md) | chỉ có 1 nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6357](../knowledge/comments-qltk/8364/CMT-6357-dim-gi.md) | dim gì? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6358](../knowledge/comments-qltk/8364/CMT-6358-net-chenh-cote-phia-ben-ngoai.md) | nét chênh cote phía bên ngoài! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6359](../knowledge/comments-qltk/8364/CMT-6359-ve-cua-kien-truc-o-day.md) | vẽ cửa kiến trúc ở đây! | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6360](../knowledge/comments-qltk/8364/CMT-6360-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6361](../knowledge/comments-qltk/8364/CMT-6361-vach-nay-co-gi-ma-trich-chi-tiet.md) | vách này có gì mà trích chi tiết? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6362](../knowledge/comments-qltk/8364/CMT-6362-wc-nguoi-khuyet-tat.md) | WC NGƯỜI KHUYẾT TẬT | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6363](../knowledge/comments-qltk/8364/CMT-6363-cua-nay-phai-mo-rong-1000.md) | cửa này phải mở rộng 1000 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6364](../knowledge/comments-qltk/8364/CMT-6364-kiem-tra-net-chenh-cote-phia-nao.md) | kiểm tra nét chênh cote phía nào? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6365](../knowledge/comments-qltk/8364/CMT-6365-net-bon-hoa-tuong-xay-thap.md) | nét bồn hoa tường xây thấp! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6366](../knowledge/comments-qltk/8364/CMT-6366-1-canh-mo.md) | 1 CÁNH MỞ | cua | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6367](../knowledge/comments-qltk/8364/CMT-6367-dim-tat-ca-vi-tri-co-lien-quan-den-cua-trien-khai.md) | dim tất cả vị trí có liên quan đến cửa triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6368](../knowledge/comments-qltk/8364/CMT-6368-cua-wc-nguoi-khuyet-tat-phai-mo-rong-1000.md) | cửa WC người khuyết tật phải mở rộng 1000 | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6369](../knowledge/comments-qltk/8364/CMT-6369-tuong-bon-hoa-xay-thap.md) | tường bồn hoa, xây thấp? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6370](../knowledge/comments-qltk/8364/CMT-6370-kiem-tra-net-chenh-cote-voi-mb-san.md) | kiểm tra nét chênh cote với MB sàn? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6371](../knowledge/comments-qltk/8364/CMT-6371-cung-vat-lieu-ngat-lam-2-o-giua-co-ron-gi-khong.md) | cùng vật liệu ngắt làm 2, ở giữa có ron gì không? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6372](../knowledge/comments-qltk/8364/CMT-6372-khong-tag-ngoai-pham-vi-trien-khai.md) | không tag ngoài phạm vi triển khai? | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6373](../knowledge/comments-qltk/8364/CMT-6373-hoan-thien-vach-khu-ngoai-troi-neu-hoan-thien-theo.md) | hoàn thiện vách khu ngoài trời? nếu hoàn thiện theo kiến trúc thì phải ghi chú vỉ đây là khu vực trong phạm vi | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6374](../knowledge/comments-qltk/8364/CMT-6374-in-theo-thiet-ke.md) | IN THEO THIẾT KẾ | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6375](../knowledge/comments-qltk/8364/CMT-6375-chinh-lai-vien-duoi-de-gach-lat-tu-thang-may-ra-kh.md) | chỉnh lại viên đuổi để gạch lát từ thang máy ra không bị xấu! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6376](../knowledge/comments-qltk/8364/CMT-6376-kiem-tra-2-gach-deu-mau-nhat.md) | kiểm tra: 2 gạch đều màu nhạt? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6377](../knowledge/comments-qltk/8364/CMT-6377-tang-da-ngach-cua.md) | tăng đá ngạch cửa | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6378](../knowledge/comments-qltk/8364/CMT-6378-cao-do.md) | cao độ? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6379](../knowledge/comments-qltk/8364/CMT-6379-chinh-duoi-san-vi-tri-ban-lf-12a-se-dep-hon.md) | chỉnh đuổi sàn vị trí bàn LF-12a sẽ đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6380](../knowledge/comments-qltk/8364/CMT-6380-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6381](../knowledge/comments-qltk/8364/CMT-6381-net-chenh-cote-phi-ngoai.md) | nét chênh cote phí ngoài! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6382](../knowledge/comments-qltk/8364/CMT-6382-ban-console-ngoai-troi.md) | BÀN CONSOLE NGOÀI TRỜI? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6383](../knowledge/comments-qltk/8364/CMT-6383-cung-ma-so-hinh-dang-phai-giong-nhau.md) | cùng mã số hình dáng phải giống nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6384](../knowledge/comments-qltk/8364/CMT-6384-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6385](../knowledge/comments-qltk/8364/CMT-6385-sofa.md) | SOFA | fur-roi, fur-co-dinh | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6386](../knowledge/comments-qltk/8364/CMT-6386-tuong-bon-hoa-xay-thap.md) | tường bồn hoa, xây thấp? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6387](../knowledge/comments-qltk/8364/CMT-6387-tag-luon-vanity-de-kiem-soat-fur.md) | tag luôn vanity để kiểm soát fur! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6388](../knowledge/comments-qltk/8364/CMT-6388-kiem-tra-co-rem-khong.md) | kiểm tra có rèm không? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6389](../knowledge/comments-qltk/8364/CMT-6389-net-bon-cay-xay-thap-khop-voi-mat-dung-a4.md) | nét bồn cây xây thấp khớp với mặt đứng A4! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6390](../knowledge/comments-qltk/8364/CMT-6390-bench-khong-phai-quay.md) | bench, không phải quầy! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6391](../knowledge/comments-qltk/8364/CMT-6391-dim-gi.md) | dim gì? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6392](../knowledge/comments-qltk/8364/CMT-6392-net-bon-cay-khop-voi-mat-dung-a4.md) | nét bồn cây khớp với mặt đứng A4! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6393](../knowledge/comments-qltk/8364/CMT-6393-khong-khop-m-dung-vach-a2.md) | không khớp M đứng vách A2! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6394](../knowledge/comments-qltk/8364/CMT-6394-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6395](../knowledge/comments-qltk/8364/CMT-6395-ngoai-nay-chua-co-den.md) | ngoài này chưa có đèn? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6396](../knowledge/comments-qltk/8364/CMT-6396-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6397](../knowledge/comments-qltk/8364/CMT-6397-nhich-xuong-de-thay-ro-dim.md) | nhích xuống để thấy rõ dim! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6398](../knowledge/comments-qltk/8364/CMT-6398-nhich-xuong-de-thay-ro-dim.md) | nhích xuống để thấy rõ dim! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6399](../knowledge/comments-qltk/8364/CMT-6399-cao-do-300-da-mac-dinh-thi-khong-tag.md) | cao độ +300 đã mặc định thì không tag! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6400](../knowledge/comments-qltk/8364/CMT-6400-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6401](../knowledge/comments-qltk/8364/CMT-6401-khong-thay-cao-do-nay-o-mb-tran.md) | không thấy cao độ này ở MB trần! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6402](../knowledge/comments-qltk/8364/CMT-6402-kiem-tra-cao-do-khong-khop-mb-tran.md) | Kiểm tra cao độ không khớp MB trần! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6403](../knowledge/comments-qltk/8364/CMT-6403-cao-do-tran.md) | cao độ trần! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6404](../knowledge/comments-qltk/8364/CMT-6404-cach-ky-hieu-truc-phai-ghi-khop-mb.md) | cách ký hiệu trục phải ghi khớp MB | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6405](../knowledge/comments-qltk/8364/CMT-6405-ve-hoa-tiet-in-giay-dan.md) | vẽ họa tiết in giấy dán! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6406](../knowledge/comments-qltk/8364/CMT-6406-ve-bo-sung-cua-nay-tren-mb.md) | vẽ bổ sung cửa này trên MB! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6407](../knowledge/comments-qltk/8364/CMT-6407-vach-khong-khop-mb.md) | vách không khớp MB! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6408](../knowledge/comments-qltk/8364/CMT-6408-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6409](../knowledge/comments-qltk/8364/CMT-6409-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6410](../knowledge/comments-qltk/8364/CMT-6410-loi-vao-thang-pccc.md) | LỐI VÀO THANG PCCC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6411](../knowledge/comments-qltk/8364/CMT-6411-2-ben-cua-co-net-gi-khong-on.md) | 2 bên cửa có nét gì? không ổn! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6412](../knowledge/comments-qltk/8364/CMT-6412-dong-bo-kich-thuoc-den-o-cac-mat-dung.md) | đồng bộ kích thước đèn ở các mặt đứng! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6413](../knowledge/comments-qltk/8364/CMT-6413-keo-ky-hieu-view-ra-ngoai.md) | kéo ký hiệu view ra ngoài! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6414](../knowledge/comments-qltk/8364/CMT-6414-khong-khop.md) | không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6415](../knowledge/comments-qltk/8364/CMT-6415-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6416](../knowledge/comments-qltk/8364/CMT-6416-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC? | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6417](../knowledge/comments-qltk/8364/CMT-6417-dong-bo-kich-thuoc-den-o-cac-mat-dung.md) | đồng bộ kích thước đèn ở các mặt đứng! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6418](../knowledge/comments-qltk/8364/CMT-6418-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6419](../knowledge/comments-qltk/8364/CMT-6419-loi-di-noi-that.md) | LỐI ĐI NỘI THẤT | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6420](../knowledge/comments-qltk/8364/CMT-6420-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6421](../knowledge/comments-qltk/8364/CMT-6421-dong-bo-kich-thuoc-den-o-cac-mat-dung.md) | đồng bộ kích thước đèn ở các mặt đứng! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6422](../knowledge/comments-qltk/8364/CMT-6422-mat-dung-a3-ty-le.md) | MẶT ĐỨNG A3 TỶ LỆ:... | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6423](../knowledge/comments-qltk/8364/CMT-6423-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6424](../knowledge/comments-qltk/8364/CMT-6424-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6425](../knowledge/comments-qltk/8364/CMT-6425-dong-bo-kich-thuoc-den-o-cac-mat-dung.md) | đồng bộ kích thước đèn ở các mặt đứng! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6426](../knowledge/comments-qltk/8364/CMT-6426-trung-ban-ve-tiep-theo-sau.md) | trùng bản vẽ tiếp theo sau! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6427](../knowledge/comments-qltk/8364/CMT-6427-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6428](../knowledge/comments-qltk/8364/CMT-6428-dong-bo-kich-thuoc-den.md) | đồng bộ kích thước đèn! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6429](../knowledge/comments-qltk/8364/CMT-6429-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6430](../knowledge/comments-qltk/8364/CMT-6430-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6431](../knowledge/comments-qltk/8364/CMT-6431-ket-nuoc-cua-bon-cau-dau.md) | két nước của bồn cầu đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6432](../knowledge/comments-qltk/8364/CMT-6432-ve-lai-bon-cau-dung-kich-thuoc.md) | vẽ lại bồn cầu đúng kích thước! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6433](../knowledge/comments-qltk/8364/CMT-6433-doi-pheu-san.md) | dời phễu sàn! | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6434](../knowledge/comments-qltk/8364/CMT-6434-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6435](../knowledge/comments-qltk/8364/CMT-6435-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6436](../knowledge/comments-qltk/8364/CMT-6436-doi-pheu-san-chuyen-huong-doc-thoat-nuoc.md) | dời phễu sàn! chuyển hướng dốc thoát nước! | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6437](../knowledge/comments-qltk/8364/CMT-6437-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6438](../knowledge/comments-qltk/8364/CMT-6438-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6439](../knowledge/comments-qltk/8364/CMT-6439-cat-van-cung-kich-thuoc-wc-nu.md) | cắt ván cùng kích thước WC nữ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6440](../knowledge/comments-qltk/8364/CMT-6440-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6441](../knowledge/comments-qltk/8364/CMT-6441-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6442](../knowledge/comments-qltk/8364/CMT-6442-ung-nhom-khong-khop-m-dung-a2.md) | ủng nhôm? không khớp M đứng A2 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6443](../knowledge/comments-qltk/8364/CMT-6443-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6444](../knowledge/comments-qltk/8364/CMT-6444-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6445](../knowledge/comments-qltk/8364/CMT-6445-bo-cuc-gop-cac-ban-ve-mat-dung-lai-giam-bot-ban-ve.md) | bố cục gộp các bản vẽ Mặt đứng lại, giảm bớt bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6446](../knowledge/comments-qltk/8364/CMT-6446-chan-vach-khong-khop-m-dung-a1.md) | chân vách không khớp M đứng A1 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6447](../knowledge/comments-qltk/8364/CMT-6447-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6448](../knowledge/comments-qltk/8364/CMT-6448-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6449](../knowledge/comments-qltk/8364/CMT-6449-bo-cuc-gop-cac-ban-ve-mat-dung-lai-giam-bot-ban-ve.md) | bố cục gộp các bản vẽ Mặt đứng lại, giảm bớt bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6450](../knowledge/comments-qltk/8364/CMT-6450-chan-vach-khong-khop-m-dung-a2.md) | chân vách không khớp M đứng A2 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6451](../knowledge/comments-qltk/8364/CMT-6451-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6452](../knowledge/comments-qltk/8364/CMT-6452-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6453](../knowledge/comments-qltk/8364/CMT-6453-ket-nuoc-cua-bon-cau-dau.md) | két nước của bồn cầu đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6454](../knowledge/comments-qltk/8364/CMT-6454-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6455](../knowledge/comments-qltk/8364/CMT-6455-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6456](../knowledge/comments-qltk/8364/CMT-6456-de-cat-van-giong-nhau.md) | để cắt ván giống nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6457](../knowledge/comments-qltk/8364/CMT-6457-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6458](../knowledge/comments-qltk/8364/CMT-6458-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6459](../knowledge/comments-qltk/8364/CMT-6459-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6460](../knowledge/comments-qltk/8364/CMT-6460-duoi-san-theo-ben-ngoai-de-op-trung-ron-vach.md) | đuổi sàn theo bên ngoài để ốp trùng ron vách! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6461](../knowledge/comments-qltk/8364/CMT-6461-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6462](../knowledge/comments-qltk/8364/CMT-6462-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6463](../knowledge/comments-qltk/8364/CMT-6463-bo-cuc-gop-cac-ban-ve-mat-dung-lai-giam-bot-ban-ve.md) | bố cục gộp các bản vẽ Mặt đứng lại, giảm bớt bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6464](../knowledge/comments-qltk/8364/CMT-6464-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6465](../knowledge/comments-qltk/8364/CMT-6465-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6466](../knowledge/comments-qltk/8364/CMT-6466-bo-cuc-gop-cac-ban-ve-mat-dung-lai-giam-bot-ban-ve.md) | bố cục gộp các bản vẽ Mặt đứng lại, giảm bớt bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6467](../knowledge/comments-qltk/8364/CMT-6467-khong-khop-mb-kich-thuoc.md) | không khớp MB kích thước! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6468](../knowledge/comments-qltk/8364/CMT-6468-khong-khop-chan-vach-compact.md) | không khớp chân vách compact! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6469](../knowledge/comments-qltk/8364/CMT-6469-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6470](../knowledge/comments-qltk/8364/CMT-6470-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6471](../knowledge/comments-qltk/8364/CMT-6471-bo-cuc-gop-cac-ban-ve-mat-dung-lai-giam-bot-ban-ve.md) | bố cục gộp các bản vẽ Mặt đứng lại, giảm bớt bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6472](../knowledge/comments-qltk/8364/CMT-6472-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6473](../knowledge/comments-qltk/8364/CMT-6473-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6474](../knowledge/comments-qltk/8364/CMT-6474-ket-nuoc-bon-cau-1-khoi-dau.md) | két nước bồn cầu 1 khối đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6475](../knowledge/comments-qltk/8364/CMT-6475-phai-ve-dung-kich-thuoc-bon-cau.md) | phải vẽ đúng kích thước bồn cầu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6476](../knowledge/comments-qltk/8364/CMT-6476-kiem-tra-lai-vong-tron-1525.md) | kiểm tra lại vòng tròn 1525 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6477](../knowledge/comments-qltk/8364/CMT-6477-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6478](../knowledge/comments-qltk/8364/CMT-6478-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6479](../knowledge/comments-qltk/8364/CMT-6479-khong-du-tieu-chuan.md) | không đủ tiêu chuẩn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6480](../knowledge/comments-qltk/8364/CMT-6480-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6481](../knowledge/comments-qltk/8364/CMT-6481-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6482](../knowledge/comments-qltk/8364/CMT-6482-can-xe-lan.md) | cấn xe lăn! | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6483](../knowledge/comments-qltk/8364/CMT-6483-khong-khop-m-dung-a9.md) | không khớp M đứng A9 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6484](../knowledge/comments-qltk/8364/CMT-6484-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6485](../knowledge/comments-qltk/8364/CMT-6485-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6486](../knowledge/comments-qltk/8364/CMT-6486-khong-du-tieu-chuan.md) | không đủ tiêu chuẩn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6352](../knowledge/comments-qltk/8364/CMT-6352-200-mat-dung-khu-sanh-chinh-tang-1.md) | 200 - MẶT ĐỨNG KHU SẢNH CHÍNH - TẦNG 1 | khac | DD | 207 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6353](../knowledge/comments-qltk/8364/CMT-6353-100-mat-bang-khu-sanh-chinh-tang-1.md) | 100 - MẶT BẰNG KHU SẢNH CHÍNH - TẦNG 1 | khac | DD | 207 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6354](../knowledge/comments-qltk/8364/CMT-6354-400-ve-sinh-cong-cong-sanh-chinh-tang-1.md) | 400 - VỆ SINH CÔNG CỘNG SẢNH CHÍNH - TẦNG 1 | khac | DD | 409 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6355](../knowledge/comments-qltk/8364/CMT-6355-tat-phan-op-vach-khong-thuoc-kien-truc.md) | tắt phần ốp vách không thuộc kiến trúc! | hien-trang | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6356](../knowledge/comments-qltk/8364/CMT-6356-chi-co-1-net-chenh-cote.md) | chỉ có 1 nét chênh cote! | san | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6357](../knowledge/comments-qltk/8364/CMT-6357-dim-gi.md) | dim gì? | kich-thuoc | DD | 401 | CS | KTV | ai-giacong | nhap |
+| [CMT-6358](../knowledge/comments-qltk/8364/CMT-6358-net-chenh-cote-phia-ben-ngoai.md) | nét chênh cote phía bên ngoài! | san | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6359](../knowledge/comments-qltk/8364/CMT-6359-ve-cua-kien-truc-o-day.md) | vẽ cửa kiến trúc ở đây! | cua, vach | DD | 401 | CS | KTV | luat-cung | nhap |
+| [CMT-6360](../knowledge/comments-qltk/8364/CMT-6360-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6361](../knowledge/comments-qltk/8364/CMT-6361-vach-nay-co-gi-ma-trich-chi-tiet.md) | vách này có gì mà trích chi tiết? | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6362](../knowledge/comments-qltk/8364/CMT-6362-wc-nguoi-khuyet-tat.md) | WC NGƯỜI KHUYẾT TẬT | wc, fur-co-dinh | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6363](../knowledge/comments-qltk/8364/CMT-6363-cua-nay-phai-mo-rong-1000.md) | cửa này phải mở rộng 1000 | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6364](../knowledge/comments-qltk/8364/CMT-6364-kiem-tra-net-chenh-cote-phia-nao.md) | kiểm tra nét chênh cote phía nào? | san | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6365](../knowledge/comments-qltk/8364/CMT-6365-net-bon-hoa-tuong-xay-thap.md) | nét bồn hoa tường xây thấp! | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6366](../knowledge/comments-qltk/8364/CMT-6366-1-canh-mo.md) | 1 CÁNH MỞ | cua | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6367](../knowledge/comments-qltk/8364/CMT-6367-dim-tat-ca-vi-tri-co-lien-quan-den-cua-trien-khai.md) | dim tất cả vị trí có liên quan đến cửa triển khai! | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6368](../knowledge/comments-qltk/8364/CMT-6368-cua-wc-nguoi-khuyet-tat-phai-mo-rong-1000.md) | cửa WC người khuyết tật phải mở rộng 1000 | wc, fur-co-dinh | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6369](../knowledge/comments-qltk/8364/CMT-6369-tuong-bon-hoa-xay-thap.md) | tường bồn hoa, xây thấp? | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6370](../knowledge/comments-qltk/8364/CMT-6370-kiem-tra-net-chenh-cote-voi-mb-san.md) | kiểm tra nét chênh cote với MB sàn? | san | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6371](../knowledge/comments-qltk/8364/CMT-6371-cung-vat-lieu-ngat-lam-2-o-giua-co-ron-gi-khong.md) | cùng vật liệu ngắt làm 2, ở giữa có ron gì không? | san, vach | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6372](../knowledge/comments-qltk/8364/CMT-6372-khong-tag-ngoai-pham-vi-trien-khai.md) | không tag ngoài phạm vi triển khai? | dinh-vi, hien-trang | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6373](../knowledge/comments-qltk/8364/CMT-6373-hoan-thien-vach-khu-ngoai-troi-neu-hoan-thien-theo.md) | hoàn thiện vách khu ngoài trời? nếu hoàn thiện theo kiến trúc thì phải ghi chú vỉ đây là khu vực trong phạm vi | dinh-vi, hien-trang | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6374](../knowledge/comments-qltk/8364/CMT-6374-in-theo-thiet-ke.md) | IN THEO THIẾT KẾ | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6375](../knowledge/comments-qltk/8364/CMT-6375-chinh-lai-vien-duoi-de-gach-lat-tu-thang-may-ra-kh.md) | chỉnh lại viên đuổi để gạch lát từ thang máy ra không bị xấu! | san, vach | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6376](../knowledge/comments-qltk/8364/CMT-6376-kiem-tra-2-gach-deu-mau-nhat.md) | kiểm tra: 2 gạch đều màu nhạt? | san, vach | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6377](../knowledge/comments-qltk/8364/CMT-6377-tang-da-ngach-cua.md) | tăng đá ngạch cửa | san, vach | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6378](../knowledge/comments-qltk/8364/CMT-6378-cao-do.md) | cao độ? | tran, rem-tham | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6379](../knowledge/comments-qltk/8364/CMT-6379-chinh-duoi-san-vi-tri-ban-lf-12a-se-dep-hon.md) | chỉnh đuổi sàn vị trí bàn LF-12a sẽ đẹp hơn! | san, vach | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6380](../knowledge/comments-qltk/8364/CMT-6380-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6381](../knowledge/comments-qltk/8364/CMT-6381-net-chenh-cote-phi-ngoai.md) | nét chênh cote phí ngoài! | san | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6382](../knowledge/comments-qltk/8364/CMT-6382-ban-console-ngoai-troi.md) | BÀN CONSOLE NGOÀI TRỜI? | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6383](../knowledge/comments-qltk/8364/CMT-6383-cung-ma-so-hinh-dang-phai-giong-nhau.md) | cùng mã số hình dáng phải giống nhau! | fur-co-dinh | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6384](../knowledge/comments-qltk/8364/CMT-6384-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 401 | CS | KTV | luat-cung | nhap |
+| [CMT-6385](../knowledge/comments-qltk/8364/CMT-6385-sofa.md) | SOFA | fur-roi, fur-co-dinh | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6386](../knowledge/comments-qltk/8364/CMT-6386-tuong-bon-hoa-xay-thap.md) | tường bồn hoa, xây thấp? | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6387](../knowledge/comments-qltk/8364/CMT-6387-tag-luon-vanity-de-kiem-soat-fur.md) | tag luôn vanity để kiểm soát fur! | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6388](../knowledge/comments-qltk/8364/CMT-6388-kiem-tra-co-rem-khong.md) | kiểm tra có rèm không? | tran, rem-tham | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6389](../knowledge/comments-qltk/8364/CMT-6389-net-bon-cay-xay-thap-khop-voi-mat-dung-a4.md) | nét bồn cây xây thấp khớp với mặt đứng A4! | kich-thuoc | DD | 401 | NT | KTS | ai-giacong | nhap |
+| [CMT-6390](../knowledge/comments-qltk/8364/CMT-6390-bench-khong-phai-quay.md) | bench, không phải quầy! | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6391](../knowledge/comments-qltk/8364/CMT-6391-dim-gi.md) | dim gì? | kich-thuoc | DD | 401 | CS | KTV | ai-giacong | nhap |
+| [CMT-6392](../knowledge/comments-qltk/8364/CMT-6392-net-bon-cay-khop-voi-mat-dung-a4.md) | nét bồn cây khớp với mặt đứng A4! | kich-thuoc | DD | 401 | NT | KTS | ai-giacong | nhap |
+| [CMT-6393](../knowledge/comments-qltk/8364/CMT-6393-khong-khop-m-dung-vach-a2.md) | không khớp M đứng vách A2! | kich-thuoc | DD | 105 | NT | KTS | ai-giacong | nhap |
+| [CMT-6394](../knowledge/comments-qltk/8364/CMT-6394-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 105 | CS | KTV | luat-cung | nhap |
+| [CMT-6395](../knowledge/comments-qltk/8364/CMT-6395-ngoai-nay-chua-co-den.md) | ngoài này chưa có đèn? | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6396](../knowledge/comments-qltk/8364/CMT-6396-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 110 | CS | KTV | luat-cung | nhap |
+| [CMT-6397](../knowledge/comments-qltk/8364/CMT-6397-nhich-xuong-de-thay-ro-dim.md) | nhích xuống để thấy rõ dim! | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6398](../knowledge/comments-qltk/8364/CMT-6398-nhich-xuong-de-thay-ro-dim.md) | nhích xuống để thấy rõ dim! | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6399](../knowledge/comments-qltk/8364/CMT-6399-cao-do-300-da-mac-dinh-thi-khong-tag.md) | cao độ +300 đã mặc định thì không tag! | tran, rem-tham | DD | 113 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6400](../knowledge/comments-qltk/8364/CMT-6400-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6401](../knowledge/comments-qltk/8364/CMT-6401-khong-thay-cao-do-nay-o-mb-tran.md) | không thấy cao độ này ở MB trần! | tran, rem-tham | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6402](../knowledge/comments-qltk/8364/CMT-6402-kiem-tra-cao-do-khong-khop-mb-tran.md) | Kiểm tra cao độ không khớp MB trần! | kich-thuoc | DD | 201 | NT | KTS | ai-giacong | nhap |
+| [CMT-6403](../knowledge/comments-qltk/8364/CMT-6403-cao-do-tran.md) | cao độ trần! | tran, rem-tham | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6404](../knowledge/comments-qltk/8364/CMT-6404-cach-ky-hieu-truc-phai-ghi-khop-mb.md) | cách ký hiệu trục phải ghi khớp MB | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6405](../knowledge/comments-qltk/8364/CMT-6405-ve-hoa-tiet-in-giay-dan.md) | vẽ họa tiết in giấy dán! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6406](../knowledge/comments-qltk/8364/CMT-6406-ve-bo-sung-cua-nay-tren-mb.md) | vẽ bổ sung cửa này trên MB! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6407](../knowledge/comments-qltk/8364/CMT-6407-vach-khong-khop-mb.md) | vách không khớp MB! | kich-thuoc | DD | 202 | NT | KTS | ai-giacong | nhap |
+| [CMT-6408](../knowledge/comments-qltk/8364/CMT-6408-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6409](../knowledge/comments-qltk/8364/CMT-6409-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 202 | CS | KTV | luat-cung | nhap |
+| [CMT-6410](../knowledge/comments-qltk/8364/CMT-6410-loi-vao-thang-pccc.md) | LỐI VÀO THANG PCCC | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6411](../knowledge/comments-qltk/8364/CMT-6411-2-ben-cua-co-net-gi-khong-on.md) | 2 bên cửa có nét gì? không ổn! | khac | DD | 202 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6412](../knowledge/comments-qltk/8364/CMT-6412-dong-bo-kich-thuoc-den-o-cac-mat-dung.md) | đồng bộ kích thước đèn ở các mặt đứng! | fur-co-dinh | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6413](../knowledge/comments-qltk/8364/CMT-6413-keo-ky-hieu-view-ra-ngoai.md) | kéo ký hiệu view ra ngoài! | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6414](../knowledge/comments-qltk/8364/CMT-6414-khong-khop.md) | không khớp! | kich-thuoc | DD | 203 | NT | KTS | ai-giacong | nhap |
+| [CMT-6415](../knowledge/comments-qltk/8364/CMT-6415-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 203 | CS | KTV | luat-cung | nhap |
+| [CMT-6416](../knowledge/comments-qltk/8364/CMT-6416-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC? | hien-trang | DD | 203 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6417](../knowledge/comments-qltk/8364/CMT-6417-dong-bo-kich-thuoc-den-o-cac-mat-dung.md) | đồng bộ kích thước đèn ở các mặt đứng! | fur-co-dinh | DD | 203 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6418](../knowledge/comments-qltk/8364/CMT-6418-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 204 | CS | KTV | luat-cung | nhap |
+| [CMT-6419](../knowledge/comments-qltk/8364/CMT-6419-loi-di-noi-that.md) | LỐI ĐI NỘI THẤT | fur-co-dinh, fur-roi | DD | 204 | LR | KTS | ai-y-do | nhap |
+| [CMT-6420](../knowledge/comments-qltk/8364/CMT-6420-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD | 204 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6421](../knowledge/comments-qltk/8364/CMT-6421-dong-bo-kich-thuoc-den-o-cac-mat-dung.md) | đồng bộ kích thước đèn ở các mặt đứng! | fur-co-dinh | DD | 204 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6422](../knowledge/comments-qltk/8364/CMT-6422-mat-dung-a3-ty-le.md) | MẶT ĐỨNG A3 TỶ LỆ:... | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6423](../knowledge/comments-qltk/8364/CMT-6423-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD | 205 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6424](../knowledge/comments-qltk/8364/CMT-6424-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 205 | CS | KTV | luat-cung | nhap |
+| [CMT-6425](../knowledge/comments-qltk/8364/CMT-6425-dong-bo-kich-thuoc-den-o-cac-mat-dung.md) | đồng bộ kích thước đèn ở các mặt đứng! | fur-co-dinh | DD | 205 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6426](../knowledge/comments-qltk/8364/CMT-6426-trung-ban-ve-tiep-theo-sau.md) | trùng bản vẽ tiếp theo sau! | khac | DD | 206 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6427](../knowledge/comments-qltk/8364/CMT-6427-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 206 | CS | KTV | luat-cung | nhap |
+| [CMT-6428](../knowledge/comments-qltk/8364/CMT-6428-dong-bo-kich-thuoc-den.md) | đồng bộ kích thước đèn! | fur-co-dinh | DD | 206 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6429](../knowledge/comments-qltk/8364/CMT-6429-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6430](../knowledge/comments-qltk/8364/CMT-6430-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6431](../knowledge/comments-qltk/8364/CMT-6431-ket-nuoc-cua-bon-cau-dau.md) | két nước của bồn cầu đâu? | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6432](../knowledge/comments-qltk/8364/CMT-6432-ve-lai-bon-cau-dung-kich-thuoc.md) | vẽ lại bồn cầu đúng kích thước! | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6433](../knowledge/comments-qltk/8364/CMT-6433-doi-pheu-san.md) | dời phễu sàn! | wc, san | DD | 401 | NT | KTS | ai-giacong | nhap |
+| [CMT-6434](../knowledge/comments-qltk/8364/CMT-6434-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6435](../knowledge/comments-qltk/8364/CMT-6435-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6436](../knowledge/comments-qltk/8364/CMT-6436-doi-pheu-san-chuyen-huong-doc-thoat-nuoc.md) | dời phễu sàn! chuyển hướng dốc thoát nước! | wc, san | DD | 402 | NT | KTS | ai-giacong | nhap |
+| [CMT-6437](../knowledge/comments-qltk/8364/CMT-6437-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 403 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6438](../knowledge/comments-qltk/8364/CMT-6438-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 403 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6439](../knowledge/comments-qltk/8364/CMT-6439-cat-van-cung-kich-thuoc-wc-nu.md) | cắt ván cùng kích thước WC nữ! | khac | DD | 403 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6440](../knowledge/comments-qltk/8364/CMT-6440-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 404 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6441](../knowledge/comments-qltk/8364/CMT-6441-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 404 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6442](../knowledge/comments-qltk/8364/CMT-6442-ung-nhom-khong-khop-m-dung-a2.md) | ủng nhôm? không khớp M đứng A2 | kich-thuoc | DD | 404 | NT | KTS | ai-giacong | nhap |
+| [CMT-6443](../knowledge/comments-qltk/8364/CMT-6443-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6444](../knowledge/comments-qltk/8364/CMT-6444-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6445](../knowledge/comments-qltk/8364/CMT-6445-bo-cuc-gop-cac-ban-ve-mat-dung-lai-giam-bot-ban-ve.md) | bố cục gộp các bản vẽ Mặt đứng lại, giảm bớt bản vẽ! | bia-danh-muc | DD | 405 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6446](../knowledge/comments-qltk/8364/CMT-6446-chan-vach-khong-khop-m-dung-a1.md) | chân vách không khớp M đứng A1 | kich-thuoc | DD | 405 | NT | KTS | ai-giacong | nhap |
+| [CMT-6447](../knowledge/comments-qltk/8364/CMT-6447-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6448](../knowledge/comments-qltk/8364/CMT-6448-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6449](../knowledge/comments-qltk/8364/CMT-6449-bo-cuc-gop-cac-ban-ve-mat-dung-lai-giam-bot-ban-ve.md) | bố cục gộp các bản vẽ Mặt đứng lại, giảm bớt bản vẽ! | bia-danh-muc | DD | 406 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6450](../knowledge/comments-qltk/8364/CMT-6450-chan-vach-khong-khop-m-dung-a2.md) | chân vách không khớp M đứng A2 | kich-thuoc | DD | 406 | NT | KTS | ai-giacong | nhap |
+| [CMT-6451](../knowledge/comments-qltk/8364/CMT-6451-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6452](../knowledge/comments-qltk/8364/CMT-6452-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6453](../knowledge/comments-qltk/8364/CMT-6453-ket-nuoc-cua-bon-cau-dau.md) | két nước của bồn cầu đâu? | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6454](../knowledge/comments-qltk/8364/CMT-6454-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 408 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6455](../knowledge/comments-qltk/8364/CMT-6455-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 408 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6456](../knowledge/comments-qltk/8364/CMT-6456-de-cat-van-giong-nhau.md) | để cắt ván giống nhau! | fur-co-dinh | DD | 408 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6457](../knowledge/comments-qltk/8364/CMT-6457-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 409 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6458](../knowledge/comments-qltk/8364/CMT-6458-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 409 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6459](../knowledge/comments-qltk/8364/CMT-6459-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD | 409 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6460](../knowledge/comments-qltk/8364/CMT-6460-duoi-san-theo-ben-ngoai-de-op-trung-ron-vach.md) | đuổi sàn theo bên ngoài để ốp trùng ron vách! | san, vach | DD | 409 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6461](../knowledge/comments-qltk/8364/CMT-6461-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 410 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6462](../knowledge/comments-qltk/8364/CMT-6462-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 410 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6463](../knowledge/comments-qltk/8364/CMT-6463-bo-cuc-gop-cac-ban-ve-mat-dung-lai-giam-bot-ban-ve.md) | bố cục gộp các bản vẽ Mặt đứng lại, giảm bớt bản vẽ! | bia-danh-muc | DD | 410 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6464](../knowledge/comments-qltk/8364/CMT-6464-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 411 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6465](../knowledge/comments-qltk/8364/CMT-6465-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 411 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6466](../knowledge/comments-qltk/8364/CMT-6466-bo-cuc-gop-cac-ban-ve-mat-dung-lai-giam-bot-ban-ve.md) | bố cục gộp các bản vẽ Mặt đứng lại, giảm bớt bản vẽ! | bia-danh-muc | DD | 411 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6467](../knowledge/comments-qltk/8364/CMT-6467-khong-khop-mb-kich-thuoc.md) | không khớp MB kích thước! | kich-thuoc | DD | 411 | NT | KTS | ai-giacong | nhap |
+| [CMT-6468](../knowledge/comments-qltk/8364/CMT-6468-khong-khop-chan-vach-compact.md) | không khớp chân vách compact! | kich-thuoc | DD | 411 | NT | KTS | ai-giacong | nhap |
+| [CMT-6469](../knowledge/comments-qltk/8364/CMT-6469-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 412 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6470](../knowledge/comments-qltk/8364/CMT-6470-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 412 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6471](../knowledge/comments-qltk/8364/CMT-6471-bo-cuc-gop-cac-ban-ve-mat-dung-lai-giam-bot-ban-ve.md) | bố cục gộp các bản vẽ Mặt đứng lại, giảm bớt bản vẽ! | bia-danh-muc | DD | 412 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6472](../knowledge/comments-qltk/8364/CMT-6472-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 413 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6473](../knowledge/comments-qltk/8364/CMT-6473-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 413 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6474](../knowledge/comments-qltk/8364/CMT-6474-ket-nuoc-bon-cau-1-khoi-dau.md) | két nước bồn cầu 1 khối đâu? | khac | DD | 413 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6475](../knowledge/comments-qltk/8364/CMT-6475-phai-ve-dung-kich-thuoc-bon-cau.md) | phải vẽ đúng kích thước bồn cầu! | khac | DD | 413 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6476](../knowledge/comments-qltk/8364/CMT-6476-kiem-tra-lai-vong-tron-1525.md) | kiểm tra lại vòng tròn 1525 | khac | DD | 413 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6477](../knowledge/comments-qltk/8364/CMT-6477-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 414 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6478](../knowledge/comments-qltk/8364/CMT-6478-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 414 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6479](../knowledge/comments-qltk/8364/CMT-6479-khong-du-tieu-chuan.md) | không đủ tiêu chuẩn! | khac | DD | 414 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6480](../knowledge/comments-qltk/8364/CMT-6480-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 415 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6481](../knowledge/comments-qltk/8364/CMT-6481-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 415 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6482](../knowledge/comments-qltk/8364/CMT-6482-can-xe-lan.md) | cấn xe lăn! | wc, fur-co-dinh | DD | 415 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6483](../knowledge/comments-qltk/8364/CMT-6483-khong-khop-m-dung-a9.md) | không khớp M đứng A9 | kich-thuoc | DD | 415 | NT | KTS | ai-giacong | nhap |
+| [CMT-6484](../knowledge/comments-qltk/8364/CMT-6484-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 416 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6485](../knowledge/comments-qltk/8364/CMT-6485-tang-1-sanh-chinh.md) | TẦNG 1 (SẢNH CHÍNH) | khac | DD | 416 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6486](../knowledge/comments-qltk/8364/CMT-6486-khong-du-tieu-chuan.md) | không đủ tiêu chuẩn! | khac | DD | 416 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6487](../knowledge/comments-qltk/8364/CMT-6487-chia-hang-muc-theo-tang-nhu-trong-sow-gop-luon-cac.md) | Chia hạng mục theo Tầng như trong SOW. Gộp luôn các hạng mục thuộc Tầng 25: Gym, Kids, Club, Spa + Massage chu | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6488](../knowledge/comments-qltk/8364/CMT-6488-tang-25-gym-kids-club-spa-massage.md) | TẦNG 25 (GYM, KIDS, CLUB, SPA, MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6489](../knowledge/comments-qltk/8364/CMT-6489-tach-hang-muc-wc-cong-cong-ra-nhu-sow-de-quan-ly-t.md) | Tách hạng mục WC CÔNG CỘNG ra như SOW để quản lý! Thêm hạng mục CABIN THANG MÁY CHO KHÁCH | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6490](../knowledge/comments-qltk/8364/CMT-6490-con-thieu-hang-muc-nay.md) | còn thiếu hạng mục này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6491](../knowledge/comments-qltk/8364/CMT-6491-gop-luon-cac-hang-muc-thuoc-tang-25-gym-kids-club.md) | Gộp luôn các hạng mục thuộc Tầng 25: Gym, Kids, Club, Spa + Massage chung vào 1 bộ hồ sơ Gộp WC các tầng 25 ch | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6492](../knowledge/comments-qltk/8364/CMT-6492-tach-wc-dien-hinh-theo-sow.md) | tách WC điển hình theo SOW! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6493](../knowledge/comments-qltk/8364/CMT-6493-400-ve-sinh-cong-cong-phong-gym-tang-25.md) | 400 - VỆ SINH CÔNG CỘNG PHÒNG GYM - TẦNG 25 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6494](../knowledge/comments-qltk/8364/CMT-6494-200-mat-dung-khu-gym-tang-25.md) | 200 - MẶT ĐỨNG KHU GYM - TẦNG 25 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6495](../knowledge/comments-qltk/8364/CMT-6495-gop-3-dinh-vi-tang-25-chung-1-ban-ve.md) | gộp 3 định vị tầng 25 chung 1 bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6496](../knowledge/comments-qltk/8364/CMT-6496-dim-day-vach-o-vi-tri-co-cua-trien-khai.md) | dim dày vách ở vị trí có cửa triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6497](../knowledge/comments-qltk/8364/CMT-6497-2-cua-nay-kich-thuoc-khac-nhau-khong-the-cung-ten.md) | 2 cửa này kích thước khác nhau không thể cùng tên! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6498](../knowledge/comments-qltk/8364/CMT-6498-hatch-dung-ky-hieu-tren-mb.md) | hatch đúng ký hiệu trên MB! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6499](../knowledge/comments-qltk/8364/CMT-6499-net-chenh-cote.md) | nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6500](../knowledge/comments-qltk/8364/CMT-6500-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6501](../knowledge/comments-qltk/8364/CMT-6501-phong-nay-co-op-gach-vach-tl-05a-thi-khong-can-len.md) | phòng này có ốp gạch vách TL-05A? thì không cần len chân! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6502](../knowledge/comments-qltk/8364/CMT-6502-vach-phong-nay-co-ve-them-lop-gi-ma-khong-khop-mbh.md) | vách phòng này có vẽ thêm lớp gì mà không khớp MBHT vách? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6503](../knowledge/comments-qltk/8364/CMT-6503-thiet-bi-dung-cu-tap-khong-thuoc-sow-ttt.md) | THIẾT BỊ/DỤNG CỤ TẬP KHÔNG THUỘC SOW TTT | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6504](../knowledge/comments-qltk/8364/CMT-6504-tag-luon-o-day-vi-con-lien-quan-den-mep.md) | Tag luôn ở đây! vì còn liên quan đến MEP | tran, den-chieu-sang, dieu-hoa | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6505](../knowledge/comments-qltk/8364/CMT-6505-co-bo-tri-rem-khong.md) | có bố trí rèm không? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6506](../knowledge/comments-qltk/8364/CMT-6506-thieu-ghi-chu-den-exit.md) | thiếu ghi chú đèn Exit? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6507](../knowledge/comments-qltk/8364/CMT-6507-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6508](../knowledge/comments-qltk/8364/CMT-6508-kiem-tra-vach-xung-quanh.md) | kiểm tra vách xung quanh? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6509](../knowledge/comments-qltk/8364/CMT-6509-co-tu-cao-o-day.md) | có tủ cao ở đây! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6510](../knowledge/comments-qltk/8364/CMT-6510-dem-chu-ra-ngoai-hinh-de-doc-duoc.md) | đem chữ ra ngoài hình, để đọc được! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6511](../knowledge/comments-qltk/8364/CMT-6511-kiem-tra-co-den-o-vanity-guong-khong.md) | kiểm tra: có đèn ở vanity/gương không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6512](../knowledge/comments-qltk/8364/CMT-6512-kiem-tra-vach-xung-quanh.md) | kiểm tra vách xung quanh? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6513](../knowledge/comments-qltk/8364/CMT-6513-kiem-tra-vach-xung-quanh.md) | kiểm tra vách xung quanh? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6514](../knowledge/comments-qltk/8364/CMT-6514-keo-ra-ngoai-de-doc-duoc.md) | kéo ra ngoài, để đọc được! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6515](../knowledge/comments-qltk/8364/CMT-6515-cho-nao-300-da-mac-dinh-thi-khong-can-tag.md) | chỗ nào +300 đã mặc định, thì không cần tag! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6516](../knowledge/comments-qltk/8364/CMT-6516-chinh-hatch-vach-2-ben-khop-mb-vach.md) | chỉnh hatch vách 2 bên khớp MB vách! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6517](../knowledge/comments-qltk/8364/CMT-6517-dim-1-ben-la-du.md) | dim 1 bên là đủ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6518](../knowledge/comments-qltk/8364/CMT-6518-khong-ky-hieu-gach-cheo.md) | không ký hiệu gạch chéo! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6519](../knowledge/comments-qltk/8364/CMT-6519-hatch-vach-be-tong.md) | hatch vách bê tông | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6520](../knowledge/comments-qltk/8364/CMT-6520-co-net-chenh-cote.md) | có nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6521](../knowledge/comments-qltk/8364/CMT-6521-duoi-nua-vien-ben-day-dep-hon.md) | đuổi nửa viên bên đây, đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6522](../knowledge/comments-qltk/8364/CMT-6522-tach-wc-dien-hinh-theo-sow.md) | tách WC điển hình theo SOW! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6523](../knowledge/comments-qltk/8364/CMT-6523-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6524](../knowledge/comments-qltk/8364/CMT-6524-tang-25-phong-gym.md) | TẦNG 25 (PHÒNG GYM) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6525](../knowledge/comments-qltk/8364/CMT-6525-bo-sung-them-mat-dung-vach-a3-a4-a5.md) | bổ sung thêm Mặt đứng vách A3, A4, A5! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6526](../knowledge/comments-qltk/8364/CMT-6526-1-diem-duoi-tu-tren-xuong.md) | 1 điểm đuổi từ trên xuống! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6527](../knowledge/comments-qltk/8364/CMT-6527-chinh-sau-khi-chinh-duoi-lat-san.md) | chỉnh sau khi chỉnh đuổi lát sàn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6528](../knowledge/comments-qltk/8364/CMT-6528-tach-wc-dien-hinh-theo-sow.md) | tách WC điển hình theo SOW! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6529](../knowledge/comments-qltk/8364/CMT-6529-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6530](../knowledge/comments-qltk/8364/CMT-6530-tang-25-phong-gym.md) | TẦNG 25 (PHÒNG GYM) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6531](../knowledge/comments-qltk/8364/CMT-6531-mat-dung-a1-a2.md) | MẶT ĐỨNG A1, A2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6491](../knowledge/comments-qltk/8364/CMT-6491-gop-luon-cac-hang-muc-thuoc-tang-25-gym-kids-club.md) | Gộp luôn các hạng mục thuộc Tầng 25: Gym, Kids, Club, Spa + Massage chung vào 1 bộ hồ sơ Gộp WC các tầng 25 ch | bia-danh-muc | DD | 112 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6492](../knowledge/comments-qltk/8364/CMT-6492-tach-wc-dien-hinh-theo-sow.md) | tách WC điển hình theo SOW! | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6493](../knowledge/comments-qltk/8364/CMT-6493-400-ve-sinh-cong-cong-phong-gym-tang-25.md) | 400 - VỆ SINH CÔNG CỘNG PHÒNG GYM - TẦNG 25 | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6494](../knowledge/comments-qltk/8364/CMT-6494-200-mat-dung-khu-gym-tang-25.md) | 200 - MẶT ĐỨNG KHU GYM - TẦNG 25 | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6495](../knowledge/comments-qltk/8364/CMT-6495-gop-3-dinh-vi-tang-25-chung-1-ban-ve.md) | gộp 3 định vị tầng 25 chung 1 bản vẽ! | bia-danh-muc | DD | 100 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6496](../knowledge/comments-qltk/8364/CMT-6496-dim-day-vach-o-vi-tri-co-cua-trien-khai.md) | dim dày vách ở vị trí có cửa triển khai! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6497](../knowledge/comments-qltk/8364/CMT-6497-2-cua-nay-kich-thuoc-khac-nhau-khong-the-cung-ten.md) | 2 cửa này kích thước khác nhau không thể cùng tên! | khac | DD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6498](../knowledge/comments-qltk/8364/CMT-6498-hatch-dung-ky-hieu-tren-mb.md) | hatch đúng ký hiệu trên MB! | khac | DD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6499](../knowledge/comments-qltk/8364/CMT-6499-net-chenh-cote.md) | nét chênh cote! | san | DD | 301 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6500](../knowledge/comments-qltk/8364/CMT-6500-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 401 | CS | KTV | luat-cung | nhap |
+| [CMT-6501](../knowledge/comments-qltk/8364/CMT-6501-phong-nay-co-op-gach-vach-tl-05a-thi-khong-can-len.md) | phòng này có ốp gạch vách TL-05A? thì không cần len chân! | san, vach | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6502](../knowledge/comments-qltk/8364/CMT-6502-vach-phong-nay-co-ve-them-lop-gi-ma-khong-khop-mbh.md) | vách phòng này có vẽ thêm lớp gì mà không khớp MBHT vách? | kich-thuoc | DD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-6503](../knowledge/comments-qltk/8364/CMT-6503-thiet-bi-dung-cu-tap-khong-thuoc-sow-ttt.md) | THIẾT BỊ/DỤNG CỤ TẬP KHÔNG THUỘC SOW TTT | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6504](../knowledge/comments-qltk/8364/CMT-6504-tag-luon-o-day-vi-con-lien-quan-den-mep.md) | Tag luôn ở đây! vì còn liên quan đến MEP | tran, den-chieu-sang, dieu-hoa | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6505](../knowledge/comments-qltk/8364/CMT-6505-co-bo-tri-rem-khong.md) | có bố trí rèm không? | tran, rem-tham | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6506](../knowledge/comments-qltk/8364/CMT-6506-thieu-ghi-chu-den-exit.md) | thiếu ghi chú đèn Exit? | vat-lieu, ky-hieu-quy-uoc | DD | 105 | CS | KTV | luat-cung | nhap |
+| [CMT-6507](../knowledge/comments-qltk/8364/CMT-6507-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 105 | CS | KTV | luat-cung | nhap |
+| [CMT-6508](../knowledge/comments-qltk/8364/CMT-6508-kiem-tra-vach-xung-quanh.md) | kiểm tra vách xung quanh? | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6509](../knowledge/comments-qltk/8364/CMT-6509-co-tu-cao-o-day.md) | có tủ cao ở đây! | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6510](../knowledge/comments-qltk/8364/CMT-6510-dem-chu-ra-ngoai-hinh-de-doc-duoc.md) | đem chữ ra ngoài hình, để đọc được! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6511](../knowledge/comments-qltk/8364/CMT-6511-kiem-tra-co-den-o-vanity-guong-khong.md) | kiểm tra: có đèn ở vanity/gương không? | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6512](../knowledge/comments-qltk/8364/CMT-6512-kiem-tra-vach-xung-quanh.md) | kiểm tra vách xung quanh? | khac | DD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6513](../knowledge/comments-qltk/8364/CMT-6513-kiem-tra-vach-xung-quanh.md) | kiểm tra vách xung quanh? | khac | DD | 111 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6514](../knowledge/comments-qltk/8364/CMT-6514-keo-ra-ngoai-de-doc-duoc.md) | kéo ra ngoài, để đọc được! | khac | DD | 113 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6515](../knowledge/comments-qltk/8364/CMT-6515-cho-nao-300-da-mac-dinh-thi-khong-can-tag.md) | chỗ nào +300 đã mặc định, thì không cần tag! | khac | DD | 113 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6516](../knowledge/comments-qltk/8364/CMT-6516-chinh-hatch-vach-2-ben-khop-mb-vach.md) | chỉnh hatch vách 2 bên khớp MB vách! | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6517](../knowledge/comments-qltk/8364/CMT-6517-dim-1-ben-la-du.md) | dim 1 bên là đủ! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6518](../knowledge/comments-qltk/8364/CMT-6518-khong-ky-hieu-gach-cheo.md) | không ký hiệu gạch chéo! | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6519](../knowledge/comments-qltk/8364/CMT-6519-hatch-vach-be-tong.md) | hatch vách bê tông | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6520](../knowledge/comments-qltk/8364/CMT-6520-co-net-chenh-cote.md) | có nét chênh cote! | san | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6521](../knowledge/comments-qltk/8364/CMT-6521-duoi-nua-vien-ben-day-dep-hon.md) | đuổi nửa viên bên đây, đẹp hơn! | san, vach | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6522](../knowledge/comments-qltk/8364/CMT-6522-tach-wc-dien-hinh-theo-sow.md) | tách WC điển hình theo SOW! | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6523](../knowledge/comments-qltk/8364/CMT-6523-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6524](../knowledge/comments-qltk/8364/CMT-6524-tang-25-phong-gym.md) | TẦNG 25 (PHÒNG GYM) | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6525](../knowledge/comments-qltk/8364/CMT-6525-bo-sung-them-mat-dung-vach-a3-a4-a5.md) | bổ sung thêm Mặt đứng vách A3, A4, A5! | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6526](../knowledge/comments-qltk/8364/CMT-6526-1-diem-duoi-tu-tren-xuong.md) | 1 điểm đuổi từ trên xuống! | san, vach | DD | 402 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6527](../knowledge/comments-qltk/8364/CMT-6527-chinh-sau-khi-chinh-duoi-lat-san.md) | chỉnh sau khi chỉnh đuổi lát sàn! | san, vach | DD | 402 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6528](../knowledge/comments-qltk/8364/CMT-6528-tach-wc-dien-hinh-theo-sow.md) | tách WC điển hình theo SOW! | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6529](../knowledge/comments-qltk/8364/CMT-6529-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6530](../knowledge/comments-qltk/8364/CMT-6530-tang-25-phong-gym.md) | TẦNG 25 (PHÒNG GYM) | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6531](../knowledge/comments-qltk/8364/CMT-6531-mat-dung-a1-a2.md) | MẶT ĐỨNG A1, A2 | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6532](../knowledge/comments-qltk/8364/CMT-6532-gop-chung-ho-so.md) | gộp chung hồ sơ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6533](../knowledge/comments-qltk/8364/CMT-6533-gop-chung-ho-so.md) | gộp chung hồ sơ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6534](../knowledge/comments-qltk/8364/CMT-6534-gop-luon-cac-hang-muc-thuoc-tang-25-gym-kids-club.md) | Gộp luôn các hạng mục thuộc Tầng 25: Gym, Kids, Club, Spa + Massage chung vào 1 bộ hồ sơ | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6535](../knowledge/comments-qltk/8364/CMT-6535-khop-theo-phong-gym.md) | khớp theo phòng Gym! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6536](../knowledge/comments-qltk/8364/CMT-6536-gop-3-dinh-vi-tang-25-chung-1-ban-ve-giam-bot-ban.md) | gộp 3 định vị tầng 25 chung 1 bản vẽ, giảm bớt bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6537](../knowledge/comments-qltk/8364/CMT-6537-khu-vuc-trien-khai-tang-25-phong-gym.md) | KHU VỰC TRIỂN KHAI TẦNG 25 - PHÒNG GYM | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6538](../knowledge/comments-qltk/8364/CMT-6538-khu-vuc-trien-khai-tang-25-spa-massage.md) | KHU VỰC TRIỂN KHAI TẦNG 25 - SPA + MASSAGE | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6533](../knowledge/comments-qltk/8364/CMT-6533-gop-chung-ho-so.md) | gộp chung hồ sơ! | bia-danh-muc | DD | 105 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6534](../knowledge/comments-qltk/8364/CMT-6534-gop-luon-cac-hang-muc-thuoc-tang-25-gym-kids-club.md) | Gộp luôn các hạng mục thuộc Tầng 25: Gym, Kids, Club, Spa + Massage chung vào 1 bộ hồ sơ | bia-danh-muc | DD | 302 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6535](../knowledge/comments-qltk/8364/CMT-6535-khop-theo-phong-gym.md) | khớp theo phòng Gym! | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6536](../knowledge/comments-qltk/8364/CMT-6536-gop-3-dinh-vi-tang-25-chung-1-ban-ve-giam-bot-ban.md) | gộp 3 định vị tầng 25 chung 1 bản vẽ, giảm bớt bản vẽ! | bia-danh-muc | DD | 100 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6537](../knowledge/comments-qltk/8364/CMT-6537-khu-vuc-trien-khai-tang-25-phong-gym.md) | KHU VỰC TRIỂN KHAI TẦNG 25 - PHÒNG GYM | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6538](../knowledge/comments-qltk/8364/CMT-6538-khu-vuc-trien-khai-tang-25-spa-massage.md) | KHU VỰC TRIỂN KHAI TẦNG 25 - SPA + MASSAGE | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6539](../knowledge/comments-qltk/8364/CMT-6539-luoi-dinh-vi-duong-cong-san.md) | LƯỚI ĐỊNH VỊ ĐƯỜNG CONG SÀN | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6540](../knowledge/comments-qltk/8364/CMT-6540-luoi-dinh-vi-duong-cong-tran.md) | LƯỚI ĐỊNH VỊ ĐƯỜNG CONG TRẦN | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6541](../knowledge/comments-qltk/8364/CMT-6541-dem-qua-goc-dinh-vi.md) | đem qua gốc định vị! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6542](../knowledge/comments-qltk/8364/CMT-6542-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6543](../knowledge/comments-qltk/8364/CMT-6543-co-rem-khong.md) | có rèm không? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6540](../knowledge/comments-qltk/8364/CMT-6540-luoi-dinh-vi-duong-cong-tran.md) | LƯỚI ĐỊNH VỊ ĐƯỜNG CONG TRẦN | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6541](../knowledge/comments-qltk/8364/CMT-6541-dem-qua-goc-dinh-vi.md) | đem qua gốc định vị! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6542](../knowledge/comments-qltk/8364/CMT-6542-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6543](../knowledge/comments-qltk/8364/CMT-6543-co-rem-khong.md) | có rèm không? | tran, rem-tham | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6544](../knowledge/comments-qltk/8364/CMT-6544-tach-hang-muc-wc-cong-cong-ra-nhu-sow-de-quan-ly.md) | Tách hạng mục WC công cộng ra như SOW để quản lý! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6545](../knowledge/comments-qltk/8364/CMT-6545-gop-hang-muc-bo-bot-ban-ve.md) | gộp hạng mục, bỏ bớt bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6546](../knowledge/comments-qltk/8364/CMT-6546-200-mat-dung-khu-spa-tang-25.md) | 200 - MẶT ĐỨNG KHU SPA - TẦNG 25 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6547](../knowledge/comments-qltk/8364/CMT-6547-gop-luon-cac-hang-muc-thuoc-tang-25-gym-kids-club.md) | Gộp luôn các hạng mục thuộc Tầng 25: Gym, Kids, Club, Spa + Massage chung vào 1 bộ hồ sơ Gộp WC các tầng 25 ch | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6548](../knowledge/comments-qltk/8364/CMT-6548-400-ve-sinh-cong-cong-khu-spa-tang-25.md) | 400 - VỆ SINH CÔNG CỘNG KHU SPA - TẦNG 25 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6549](../knowledge/comments-qltk/8364/CMT-6549-gop-luon-cac-hang-muc-thuoc-tang-25-gym-kids-club.md) | Gộp luôn các hạng mục thuộc Tầng 25: Gym, Kids, Club, Spa + Massage chung vào 1 bộ hồ sơ Gộp WC các tầng 25 ch | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6550](../knowledge/comments-qltk/8364/CMT-6550-khop-theo-phong-gym.md) | khớp theo phòng Gym! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6551](../knowledge/comments-qltk/8364/CMT-6551-bo-goc-nay-ngoai-pham-vi-trien-khai.md) | bỏ góc này ngoài phạm vi triển khai | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6552](../knowledge/comments-qltk/8364/CMT-6552-dim-day-vach-o-vi-tri-co-cua-trien-khai.md) | dim dày vách ở vị trí có cửa triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6553](../knowledge/comments-qltk/8364/CMT-6553-khong-khop-ky-hieu-ghi-chu.md) | không khớp ký hiệu ghi chú? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6554](../knowledge/comments-qltk/8364/CMT-6554-net-chenh-cote-wc.md) | nét chênh cote WC? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6545](../knowledge/comments-qltk/8364/CMT-6545-gop-hang-muc-bo-bot-ban-ve.md) | gộp hạng mục, bỏ bớt bản vẽ! | bia-danh-muc | DD | 105 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6546](../knowledge/comments-qltk/8364/CMT-6546-200-mat-dung-khu-spa-tang-25.md) | 200 - MẶT ĐỨNG KHU SPA - TẦNG 25 | khac | DD | 113 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6547](../knowledge/comments-qltk/8364/CMT-6547-gop-luon-cac-hang-muc-thuoc-tang-25-gym-kids-club.md) | Gộp luôn các hạng mục thuộc Tầng 25: Gym, Kids, Club, Spa + Massage chung vào 1 bộ hồ sơ Gộp WC các tầng 25 ch | bia-danh-muc | DD | 113 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6548](../knowledge/comments-qltk/8364/CMT-6548-400-ve-sinh-cong-cong-khu-spa-tang-25.md) | 400 - VỆ SINH CÔNG CỘNG KHU SPA - TẦNG 25 | khac | DD | 410 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6549](../knowledge/comments-qltk/8364/CMT-6549-gop-luon-cac-hang-muc-thuoc-tang-25-gym-kids-club.md) | Gộp luôn các hạng mục thuộc Tầng 25: Gym, Kids, Club, Spa + Massage chung vào 1 bộ hồ sơ Gộp WC các tầng 25 ch | bia-danh-muc | DD | 410 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6550](../knowledge/comments-qltk/8364/CMT-6550-khop-theo-phong-gym.md) | khớp theo phòng Gym! | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6551](../knowledge/comments-qltk/8364/CMT-6551-bo-goc-nay-ngoai-pham-vi-trien-khai.md) | bỏ góc này ngoài phạm vi triển khai | dinh-vi, hien-trang | DD | 100 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6552](../knowledge/comments-qltk/8364/CMT-6552-dim-day-vach-o-vi-tri-co-cua-trien-khai.md) | dim dày vách ở vị trí có cửa triển khai! | khac | DD | 101 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6553](../knowledge/comments-qltk/8364/CMT-6553-khong-khop-ky-hieu-ghi-chu.md) | không khớp ký hiệu ghi chú? | kich-thuoc | DD | 401 | NT | KTS | ai-giacong | nhap |
+| [CMT-6554](../knowledge/comments-qltk/8364/CMT-6554-net-chenh-cote-wc.md) | nét chênh cote WC? | san | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-6555](../knowledge/comments-qltk/8364/CMT-6555-them-ghi-chu-ky-hieu.md) | thêm ghi chú ký hiệu! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6556](../knowledge/comments-qltk/8364/CMT-6556-dim-tat-ca-kich-thuoc-lien-quan-cua-trien-khai.md) | dim tất cả kích thước liên quan cửa triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6557](../knowledge/comments-qltk/8364/CMT-6557-chan-van-2400-khoi-noi-van.md) | chẵn ván 2400 khỏi nối ván | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-6558](../knowledge/comments-qltk/8364/CMT-6558-doi-duoi-chan-gach.md) | dời đuổi, chẵn gạch! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6559](../knowledge/comments-qltk/8364/CMT-6559-vach-kinh-co-rem-khong.md) | vách kính có rèm không? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6560](../knowledge/comments-qltk/8364/CMT-6560-ve-thang-hang-de-trien-khai-2-vanity-giong-nhau.md) | vẽ thẳng hàng để triển khai 2 vanity giống nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6561](../knowledge/comments-qltk/8364/CMT-6561-ve-dam-ke-ve-nhat-cay-xanh.md) | vẽ đậm kệ, vẽ nhạt cây xanh! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6562](../knowledge/comments-qltk/8364/CMT-6562-giuong-massage.md) | giường massage? | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6563](../knowledge/comments-qltk/8364/CMT-6563-net-hinh-tron-la-gi.md) | nét hình tròn là gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6564](../knowledge/comments-qltk/8364/CMT-6564-fur-it-gop-chung-2-ban-ve-bo-tri-de-giam-ban-ve.md) | fur ít, gộp chung 2 bản vẽ bố trí để giảm bản vẽ! | bia-danh-muc | DD |  | KN | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6565](../knowledge/comments-qltk/8364/CMT-6565-ve-rem.md) | vẽ rèm | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6566](../knowledge/comments-qltk/8364/CMT-6566-dim-dinh-vi.md) | dim định vị! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6567](../knowledge/comments-qltk/8364/CMT-6567-thieu-ghi-chu-nhieu-ky-hieu.md) | thiếu ghi chú nhiều ký hiệu! | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6568](../knowledge/comments-qltk/8364/CMT-6568-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6569](../knowledge/comments-qltk/8364/CMT-6569-profile-nhom-khong-uon-cong-duoc.md) | profile nhôm không uốn cong được! | fur-co-dinh | DD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-6570](../knowledge/comments-qltk/8364/CMT-6570-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6571](../knowledge/comments-qltk/8364/CMT-6571-2-den-nay-phai-khac-nhau-chu.md) | 2 đèn này phải khác nhau chứ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6572](../knowledge/comments-qltk/8364/CMT-6572-kiem-tra-cum-ke-trang-tri-nay-co-den-khong.md) | kiểm tra cụm kệ trang trí này có đèn không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6573](../knowledge/comments-qltk/8364/CMT-6573-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6574](../knowledge/comments-qltk/8364/CMT-6574-dhkk.md) | ĐHKK | tran, den-chieu-sang, dieu-hoa | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6575](../knowledge/comments-qltk/8364/CMT-6575-cao-do-300-da-ghi-chu-mac-dinh-khong-tag.md) | cao độ +300 đã ghi chú mặc định không tag! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6576](../knowledge/comments-qltk/8364/CMT-6576-mo-rem.md) | mở rèm! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6577](../knowledge/comments-qltk/8364/CMT-6577-khong-dim-fur.md) | không dim fur! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6578](../knowledge/comments-qltk/8364/CMT-6578-giay-dan-lam-sao-ke-ron-am.md) | giấy dán làm sao kẻ ron âm? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6579](../knowledge/comments-qltk/8364/CMT-6579-phai-the-hien-o-mb-vach-neu-khong-cung-mat-phang.md) | phải thể hiện ở MB vách (nếu không cùng mặt phẳng) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6580](../knowledge/comments-qltk/8364/CMT-6580-bo-sung-rem-tren-mbbt.md) | bổ sung rèm trên MBBT | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6581](../knowledge/comments-qltk/8364/CMT-6581-guong-net-dut.md) | gương nét đứt! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6582](../knowledge/comments-qltk/8364/CMT-6582-khong-dim-fur.md) | không dim fur! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6583](../knowledge/comments-qltk/8364/CMT-6583-net-chenh-cote.md) | nét chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6584](../knowledge/comments-qltk/8364/CMT-6584-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6585](../knowledge/comments-qltk/8364/CMT-6585-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6586](../knowledge/comments-qltk/8364/CMT-6586-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6587](../knowledge/comments-qltk/8364/CMT-6587-tach-hang-muc-theo-sow-hop-dong.md) | tách hạng mục theo SOW hợp đồng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6588](../knowledge/comments-qltk/8364/CMT-6588-net-chenh-cote.md) | nét chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6589](../knowledge/comments-qltk/8364/CMT-6589-duoi-ben-day-ron-vach-dep-hon.md) | đuổi bên đây, ron vách đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6590](../knowledge/comments-qltk/8364/CMT-6590-co-gi-xung-quanh-pheu-san.md) | có gì xung quanh phễu sàn? | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6591](../knowledge/comments-qltk/8364/CMT-6591-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6592](../knowledge/comments-qltk/8364/CMT-6592-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6593](../knowledge/comments-qltk/8364/CMT-6593-dim-toi-san-0-010.md) | dim tới sàn -0.010 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6594](../knowledge/comments-qltk/8364/CMT-6594-ron-noi-hay-ung-nhom-khong-khop-voi-mat-dung-a4.md) | ron, nối hay ủng nhôm? không khớp với mặt đứng A4! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6595](../knowledge/comments-qltk/8364/CMT-6595-bo-ron-dung-o-vach.md) | bỏ ron đứng ở vách! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6596](../knowledge/comments-qltk/8364/CMT-6596-duoi-ben-day-ron-vach-dep-hon.md) | đuổi bên đây, ron vách đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6597](../knowledge/comments-qltk/8364/CMT-6597-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6598](../knowledge/comments-qltk/8364/CMT-6598-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6599](../knowledge/comments-qltk/8364/CMT-6599-duoi-ben-day-ron-vach-dep-hon.md) | đuổi bên đây, ron vách đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6600](../knowledge/comments-qltk/8364/CMT-6600-dong-mb-san-ve-lai-mat-ron-xau-o-day.md) | dóng MB sàn vẽ lại, mất ron xấu ở đây! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6601](../knowledge/comments-qltk/8364/CMT-6601-mat-ron-nay.md) | mất ron này! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6602](../knowledge/comments-qltk/8364/CMT-6602-ung-nhom-khong-khop-voi-mat-dung-a4.md) | ủng nhôm? không khớp với mặt đứng A4! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6603](../knowledge/comments-qltk/8364/CMT-6603-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6604](../knowledge/comments-qltk/8364/CMT-6604-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6605](../knowledge/comments-qltk/8364/CMT-6605-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6606](../knowledge/comments-qltk/8364/CMT-6606-ung-nhom-khong-khop-voi-mat-dung-a1-a2.md) | ủng nhôm? không khớp với mặt đứng A1, A2! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6607](../knowledge/comments-qltk/8364/CMT-6607-dim-khop-mb-kich-thuoc-dinh-vi.md) | dim khớp MB kích thước định vị! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6608](../knowledge/comments-qltk/8364/CMT-6608-mat-dung-a3-a4.md) | MẶT ĐỨNG A3, A4 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6609](../knowledge/comments-qltk/8364/CMT-6609-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6610](../knowledge/comments-qltk/8364/CMT-6610-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6611](../knowledge/comments-qltk/8364/CMT-6611-net-chenh-cote.md) | nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6612](../knowledge/comments-qltk/8364/CMT-6612-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6613](../knowledge/comments-qltk/8364/CMT-6613-cung-kich-thuoc-sao-khong-lam-cung-ma-so-voi-ben-w.md) | cùng kích thước, sao không làm cùng mã số với bên WC nữ? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6614](../knowledge/comments-qltk/8364/CMT-6614-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6615](../knowledge/comments-qltk/8364/CMT-6615-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6616](../knowledge/comments-qltk/8364/CMT-6616-co-gi-xung-quanh-pheu-san.md) | có gì xung quanh phễu sàn? | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6617](../knowledge/comments-qltk/8364/CMT-6617-duoi-ben-day-ron-vach-dep-hon.md) | đuổi bên đây, ron vách đep hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6618](../knowledge/comments-qltk/8364/CMT-6618-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6619](../knowledge/comments-qltk/8364/CMT-6619-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6620](../knowledge/comments-qltk/8364/CMT-6620-khong-khop-mat-dung-b3.md) | không khớp Mặt Đứng B3 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6621](../knowledge/comments-qltk/8364/CMT-6621-mat-dung-b1-b2.md) | MẶT ĐỨNG B1, B2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6622](../knowledge/comments-qltk/8364/CMT-6622-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6623](../knowledge/comments-qltk/8364/CMT-6623-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6624](../knowledge/comments-qltk/8364/CMT-6624-khong-khop-mat-dung-b2.md) | không khớp Mặt Đứng B2 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6625](../knowledge/comments-qltk/8364/CMT-6625-doi-duoi-xem-mb-san.md) | dời đuổi (xem MB sàn) | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6626](../knowledge/comments-qltk/8364/CMT-6626-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6627](../knowledge/comments-qltk/8364/CMT-6627-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6628](../knowledge/comments-qltk/8364/CMT-6628-cung-kich-thuoc-dat-cung-ma-voi-wc-nu.md) | cùng kích thước đặt cùng mã với WC nữ! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6629](../knowledge/comments-qltk/8364/CMT-6629-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6630](../knowledge/comments-qltk/8364/CMT-6630-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6631](../knowledge/comments-qltk/8364/CMT-6631-khu-tien-ich-cong-cong.md) | KHU TIỆN ÍCH & CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6632](../knowledge/comments-qltk/8364/CMT-6632-tang-26-rooftop-bar.md) | - TẦNG 26 (ROOFTOP BAR) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6633](../knowledge/comments-qltk/8364/CMT-6633-khu-tien-ich-cong-cong.md) | KHU TIỆN ÍCH & CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6634](../knowledge/comments-qltk/8364/CMT-6634-tang-26-rooftop-bar.md) | TẦNG 26 (ROOFTOP BAR) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6635](../knowledge/comments-qltk/8364/CMT-6635-400-ve-sinh-cong-cong-tang-26-rooftop-bar.md) | 400 - VỆ SINH CÔNG CỘNG TẦNG 26 (ROOFTOP BAR) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6636](../knowledge/comments-qltk/8364/CMT-6636-mat-dung-a1-a2.md) | MẶT ĐỨNG A1, A2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6637](../knowledge/comments-qltk/8364/CMT-6637-mat-dung-a3-a6.md) | MẶT ĐỨNG A3, A6 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6638](../knowledge/comments-qltk/8364/CMT-6638-mat-dung-a4-a5.md) | MẶT ĐỨNG A4, A5 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6639](../knowledge/comments-qltk/8364/CMT-6639-hatch-toi-khong-trien-khai.md) | hatch tối, không triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6640](../knowledge/comments-qltk/8364/CMT-6640-o-day-la-gi-ghi-chu.md) | ở đây là gì? ghi chú? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6641](../knowledge/comments-qltk/8364/CMT-6641-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6642](../knowledge/comments-qltk/8364/CMT-6642-hatch-toi-khong-trien-khai-hien-thi-thang-may.md) | hatch tối, không triển khai, hiển thị thang máy! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6643](../knowledge/comments-qltk/8364/CMT-6643-chenh-cote.md) | chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6644](../knowledge/comments-qltk/8364/CMT-6644-hatch-toi-khong-trien-khai-hien-thi-thang-may.md) | hatch tối, không triển khai, hiển thị thang máy! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6645](../knowledge/comments-qltk/8364/CMT-6645-chinh-tat-ca-mb-chua-trang-phan-nay-thuoc-pham-vi.md) | chỉnh tất cả MB: chừa trắng phần này thuộc phạm vi triển khai! | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6646](../knowledge/comments-qltk/8364/CMT-6646-ron-gach-600x600.md) | ron gạch 600x600? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6647](../knowledge/comments-qltk/8364/CMT-6647-hatch-toi-khong-trien-khai-hien-thi-thang-may.md) | hatch tối, không triển khai, hiển thị thang máy! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6648](../knowledge/comments-qltk/8364/CMT-6648-khong-ve-ghe-chong-len-quay.md) | không vẽ ghế chồng lên quầy! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6649](../knowledge/comments-qltk/8364/CMT-6649-hatch-toi-khong-trien-khai.md) | hatch tối, không triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6650](../knowledge/comments-qltk/8364/CMT-6650-tat-neu-khong-thuoc-tran.md) | tắt nếu không thuộc trần! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6651](../knowledge/comments-qltk/8364/CMT-6651-khung-mai-che-di-dong.md) | KHUNG MÁI CHE DI ĐỘNG? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6652](../knowledge/comments-qltk/8364/CMT-6652-co-thong-tin-chua.md) | có thông tin chưa? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6653](../knowledge/comments-qltk/8364/CMT-6653-khong-phai-tran-btct.md) | không phải trần BTCT! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6654](../knowledge/comments-qltk/8364/CMT-6654-khong-khop.md) | không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-6558](../knowledge/comments-qltk/8364/CMT-6558-doi-duoi-chan-gach.md) | dời đuổi, chẵn gạch! | san, vach | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6559](../knowledge/comments-qltk/8364/CMT-6559-vach-kinh-co-rem-khong.md) | vách kính có rèm không? | tran, rem-tham | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6560](../knowledge/comments-qltk/8364/CMT-6560-ve-thang-hang-de-trien-khai-2-vanity-giong-nhau.md) | vẽ thẳng hàng để triển khai 2 vanity giống nhau! | fur-co-dinh | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6561](../knowledge/comments-qltk/8364/CMT-6561-ve-dam-ke-ve-nhat-cay-xanh.md) | vẽ đậm kệ, vẽ nhạt cây xanh! | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6562](../knowledge/comments-qltk/8364/CMT-6562-giuong-massage.md) | giường massage? | fur-co-dinh, fur-roi | DD | 401 | LR | KTS | ai-y-do | nhap |
+| [CMT-6563](../knowledge/comments-qltk/8364/CMT-6563-net-hinh-tron-la-gi.md) | nét hình tròn là gì? | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6564](../knowledge/comments-qltk/8364/CMT-6564-fur-it-gop-chung-2-ban-ve-bo-tri-de-giam-ban-ve.md) | fur ít, gộp chung 2 bản vẽ bố trí để giảm bản vẽ! | bia-danh-muc | DD | 401 | KN | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6565](../knowledge/comments-qltk/8364/CMT-6565-ve-rem.md) | vẽ rèm | tran, rem-tham | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6566](../knowledge/comments-qltk/8364/CMT-6566-dim-dinh-vi.md) | dim định vị! | kich-thuoc | DD | 401 | CS | KTV | ai-giacong | nhap |
+| [CMT-6567](../knowledge/comments-qltk/8364/CMT-6567-thieu-ghi-chu-nhieu-ky-hieu.md) | thiếu ghi chú nhiều ký hiệu! | vat-lieu, ky-hieu-quy-uoc | DD | 105 | CS | KTV | luat-cung | nhap |
+| [CMT-6568](../knowledge/comments-qltk/8364/CMT-6568-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD | 303 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6569](../knowledge/comments-qltk/8364/CMT-6569-profile-nhom-khong-uon-cong-duoc.md) | profile nhôm không uốn cong được! | fur-co-dinh | DD | 107 | KN | KTS | ai-giacong | nhap |
+| [CMT-6570](../knowledge/comments-qltk/8364/CMT-6570-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD | 107 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6571](../knowledge/comments-qltk/8364/CMT-6571-2-den-nay-phai-khac-nhau-chu.md) | 2 đèn này phải khác nhau chứ! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6572](../knowledge/comments-qltk/8364/CMT-6572-kiem-tra-cum-ke-trang-tri-nay-co-den-khong.md) | kiểm tra cụm kệ trang trí này có đèn không? | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6573](../knowledge/comments-qltk/8364/CMT-6573-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 110 | CS | KTV | luat-cung | nhap |
+| [CMT-6574](../knowledge/comments-qltk/8364/CMT-6574-dhkk.md) | ĐHKK | tran, den-chieu-sang, dieu-hoa | DD | 110 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6575](../knowledge/comments-qltk/8364/CMT-6575-cao-do-300-da-ghi-chu-mac-dinh-khong-tag.md) | cao độ +300 đã ghi chú mặc định không tag! | tran, rem-tham | DD | 113 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6576](../knowledge/comments-qltk/8364/CMT-6576-mo-rem.md) | mở rèm! | tran, rem-tham | DD | 113 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6577](../knowledge/comments-qltk/8364/CMT-6577-khong-dim-fur.md) | không dim fur! | kich-thuoc | DD | 201 | CS | KTV | ai-giacong | nhap |
+| [CMT-6578](../knowledge/comments-qltk/8364/CMT-6578-giay-dan-lam-sao-ke-ron-am.md) | giấy dán làm sao kẻ ron âm? | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6579](../knowledge/comments-qltk/8364/CMT-6579-phai-the-hien-o-mb-vach-neu-khong-cung-mat-phang.md) | phải thể hiện ở MB vách (nếu không cùng mặt phẳng) | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6580](../knowledge/comments-qltk/8364/CMT-6580-bo-sung-rem-tren-mbbt.md) | bổ sung rèm trên MBBT | tran, rem-tham | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6581](../knowledge/comments-qltk/8364/CMT-6581-guong-net-dut.md) | gương nét đứt! | khac | DD | 203 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6582](../knowledge/comments-qltk/8364/CMT-6582-khong-dim-fur.md) | không dim fur! | kich-thuoc | DD | 203 | CS | KTV | ai-giacong | nhap |
+| [CMT-6583](../knowledge/comments-qltk/8364/CMT-6583-net-chenh-cote.md) | nét chênh cote? | san | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6584](../knowledge/comments-qltk/8364/CMT-6584-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 401 | CS | KTV | luat-cung | nhap |
+| [CMT-6585](../knowledge/comments-qltk/8364/CMT-6585-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6586](../knowledge/comments-qltk/8364/CMT-6586-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6587](../knowledge/comments-qltk/8364/CMT-6587-tach-hang-muc-theo-sow-hop-dong.md) | tách hạng mục theo SOW hợp đồng! | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6588](../knowledge/comments-qltk/8364/CMT-6588-net-chenh-cote.md) | nét chênh cote? | san | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6589](../knowledge/comments-qltk/8364/CMT-6589-duoi-ben-day-ron-vach-dep-hon.md) | đuổi bên đây, ron vách đẹp hơn! | san, vach | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6590](../knowledge/comments-qltk/8364/CMT-6590-co-gi-xung-quanh-pheu-san.md) | có gì xung quanh phễu sàn? | wc, san | DD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-6591](../knowledge/comments-qltk/8364/CMT-6591-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6592](../knowledge/comments-qltk/8364/CMT-6592-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6593](../knowledge/comments-qltk/8364/CMT-6593-dim-toi-san-0-010.md) | dim tới sàn -0.010 | khac | DD | 403 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6594](../knowledge/comments-qltk/8364/CMT-6594-ron-noi-hay-ung-nhom-khong-khop-voi-mat-dung-a4.md) | ron, nối hay ủng nhôm? không khớp với mặt đứng A4! | kich-thuoc | DD | 403 | NT | KTS | ai-giacong | nhap |
+| [CMT-6595](../knowledge/comments-qltk/8364/CMT-6595-bo-ron-dung-o-vach.md) | bỏ ron đứng ở vách! | san, vach | DD | 403 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6596](../knowledge/comments-qltk/8364/CMT-6596-duoi-ben-day-ron-vach-dep-hon.md) | đuổi bên đây, ron vách đẹp hơn! | san, vach | DD | 403 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6597](../knowledge/comments-qltk/8364/CMT-6597-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD | 403 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6598](../knowledge/comments-qltk/8364/CMT-6598-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 403 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6599](../knowledge/comments-qltk/8364/CMT-6599-duoi-ben-day-ron-vach-dep-hon.md) | đuổi bên đây, ron vách đẹp hơn! | san, vach | DD | 404 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6600](../knowledge/comments-qltk/8364/CMT-6600-dong-mb-san-ve-lai-mat-ron-xau-o-day.md) | dóng MB sàn vẽ lại, mất ron xấu ở đây! | san, vach | DD | 404 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6601](../knowledge/comments-qltk/8364/CMT-6601-mat-ron-nay.md) | mất ron này! | san, vach | DD | 404 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6602](../knowledge/comments-qltk/8364/CMT-6602-ung-nhom-khong-khop-voi-mat-dung-a4.md) | ủng nhôm? không khớp với mặt đứng A4! | kich-thuoc | DD | 404 | NT | KTS | ai-giacong | nhap |
+| [CMT-6603](../knowledge/comments-qltk/8364/CMT-6603-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 404 | CS | KTV | luat-cung | nhap |
+| [CMT-6604](../knowledge/comments-qltk/8364/CMT-6604-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD | 404 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6605](../knowledge/comments-qltk/8364/CMT-6605-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 404 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6606](../knowledge/comments-qltk/8364/CMT-6606-ung-nhom-khong-khop-voi-mat-dung-a1-a2.md) | ủng nhôm? không khớp với mặt đứng A1, A2! | kich-thuoc | DD | 405 | NT | KTS | ai-giacong | nhap |
+| [CMT-6607](../knowledge/comments-qltk/8364/CMT-6607-dim-khop-mb-kich-thuoc-dinh-vi.md) | dim khớp MB kích thước định vị! | kich-thuoc | DD | 405 | NT | KTS | ai-giacong | nhap |
+| [CMT-6608](../knowledge/comments-qltk/8364/CMT-6608-mat-dung-a3-a4.md) | MẶT ĐỨNG A3, A4 | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6609](../knowledge/comments-qltk/8364/CMT-6609-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6610](../knowledge/comments-qltk/8364/CMT-6610-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6611](../knowledge/comments-qltk/8364/CMT-6611-net-chenh-cote.md) | nét chênh cote! | san | DD | 406 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6612](../knowledge/comments-qltk/8364/CMT-6612-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 406 | CS | KTV | luat-cung | nhap |
+| [CMT-6613](../knowledge/comments-qltk/8364/CMT-6613-cung-kich-thuoc-sao-khong-lam-cung-ma-so-voi-ben-w.md) | cùng kích thước, sao không làm cùng mã số với bên WC nữ? | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6614](../knowledge/comments-qltk/8364/CMT-6614-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6615](../knowledge/comments-qltk/8364/CMT-6615-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6616](../knowledge/comments-qltk/8364/CMT-6616-co-gi-xung-quanh-pheu-san.md) | có gì xung quanh phễu sàn? | wc, san | DD | 407 | NT | KTS | ai-giacong | nhap |
+| [CMT-6617](../knowledge/comments-qltk/8364/CMT-6617-duoi-ben-day-ron-vach-dep-hon.md) | đuổi bên đây, ron vách đep hơn! | san, vach | DD | 407 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6618](../knowledge/comments-qltk/8364/CMT-6618-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6619](../knowledge/comments-qltk/8364/CMT-6619-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6620](../knowledge/comments-qltk/8364/CMT-6620-khong-khop-mat-dung-b3.md) | không khớp Mặt Đứng B3 | kich-thuoc | DD | 408 | NT | KTS | ai-giacong | nhap |
+| [CMT-6621](../knowledge/comments-qltk/8364/CMT-6621-mat-dung-b1-b2.md) | MẶT ĐỨNG B1, B2 | khac | DD | 408 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6622](../knowledge/comments-qltk/8364/CMT-6622-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD | 408 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6623](../knowledge/comments-qltk/8364/CMT-6623-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 408 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6624](../knowledge/comments-qltk/8364/CMT-6624-khong-khop-mat-dung-b2.md) | không khớp Mặt Đứng B2 | kich-thuoc | DD | 409 | NT | KTS | ai-giacong | nhap |
+| [CMT-6625](../knowledge/comments-qltk/8364/CMT-6625-doi-duoi-xem-mb-san.md) | dời đuổi (xem MB sàn) | san, vach | DD | 409 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6626](../knowledge/comments-qltk/8364/CMT-6626-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD | 409 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6627](../knowledge/comments-qltk/8364/CMT-6627-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 409 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6628](../knowledge/comments-qltk/8364/CMT-6628-cung-kich-thuoc-dat-cung-ma-voi-wc-nu.md) | cùng kích thước đặt cùng mã với WC nữ! | khac | DD | 410 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6629](../knowledge/comments-qltk/8364/CMT-6629-tang-25-spa-massage.md) | TẦNG 25 (SPA+MASSAGE) | khac | DD | 410 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6630](../knowledge/comments-qltk/8364/CMT-6630-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 410 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6631](../knowledge/comments-qltk/8364/CMT-6631-khu-tien-ich-cong-cong.md) | KHU TIỆN ÍCH & CÔNG CỘNG | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6632](../knowledge/comments-qltk/8364/CMT-6632-tang-26-rooftop-bar.md) | - TẦNG 26 (ROOFTOP BAR) | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6633](../knowledge/comments-qltk/8364/CMT-6633-khu-tien-ich-cong-cong.md) | KHU TIỆN ÍCH & CÔNG CỘNG | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6634](../knowledge/comments-qltk/8364/CMT-6634-tang-26-rooftop-bar.md) | TẦNG 26 (ROOFTOP BAR) | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6635](../knowledge/comments-qltk/8364/CMT-6635-400-ve-sinh-cong-cong-tang-26-rooftop-bar.md) | 400 - VỆ SINH CÔNG CỘNG TẦNG 26 (ROOFTOP BAR) | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6636](../knowledge/comments-qltk/8364/CMT-6636-mat-dung-a1-a2.md) | MẶT ĐỨNG A1, A2 | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6637](../knowledge/comments-qltk/8364/CMT-6637-mat-dung-a3-a6.md) | MẶT ĐỨNG A3, A6 | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6638](../knowledge/comments-qltk/8364/CMT-6638-mat-dung-a4-a5.md) | MẶT ĐỨNG A4, A5 | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6639](../knowledge/comments-qltk/8364/CMT-6639-hatch-toi-khong-trien-khai.md) | hatch tối, không triển khai! | khac | DD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6640](../knowledge/comments-qltk/8364/CMT-6640-o-day-la-gi-ghi-chu.md) | ở đây là gì? ghi chú? | khac | DD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6641](../knowledge/comments-qltk/8364/CMT-6641-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD | 301 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6642](../knowledge/comments-qltk/8364/CMT-6642-hatch-toi-khong-trien-khai-hien-thi-thang-may.md) | hatch tối, không triển khai, hiển thị thang máy! | khac | DD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6643](../knowledge/comments-qltk/8364/CMT-6643-chenh-cote.md) | chênh cote? | san | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6644](../knowledge/comments-qltk/8364/CMT-6644-hatch-toi-khong-trien-khai-hien-thi-thang-may.md) | hatch tối, không triển khai, hiển thị thang máy! | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6645](../knowledge/comments-qltk/8364/CMT-6645-chinh-tat-ca-mb-chua-trang-phan-nay-thuoc-pham-vi.md) | chỉnh tất cả MB: chừa trắng phần này thuộc phạm vi triển khai! | dinh-vi, hien-trang | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6646](../knowledge/comments-qltk/8364/CMT-6646-ron-gach-600x600.md) | ron gạch 600x600? | san, vach | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6647](../knowledge/comments-qltk/8364/CMT-6647-hatch-toi-khong-trien-khai-hien-thi-thang-may.md) | hatch tối, không triển khai, hiển thị thang máy! | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6648](../knowledge/comments-qltk/8364/CMT-6648-khong-ve-ghe-chong-len-quay.md) | không vẽ ghế chồng lên quầy! | khac | DD | 401 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6649](../knowledge/comments-qltk/8364/CMT-6649-hatch-toi-khong-trien-khai.md) | hatch tối, không triển khai! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6650](../knowledge/comments-qltk/8364/CMT-6650-tat-neu-khong-thuoc-tran.md) | tắt nếu không thuộc trần! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6651](../knowledge/comments-qltk/8364/CMT-6651-khung-mai-che-di-dong.md) | KHUNG MÁI CHE DI ĐỘNG? | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6652](../knowledge/comments-qltk/8364/CMT-6652-co-thong-tin-chua.md) | có thông tin chưa? | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6653](../knowledge/comments-qltk/8364/CMT-6653-khong-phai-tran-btct.md) | không phải trần BTCT! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6654](../knowledge/comments-qltk/8364/CMT-6654-khong-khop.md) | không khớp! | kich-thuoc | DD | 303 | NT | KTS | ai-giacong | nhap |
 | [CMT-6655](../knowledge/comments-qltk/8364/CMT-6655-hatch-toi-khong-trien-khai.md) | hatch tối, không triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6656](../knowledge/comments-qltk/8364/CMT-6656-kich-thuoc-chan.md) | kích thước chẵn! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6657](../knowledge/comments-qltk/8364/CMT-6657-keo-ra-ngoai-de-de-doc.md) | kéo ra ngoài để dễ đọc! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -5639,11 +5639,11 @@ Tổng: **7035** bản ghi.
 | [CMT-6663](../knowledge/comments-qltk/8364/CMT-6663-rb-j-02-rb-j-03-rb-j-04.md) | RB/J-02 RB/J-03 RB/J-04 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6664](../knowledge/comments-qltk/8364/CMT-6664-khong-du-gan-ban-le.md) | không đủ gắn bản lề! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-6665](../knowledge/comments-qltk/8364/CMT-6665-day-khong-khop-m-dung-a1.md) | dày không khớp M đứng A1! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6666](../knowledge/comments-qltk/8364/CMT-6666-tang-26-rooftop-bar.md) | TẦNG 26 (ROOFTOP BAR) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6667](../knowledge/comments-qltk/8364/CMT-6667-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6668](../knowledge/comments-qltk/8364/CMT-6668-2-vien-duoi-2-ben.md) | 2 viên đuổi 2 bên! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6669](../knowledge/comments-qltk/8364/CMT-6669-co-chenh-cote-khong.md) | có chênh cote không? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6670](../knowledge/comments-qltk/8364/CMT-6670-vach-nay-khong-toi-san-ve-khong-khop-voi-m-dung-a1.md) | vách này không tới sàn, vẽ không khớp với M đứng A1! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-6666](../knowledge/comments-qltk/8364/CMT-6666-tang-26-rooftop-bar.md) | TẦNG 26 (ROOFTOP BAR) | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6667](../knowledge/comments-qltk/8364/CMT-6667-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6668](../knowledge/comments-qltk/8364/CMT-6668-2-vien-duoi-2-ben.md) | 2 viên đuổi 2 bên! | san, vach | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6669](../knowledge/comments-qltk/8364/CMT-6669-co-chenh-cote-khong.md) | có chênh cote không? | san | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6670](../knowledge/comments-qltk/8364/CMT-6670-vach-nay-khong-toi-san-ve-khong-khop-voi-m-dung-a1.md) | vách này không tới sàn, vẽ không khớp với M đứng A1! | kich-thuoc | DD | 302 | NT | KTS | ai-giacong | nhap |
 | [CMT-6671](../knowledge/comments-qltk/8364/CMT-6671-mat-dung-a1-a2.md) | MẶT ĐỨNG A1, A2 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6672](../knowledge/comments-qltk/8364/CMT-6672-vach-nay-mb-kich-thuoc-day-50.md) | vách này MB kích thước dày 50? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6673](../knowledge/comments-qltk/8364/CMT-6673-kiem-tra-tren-mb-vach-co-toi-san-tran-khong.md) | kiểm tra trên MB, vách có tới sàn/trần không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -5653,164 +5653,164 @@ Tổng: **7035** bản ghi.
 | [CMT-6677](../knowledge/comments-qltk/8364/CMT-6677-mat-dung-a4-a5.md) | MẶT ĐỨNG A4, A5 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6678](../knowledge/comments-qltk/8364/CMT-6678-rb-j-03-tu-vanity.md) | RB/J-03: TỦ VANITY | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6679](../knowledge/comments-qltk/8364/CMT-6679-2-vien-duoi-2-ben.md) | 2 viên đuổi 2 bên! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6680](../knowledge/comments-qltk/8364/CMT-6680-200-mat-dung-khu-nha-hang-tang-3.md) | 200 - MẶT ĐỨNG KHU NHÀ HÀNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6681](../knowledge/comments-qltk/8364/CMT-6681-400-ve-sinh-cong-cong-khu-nha-hang-tang-3.md) | 400 - VỆ SINH CÔNG CỘNG KHU NHÀ HÀNG - TẦNG 3 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6682](../knowledge/comments-qltk/8364/CMT-6682-kiem-tra-ten-truc-dinh-vi-sai.md) | kiểm tra tên trục định vị sai! | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6683](../knowledge/comments-qltk/8364/CMT-6683-net-gi.md) | nét gì? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6684](../knowledge/comments-qltk/8364/CMT-6684-chua-trang.md) | chừa trắng! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6680](../knowledge/comments-qltk/8364/CMT-6680-200-mat-dung-khu-nha-hang-tang-3.md) | 200 - MẶT ĐỨNG KHU NHÀ HÀNG - TẦNG 3 | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6681](../knowledge/comments-qltk/8364/CMT-6681-400-ve-sinh-cong-cong-khu-nha-hang-tang-3.md) | 400 - VỆ SINH CÔNG CỘNG KHU NHÀ HÀNG - TẦNG 3 | khac | DD | 413 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6682](../knowledge/comments-qltk/8364/CMT-6682-kiem-tra-ten-truc-dinh-vi-sai.md) | kiểm tra tên trục định vị sai! | dinh-vi | DD | 100 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6683](../knowledge/comments-qltk/8364/CMT-6683-net-gi.md) | nét gì? | khac | DD | 101 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6684](../knowledge/comments-qltk/8364/CMT-6684-chua-trang.md) | chừa trắng! | san, vach | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-6685](../knowledge/comments-qltk/8364/CMT-6685-chua-trang.md) | chừa trắng! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-6686](../knowledge/comments-qltk/8364/CMT-6686-tren-mdung-vach-a4-khong-co-ep-105.md) | trên MĐứng vách A4 không có EP-105? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6687](../knowledge/comments-qltk/8364/CMT-6687-cho-nay-la-cai-gi.md) | chỗ này là cái gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6688](../knowledge/comments-qltk/8364/CMT-6688-chua-trang.md) | chừa trắng | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6689](../knowledge/comments-qltk/8364/CMT-6689-dim-gi.md) | dim gì? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6690](../knowledge/comments-qltk/8364/CMT-6690-kiem-tra-voi-quay-buffet.md) | kiểm tra với quầy buffet | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6687](../knowledge/comments-qltk/8364/CMT-6687-cho-nay-la-cai-gi.md) | chỗ này là cái gì? | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6688](../knowledge/comments-qltk/8364/CMT-6688-chua-trang.md) | chừa trắng | san, vach | DD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6689](../knowledge/comments-qltk/8364/CMT-6689-dim-gi.md) | dim gì? | kich-thuoc | DD | 302 | CS | KTV | ai-giacong | nhap |
+| [CMT-6690](../knowledge/comments-qltk/8364/CMT-6690-kiem-tra-voi-quay-buffet.md) | kiểm tra với quầy buffet | khac | DD | 302 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6691](../knowledge/comments-qltk/8364/CMT-6691-cung-ma-so-phai-ve-fur-giong-nhau.md) | cùng mã số phải vẽ fur giống nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6692](../knowledge/comments-qltk/8364/CMT-6692-khong-thay-tren-mb.md) | không thấy trên MB? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6693](../knowledge/comments-qltk/8364/CMT-6693-rem-bl-101.md) | rèm BL-101? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6694](../knowledge/comments-qltk/8364/CMT-6694-rem-bl-101.md) | rèm BL-101? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6695](../knowledge/comments-qltk/8364/CMT-6695-binh-chan-kich-thuoc-kiem-tra-chinh-lai-den-tran.md) | binh chẵn kích thước! kiểm tra, chỉnh lại đèn trần. | tran, den-chieu-sang, dieu-hoa | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6696](../knowledge/comments-qltk/8364/CMT-6696-thieu-ghi-chu-ep-105.md) | thiếu ghi chú EP-105? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6697](../knowledge/comments-qltk/8364/CMT-6697-kiem-tra-hoan-thien-3-loai-son-cung-cao-do-3-100-m.md) | kiểm tra: hoàn thiện 3 loại sơn cùng cao độ +3.100, mà không có vật liệu ngăn cách hay chia ron? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6698](../knowledge/comments-qltk/8364/CMT-6698-chinh-kich-thuoc-tran-chan-kiem-tra-chinh-lai-bo-t.md) | chỉnh kích thước trẩn chẵn, kiểm tra chỉnh lại bố trí trần! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6699](../knowledge/comments-qltk/8364/CMT-6699-phai-co-truc-dinh-vi.md) | phải có trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6700](../knowledge/comments-qltk/8364/CMT-6700-ve-lon-hon-du-doc-truc-dinh-vi.md) | vẽ lớn hơn, đủ đọc trục định vị! | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6701](../knowledge/comments-qltk/8364/CMT-6701-cho-nao-tren-mb.md) | chỗ nào trên MB? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6702](../knowledge/comments-qltk/8364/CMT-6702-loi-di-khu-ky-thuat.md) | LỐI ĐI KHU KỸ THUẬT | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6703](../knowledge/comments-qltk/8364/CMT-6703-khong-khop-mbht-vach.md) | không khớp MBHT vách! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6704](../knowledge/comments-qltk/8364/CMT-6704-loi-di-thang-bo.md) | LỐI ĐI THANG BỘ | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6705](../knowledge/comments-qltk/8364/CMT-6705-cham-lai-diem-view.md) | chấm lại điểm view! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6706](../knowledge/comments-qltk/8364/CMT-6706-ve-toi-het-vach-tl-08-ve-quay-bep-mo-re-j02.md) | vẽ tới hết vách TL-08, vẽ quầy bếp mở RE-J02 | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6707](../knowledge/comments-qltk/8364/CMT-6707-kiem-tra-cham-view-tren-mb-layout-ve-lai-cho-dung.md) | kiểm tra chấm view trên MB layout, vẽ lại cho đúng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6708](../knowledge/comments-qltk/8364/CMT-6708-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6709](../knowledge/comments-qltk/8364/CMT-6709-ve-lon-hon-du-doc-truc-dinh-vi.md) | vẽ lớn hơn, đủ đọc trục định vị! | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6710](../knowledge/comments-qltk/8364/CMT-6710-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6711](../knowledge/comments-qltk/8364/CMT-6711-ve-lon-hon-du-doc-truc-dinh-vi.md) | vẽ lớn hơn, đủ đọc trục định vị! | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6712](../knowledge/comments-qltk/8364/CMT-6712-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6713](../knowledge/comments-qltk/8364/CMT-6713-khu-vuc-nay-la-tran-mo.md) | khu vực này là trần mở! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6714](../knowledge/comments-qltk/8364/CMT-6714-khong-khop-mb-hoan-thien-vach.md) | không khớp MB hoàn thiện vách! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6715](../knowledge/comments-qltk/8364/CMT-6715-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6716](../knowledge/comments-qltk/8364/CMT-6716-loi-di-khu-ky-thuat.md) | LỐI ĐI KHU KỸ THUẬT | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6717](../knowledge/comments-qltk/8364/CMT-6717-loi-di-sanh-thang-may.md) | LỐI ĐI SẢNH THANG MÁY | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6718](../knowledge/comments-qltk/8364/CMT-6718-ve-noi-het-vach-loi-di.md) | vẽ nối hết vách lối đi! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6719](../knowledge/comments-qltk/8364/CMT-6719-kiem-tra-lai-toan-bo-ten-truc.md) | kiểm tra lại toàn bộ tên trục! | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6720](../knowledge/comments-qltk/8364/CMT-6720-ve-lon-hon-du-doc-truc-dinh-vi.md) | vẽ lớn hơn, đủ đọc trục định vị! | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6721](../knowledge/comments-qltk/8364/CMT-6721-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6722](../knowledge/comments-qltk/8364/CMT-6722-kiem-tra-mbht-vach-co-ep-105.md) | kiểm tra MBHT vách có EP-105? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6723](../knowledge/comments-qltk/8364/CMT-6723-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6724](../knowledge/comments-qltk/8364/CMT-6724-loi-di-khu-wc.md) | LỐI ĐI KHU WC | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6725](../knowledge/comments-qltk/8364/CMT-6725-dai-qua-ve-khong-du-het-ve-tung-doan-ngat-ngan-vie.md) | dài quá vẽ không đủ hết, vẽ từng đoạn ngắt ngắn view! bỏ đoạn này! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6726](../knowledge/comments-qltk/8364/CMT-6726-dem-phan-nay-noi-xuong-duoi.md) | đem phần này nối xuống dưới! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6727](../knowledge/comments-qltk/8364/CMT-6727-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6728](../knowledge/comments-qltk/8364/CMT-6728-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6729](../knowledge/comments-qltk/8364/CMT-6729-ky-hieu-khong-khop.md) | ký hiệu không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6730](../knowledge/comments-qltk/8364/CMT-6730-cung-ma-so-ve-bon-cau-giong-nhau-dung-kich-thuoc.md) | cùng mã số, vẽ bồn cầu giống nhau & đúng kích thước! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6731](../knowledge/comments-qltk/8364/CMT-6731-thieu-cuon-giay-voi-xit.md) | thiếu cuộn giấy? vòi xịt? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6732](../knowledge/comments-qltk/8364/CMT-6732-ve-vong-tron-xe-lan-1525.md) | vẽ vòng tròn xe lăn 1525 | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6733](../knowledge/comments-qltk/8364/CMT-6733-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6734](../knowledge/comments-qltk/8364/CMT-6734-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6735](../knowledge/comments-qltk/8364/CMT-6735-ve-vong-tron-xe-lan-1525.md) | vẽ vòng tròn xe lăn 1525 | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6736](../knowledge/comments-qltk/8364/CMT-6736-bon-cau-ket-nuoc-dai-700-ve-lai-cho-dung.md) | bồn cầu + két nước dài >700, vẽ lại cho đúng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6737](../knowledge/comments-qltk/8364/CMT-6737-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6738](../knowledge/comments-qltk/8364/CMT-6738-dim-kich-thuoc-tong-cua-vach-wc.md) | dim kích thước tổng của vách WC | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6739](../knowledge/comments-qltk/8364/CMT-6739-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6740](../knowledge/comments-qltk/8364/CMT-6740-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6741](../knowledge/comments-qltk/8364/CMT-6741-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6742](../knowledge/comments-qltk/8364/CMT-6742-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6743](../knowledge/comments-qltk/8364/CMT-6743-pheu-san-do-doc-san.md) | phễu sàn? độ dốc sàn? | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6744](../knowledge/comments-qltk/8364/CMT-6744-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6745](../knowledge/comments-qltk/8364/CMT-6745-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6746](../knowledge/comments-qltk/8364/CMT-6746-khong-khop-duoi-san.md) | không khớp đuổi sàn! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6747](../knowledge/comments-qltk/8364/CMT-6747-khong-khop-mat-dung-a5.md) | không khớp Mặt đứng A5 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6748](../knowledge/comments-qltk/8364/CMT-6748-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6749](../knowledge/comments-qltk/8364/CMT-6749-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6750](../knowledge/comments-qltk/8364/CMT-6750-view-nay-khong-co-gi-de-ve-ve-phai-thay-bon-cau-va.md) | view này không có gì để vẽ, vẽ phải thấy bồn cầu và tiểu nam! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6751](../knowledge/comments-qltk/8364/CMT-6751-doi-view-qua-day.md) | dời view qua đây! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6752](../knowledge/comments-qltk/8364/CMT-6752-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6753](../knowledge/comments-qltk/8364/CMT-6753-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6754](../knowledge/comments-qltk/8364/CMT-6754-khong-khop-duoi-san.md) | không khớp đuổi sàn! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6755](../knowledge/comments-qltk/8364/CMT-6755-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6756](../knowledge/comments-qltk/8364/CMT-6756-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6757](../knowledge/comments-qltk/8364/CMT-6757-khong-khop-mat-dung-a1.md) | không khớp Mặt đứng A1 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6758](../knowledge/comments-qltk/8364/CMT-6758-khong-khop-duoi-san.md) | không khớp đuổi sàn! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6759](../knowledge/comments-qltk/8364/CMT-6759-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6760](../knowledge/comments-qltk/8364/CMT-6760-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6761](../knowledge/comments-qltk/8364/CMT-6761-binh-kich-thuoc-dong-bo-voi-wc-cac-tang.md) | binh kích thước đồng bộ với WC các tầng! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6762](../knowledge/comments-qltk/8364/CMT-6762-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6763](../knowledge/comments-qltk/8364/CMT-6763-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6764](../knowledge/comments-qltk/8364/CMT-6764-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6765](../knowledge/comments-qltk/8364/CMT-6765-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6766](../knowledge/comments-qltk/8364/CMT-6766-view-a9-ngang-qua-toilet.md) | View A9 ngang qua toilet! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6767](../knowledge/comments-qltk/8364/CMT-6767-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6768](../knowledge/comments-qltk/8364/CMT-6768-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6769](../knowledge/comments-qltk/8364/CMT-6769-kiem-tra-quy-chuan-wc-cho-nguoi-khuyet-tat.md) | kiểm tra quy chuẩn WC cho người khuyết tật! | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6770](../knowledge/comments-qltk/8364/CMT-6770-khong-hieu-ve-cua-gi.md) | không hiểu vẽ cửa gì? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6771](../knowledge/comments-qltk/8364/CMT-6771-khong-khop-m-dung-a13.md) | không khớp M đứng A13 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6772](../knowledge/comments-qltk/8364/CMT-6772-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6773](../knowledge/comments-qltk/8364/CMT-6773-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6774](../knowledge/comments-qltk/8364/CMT-6774-khong-khop-m-dung-a10.md) | không khớp M đứng A10 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6775](../knowledge/comments-qltk/8364/CMT-6775-khong-khop-mb.md) | không khớp MB? | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6776](../knowledge/comments-qltk/8364/CMT-6776-thanh-cao-nay-gan-o-dau.md) | thanh cao này gắn ở đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6777](../knowledge/comments-qltk/8364/CMT-6777-200-mat-dung-khu-tien-sanh-hoi-nghi-tang-4.md) | 200 - MẶT ĐỨNG KHU TIỀN SẢNH + HỘI NGHỊ - TẦNG 4 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6778](../knowledge/comments-qltk/8364/CMT-6778-100-mat-bang-khu-tien-sanh-hoi-nghi-tang-4.md) | 100 - MẶT BẰNG KHU TIỀN SẢNH + HỘI NGHỊ - TẦNG 4 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6779](../knowledge/comments-qltk/8364/CMT-6779-dong-bo-ten-hang-muc.md) | đồng bộ tên hạng mục! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6780](../knowledge/comments-qltk/8364/CMT-6780-400-ve-sinh-cong-cong-khu-tien-sanh-hoi-nghi-tang.md) | 400 - VỆ SINH CÔNG CỘNG KHU TIỀN SẢNH + HỘI NGHỊ - TẦNG 4 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6781](../knowledge/comments-qltk/8364/CMT-6781-tat-vach-ngan-di-dong-hoac-bo-tri-layout-theo-phuo.md) | tắt vách ngăn di động! hoặc bố trí layout theo phương án có VNDĐ | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6782](../knowledge/comments-qltk/8364/CMT-6782-tat-thang-nguoi.md) | tắt thằng người! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6783](../knowledge/comments-qltk/8364/CMT-6783-trung-ky-hieu-truc-dinh-vi-c.md) | trùng ký hiệu trục định vị C | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6784](../knowledge/comments-qltk/8364/CMT-6784-khong-thay-chu-nao-tren-mb.md) | không thấy chữ nào trên MB? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6785](../knowledge/comments-qltk/8364/CMT-6785-khong-khop.md) | không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6786](../knowledge/comments-qltk/8364/CMT-6786-net-gi-chan-o-cua.md) | nét gì chặn ở cửa? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6787](../knowledge/comments-qltk/8364/CMT-6787-cho-nao-co-chenh-cote-thi-moi-co-net-o-cua.md) | chỗ nào có chênh cote thì mới có nét ở cửa! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6788](../knowledge/comments-qltk/8364/CMT-6788-thieu-ghi-chu-ky-hieu-nay.md) | thiếu ghi chú ký hiệu này! | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6789](../knowledge/comments-qltk/8364/CMT-6789-id-khong-tac-dong.md) | ID không tác động! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6790](../knowledge/comments-qltk/8364/CMT-6790-thieu-ghi-chu-ep-108.md) | thiếu ghi chú EP-108? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6791](../knowledge/comments-qltk/8364/CMT-6791-ve-luoi-caro-500x500.md) | vẽ lưới caro 500x500 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6792](../knowledge/comments-qltk/8364/CMT-6792-ngach-cua-rong-hon.md) | ngạch cửa rộng hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6793](../knowledge/comments-qltk/8364/CMT-6793-tat-vndd-hoac-ve-phuong-an-bo-tri-layout-co-vndd.md) | tắt VNDĐ hoặc vẽ phương án bố trí layout có VNDĐ | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6794](../knowledge/comments-qltk/8364/CMT-6794-tat-thang-nguoi.md) | tắt thằng người! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6795](../knowledge/comments-qltk/8364/CMT-6795-net-gi-day.md) | nét gì đây? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6796](../knowledge/comments-qltk/8364/CMT-6796-tach-1-bo-ban-tiec-ra-ngoai-de-tag-khong-roi.md) | tách 1 bộ bàn tiệc ra ngoài để tag không rối! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6797](../knowledge/comments-qltk/8364/CMT-6797-hatch-khu-vuc-khong-trien-khai-nhu-cac-mb-tren.md) | hatch khu vực không triển khai như các MB trên! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6798](../knowledge/comments-qltk/8364/CMT-6798-hien-thi-thang-may.md) | hiển thị thang máy! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6799](../knowledge/comments-qltk/8364/CMT-6799-sao-khu-nay-khong-co-den.md) | sao khu này không có đèn? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6800](../knowledge/comments-qltk/8364/CMT-6800-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6801](../knowledge/comments-qltk/8364/CMT-6801-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6802](../knowledge/comments-qltk/8364/CMT-6802-co-khe-rem-tren-tran-khong.md) | có khe rèm trên trần không? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6803](../knowledge/comments-qltk/8364/CMT-6803-tat-vndd-ve-ray-truot.md) | tắt VNDĐ, vẽ ray trượt! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6804](../knowledge/comments-qltk/8364/CMT-6804-hatch-toi-vung-khong-trien-khai.md) | hatch tối vùng không triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6805](../knowledge/comments-qltk/8364/CMT-6805-chinh-chan-so-va-deu-hon.md) | chỉnh chẵn số và đều hơn! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6806](../knowledge/comments-qltk/8364/CMT-6806-hatch-toi-vung-khong-trien-khai.md) | hatch tối vùng không triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6807](../knowledge/comments-qltk/8364/CMT-6807-chinh-sau-khi-chinh-tran-tong.md) | chỉnh sau khi chỉnh trần tổng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6808](../knowledge/comments-qltk/8364/CMT-6808-hatch-toi-vung-khong-trien-khai.md) | hatch tối vùng không triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6809](../knowledge/comments-qltk/8364/CMT-6809-hatch-toi-vung-khong-trien-khai.md) | hatch tối vùng không triển khai! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6810](../knowledge/comments-qltk/8364/CMT-6810-hien-thi-thang-may.md) | hiển thị thang máy! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6811](../knowledge/comments-qltk/8364/CMT-6811-kiem-tra-nap-ky-thuat-lien-nhau.md) | kiểm tra nắp kỹ thuật liền nhau? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6812](../knowledge/comments-qltk/8364/CMT-6812-2-ben-cua-op-giong-nhau.md) | 2 bên cửa ốp giống nhau? | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6813](../knowledge/comments-qltk/8364/CMT-6813-kich-thuoc-khong-khop-mb.md) | kích thước không khớp MB! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6814](../knowledge/comments-qltk/8364/CMT-6814-chia-lai-theo-tung-module-co-giong-nhau-de-op-vai.md) | chia lại theo từng module có giống nhau để ốp vải theo panel chứ không vẽ lung tung! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6815](../knowledge/comments-qltk/8364/CMT-6815-dau-phia-san-khau-co-rem-nhung-khong.md) | đầu phía sân khấu có rèm nhung không? | cau-thang | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6816](../knowledge/comments-qltk/8364/CMT-6816-chia-lai-kich-thuoc-vach-op-vai-theo-module.md) | chia lại kích thước vách ốp vải theo module! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6817](../knowledge/comments-qltk/8364/CMT-6817-chia-lai-kich-thuoc-vach-op-vai-theo-module.md) | chia lại kích thước vách ốp vải theo module! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6818](../knowledge/comments-qltk/8364/CMT-6818-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6819](../knowledge/comments-qltk/8364/CMT-6819-kich-thuoc-phai-khop-mb-vach.md) | kích thước phải khớp MB vách! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6820](../knowledge/comments-qltk/8364/CMT-6820-cua-wc-nguoi-khuyet-tat.md) | cửa WC người khuyết tật! | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6821](../knowledge/comments-qltk/8364/CMT-6821-kiem-tra-kich-thuoc-tren-mb.md) | kiểm tra kích thước trên MB! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6822](../knowledge/comments-qltk/8364/CMT-6822-bo-sung-tren-mbht-vach.md) | bổ sung trên MBHT vách! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6823](../knowledge/comments-qltk/8364/CMT-6823-chieu-cao-cua-khong-khop-voi-m-dung-a1.md) | chiều cao cửa không khớp với M đứng A1 | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-6824](../knowledge/comments-qltk/8364/CMT-6824-chinh-diem-view-de-thay-2-ben-loi-di.md) | chỉnh điểm view để thấy 2 bên lối đi! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6825](../knowledge/comments-qltk/8364/CMT-6825-loi-di.md) | LỐI ĐI | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-6826](../knowledge/comments-qltk/8364/CMT-6826-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6827](../knowledge/comments-qltk/8364/CMT-6827-chia-ron-doc-cho-da.md) | chia ron dọc cho đá! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6828](../knowledge/comments-qltk/8364/CMT-6828-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6829](../knowledge/comments-qltk/8364/CMT-6829-tang-4-tien-sanh-hoi-nghi.md) | TẦNG 4 (TIỀN SẢNH+HỘI NGHỊ) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6830](../knowledge/comments-qltk/8364/CMT-6830-chenh-cote-o-dau.md) | chênh cote ở đâu? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6831](../knowledge/comments-qltk/8364/CMT-6831-thieu-cuon-giay.md) | thiếu cuộn giấy? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6832](../knowledge/comments-qltk/8364/CMT-6832-kiem-tra-quy-chuan-wc-nguoi-khuyet-tat.md) | kiểm tra quy chuẩn WC người khuyết tật! | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6833](../knowledge/comments-qltk/8364/CMT-6833-dim-kich-thuoc-tong-tren-cac-mb-truc-dinh-vi.md) | dim kích thước tổng trên các MB & trục định vị! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6834](../knowledge/comments-qltk/8364/CMT-6834-kiem-tra-phu-kien-dong-bo-thanh-tay-vin-tat-ca-wc.md) | kiểm tra phụ kiện, đồng bộ thanh tay vịn tất cả WC, không dim lung tung! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6835](../knowledge/comments-qltk/8364/CMT-6835-ve-bon-cau-dung-kich-thuoc.md) | vẽ bồn cầu đúng kích thước! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6836](../knowledge/comments-qltk/8364/CMT-6836-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6837](../knowledge/comments-qltk/8364/CMT-6837-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6694](../knowledge/comments-qltk/8364/CMT-6694-rem-bl-101.md) | rèm BL-101? | tran, rem-tham | DD | 105 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6695](../knowledge/comments-qltk/8364/CMT-6695-binh-chan-kich-thuoc-kiem-tra-chinh-lai-den-tran.md) | binh chẵn kích thước! kiểm tra, chỉnh lại đèn trần. | tran, den-chieu-sang, dieu-hoa | DD | 303 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6696](../knowledge/comments-qltk/8364/CMT-6696-thieu-ghi-chu-ep-105.md) | thiếu ghi chú EP-105? | vat-lieu, ky-hieu-quy-uoc | DD | 303 | CS | KTV | luat-cung | nhap |
+| [CMT-6697](../knowledge/comments-qltk/8364/CMT-6697-kiem-tra-hoan-thien-3-loai-son-cung-cao-do-3-100-m.md) | kiểm tra: hoàn thiện 3 loại sơn cùng cao độ +3.100, mà không có vật liệu ngăn cách hay chia ron? | san, vach | DD | 303 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6698](../knowledge/comments-qltk/8364/CMT-6698-chinh-kich-thuoc-tran-chan-kiem-tra-chinh-lai-bo-t.md) | chỉnh kích thước trẩn chẵn, kiểm tra chỉnh lại bố trí trần! | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6699](../knowledge/comments-qltk/8364/CMT-6699-phai-co-truc-dinh-vi.md) | phải có trục định vị? | dinh-vi | DD | 200 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6700](../knowledge/comments-qltk/8364/CMT-6700-ve-lon-hon-du-doc-truc-dinh-vi.md) | vẽ lớn hơn, đủ đọc trục định vị! | dinh-vi | DD | 200 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6701](../knowledge/comments-qltk/8364/CMT-6701-cho-nao-tren-mb.md) | chỗ nào trên MB? | khac | DD | 200 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6702](../knowledge/comments-qltk/8364/CMT-6702-loi-di-khu-ky-thuat.md) | LỐI ĐI KHU KỸ THUẬT | fur-co-dinh, fur-roi | DD | 200 | LR | KTS | ai-y-do | nhap |
+| [CMT-6703](../knowledge/comments-qltk/8364/CMT-6703-khong-khop-mbht-vach.md) | không khớp MBHT vách! | kich-thuoc | DD | 200 | NT | KTS | ai-giacong | nhap |
+| [CMT-6704](../knowledge/comments-qltk/8364/CMT-6704-loi-di-thang-bo.md) | LỐI ĐI THANG BỘ | fur-co-dinh, fur-roi | DD | 200 | LR | KTS | ai-y-do | nhap |
+| [CMT-6705](../knowledge/comments-qltk/8364/CMT-6705-cham-lai-diem-view.md) | chấm lại điểm view! | khac | DD | 200 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6706](../knowledge/comments-qltk/8364/CMT-6706-ve-toi-het-vach-tl-08-ve-quay-bep-mo-re-j02.md) | vẽ tới hết vách TL-08, vẽ quầy bếp mở RE-J02 | fur-co-dinh, fur-roi | DD | 200 | LR | KTS | ai-y-do | nhap |
+| [CMT-6707](../knowledge/comments-qltk/8364/CMT-6707-kiem-tra-cham-view-tren-mb-layout-ve-lai-cho-dung.md) | kiểm tra chấm view trên MB layout, vẽ lại cho đúng! | khac | DD | 200 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6708](../knowledge/comments-qltk/8364/CMT-6708-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6709](../knowledge/comments-qltk/8364/CMT-6709-ve-lon-hon-du-doc-truc-dinh-vi.md) | vẽ lớn hơn, đủ đọc trục định vị! | dinh-vi | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6710](../knowledge/comments-qltk/8364/CMT-6710-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 201 | CS | KTV | luat-cung | nhap |
+| [CMT-6711](../knowledge/comments-qltk/8364/CMT-6711-ve-lon-hon-du-doc-truc-dinh-vi.md) | vẽ lớn hơn, đủ đọc trục định vị! | dinh-vi | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6712](../knowledge/comments-qltk/8364/CMT-6712-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6713](../knowledge/comments-qltk/8364/CMT-6713-khu-vuc-nay-la-tran-mo.md) | khu vực này là trần mở! | khac | DD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6714](../knowledge/comments-qltk/8364/CMT-6714-khong-khop-mb-hoan-thien-vach.md) | không khớp MB hoàn thiện vách! | kich-thuoc | DD | 202 | NT | KTS | ai-giacong | nhap |
+| [CMT-6715](../knowledge/comments-qltk/8364/CMT-6715-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 202 | CS | KTV | luat-cung | nhap |
+| [CMT-6716](../knowledge/comments-qltk/8364/CMT-6716-loi-di-khu-ky-thuat.md) | LỐI ĐI KHU KỸ THUẬT | fur-co-dinh, fur-roi | DD | 202 | LR | KTS | ai-y-do | nhap |
+| [CMT-6717](../knowledge/comments-qltk/8364/CMT-6717-loi-di-sanh-thang-may.md) | LỐI ĐI SẢNH THANG MÁY | fur-co-dinh, fur-roi | DD | 202 | LR | KTS | ai-y-do | nhap |
+| [CMT-6718](../knowledge/comments-qltk/8364/CMT-6718-ve-noi-het-vach-loi-di.md) | vẽ nối hết vách lối đi! | fur-co-dinh, fur-roi | DD | 202 | LR | KTS | ai-y-do | nhap |
+| [CMT-6719](../knowledge/comments-qltk/8364/CMT-6719-kiem-tra-lai-toan-bo-ten-truc.md) | kiểm tra lại toàn bộ tên trục! | dinh-vi | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6720](../knowledge/comments-qltk/8364/CMT-6720-ve-lon-hon-du-doc-truc-dinh-vi.md) | vẽ lớn hơn, đủ đọc trục định vị! | dinh-vi | DD | 203 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6721](../knowledge/comments-qltk/8364/CMT-6721-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 203 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6722](../knowledge/comments-qltk/8364/CMT-6722-kiem-tra-mbht-vach-co-ep-105.md) | kiểm tra MBHT vách có EP-105? | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6723](../knowledge/comments-qltk/8364/CMT-6723-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 204 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6724](../knowledge/comments-qltk/8364/CMT-6724-loi-di-khu-wc.md) | LỐI ĐI KHU WC | fur-co-dinh, fur-roi | DD | 204 | LR | KTS | ai-y-do | nhap |
+| [CMT-6725](../knowledge/comments-qltk/8364/CMT-6725-dai-qua-ve-khong-du-het-ve-tung-doan-ngat-ngan-vie.md) | dài quá vẽ không đủ hết, vẽ từng đoạn ngắt ngắn view! bỏ đoạn này! | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6726](../knowledge/comments-qltk/8364/CMT-6726-dem-phan-nay-noi-xuong-duoi.md) | đem phần này nối xuống dưới! | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6727](../knowledge/comments-qltk/8364/CMT-6727-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6728](../knowledge/comments-qltk/8364/CMT-6728-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6729](../knowledge/comments-qltk/8364/CMT-6729-ky-hieu-khong-khop.md) | ký hiệu không khớp! | kich-thuoc | DD | 401 | NT | KTS | ai-giacong | nhap |
+| [CMT-6730](../knowledge/comments-qltk/8364/CMT-6730-cung-ma-so-ve-bon-cau-giong-nhau-dung-kich-thuoc.md) | cùng mã số, vẽ bồn cầu giống nhau & đúng kích thước! | fur-co-dinh | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6731](../knowledge/comments-qltk/8364/CMT-6731-thieu-cuon-giay-voi-xit.md) | thiếu cuộn giấy? vòi xịt? | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6732](../knowledge/comments-qltk/8364/CMT-6732-ve-vong-tron-xe-lan-1525.md) | vẽ vòng tròn xe lăn 1525 | wc, fur-co-dinh | DD | 401 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6733](../knowledge/comments-qltk/8364/CMT-6733-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6734](../knowledge/comments-qltk/8364/CMT-6734-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6735](../knowledge/comments-qltk/8364/CMT-6735-ve-vong-tron-xe-lan-1525.md) | vẽ vòng tròn xe lăn 1525 | wc, fur-co-dinh | DD | 402 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6736](../knowledge/comments-qltk/8364/CMT-6736-bon-cau-ket-nuoc-dai-700-ve-lai-cho-dung.md) | bồn cầu + két nước dài >700, vẽ lại cho đúng! | khac | DD | 402 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6737](../knowledge/comments-qltk/8364/CMT-6737-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD | 402 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6738](../knowledge/comments-qltk/8364/CMT-6738-dim-kich-thuoc-tong-cua-vach-wc.md) | dim kích thước tổng của vách WC | kich-thuoc | DD | 402 | CS | KTV | ai-giacong | nhap |
+| [CMT-6739](../knowledge/comments-qltk/8364/CMT-6739-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 403 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6740](../knowledge/comments-qltk/8364/CMT-6740-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 403 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6741](../knowledge/comments-qltk/8364/CMT-6741-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 404 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6742](../knowledge/comments-qltk/8364/CMT-6742-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 404 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6743](../knowledge/comments-qltk/8364/CMT-6743-pheu-san-do-doc-san.md) | phễu sàn? độ dốc sàn? | wc, san | DD | 404 | NT | KTS | ai-giacong | nhap |
+| [CMT-6744](../knowledge/comments-qltk/8364/CMT-6744-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6745](../knowledge/comments-qltk/8364/CMT-6745-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 405 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6746](../knowledge/comments-qltk/8364/CMT-6746-khong-khop-duoi-san.md) | không khớp đuổi sàn! | kich-thuoc | DD | 405 | NT | KTS | ai-giacong | nhap |
+| [CMT-6747](../knowledge/comments-qltk/8364/CMT-6747-khong-khop-mat-dung-a5.md) | không khớp Mặt đứng A5 | kich-thuoc | DD | 405 | NT | KTS | ai-giacong | nhap |
+| [CMT-6748](../knowledge/comments-qltk/8364/CMT-6748-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6749](../knowledge/comments-qltk/8364/CMT-6749-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6750](../knowledge/comments-qltk/8364/CMT-6750-view-nay-khong-co-gi-de-ve-ve-phai-thay-bon-cau-va.md) | view này không có gì để vẽ, vẽ phải thấy bồn cầu và tiểu nam! | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6751](../knowledge/comments-qltk/8364/CMT-6751-doi-view-qua-day.md) | dời view qua đây! | khac | DD | 406 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6752](../knowledge/comments-qltk/8364/CMT-6752-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6753](../knowledge/comments-qltk/8364/CMT-6753-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 407 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6754](../knowledge/comments-qltk/8364/CMT-6754-khong-khop-duoi-san.md) | không khớp đuổi sàn! | kich-thuoc | DD | 407 | NT | KTS | ai-giacong | nhap |
+| [CMT-6755](../knowledge/comments-qltk/8364/CMT-6755-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 408 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6756](../knowledge/comments-qltk/8364/CMT-6756-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 408 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6757](../knowledge/comments-qltk/8364/CMT-6757-khong-khop-mat-dung-a1.md) | không khớp Mặt đứng A1 | kich-thuoc | DD | 408 | NT | KTS | ai-giacong | nhap |
+| [CMT-6758](../knowledge/comments-qltk/8364/CMT-6758-khong-khop-duoi-san.md) | không khớp đuổi sàn! | kich-thuoc | DD | 408 | NT | KTS | ai-giacong | nhap |
+| [CMT-6759](../knowledge/comments-qltk/8364/CMT-6759-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 409 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6760](../knowledge/comments-qltk/8364/CMT-6760-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 409 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6761](../knowledge/comments-qltk/8364/CMT-6761-binh-kich-thuoc-dong-bo-voi-wc-cac-tang.md) | binh kích thước đồng bộ với WC các tầng! | fur-co-dinh | DD | 409 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6762](../knowledge/comments-qltk/8364/CMT-6762-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 410 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6763](../knowledge/comments-qltk/8364/CMT-6763-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 410 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6764](../knowledge/comments-qltk/8364/CMT-6764-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 411 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6765](../knowledge/comments-qltk/8364/CMT-6765-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 411 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6766](../knowledge/comments-qltk/8364/CMT-6766-view-a9-ngang-qua-toilet.md) | View A9 ngang qua toilet! | khac | DD | 411 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6767](../knowledge/comments-qltk/8364/CMT-6767-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 412 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6768](../knowledge/comments-qltk/8364/CMT-6768-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 412 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6769](../knowledge/comments-qltk/8364/CMT-6769-kiem-tra-quy-chuan-wc-cho-nguoi-khuyet-tat.md) | kiểm tra quy chuẩn WC cho người khuyết tật! | wc, fur-co-dinh | DD | 412 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6770](../knowledge/comments-qltk/8364/CMT-6770-khong-hieu-ve-cua-gi.md) | không hiểu vẽ cửa gì? | khac | DD | 412 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6771](../knowledge/comments-qltk/8364/CMT-6771-khong-khop-m-dung-a13.md) | không khớp M đứng A13 | kich-thuoc | DD | 412 | NT | KTS | ai-giacong | nhap |
+| [CMT-6772](../knowledge/comments-qltk/8364/CMT-6772-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 413 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6773](../knowledge/comments-qltk/8364/CMT-6773-tang-3-nha-hang.md) | TẦNG 3 (NHÀ HÀNG) | khac | DD | 413 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6774](../knowledge/comments-qltk/8364/CMT-6774-khong-khop-m-dung-a10.md) | không khớp M đứng A10 | kich-thuoc | DD | 413 | NT | KTS | ai-giacong | nhap |
+| [CMT-6775](../knowledge/comments-qltk/8364/CMT-6775-khong-khop-mb.md) | không khớp MB? | kich-thuoc | DD | 413 | NT | KTS | ai-giacong | nhap |
+| [CMT-6776](../knowledge/comments-qltk/8364/CMT-6776-thanh-cao-nay-gan-o-dau.md) | thanh cao này gắn ở đâu? | khac | DD | 413 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6777](../knowledge/comments-qltk/8364/CMT-6777-200-mat-dung-khu-tien-sanh-hoi-nghi-tang-4.md) | 200 - MẶT ĐỨNG KHU TIỀN SẢNH + HỘI NGHỊ - TẦNG 4 | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6778](../knowledge/comments-qltk/8364/CMT-6778-100-mat-bang-khu-tien-sanh-hoi-nghi-tang-4.md) | 100 - MẶT BẰNG KHU TIỀN SẢNH + HỘI NGHỊ - TẦNG 4 | khac | DD | 112 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6779](../knowledge/comments-qltk/8364/CMT-6779-dong-bo-ten-hang-muc.md) | đồng bộ tên hạng mục! | fur-co-dinh | DD | 112 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6780](../knowledge/comments-qltk/8364/CMT-6780-400-ve-sinh-cong-cong-khu-tien-sanh-hoi-nghi-tang.md) | 400 - VỆ SINH CÔNG CỘNG KHU TIỀN SẢNH + HỘI NGHỊ - TẦNG 4 | khac | DD | 501 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6781](../knowledge/comments-qltk/8364/CMT-6781-tat-vach-ngan-di-dong-hoac-bo-tri-layout-theo-phuo.md) | tắt vách ngăn di động! hoặc bố trí layout theo phương án có VNDĐ | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6782](../knowledge/comments-qltk/8364/CMT-6782-tat-thang-nguoi.md) | tắt thằng người! | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6783](../knowledge/comments-qltk/8364/CMT-6783-trung-ky-hieu-truc-dinh-vi-c.md) | trùng ký hiệu trục định vị C | dinh-vi | DD | 100 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6784](../knowledge/comments-qltk/8364/CMT-6784-khong-thay-chu-nao-tren-mb.md) | không thấy chữ nào trên MB? | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6785](../knowledge/comments-qltk/8364/CMT-6785-khong-khop.md) | không khớp! | kich-thuoc | DD | 400 | NT | KTS | ai-giacong | nhap |
+| [CMT-6786](../knowledge/comments-qltk/8364/CMT-6786-net-gi-chan-o-cua.md) | nét gì chặn ở cửa? | khac | DD | 400 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6787](../knowledge/comments-qltk/8364/CMT-6787-cho-nao-co-chenh-cote-thi-moi-co-net-o-cua.md) | chỗ nào có chênh cote thì mới có nét ở cửa! | san | DD | 400 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6788](../knowledge/comments-qltk/8364/CMT-6788-thieu-ghi-chu-ky-hieu-nay.md) | thiếu ghi chú ký hiệu này! | vat-lieu, ky-hieu-quy-uoc | DD | 400 | CS | KTV | luat-cung | nhap |
+| [CMT-6789](../knowledge/comments-qltk/8364/CMT-6789-id-khong-tac-dong.md) | ID không tác động! | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6790](../knowledge/comments-qltk/8364/CMT-6790-thieu-ghi-chu-ep-108.md) | thiếu ghi chú EP-108? | vat-lieu, ky-hieu-quy-uoc | DD | 400 | CS | KTV | luat-cung | nhap |
+| [CMT-6791](../knowledge/comments-qltk/8364/CMT-6791-ve-luoi-caro-500x500.md) | vẽ lưới caro 500x500 | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6792](../knowledge/comments-qltk/8364/CMT-6792-ngach-cua-rong-hon.md) | ngạch cửa rộng hơn! | san, vach | DD | 400 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6793](../knowledge/comments-qltk/8364/CMT-6793-tat-vndd-hoac-ve-phuong-an-bo-tri-layout-co-vndd.md) | tắt VNDĐ hoặc vẽ phương án bố trí layout có VNDĐ | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6794](../knowledge/comments-qltk/8364/CMT-6794-tat-thang-nguoi.md) | tắt thằng người! | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6795](../knowledge/comments-qltk/8364/CMT-6795-net-gi-day.md) | nét gì đây? | khac | DD | 400 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6796](../knowledge/comments-qltk/8364/CMT-6796-tach-1-bo-ban-tiec-ra-ngoai-de-tag-khong-roi.md) | tách 1 bộ bàn tiệc ra ngoài để tag không rối! | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6797](../knowledge/comments-qltk/8364/CMT-6797-hatch-khu-vuc-khong-trien-khai-nhu-cac-mb-tren.md) | hatch khu vực không triển khai như các MB trên! | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6798](../knowledge/comments-qltk/8364/CMT-6798-hien-thi-thang-may.md) | hiển thị thang máy! | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6799](../knowledge/comments-qltk/8364/CMT-6799-sao-khu-nay-khong-co-den.md) | sao khu này không có đèn? | khac | DD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6800](../knowledge/comments-qltk/8364/CMT-6800-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 105 | CS | KTV | luat-cung | nhap |
+| [CMT-6801](../knowledge/comments-qltk/8364/CMT-6801-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD | 303 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6802](../knowledge/comments-qltk/8364/CMT-6802-co-khe-rem-tren-tran-khong.md) | có khe rèm trên trần không? | tran, rem-tham | DD | 303 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6803](../knowledge/comments-qltk/8364/CMT-6803-tat-vndd-ve-ray-truot.md) | tắt VNDĐ, vẽ ray trượt! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6804](../knowledge/comments-qltk/8364/CMT-6804-hatch-toi-vung-khong-trien-khai.md) | hatch tối vùng không triển khai! | khac | DD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6805](../knowledge/comments-qltk/8364/CMT-6805-chinh-chan-so-va-deu-hon.md) | chỉnh chẵn số và đều hơn! | kich-thuoc | DD | 303 | CS | KTV | ai-giacong | nhap |
+| [CMT-6806](../knowledge/comments-qltk/8364/CMT-6806-hatch-toi-vung-khong-trien-khai.md) | hatch tối vùng không triển khai! | khac | DD | 107 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6807](../knowledge/comments-qltk/8364/CMT-6807-chinh-sau-khi-chinh-tran-tong.md) | chỉnh sau khi chỉnh trần tổng! | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6808](../knowledge/comments-qltk/8364/CMT-6808-hatch-toi-vung-khong-trien-khai.md) | hatch tối vùng không triển khai! | khac | DD | 108 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6809](../knowledge/comments-qltk/8364/CMT-6809-hatch-toi-vung-khong-trien-khai.md) | hatch tối vùng không triển khai! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6810](../knowledge/comments-qltk/8364/CMT-6810-hien-thi-thang-may.md) | hiển thị thang máy! | khac | DD | 109 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6811](../knowledge/comments-qltk/8364/CMT-6811-kiem-tra-nap-ky-thuat-lien-nhau.md) | kiểm tra nắp kỹ thuật liền nhau? | khac | DD | 110 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6812](../knowledge/comments-qltk/8364/CMT-6812-2-ben-cua-op-giong-nhau.md) | 2 bên cửa ốp giống nhau? | fur-co-dinh | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6813](../knowledge/comments-qltk/8364/CMT-6813-kich-thuoc-khong-khop-mb.md) | kích thước không khớp MB! | kich-thuoc | DD | 201 | NT | KTS | ai-giacong | nhap |
+| [CMT-6814](../knowledge/comments-qltk/8364/CMT-6814-chia-lai-theo-tung-module-co-giong-nhau-de-op-vai.md) | chia lại theo từng module có giống nhau để ốp vải theo panel chứ không vẽ lung tung! | khac | DD | 201 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6815](../knowledge/comments-qltk/8364/CMT-6815-dau-phia-san-khau-co-rem-nhung-khong.md) | đầu phía sân khấu có rèm nhung không? | cau-thang | DD | 201 | NT | KTS | ai-giacong | nhap |
+| [CMT-6816](../knowledge/comments-qltk/8364/CMT-6816-chia-lai-kich-thuoc-vach-op-vai-theo-module.md) | chia lại kích thước vách ốp vải theo module! | fur-co-dinh | DD | 202 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6817](../knowledge/comments-qltk/8364/CMT-6817-chia-lai-kich-thuoc-vach-op-vai-theo-module.md) | chia lại kích thước vách ốp vải theo module! | fur-co-dinh | DD | 203 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6818](../knowledge/comments-qltk/8364/CMT-6818-vach-kinh-kien-truc.md) | VÁCH KÍNH KIẾN TRÚC | hien-trang | DD | 203 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6819](../knowledge/comments-qltk/8364/CMT-6819-kich-thuoc-phai-khop-mb-vach.md) | kích thước phải khớp MB vách! | kich-thuoc | DD | 203 | NT | KTS | ai-giacong | nhap |
+| [CMT-6820](../knowledge/comments-qltk/8364/CMT-6820-cua-wc-nguoi-khuyet-tat.md) | cửa WC người khuyết tật! | wc, fur-co-dinh | DD | 204 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6821](../knowledge/comments-qltk/8364/CMT-6821-kiem-tra-kich-thuoc-tren-mb.md) | kiểm tra kích thước trên MB! | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6822](../knowledge/comments-qltk/8364/CMT-6822-bo-sung-tren-mbht-vach.md) | bổ sung trên MBHT vách! | khac | DD | 204 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6823](../knowledge/comments-qltk/8364/CMT-6823-chieu-cao-cua-khong-khop-voi-m-dung-a1.md) | chiều cao cửa không khớp với M đứng A1 | kich-thuoc | DD | 205 | NT | KTS | ai-giacong | nhap |
+| [CMT-6824](../knowledge/comments-qltk/8364/CMT-6824-chinh-diem-view-de-thay-2-ben-loi-di.md) | chỉnh điểm view để thấy 2 bên lối đi! | fur-co-dinh, fur-roi | DD | 205 | LR | KTS | ai-y-do | nhap |
+| [CMT-6825](../knowledge/comments-qltk/8364/CMT-6825-loi-di.md) | LỐI ĐI | fur-co-dinh, fur-roi | DD | 205 | LR | KTS | ai-y-do | nhap |
+| [CMT-6826](../knowledge/comments-qltk/8364/CMT-6826-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD | 205 | CS | KTV | luat-cung | nhap |
+| [CMT-6827](../knowledge/comments-qltk/8364/CMT-6827-chia-ron-doc-cho-da.md) | chia ron dọc cho đá! | san, vach | DD | 205 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6828](../knowledge/comments-qltk/8364/CMT-6828-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6829](../knowledge/comments-qltk/8364/CMT-6829-tang-4-tien-sanh-hoi-nghi.md) | TẦNG 4 (TIỀN SẢNH+HỘI NGHỊ) | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6830](../knowledge/comments-qltk/8364/CMT-6830-chenh-cote-o-dau.md) | chênh cote ở đâu? | san | DD | 400 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6831](../knowledge/comments-qltk/8364/CMT-6831-thieu-cuon-giay.md) | thiếu cuộn giấy? | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6832](../knowledge/comments-qltk/8364/CMT-6832-kiem-tra-quy-chuan-wc-nguoi-khuyet-tat.md) | kiểm tra quy chuẩn WC người khuyết tật! | wc, fur-co-dinh | DD | 400 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6833](../knowledge/comments-qltk/8364/CMT-6833-dim-kich-thuoc-tong-tren-cac-mb-truc-dinh-vi.md) | dim kích thước tổng trên các MB & trục định vị! | kich-thuoc | DD | 400 | CS | KTV | ai-giacong | nhap |
+| [CMT-6834](../knowledge/comments-qltk/8364/CMT-6834-kiem-tra-phu-kien-dong-bo-thanh-tay-vin-tat-ca-wc.md) | kiểm tra phụ kiện, đồng bộ thanh tay vịn tất cả WC, không dim lung tung! | kich-thuoc | DD | 400 | CS | KTV | ai-giacong | nhap |
+| [CMT-6835](../knowledge/comments-qltk/8364/CMT-6835-ve-bon-cau-dung-kich-thuoc.md) | vẽ bồn cầu đúng kích thước! | khac | DD | 400 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6836](../knowledge/comments-qltk/8364/CMT-6836-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 400 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6837](../knowledge/comments-qltk/8364/CMT-6837-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD | 400 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-6838](../knowledge/comments-qltk/8364/CMT-6838-tang-4-tien-sanh-hoi-nghi.md) | TẦNG 4 (TIỀN SẢNH+HỘI NGHỊ) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6839](../knowledge/comments-qltk/8364/CMT-6839-kiem-tra-vi-tri-thanh-tay-vin-voi-mb-ve-lai-cho-du.md) | kiểm tra vị trí: thanh tay vịn với MB, vẽ lại cho đúng! | cau-thang | DD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-6840](../knowledge/comments-qltk/8364/CMT-6840-ve-nhu-nay-la-co-2-bo-thanh-l-o-goc-phong-co-2-tha.md) | vẽ như này là có 2 bộ thanh L, ở góc phòng có 2 thanh đứng! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -5818,12 +5818,12 @@ Tổng: **7035** bản ghi.
 | [CMT-6842](../knowledge/comments-qltk/8364/CMT-6842-duoi-khong-khop-san.md) | đuổi không khớp sàn! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-6843](../knowledge/comments-qltk/8364/CMT-6843-cua-ho-nhieu-vay.md) | cửa hở nhiều vậy? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-6844](../knowledge/comments-qltk/8364/CMT-6844-cua-nay-phai-dung-chuan-cho-xe-lan.md) | cửa này phải đúng chuẩn cho xe lăn! | wc, fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6845](../knowledge/comments-qltk/8364/CMT-6845-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6846](../knowledge/comments-qltk/8364/CMT-6846-tang-4-tien-sanh-hoi-nghi.md) | TẦNG 4 (TIỀN SẢNH+HỘI NGHỊ) | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6847](../knowledge/comments-qltk/8364/CMT-6847-truc-dinh-vi-kich-thuoc-tong.md) | trục định vị? kích thước tổng? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6848](../knowledge/comments-qltk/8364/CMT-6848-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-6849](../knowledge/comments-qltk/8364/CMT-6849-dim-kich-thuoc-tong.md) | dim kích thước tổng? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-6850](../knowledge/comments-qltk/8364/CMT-6850-cua-mo-khong-khop-m-dung-a4.md) | cửa mờ không khớp M đứng A4! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-6845](../knowledge/comments-qltk/8364/CMT-6845-ve-sinh-cong-cong.md) | VỆ SINH CÔNG CỘNG | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6846](../knowledge/comments-qltk/8364/CMT-6846-tang-4-tien-sanh-hoi-nghi.md) | TẦNG 4 (TIỀN SẢNH+HỘI NGHỊ) | khac | DD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6847](../knowledge/comments-qltk/8364/CMT-6847-truc-dinh-vi-kich-thuoc-tong.md) | trục định vị? kích thước tổng? | kich-thuoc | DD | 401 | CS | KTV | ai-giacong | nhap |
+| [CMT-6848](../knowledge/comments-qltk/8364/CMT-6848-truc-dinh-vi.md) | trục định vị? | dinh-vi | DD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-6849](../knowledge/comments-qltk/8364/CMT-6849-dim-kich-thuoc-tong.md) | dim kích thước tổng? | kich-thuoc | DD | 401 | CS | KTV | ai-giacong | nhap |
+| [CMT-6850](../knowledge/comments-qltk/8364/CMT-6850-cua-mo-khong-khop-m-dung-a4.md) | cửa mờ không khớp M đứng A4! | kich-thuoc | DD | 401 | NT | KTS | ai-giacong | nhap |
 | [CMT-6851](../knowledge/comments-qltk/8364/CMT-6851-muon-ve-gi-xung-quanh-pheu-thu-san.md) | muốn vẽ gì xung quanh phễu thu sàn? | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-6852](../knowledge/comments-qltk/8364/CMT-6852-truc-dinh-vi-kich-thuoc-tong.md) | trục định vị? kích thước tổng? | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
 | [CMT-6853](../knowledge/comments-qltk/8364/CMT-6853-duoi-doc-trung-ron-gach-voi-ben-ngoai.md) | đuổi dọc trùng ron gạch với bên ngoài! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
@@ -6062,259 +6062,259 @@ Tổng: **7035** bản ghi.
 | [CMT-4412](../knowledge/comments-qltk/8379/CMT-4412-giam-nghieng-nem-ngoi.md) | giảm nghiêng nệm ngồi! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-4413](../knowledge/comments-qltk/8379/CMT-4413-khong-khop-kich-thuoc.md) | không khớp kích thước? | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-4414](../knowledge/comments-qltk/8379/CMT-4414-cuong-luc-day-8mm.md) | CƯỜNG LỰC DÀY 8mm | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0145](../knowledge/comments-qltk/8395/CMT-0145-cua-kien-truc.md) | cửa kiến trúc? | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0146](../knowledge/comments-qltk/8395/CMT-0146-cua-kien-truc.md) | cửa kiến trúc? | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0147](../knowledge/comments-qltk/8395/CMT-0147-cua-kien-truc.md) | cửa kiến trúc? | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0148](../knowledge/comments-qltk/8395/CMT-0148-hatch-ky-hieusoc-cheo-va-ghi-chu-tuong-bao-kien-tr.md) | hatch ký hiệusọc chéo và ghi chú TƯỜNG BAO KIẾN TRÚC! | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0149](../knowledge/comments-qltk/8395/CMT-0149-ky-hieu-d-00-cho-cua-kien-truc.md) | ký hiệu D-00 cho cửa kiến trúc! | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0150](../knowledge/comments-qltk/8395/CMT-0150-truy-cote-goc-0-000-lay-o-dau.md) | truy cote gốc +-0.000 lấy ở đâu? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0151](../knowledge/comments-qltk/8395/CMT-0151-cua-ra-ban-cong-co-ngach-da-khong.md) | cửa ra ban công có ngạch đá không? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0152](../knowledge/comments-qltk/8395/CMT-0152-hatch-ky-hieu-soc-cheo-va-ghi-chu-tuong-bao-kien-t.md) | hatch ký hiệu sọc chéo và ghi chú TƯỜNG BAO KIẾN TRÚC! | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0153](../knowledge/comments-qltk/8395/CMT-0153-cua-kien-truc.md) | cửa kiến trúc | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0154](../knowledge/comments-qltk/8395/CMT-0154-cua-kien-truc.md) | cửa kiến trúc | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0155](../knowledge/comments-qltk/8395/CMT-0155-cua-kien-truc.md) | cửa kiến trúc | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0156](../knowledge/comments-qltk/8395/CMT-0156-ky-hieu-d-00-cho-cua-kien-truc.md) | ký hiệu D-00 cho cửa kiến trúc! | cua, vach | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0157](../knowledge/comments-qltk/8395/CMT-0157-1-net-chenh-cote-voi-ben-ngoai.md) | 1 nét chênh cote với bên ngoài! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0158](../knowledge/comments-qltk/8395/CMT-0158-truy-cote-0-000-o-dau.md) | truy cote +-0.000 ở đâu? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0159](../knowledge/comments-qltk/8395/CMT-0159-cua-ra-ban-cong-co-ngach-da-khong.md) | cửa ra ban công có ngạch đá không? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0160](../knowledge/comments-qltk/8395/CMT-0160-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0161](../knowledge/comments-qltk/8395/CMT-0161-net-gi-a.md) | nét gì á? | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0145](../knowledge/comments-qltk/8395/CMT-0145-cua-kien-truc.md) | cửa kiến trúc? | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-0146](../knowledge/comments-qltk/8395/CMT-0146-cua-kien-truc.md) | cửa kiến trúc? | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-0147](../knowledge/comments-qltk/8395/CMT-0147-cua-kien-truc.md) | cửa kiến trúc? | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-0148](../knowledge/comments-qltk/8395/CMT-0148-hatch-ky-hieusoc-cheo-va-ghi-chu-tuong-bao-kien-tr.md) | hatch ký hiệusọc chéo và ghi chú TƯỜNG BAO KIẾN TRÚC! | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-0149](../knowledge/comments-qltk/8395/CMT-0149-ky-hieu-d-00-cho-cua-kien-truc.md) | ký hiệu D-00 cho cửa kiến trúc! | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-0150](../knowledge/comments-qltk/8395/CMT-0150-truy-cote-goc-0-000-lay-o-dau.md) | truy cote gốc +-0.000 lấy ở đâu? | san | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0151](../knowledge/comments-qltk/8395/CMT-0151-cua-ra-ban-cong-co-ngach-da-khong.md) | cửa ra ban công có ngạch đá không? | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0152](../knowledge/comments-qltk/8395/CMT-0152-hatch-ky-hieu-soc-cheo-va-ghi-chu-tuong-bao-kien-t.md) | hatch ký hiệu sọc chéo và ghi chú TƯỜNG BAO KIẾN TRÚC! | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-0153](../knowledge/comments-qltk/8395/CMT-0153-cua-kien-truc.md) | cửa kiến trúc | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-0154](../knowledge/comments-qltk/8395/CMT-0154-cua-kien-truc.md) | cửa kiến trúc | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-0155](../knowledge/comments-qltk/8395/CMT-0155-cua-kien-truc.md) | cửa kiến trúc | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-0156](../knowledge/comments-qltk/8395/CMT-0156-ky-hieu-d-00-cho-cua-kien-truc.md) | ký hiệu D-00 cho cửa kiến trúc! | cua, vach | DD | 102 | CS | KTV | luat-cung | nhap |
+| [CMT-0157](../knowledge/comments-qltk/8395/CMT-0157-1-net-chenh-cote-voi-ben-ngoai.md) | 1 nét chênh cote với bên ngoài! | san | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0158](../knowledge/comments-qltk/8395/CMT-0158-truy-cote-0-000-o-dau.md) | truy cote +-0.000 ở đâu? | san | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0159](../knowledge/comments-qltk/8395/CMT-0159-cua-ra-ban-cong-co-ngach-da-khong.md) | cửa ra ban công có ngạch đá không? | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0160](../knowledge/comments-qltk/8395/CMT-0160-1-net-chenh-cote.md) | 1 nét chênh cote! | san | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0161](../knowledge/comments-qltk/8395/CMT-0161-net-gi-a.md) | nét gì á? | khac | DD | 106 | KN | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0501](../knowledge/comments-qltk/8395/CMT-0501-dong-bo-cach-ghi-ten-da-ten-hang-muc.md) | đồng bộ cách ghi tên DA & tên hạng mục | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-0502](../knowledge/comments-qltk/8395/CMT-0502-hinh-nay-la-thap-nao-con-2-thap-kia-dau.md) | hình này là tháp nào? còn 2 tháp kia đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0503](../knowledge/comments-qltk/8395/CMT-0503-phai-co-du-mbdv-cua-3-thap-a-b-c.md) | phải có đủ MBĐV của 3 tháp A, B, C! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0504](../knowledge/comments-qltk/8395/CMT-0504-kiem-tra-pheu-san-co-can-dam-be-tong-khong.md) | kiểm tra: phễu sàn có cấn dầm bê tông không? | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0505](../knowledge/comments-qltk/8395/CMT-0505-tat-fur-tat-rem.md) | tắt fur, tắt rèm! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0506](../knowledge/comments-qltk/8395/CMT-0506-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0507](../knowledge/comments-qltk/8395/CMT-0507-kiem-tra-co-thay-dam-bt-khong.md) | kiểm tra có thấy dầm BT không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0508](../knowledge/comments-qltk/8395/CMT-0508-kiem-tra-vi-tri-vien-duoi-voi-mb.md) | kiểm tra vị trí viên đuổi với MB? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0509](../knowledge/comments-qltk/8395/CMT-0509-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0510](../knowledge/comments-qltk/8395/CMT-0510-chuan-treo-khan-1200-1400.md) | chuẩn treo khăn 1200~1400 | fur-co-dinh, wc | DD |  | CS | KTS | ai-giacong | nhap |
+| [CMT-0502](../knowledge/comments-qltk/8395/CMT-0502-hinh-nay-la-thap-nao-con-2-thap-kia-dau.md) | hình này là tháp nào? còn 2 tháp kia đâu? | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0503](../knowledge/comments-qltk/8395/CMT-0503-phai-co-du-mbdv-cua-3-thap-a-b-c.md) | phải có đủ MBĐV của 3 tháp A, B, C! | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0504](../knowledge/comments-qltk/8395/CMT-0504-kiem-tra-pheu-san-co-can-dam-be-tong-khong.md) | kiểm tra: phễu sàn có cấn dầm bê tông không? | wc, san | DD | 104 | NT | KTS | ai-giacong | nhap |
+| [CMT-0505](../knowledge/comments-qltk/8395/CMT-0505-tat-fur-tat-rem.md) | tắt fur, tắt rèm! | dinh-vi, tran | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0506](../knowledge/comments-qltk/8395/CMT-0506-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0507](../knowledge/comments-qltk/8395/CMT-0507-kiem-tra-co-thay-dam-bt-khong.md) | kiểm tra có thấy dầm BT không? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0508](../knowledge/comments-qltk/8395/CMT-0508-kiem-tra-vi-tri-vien-duoi-voi-mb.md) | kiểm tra vị trí viên đuổi với MB? | san, vach | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0509](../knowledge/comments-qltk/8395/CMT-0509-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0510](../knowledge/comments-qltk/8395/CMT-0510-chuan-treo-khan-1200-1400.md) | chuẩn treo khăn 1200~1400 | fur-co-dinh, wc | DD | 202 | CS | KTS | ai-giacong | nhap |
 | [CMT-0511](../knowledge/comments-qltk/8395/CMT-0511-dong-bo-cach-ghi-ten-da-ten-hang-muc.md) | đồng bộ cách ghi tên DA & tên hạng mục | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-0512](../knowledge/comments-qltk/8395/CMT-0512-hinh-nay-la-thap-nao-con-2-thap-kia-dau.md) | hình này là tháp nào? còn 2 tháp kia đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0513](../knowledge/comments-qltk/8395/CMT-0513-phai-co-du-mbdv-cua-3-thap-a-b-c.md) | phải có đủ MBĐV của 3 tháp A, B, C! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0514](../knowledge/comments-qltk/8395/CMT-0514-vi-co-ca-vach-kinh.md) | vì có cả vách kính | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0515](../knowledge/comments-qltk/8395/CMT-0515-tat-net-dam.md) | tắt nét dầm! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0516](../knowledge/comments-qltk/8395/CMT-0516-ve-canh-cua-mo-ra-de-biet-vl-hoan-thien-ngach-cua.md) | vẽ cánh cửa mở ra để biết vl hoàn thiện ngạch cửa (nếu có) | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0517](../knowledge/comments-qltk/8395/CMT-0517-doi-duoi-san-nho-kiem-tra-op-gach-chi-tiet-wc.md) | dời đuổi sàn, nhớ kiểm tra ốp gạch Chi tiết WC! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0518](../knowledge/comments-qltk/8395/CMT-0518-kiem-tra-pheu-san-co-can-dam-be-tong-khong.md) | kiểm tra: phễu sàn có cấn dầm bê tông không? | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0519](../knowledge/comments-qltk/8395/CMT-0519-tat-net-dam.md) | tắt nét dầm! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0520](../knowledge/comments-qltk/8395/CMT-0520-thuoc-fur-chi-ve-net-dut.md) | thuộc fur, chỉ vẽ nét đứt! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0521](../knowledge/comments-qltk/8395/CMT-0521-phong-ngu-co-dam-di-qua-co-dong-tran-khong.md) | phòng ngủ có dầm đi qua! có đóng trần không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0522](../knowledge/comments-qltk/8395/CMT-0522-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0523](../knowledge/comments-qltk/8395/CMT-0523-thay-net-dam-bt.md) | thấy nét dầm BT? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0524](../knowledge/comments-qltk/8395/CMT-0524-co-rem.md) | có rèm? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0525](../knowledge/comments-qltk/8395/CMT-0525-phong-ngu-co-dam-di-qua-co-dong-tran-khong.md) | phòng ngủ có dầm đi qua! có đóng trần không? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0526](../knowledge/comments-qltk/8395/CMT-0526-hat-vien-duoi-day-them.md) | hat viên đuổi dày thêm! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0527](../knowledge/comments-qltk/8395/CMT-0527-kiem-tra-vi-tri-vien-duoi-voi-mb.md) | kiểm tra vị trí viên đuổi với MB? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0528](../knowledge/comments-qltk/8395/CMT-0528-guong-treo-cao-qua-san-den-tim-guong-1500.md) | gương treo cao quá! sàn đến tim gương~1500 | fur-co-dinh, wc | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0529](../knowledge/comments-qltk/8395/CMT-0529-thanh-treo-khan-cao-qua.md) | thanh treo khăn cao quá! | fur-co-dinh, wc | DD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0530](../knowledge/comments-qltk/8395/CMT-0530-hat-vien-duoi-day-them.md) | hat viên đuổi dày thêm! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0512](../knowledge/comments-qltk/8395/CMT-0512-hinh-nay-la-thap-nao-con-2-thap-kia-dau.md) | hình này là tháp nào? còn 2 tháp kia đâu? | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0513](../knowledge/comments-qltk/8395/CMT-0513-phai-co-du-mbdv-cua-3-thap-a-b-c.md) | phải có đủ MBĐV của 3 tháp A, B, C! | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0514](../knowledge/comments-qltk/8395/CMT-0514-vi-co-ca-vach-kinh.md) | vì có cả vách kính | khac | DD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0515](../knowledge/comments-qltk/8395/CMT-0515-tat-net-dam.md) | tắt nét dầm! | dinh-vi, tran | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0516](../knowledge/comments-qltk/8395/CMT-0516-ve-canh-cua-mo-ra-de-biet-vl-hoan-thien-ngach-cua.md) | vẽ cánh cửa mở ra để biết vl hoàn thiện ngạch cửa (nếu có) | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0517](../knowledge/comments-qltk/8395/CMT-0517-doi-duoi-san-nho-kiem-tra-op-gach-chi-tiet-wc.md) | dời đuổi sàn, nhớ kiểm tra ốp gạch Chi tiết WC! | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0518](../knowledge/comments-qltk/8395/CMT-0518-kiem-tra-pheu-san-co-can-dam-be-tong-khong.md) | kiểm tra: phễu sàn có cấn dầm bê tông không? | wc, san | DD | 104 | NT | KTS | ai-giacong | nhap |
+| [CMT-0519](../knowledge/comments-qltk/8395/CMT-0519-tat-net-dam.md) | tắt nét dầm! | dinh-vi, tran | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0520](../knowledge/comments-qltk/8395/CMT-0520-thuoc-fur-chi-ve-net-dut.md) | thuộc fur, chỉ vẽ nét đứt! | khac | DD | 105 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0521](../knowledge/comments-qltk/8395/CMT-0521-phong-ngu-co-dam-di-qua-co-dong-tran-khong.md) | phòng ngủ có dầm đi qua! có đóng trần không? | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0522](../knowledge/comments-qltk/8395/CMT-0522-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0523](../knowledge/comments-qltk/8395/CMT-0523-thay-net-dam-bt.md) | thấy nét dầm BT? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0524](../knowledge/comments-qltk/8395/CMT-0524-co-rem.md) | có rèm? | tran, rem-tham | DD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0525](../knowledge/comments-qltk/8395/CMT-0525-phong-ngu-co-dam-di-qua-co-dong-tran-khong.md) | phòng ngủ có dầm đi qua! có đóng trần không? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0526](../knowledge/comments-qltk/8395/CMT-0526-hat-vien-duoi-day-them.md) | hat viên đuổi dày thêm! | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0527](../knowledge/comments-qltk/8395/CMT-0527-kiem-tra-vi-tri-vien-duoi-voi-mb.md) | kiểm tra vị trí viên đuổi với MB? | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0528](../knowledge/comments-qltk/8395/CMT-0528-guong-treo-cao-qua-san-den-tim-guong-1500.md) | gương treo cao quá! sàn đến tim gương~1500 | fur-co-dinh, wc | DD | 202 | CS | KTS | ai-giacong | nhap |
+| [CMT-0529](../knowledge/comments-qltk/8395/CMT-0529-thanh-treo-khan-cao-qua.md) | thanh treo khăn cao quá! | fur-co-dinh, wc | DD | 202 | CS | KTS | ai-giacong | nhap |
+| [CMT-0530](../knowledge/comments-qltk/8395/CMT-0530-hat-vien-duoi-day-them.md) | hat viên đuổi dày thêm! | san, vach | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0531](../knowledge/comments-qltk/8395/CMT-0531-dong-bo-cach-ghi-ten-da-ten-hang-muc.md) | đồng bộ cách ghi tên DA & tên hạng mục | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-0532](../knowledge/comments-qltk/8395/CMT-0532-hinh-nay-la-thap-nao-con-2-thap-kia-dau.md) | hình này là tháp nào? còn 2 tháp kia đâu? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0533](../knowledge/comments-qltk/8395/CMT-0533-phai-co-du-mbdv-cua-3-thap-a-b-c.md) | phải có đủ MBĐV của 3 tháp A, B, C! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0534](../knowledge/comments-qltk/8395/CMT-0534-kiem-tra-pheu-san-co-can-dam-be-tong-khong.md) | kiểm tra: phễu sàn có cấn dầm bê tông không? | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0535](../knowledge/comments-qltk/8395/CMT-0535-xu-ly-ngach-cua.md) | xử lý ngạch cửa? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0536](../knowledge/comments-qltk/8395/CMT-0536-xu-ly-ngach-cua.md) | xử lý ngạch cửa? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0537](../knowledge/comments-qltk/8395/CMT-0537-gach-lat-cung-1-phuong.md) | gạch lát cùng 1 phương! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0538](../knowledge/comments-qltk/8395/CMT-0538-cap-nhat-dam-bt-cac-vi-tri-tran-c0.md) | cập nhật dầm BT, các vị trí trần C0 | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0539](../knowledge/comments-qltk/8395/CMT-0539-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0540](../knowledge/comments-qltk/8395/CMT-0540-thay-dam-be-tong.md) | thấy dầm bê tông? | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0541](../knowledge/comments-qltk/8395/CMT-0541-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0542](../knowledge/comments-qltk/8395/CMT-0542-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0543](../knowledge/comments-qltk/8395/CMT-0543-kiem-tra-vi-tri-vien-duoi-voi-mb.md) | kiểm tra vị trí viên đuổi với MB? | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0544](../knowledge/comments-qltk/8395/CMT-0544-sai-ky-hieu-view.md) | sai ký hiệu view! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0545](../knowledge/comments-qltk/8395/CMT-0545-neu-quay-lai-so-1-thi-them-chu-wc.md) | nếu quay lại số 1 thì thêm chữ WC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0546](../knowledge/comments-qltk/8395/CMT-0546-treo-khan-thap-xuong-chuan-treo-khan-1200-1400.md) | treo khăn thấp xuống chuẩn treo khăn 1200~1400 | fur-co-dinh, wc | DD |  | CS | KTS | ai-giacong | nhap |
+| [CMT-0532](../knowledge/comments-qltk/8395/CMT-0532-hinh-nay-la-thap-nao-con-2-thap-kia-dau.md) | hình này là tháp nào? còn 2 tháp kia đâu? | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0533](../knowledge/comments-qltk/8395/CMT-0533-phai-co-du-mbdv-cua-3-thap-a-b-c.md) | phải có đủ MBĐV của 3 tháp A, B, C! | khac | DD | 100 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0534](../knowledge/comments-qltk/8395/CMT-0534-kiem-tra-pheu-san-co-can-dam-be-tong-khong.md) | kiểm tra: phễu sàn có cấn dầm bê tông không? | wc, san | DD | 104 | NT | KTS | ai-giacong | nhap |
+| [CMT-0535](../knowledge/comments-qltk/8395/CMT-0535-xu-ly-ngach-cua.md) | xử lý ngạch cửa? | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0536](../knowledge/comments-qltk/8395/CMT-0536-xu-ly-ngach-cua.md) | xử lý ngạch cửa? | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0537](../knowledge/comments-qltk/8395/CMT-0537-gach-lat-cung-1-phuong.md) | gạch lát cùng 1 phương! | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0538](../knowledge/comments-qltk/8395/CMT-0538-cap-nhat-dam-bt-cac-vi-tri-tran-c0.md) | cập nhật dầm BT, các vị trí trần C0 | khac | DD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0539](../knowledge/comments-qltk/8395/CMT-0539-tat-rem.md) | tắt rèm! | dinh-vi, tran | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0540](../knowledge/comments-qltk/8395/CMT-0540-thay-dam-be-tong.md) | thấy dầm bê tông? | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0541](../knowledge/comments-qltk/8395/CMT-0541-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0542](../knowledge/comments-qltk/8395/CMT-0542-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD | 202 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0543](../knowledge/comments-qltk/8395/CMT-0543-kiem-tra-vi-tri-vien-duoi-voi-mb.md) | kiểm tra vị trí viên đuổi với MB? | san, vach | DD | 203 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0544](../knowledge/comments-qltk/8395/CMT-0544-sai-ky-hieu-view.md) | sai ký hiệu view! | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0545](../knowledge/comments-qltk/8395/CMT-0545-neu-quay-lai-so-1-thi-them-chu-wc.md) | nếu quay lại số 1 thì thêm chữ WC | khac | DD | 203 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0546](../knowledge/comments-qltk/8395/CMT-0546-treo-khan-thap-xuong-chuan-treo-khan-1200-1400.md) | treo khăn thấp xuống chuẩn treo khăn 1200~1400 | fur-co-dinh, wc | DD | 203 | CS | KTS | ai-giacong | nhap |
 | [CMT-0907](../knowledge/comments-qltk/8395/CMT-0907-chinh-loi-word-khoang-trang-truoc-sau-dau.md) | chỉnh lỗi word khoảng trắng trước & sau dấu - | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-0908](../knowledge/comments-qltk/8395/CMT-0908-loi-word.md) | Lỗi word | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-0909](../knowledge/comments-qltk/8395/CMT-0909-thu-gon-pham-vi-thap-d.md) | thu gọn phạm vi tháp D | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0910](../knowledge/comments-qltk/8395/CMT-0910-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0911](../knowledge/comments-qltk/8395/CMT-0911-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0912](../knowledge/comments-qltk/8395/CMT-0912-rut-lai-pham-vi-gon-hon.md) | rút lại phạm vi gọn hơn! | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0913](../knowledge/comments-qltk/8395/CMT-0913-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0914](../knowledge/comments-qltk/8395/CMT-0914-kien-truc-hoan-thien.md) | KIẾN TRÚC HOÀN THIỆN | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0915](../knowledge/comments-qltk/8395/CMT-0915-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0916](../knowledge/comments-qltk/8395/CMT-0916-duoi-vien-nay-de-phia-cua-dep.md) | đuổi viên này để phía cửa đẹp! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0917](../knowledge/comments-qltk/8395/CMT-0917-duoi-o-day-khong-bi-diem-xau-de-op-vach.md) | đuổi ở đây không bị điểm xấu, dễ ốp vách! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0918](../knowledge/comments-qltk/8395/CMT-0918-doc-nay-la-tam-nuoc-tran-ra-ngoai.md) | dốc này là tắm nước tràn ra ngoài! | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0919](../knowledge/comments-qltk/8395/CMT-0919-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0920](../knowledge/comments-qltk/8395/CMT-0920-dem-dim-vo-trong-chuyen-tag-ra-ngoai-hoac-khong-di.md) | đem dim vô trong, chuyển tag ra ngoài! hoặc không dim, nếu có dự định triển khai WC! | kich-thuoc | DD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-0921](../knowledge/comments-qltk/8395/CMT-0921-2-tu-nay-nen-ve-kich-thuoc-bang-nhau-mac-du-khong.md) | 2 tủ này nên vẽ kích thước bằng nhau, mặc dù không triển khai nhưng vẽ rõ ý đồ! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0922](../knowledge/comments-qltk/8395/CMT-0922-nen-ve-2-giuong-giong-nhau.md) | nên vẽ 2 giường giống nhau! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0923](../knowledge/comments-qltk/8395/CMT-0923-chinh-may-giat-nhich-vo-cach-tuong-100.md) | chỉnh máy giặt nhích vô, cách tường 100! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0924](../knowledge/comments-qltk/8395/CMT-0924-hoi-lai-concept-bo-tri-2-tu-lanh-a.md) | hỏi lại Concept: bố trí 2 tủ lạnh à? | khac | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0925](../knowledge/comments-qltk/8395/CMT-0925-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0926](../knowledge/comments-qltk/8395/CMT-0926-neu-co-mb-tran-tong-co-mep-thi-tat-fur-o-mb-nay.md) | nếu có MB trần tổng (có MEP) thì tắt fur ở MB này! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0927](../knowledge/comments-qltk/8395/CMT-0927-net-mo-hoac-tat.md) | nét mờ hoặc tắt! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0908](../knowledge/comments-qltk/8395/CMT-0908-loi-word.md) | Lỗi word | khung-ten, bia-danh-muc | DD | 201 | CS | Chủ trì | luat-cung | nhap |
+| [CMT-0909](../knowledge/comments-qltk/8395/CMT-0909-thu-gon-pham-vi-thap-d.md) | thu gọn phạm vi tháp D | dinh-vi, hien-trang | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0910](../knowledge/comments-qltk/8395/CMT-0910-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0911](../knowledge/comments-qltk/8395/CMT-0911-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0912](../knowledge/comments-qltk/8395/CMT-0912-rut-lai-pham-vi-gon-hon.md) | rút lại phạm vi gọn hơn! | dinh-vi, hien-trang | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0913](../knowledge/comments-qltk/8395/CMT-0913-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0914](../knowledge/comments-qltk/8395/CMT-0914-kien-truc-hoan-thien.md) | KIẾN TRÚC HOÀN THIỆN | hien-trang | DD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0915](../knowledge/comments-qltk/8395/CMT-0915-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0916](../knowledge/comments-qltk/8395/CMT-0916-duoi-vien-nay-de-phia-cua-dep.md) | đuổi viên này để phía cửa đẹp! | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0917](../knowledge/comments-qltk/8395/CMT-0917-duoi-o-day-khong-bi-diem-xau-de-op-vach.md) | đuổi ở đây không bị điểm xấu, dễ ốp vách! | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0918](../knowledge/comments-qltk/8395/CMT-0918-doc-nay-la-tam-nuoc-tran-ra-ngoai.md) | dốc này là tắm nước tràn ra ngoài! | wc, san | DD | 104 | NT | KTS | ai-giacong | nhap |
+| [CMT-0919](../knowledge/comments-qltk/8395/CMT-0919-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0920](../knowledge/comments-qltk/8395/CMT-0920-dem-dim-vo-trong-chuyen-tag-ra-ngoai-hoac-khong-di.md) | đem dim vô trong, chuyển tag ra ngoài! hoặc không dim, nếu có dự định triển khai WC! | kich-thuoc | DD | 105 | CS | KTV | ai-giacong | nhap |
+| [CMT-0921](../knowledge/comments-qltk/8395/CMT-0921-2-tu-nay-nen-ve-kich-thuoc-bang-nhau-mac-du-khong.md) | 2 tủ này nên vẽ kích thước bằng nhau, mặc dù không triển khai nhưng vẽ rõ ý đồ! | fur-co-dinh | DD | 105 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0922](../knowledge/comments-qltk/8395/CMT-0922-nen-ve-2-giuong-giong-nhau.md) | nên vẽ 2 giường giống nhau! | fur-co-dinh, fur-roi | DD | 105 | LR | KTS | ai-y-do | nhap |
+| [CMT-0923](../knowledge/comments-qltk/8395/CMT-0923-chinh-may-giat-nhich-vo-cach-tuong-100.md) | chỉnh máy giặt nhích vô, cách tường 100! | fur-co-dinh, fur-roi | DD | 105 | LR | KTS | ai-y-do | nhap |
+| [CMT-0924](../knowledge/comments-qltk/8395/CMT-0924-hoi-lai-concept-bo-tri-2-tu-lanh-a.md) | hỏi lại Concept: bố trí 2 tủ lạnh à? | khac | DD | 105 | LR | KTS | ai-y-do | nhap |
+| [CMT-0925](../knowledge/comments-qltk/8395/CMT-0925-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0926](../knowledge/comments-qltk/8395/CMT-0926-neu-co-mb-tran-tong-co-mep-thi-tat-fur-o-mb-nay.md) | nếu có MB trần tổng (có MEP) thì tắt fur ở MB này! | dinh-vi, tran | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0927](../knowledge/comments-qltk/8395/CMT-0927-net-mo-hoac-tat.md) | nét mờ hoặc tắt! | dinh-vi, tran | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0928](../knowledge/comments-qltk/8395/CMT-0928-khoang-trang-truoc-sau.md) | khoảng trắng trước & sau | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-0929](../knowledge/comments-qltk/8395/CMT-0929-chinh-theo-can-2pn-2wc.md) | chỉnh theo căn 2PN + 2WC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0930](../knowledge/comments-qltk/8395/CMT-0930-chinh-theo-can-2pn-2wc.md) | chỉnh theo căn 2PN + 2WC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0931](../knowledge/comments-qltk/8395/CMT-0931-chinh-theo-com-can-2pn-2wc.md) | chỉnh theo com. căn 2PN + 2WC | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0932](../knowledge/comments-qltk/8395/CMT-0932-kien-truc-hoan-thien.md) | KIẾN TRÚC HOÀN THIỆN | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0933](../knowledge/comments-qltk/8395/CMT-0933-duoi-ben-day-on-hon.md) | đuổi bên đây ổn hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0934](../knowledge/comments-qltk/8395/CMT-0934-duoi-o-day-op-vach-dep-hon.md) | đuổi ở đây ốp vách đẹp hơn! | san, vach | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0935](../knowledge/comments-qltk/8395/CMT-0935-doc-nay-la-tam-nuoc-tran-ra-ngoai.md) | dốc này là tắm nước tràn ra ngoài! | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0936](../knowledge/comments-qltk/8395/CMT-0936-neu-cung-da-thi-ma-so-bep-may-hut-mui-nay-phai-kha.md) | nếu cùng DA, thì mã số bếp & máy hút mùi này phải khác căn 2PN+2WC, vì nó nhỏ hơn! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0937](../knowledge/comments-qltk/8395/CMT-0937-ve-kich-thuoc-dong-bo-fur-o-can-2pn-2wc-mac-du-fur.md) | vẽ kích thước đồng bộ fur ở căn 2PN+2WC mặc dù fur không triển khai! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0938](../knowledge/comments-qltk/8395/CMT-0938-net-mo-hoac-tat.md) | nét mờ hoặc tắt! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0929](../knowledge/comments-qltk/8395/CMT-0929-chinh-theo-can-2pn-2wc.md) | chỉnh theo căn 2PN + 2WC | khac | DD | 201 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0930](../knowledge/comments-qltk/8395/CMT-0930-chinh-theo-can-2pn-2wc.md) | chỉnh theo căn 2PN + 2WC | khac | DD | 003 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0931](../knowledge/comments-qltk/8395/CMT-0931-chinh-theo-com-can-2pn-2wc.md) | chỉnh theo com. căn 2PN + 2WC | fur-co-dinh | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0932](../knowledge/comments-qltk/8395/CMT-0932-kien-truc-hoan-thien.md) | KIẾN TRÚC HOÀN THIỆN | hien-trang | DD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0933](../knowledge/comments-qltk/8395/CMT-0933-duoi-ben-day-on-hon.md) | đuổi bên đây ổn hơn! | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0934](../knowledge/comments-qltk/8395/CMT-0934-duoi-o-day-op-vach-dep-hon.md) | đuổi ở đây ốp vách đẹp hơn! | san, vach | DD | 104 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0935](../knowledge/comments-qltk/8395/CMT-0935-doc-nay-la-tam-nuoc-tran-ra-ngoai.md) | dốc này là tắm nước tràn ra ngoài! | wc, san | DD | 104 | NT | KTS | ai-giacong | nhap |
+| [CMT-0936](../knowledge/comments-qltk/8395/CMT-0936-neu-cung-da-thi-ma-so-bep-may-hut-mui-nay-phai-kha.md) | nếu cùng DA, thì mã số bếp & máy hút mùi này phải khác căn 2PN+2WC, vì nó nhỏ hơn! | fur-co-dinh, fur-roi | DD | 105 | LR | KTS | ai-y-do | nhap |
+| [CMT-0937](../knowledge/comments-qltk/8395/CMT-0937-ve-kich-thuoc-dong-bo-fur-o-can-2pn-2wc-mac-du-fur.md) | vẽ kích thước đồng bộ fur ở căn 2PN+2WC mặc dù fur không triển khai! | fur-co-dinh | DD | 105 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0938](../knowledge/comments-qltk/8395/CMT-0938-net-mo-hoac-tat.md) | nét mờ hoặc tắt! | dinh-vi, tran | DD | 106 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0939](../knowledge/comments-qltk/8395/CMT-0939-chinh-khoang-trang-truoc-sau-dau.md) | chỉnh khoảng trắng trước & sau dấu - | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-0940](../knowledge/comments-qltk/8395/CMT-0940-chinh-theo-can-2pn-2wc.md) | chỉnh theo căn 2PN + 2WC | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0941](../knowledge/comments-qltk/8395/CMT-0941-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0942](../knowledge/comments-qltk/8395/CMT-0942-net-chenh-cote.md) | nét chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0943](../knowledge/comments-qltk/8395/CMT-0943-kien-truc-hoan-thien.md) | KIẾN TRÚC HOÀN THIỆN? | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0944](../knowledge/comments-qltk/8395/CMT-0944-net-chenh-cote.md) | nét chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0945](../knowledge/comments-qltk/8395/CMT-0945-dong-bo-2-tu-ao-kich-thuoc-nhau.md) | đồng bộ 2 tủ áo kích thước = nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0946](../knowledge/comments-qltk/8395/CMT-0946-bo-tri-2-phong-giong-nhau.md) | bố trí 2 phòng giống nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0947](../knowledge/comments-qltk/8395/CMT-0947-chenh-cote-wc.md) | chênh cote WC? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0940](../knowledge/comments-qltk/8395/CMT-0940-chinh-theo-can-2pn-2wc.md) | chỉnh theo căn 2PN + 2WC | khac | DD | 003 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0941](../knowledge/comments-qltk/8395/CMT-0941-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0942](../knowledge/comments-qltk/8395/CMT-0942-net-chenh-cote.md) | nét chênh cote? | san | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0943](../knowledge/comments-qltk/8395/CMT-0943-kien-truc-hoan-thien.md) | KIẾN TRÚC HOÀN THIỆN? | hien-trang | DD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0944](../knowledge/comments-qltk/8395/CMT-0944-net-chenh-cote.md) | nét chênh cote? | san | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0945](../knowledge/comments-qltk/8395/CMT-0945-dong-bo-2-tu-ao-kich-thuoc-nhau.md) | đồng bộ 2 tủ áo kích thước = nhau! | fur-co-dinh | DD | 105 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0946](../knowledge/comments-qltk/8395/CMT-0946-bo-tri-2-phong-giong-nhau.md) | bố trí 2 phòng giống nhau! | fur-co-dinh | DD | 105 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0947](../knowledge/comments-qltk/8395/CMT-0947-chenh-cote-wc.md) | chênh cote WC? | san | DD | 105 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0948](../knowledge/comments-qltk/8395/CMT-0948-chinh-khoang-trang-truoc-sau-dau.md) | chỉnh khoảng trắng trước & sau dấu - | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
-| [CMT-0949](../knowledge/comments-qltk/8395/CMT-0949-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0950](../knowledge/comments-qltk/8395/CMT-0950-net-chenh-cote.md) | nét chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0951](../knowledge/comments-qltk/8395/CMT-0951-net-chenh-cote.md) | nét chênh cote? | san | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0952](../knowledge/comments-qltk/8395/CMT-0952-kien-truc-hoan-thien.md) | KIẾN TRÚC HOÀN THIỆN? | hien-trang | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0953](../knowledge/comments-qltk/8395/CMT-0953-line-doc-nen-giong-nhau.md) | line dốc nên giống nhau! | wc, san | DD |  | NT | KTS | ai-giacong | nhap |
+| [CMT-0949](../knowledge/comments-qltk/8395/CMT-0949-hatch-pham-vi-khong-trien-khai.md) | hatch phạm vi không triển khai! | dinh-vi, hien-trang | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0950](../knowledge/comments-qltk/8395/CMT-0950-net-chenh-cote.md) | nét chênh cote? | san | DD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0951](../knowledge/comments-qltk/8395/CMT-0951-net-chenh-cote.md) | nét chênh cote? | san | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0952](../knowledge/comments-qltk/8395/CMT-0952-kien-truc-hoan-thien.md) | KIẾN TRÚC HOÀN THIỆN? | hien-trang | DD | 103 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0953](../knowledge/comments-qltk/8395/CMT-0953-line-doc-nen-giong-nhau.md) | line dốc nên giống nhau! | wc, san | DD | 105 | NT | KTS | ai-giacong | nhap |
 | [CMT-0002](../knowledge/comments-qltk/8432/CMT-0002-chinh-theo-comment-ben-fitout.md) | chỉnh theo comment bên fitout! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0003](../knowledge/comments-qltk/8432/CMT-0003-canh-bep-nam-giua-chup-may-hut-mui.md) | canh bếp nằm giữa chụp máy hút mùi! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0004](../knowledge/comments-qltk/8432/CMT-0004-cua-so-kien-truc.md) | CỬA SỔ KIẾN TRÚC | cua, vach | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0005](../knowledge/comments-qltk/8432/CMT-0005-cua-so-kien-truc.md) | CỬA SỔ KIẾN TRÚC | cua, vach | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0006](../knowledge/comments-qltk/8432/CMT-0006-len-chan-lam-go.md) | len chân làm gỗ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0007](../knowledge/comments-qltk/8432/CMT-0007-kiem-tra-vi-tri-bep-may-hut-mui.md) | kiểm tra vị trí bếp & máy hút mùi! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0008](../knowledge/comments-qltk/8432/CMT-0008-chi-thung-tu-sink-lam-van-nhua-con-lai-lam-mdf-cho.md) | chỉ thùng tủ sink làm ván nhựa, còn lại làm MDF chống ẩm hoặc plywood! | fur-co-dinh, wc, vat-lieu | CD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-0009](../knowledge/comments-qltk/8432/CMT-0009-su-dung-mdf-chong-am-cho-tu-bep.md) | SỬ DỤNG MDF CHỐNG ẨM CHO TỦ BẾP | fur-co-dinh, wc, vat-lieu | CD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-0010](../knowledge/comments-qltk/8432/CMT-0010-khong-lam-bang-mep.md) | không làm bằng mép! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0011](../knowledge/comments-qltk/8432/CMT-0011-cau-tao-nhu-dong-tam-cap-noc.md) | cấu tạo như đóng tấm cập nóc! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0012](../knowledge/comments-qltk/8432/CMT-0012-3-option-den-tu-bep-tam-day-day-25-moc-ranh-den-ta.md) | 3 option đèn tủ bếp: - tấm đáy dày 25, móc rãnh đèn, - tấm đáy thụt lên để che đèn - hoặc chọn đèn profile gắn | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-0013](../knowledge/comments-qltk/8432/CMT-0013-cua-so-kien-truc.md) | CỬA SỔ KIẾN TRÚC | cua, vach | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0014](../knowledge/comments-qltk/8432/CMT-0014-cat-qua-day-de-thay-ke-ly.md) | cắt qua đây để thấy kệ ly! | fur-co-dinh | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0015](../knowledge/comments-qltk/8432/CMT-0015-dung-hatch-trong-ruot.md) | đừng hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0016](../knowledge/comments-qltk/8432/CMT-0016-dung-hatch-trong-ruot.md) | đừng hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0017](../knowledge/comments-qltk/8432/CMT-0017-khong-can-ve.md) | không cần vẽ! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0018](../knowledge/comments-qltk/8432/CMT-0018-khong-can-ve.md) | không cần vẽ! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0019](../knowledge/comments-qltk/8432/CMT-0019-tu-dung-gi-ma-lam-lon.md) | tủ đựng gì mà làm lớn? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0020](../knowledge/comments-qltk/8432/CMT-0020-binh-tu-thung-tu-bep-chuan-sau-600.md) | binh từ thùng tủ bếp chuẩn sâu 600! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0021](../knowledge/comments-qltk/8432/CMT-0021-chi-module-thung-sink-lam-van-nhua.md) | chỉ module thùng sink làm ván nhựa! | fur-co-dinh, wc, vat-lieu | CD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-0022](../knowledge/comments-qltk/8432/CMT-0022-module-900x600.md) | module 900x600 | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0023](../knowledge/comments-qltk/8432/CMT-0023-module-900x600.md) | module 900x600 | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0024](../knowledge/comments-qltk/8432/CMT-0024-dung-hatch-trong-ruot.md) | đừng hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0025](../knowledge/comments-qltk/8432/CMT-0025-dung-hatch-trong-ruot.md) | đừng hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0026](../knowledge/comments-qltk/8432/CMT-0026-khong-can-ve.md) | không cần vẽ! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0027](../knowledge/comments-qltk/8432/CMT-0027-dim-nhieu-qu-khong-doc-duoc-muon-dim-gi.md) | dim nhiều qu, không đọc được muốn dim gì? | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-0028](../knowledge/comments-qltk/8432/CMT-0028-phai-binh-module-giong-nhau.md) | phải binh module giống nhau! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0029](../knowledge/comments-qltk/8432/CMT-0029-binh-theo-module-tu-bep.md) | binh theo module tủ bếp! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0030](../knowledge/comments-qltk/8432/CMT-0030-dim-gi.md) | dim gì? | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-0031](../knowledge/comments-qltk/8432/CMT-0031-khong-dim-chi-chit.md) | không dim chi chít! | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-0032](../knowledge/comments-qltk/8432/CMT-0032-chon-phu-kien-lap-tu.md) | chọn phụ kiện lắp tủ? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0033](../knowledge/comments-qltk/8432/CMT-0033-dung-hatch-trong-ruot.md) | đừng hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0034](../knowledge/comments-qltk/8432/CMT-0034-mat-dung-thay-gi-ve-nay-khong-ve-tum-lum.md) | mặt đứng thấy gì vẽ nấy, không vẽ tùm lum! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0035](../knowledge/comments-qltk/8432/CMT-0035-ve-chi-tiet-1-canh-cua.md) | vẽ chi tiết 1 cánh cửa! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0036](../knowledge/comments-qltk/8432/CMT-0036-cho-nay-phai-nho-ra.md) | chỗ này phải nhô ra! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0037](../knowledge/comments-qltk/8432/CMT-0037-dim-te-le-khong-biet-muon-dim-gi-luon.md) | dim tè le! không biết muốn dim gì luôn! | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-0038](../knowledge/comments-qltk/8432/CMT-0038-tam-nay-em-su-dung-9-thoi.md) | tấm này em sử dụng 9 thôi! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0039](../knowledge/comments-qltk/8432/CMT-0039-khuc-nay-em-xai-tam-9mm-thoi.md) | khúc này em xài tấm 9mm thôi! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0040](../knowledge/comments-qltk/8432/CMT-0040-khong-hatch-vat-lieu-trong-tu.md) | không hatch vật liệu trong tủ! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0041](../knowledge/comments-qltk/8432/CMT-0041-dong-bo-tat-ca-profile-canh-tu-20x60.md) | đồng bộ tất cả profile cánh tủ 20x60! | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-0042](../knowledge/comments-qltk/8432/CMT-0042-kich-thuoc-tu-lanh.md) | kích thước tủ lạnh? | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0043](../knowledge/comments-qltk/8432/CMT-0043-thiet-bi-ve-net-dut.md) | thiết bị vẽ nét đứt! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0044](../knowledge/comments-qltk/8432/CMT-0044-chon-duong-noi-qua-kho-van.md) | chọn đường nối, quá khổ ván! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0045](../knowledge/comments-qltk/8432/CMT-0045-binh-chia-dot-ke-ngang-nhau.md) | binh chia đợt kệ ngang nhau? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0046](../knowledge/comments-qltk/8432/CMT-0046-chi-lien-ket-vo-dau.md) | chỉ liên kết vô đâu? | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0047](../knowledge/comments-qltk/8432/CMT-0047-dim-du-kich-thuoc-canh-tu.md) | dim đủ kích thước cánh tủ | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0048](../knowledge/comments-qltk/8432/CMT-0048-khong-ve.md) | không vẽ! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0049](../knowledge/comments-qltk/8432/CMT-0049-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0050](../knowledge/comments-qltk/8432/CMT-0050-thiet-bi-ve-net-dut.md) | thiết bị vẽ nét đứt! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0051](../knowledge/comments-qltk/8432/CMT-0051-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0052](../knowledge/comments-qltk/8432/CMT-0052-ve-gi.md) | vẽ gì? | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0053](../knowledge/comments-qltk/8432/CMT-0053-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0054](../knowledge/comments-qltk/8432/CMT-0054-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0055](../knowledge/comments-qltk/8432/CMT-0055-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0056](../knowledge/comments-qltk/8432/CMT-0056-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0057](../knowledge/comments-qltk/8432/CMT-0057-guong-phai-lien-tuc.md) | gương phải liên tục! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0058](../knowledge/comments-qltk/8432/CMT-0058-khong-khop.md) | không khớp! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0059](../knowledge/comments-qltk/8432/CMT-0059-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0060](../knowledge/comments-qltk/8432/CMT-0060-nen-tu-vanity-su-dung-van-nhua-hoac-plywood-khang.md) | nền tủ vanity sử dụng ván nhựa hoặc plywood kháng nước! | fur-co-dinh, wc, vat-lieu | CD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-0061](../knowledge/comments-qltk/8432/CMT-0061-hop-20x20-hoac-25x25-hoac-inox-dap.md) | hộp 20x20 hoặc 25x25, hoặc inox dập! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0062](../knowledge/comments-qltk/8432/CMT-0062-moc-treo-inox-hoac-ngam-am-duong.md) | móc treo inox hoặc ngàm âm dương! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0063](../knowledge/comments-qltk/8432/CMT-0063-nhich-tu-vo-1-xiu-de-chong-nuoc.md) | nhích tù vô 1 xíu để chống nước! | fur-co-dinh, wc, vat-lieu | CD |  | CS | KTS | ai-vatlieu | nhap |
-| [CMT-0064](../knowledge/comments-qltk/8432/CMT-0064-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0065](../knowledge/comments-qltk/8432/CMT-0065-chi-thach-cao-son-nuoc.md) | chỉ thạch cao sơn nước! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0066](../knowledge/comments-qltk/8432/CMT-0066-hatch-lai-van-go-doc.md) | hatch lại vân gỗ dọc! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0067](../knowledge/comments-qltk/8432/CMT-0067-nen-binh-cung-kich-thuoc-cau-tao-voi-ke-tu-bep-co.md) | nên binh cùng kích thước & cấu tạo với kệ tủ bếp! có thể thay đổi hình dáng trụ inox! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0068](../knowledge/comments-qltk/8432/CMT-0068-tam-mat-top-phu-qua-canh.md) | tấm mặt top phủ qua cánh! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0069](../knowledge/comments-qltk/8432/CMT-0069-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0070](../knowledge/comments-qltk/8432/CMT-0070-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0071](../knowledge/comments-qltk/8432/CMT-0071-kiem-tra-co-can-vach-dau-giuong-khong.md) | kiểm tra có cấn vách đầu giường không? | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0072](../knowledge/comments-qltk/8432/CMT-0072-nen-lam-go-cnc.md) | nên làm gỗ CNC | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-0073](../knowledge/comments-qltk/8432/CMT-0073-ve-chi-tiet-d-de-biet-canh-cua.md) | vẽ Chi tiết D (để biết cánh cửa) | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0074](../knowledge/comments-qltk/8432/CMT-0074-co-khoa-tu-khong.md) | có khóa tủ không? | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
-| [CMT-0075](../knowledge/comments-qltk/8432/CMT-0075-kiem-tra-day-kinh-gl-02.md) | kiểm tra dày kính GL-02? | vat-lieu | CD |  | LR | KTS | ai-vatlieu | nhap |
-| [CMT-0076](../knowledge/comments-qltk/8432/CMT-0076-ray-gan-canh-truot.md) | ray gắn cánh trượt? | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0077](../knowledge/comments-qltk/8432/CMT-0077-khong-can-ve.md) | không cần vẽ! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0078](../knowledge/comments-qltk/8432/CMT-0078-nen-lam-go-cnc.md) | nên làm gỗ CNC | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-0079](../knowledge/comments-qltk/8432/CMT-0079-binh-tam-nen-di-suot.md) | binh tấm nền đi suốt! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0080](../knowledge/comments-qltk/8432/CMT-0080-chi-tran-thach-cao-son-nuoc.md) | chỉ trần thạch cao sơn nước! | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0081](../knowledge/comments-qltk/8432/CMT-0081-ve-chi-tiet-d-de-biet-canh-cua.md) | vẽ Chi tiết D (để biết cánh cửa) | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0082](../knowledge/comments-qltk/8432/CMT-0082-bo-luon-canh-nay.md) | bỏ luôn cánh này! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0083](../knowledge/comments-qltk/8432/CMT-0083-kiem-tra-day-kinh-gl-02.md) | kiểm tra dày kính GL-02? | vat-lieu | CD |  | LR | KTS | ai-vatlieu | nhap |
-| [CMT-0084](../knowledge/comments-qltk/8432/CMT-0084-moc-treo-inox-hoac-ngam-am-duong.md) | móc treo inox hoặc ngàm âm dương | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0085](../knowledge/comments-qltk/8432/CMT-0085-ve-phu-kien-net-dut.md) | vẽ phụ kiện nét đứt! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0086](../knowledge/comments-qltk/8432/CMT-0086-binh-bang-nhau-va-chan-so.md) | binh bằng nhau và chẵn số! | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-0087](../knowledge/comments-qltk/8432/CMT-0087-da-quartz-day-15.md) | đá QUARTZ dày 15! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0088](../knowledge/comments-qltk/8432/CMT-0088-da-cat-chi-tiet-khong-dim-chi-chit-o-mat-dung.md) | đã cắt chi tiết, không dim chi chít ở mặt đứng! | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-0089](../knowledge/comments-qltk/8432/CMT-0089-chi-go-a-180x230.md) | CHỈ GỖ a=180X230 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0090](../knowledge/comments-qltk/8432/CMT-0090-chi-go-a-180x230.md) | CHỈ GỖ a=180X230 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0091](../knowledge/comments-qltk/8432/CMT-0091-ve-dong-bo-1-5.md) | vẽ đồng bộ 1/5 | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0092](../knowledge/comments-qltk/8432/CMT-0092-lo-trong-gia-treo-tv.md) | lỗ trống giá treo TV | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0093](../knowledge/comments-qltk/8432/CMT-0093-qua-kho-van.md) | quá khổ ván! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0094](../knowledge/comments-qltk/8432/CMT-0094-chia-xuong-cho-noi-van.md) | chia xương chỗ nối ván! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0095](../knowledge/comments-qltk/8432/CMT-0095-ve-moc-inox-lien-ket-hoac-ngam-am-duong.md) | vẽ móc inox liên kết hoặc ngàm âm dương! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0096](../knowledge/comments-qltk/8432/CMT-0096-don-gian-chi-da.md) | đơn giản chỉ đá! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0097](../knowledge/comments-qltk/8432/CMT-0097-ve-cung-ty-le-bo-cuc-thang-hang-de-so-sanh.md) | vẽ cùng tỷ lệ, bố cục thẳng hàng để so sánh! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0098](../knowledge/comments-qltk/8432/CMT-0098-tinh-chan-lam-roi-dieu-chinh-chieu-cao-canh-tu.md) | tính chẵn lam rồi điều chỉnh chiều cao cánh tủ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0099](../knowledge/comments-qltk/8432/CMT-0099-khong-khop.md) | không khớp! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0100](../knowledge/comments-qltk/8432/CMT-0100-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0101](../knowledge/comments-qltk/8432/CMT-0101-dong-bo-chi-tiet-profile-voi-fur-tang-1.md) | đồng bộ chi tiết profile với fur tầng 1! | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-0102](../knowledge/comments-qltk/8432/CMT-0102-go-cnc.md) | gỗ CNC | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-0103](../knowledge/comments-qltk/8432/CMT-0103-co-khoa-tu-khong.md) | có khóa tủ không? | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
-| [CMT-0104](../knowledge/comments-qltk/8432/CMT-0104-kiem-tra-day-kinh-ep-vai.md) | kiểm tra dày kính ép vải! | vat-lieu | CD |  | LR | KTS | ai-vatlieu | nhap |
-| [CMT-0105](../knowledge/comments-qltk/8432/CMT-0105-kiem-tra-day-kinh-ep-vai.md) | kiểm tra dày kính ép vải! | vat-lieu | CD |  | LR | KTS | ai-vatlieu | nhap |
-| [CMT-0106](../knowledge/comments-qltk/8432/CMT-0106-hatch-lai-van-go-o-cac-do-ngang.md) | hatch lại vân gỗ ở các đố ngang! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0107](../knowledge/comments-qltk/8432/CMT-0107-bo-hatch-trong-ruot-tu.md) | bỏ hatch trong ruột tủ! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0108](../knowledge/comments-qltk/8432/CMT-0108-bo-hatch.md) | bỏ hatch! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0109](../knowledge/comments-qltk/8432/CMT-0109-canh-khong-dung-tran-duoc.md) | cánh không đụng trần được! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0110](../knowledge/comments-qltk/8432/CMT-0110-binh-co-ngan-du-treo-ao-dai.md) | binh có ngăn đủ treo áo dài! | fur-co-dinh, wc | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0111](../knowledge/comments-qltk/8432/CMT-0111-khoa.md) | khóa? | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
-| [CMT-0112](../knowledge/comments-qltk/8432/CMT-0112-kiem-tra-day-kinh-ep-vai.md) | kiểm tra dày kính ép vải! | vat-lieu | CD |  | LR | KTS | ai-vatlieu | nhap |
-| [CMT-0113](../knowledge/comments-qltk/8432/CMT-0113-khong-can-ve.md) | không cần vẽ! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0114](../knowledge/comments-qltk/8432/CMT-0114-den-o-dau-khong-khop-voi-mat-cat-b-b.md) | đèn ở đâu? không khớp với mặt cắt B-B! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0115](../knowledge/comments-qltk/8432/CMT-0115-khoa.md) | khóa? | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
-| [CMT-0116](../knowledge/comments-qltk/8432/CMT-0116-su-dung-lai-nhung-chi-da-co-nhe.md) | sử dụng lại những chỉ đã có nhé! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0117](../knowledge/comments-qltk/8432/CMT-0117-khong-hatch.md) | không hatch! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0118](../knowledge/comments-qltk/8432/CMT-0118-khong-hatch.md) | không hatch! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0119](../knowledge/comments-qltk/8432/CMT-0119-doi-vi-tri-cat-b-b.md) | đổi vị trí cắt B-B | fur-co-dinh | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0120](../knowledge/comments-qltk/8432/CMT-0120-khong-dim-chi-chit.md) | không dim chi chít! | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-0121](../knowledge/comments-qltk/8432/CMT-0121-canh-mo-phai-cung-chieu-voi-cua-tu-lanh.md) | cánh mở phải cùng chiều với cửa tủ lạnh! | cua | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0122](../knowledge/comments-qltk/8432/CMT-0122-chi-tiet-khong-on.md) | chi tiết không ổn! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0123](../knowledge/comments-qltk/8432/CMT-0123-khong-gan-duoc-ban-le.md) | không gắn được bản lề! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0124](../knowledge/comments-qltk/8432/CMT-0124-ve-khong-khop-kho-hieu.md) | vẽ không khớp, khó hiểu! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0125](../knowledge/comments-qltk/8432/CMT-0125-khong-hatch.md) | không hatch! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0126](../knowledge/comments-qltk/8432/CMT-0126-khong-hatch.md) | không hatch! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0127](../knowledge/comments-qltk/8432/CMT-0127-nang-thanh-treo-len-1900.md) | nâng thanh treo lên 1900 | fur-co-dinh, wc | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0128](../knowledge/comments-qltk/8432/CMT-0128-hatch-van-go-doc.md) | hatch vân gỗ dọc! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0129](../knowledge/comments-qltk/8432/CMT-0129-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0130](../knowledge/comments-qltk/8432/CMT-0130-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0131](../knowledge/comments-qltk/8432/CMT-0131-chinh-theo-comment-tu-ao-tang-1.md) | chỉnh theo comment tủ áo tầng 1! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0132](../knowledge/comments-qltk/8432/CMT-0132-binh-dong-bo-chi-tiet-voi-tu-ao-tang-1.md) | binh đồng bộ chi tiết với tủ áo tầng 1! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0133](../knowledge/comments-qltk/8432/CMT-0133-nang-thanh-treo-cao-len.md) | nâng thanh treo cao lên! | fur-co-dinh, wc | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0134](../knowledge/comments-qltk/8432/CMT-0134-khong-co-cho-du-treo-ao-dai.md) | không có chỗ đủ treo áo dài! | fur-co-dinh, wc | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0135](../knowledge/comments-qltk/8432/CMT-0135-khoa.md) | khóa? | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
-| [CMT-0136](../knowledge/comments-qltk/8432/CMT-0136-dong-bo-chi-tiet.md) | đồng bộ chi tiết! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0137](../knowledge/comments-qltk/8432/CMT-0137-khoa.md) | khóa? | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
-| [CMT-0138](../knowledge/comments-qltk/8432/CMT-0138-canh-tu-mdf-25-chay-profile-roi-son-phu-hoac-dan-g.md) | cánh tủ: MDF 25 chạy profile, rồi sơn phủ hoặc dán giấy luôn! không đóng chỉ gỗ! | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-0139](../knowledge/comments-qltk/8432/CMT-0139-dim-kich-thuoc-tung-module-tu-khong-dim-lung-tung.md) | dim kích thước từng module tủ, không dim lung tung! | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
-| [CMT-0140](../knowledge/comments-qltk/8432/CMT-0140-chinh-theo-comment-tu-ao-tang-1.md) | chỉnh theo comment tủ áo tầng 1! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0141](../knowledge/comments-qltk/8432/CMT-0141-dong-bo-chi-tiet.md) | đồng bộ chi tiết! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0142](../knowledge/comments-qltk/8432/CMT-0142-khong-can-ve.md) | không cần vẽ! | khac | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0143](../knowledge/comments-qltk/8432/CMT-0143-dong-bo-chi-tiet-canh-tu.md) | đồng bộ chi tiết cánh tủ! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0144](../knowledge/comments-qltk/8432/CMT-0144-mdf-chay-profile-roi-son-phu-luon-khong-dong-chi-g.md) | MDF chạy profile, rồi sơn phủ luôn! không đóng chỉ gỗ! | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
+| [CMT-0003](../knowledge/comments-qltk/8432/CMT-0003-canh-bep-nam-giua-chup-may-hut-mui.md) | canh bếp nằm giữa chụp máy hút mùi! | fur-co-dinh, fur-roi | CD | 101.1 | LR | KTS | ai-y-do | nhap |
+| [CMT-0004](../knowledge/comments-qltk/8432/CMT-0004-cua-so-kien-truc.md) | CỬA SỔ KIẾN TRÚC | cua, vach | CD | 101.1 | CS | KTV | luat-cung | nhap |
+| [CMT-0005](../knowledge/comments-qltk/8432/CMT-0005-cua-so-kien-truc.md) | CỬA SỔ KIẾN TRÚC | cua, vach | CD | 101.1 | CS | KTV | luat-cung | nhap |
+| [CMT-0006](../knowledge/comments-qltk/8432/CMT-0006-len-chan-lam-go.md) | len chân làm gỗ! | khac | CD | 101.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0007](../knowledge/comments-qltk/8432/CMT-0007-kiem-tra-vi-tri-bep-may-hut-mui.md) | kiểm tra vị trí bếp & máy hút mùi! | fur-co-dinh, fur-roi | CD | 101.1 | LR | KTS | ai-y-do | nhap |
+| [CMT-0008](../knowledge/comments-qltk/8432/CMT-0008-chi-thung-tu-sink-lam-van-nhua-con-lai-lam-mdf-cho.md) | chỉ thùng tủ sink làm ván nhựa, còn lại làm MDF chống ẩm hoặc plywood! | fur-co-dinh, wc, vat-lieu | CD | 101.1 | CS | KTS | ai-vatlieu | nhap |
+| [CMT-0009](../knowledge/comments-qltk/8432/CMT-0009-su-dung-mdf-chong-am-cho-tu-bep.md) | SỬ DỤNG MDF CHỐNG ẨM CHO TỦ BẾP | fur-co-dinh, wc, vat-lieu | CD | 101.1 | CS | KTS | ai-vatlieu | nhap |
+| [CMT-0010](../knowledge/comments-qltk/8432/CMT-0010-khong-lam-bang-mep.md) | không làm bằng mép! | khac | CD | 101.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0011](../knowledge/comments-qltk/8432/CMT-0011-cau-tao-nhu-dong-tam-cap-noc.md) | cấu tạo như đóng tấm cập nóc! | khac | CD | 101.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0012](../knowledge/comments-qltk/8432/CMT-0012-3-option-den-tu-bep-tam-day-day-25-moc-ranh-den-ta.md) | 3 option đèn tủ bếp: - tấm đáy dày 25, móc rãnh đèn, - tấm đáy thụt lên để che đèn - hoặc chọn đèn profile gắn | fur-co-dinh | CD | 101.1 | KN | KTS | ai-giacong | nhap |
+| [CMT-0013](../knowledge/comments-qltk/8432/CMT-0013-cua-so-kien-truc.md) | CỬA SỔ KIẾN TRÚC | cua, vach | CD | 101.1 | CS | KTV | luat-cung | nhap |
+| [CMT-0014](../knowledge/comments-qltk/8432/CMT-0014-cat-qua-day-de-thay-ke-ly.md) | cắt qua đây để thấy kệ ly! | fur-co-dinh | CD | 101.1 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0015](../knowledge/comments-qltk/8432/CMT-0015-dung-hatch-trong-ruot.md) | đừng hatch trong ruột! | fur-co-dinh | CD | 101.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0016](../knowledge/comments-qltk/8432/CMT-0016-dung-hatch-trong-ruot.md) | đừng hatch trong ruột! | fur-co-dinh | CD | 101.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0017](../knowledge/comments-qltk/8432/CMT-0017-khong-can-ve.md) | không cần vẽ! | khac | CD | 101.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0018](../knowledge/comments-qltk/8432/CMT-0018-khong-can-ve.md) | không cần vẽ! | khac | CD | 101.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0019](../knowledge/comments-qltk/8432/CMT-0019-tu-dung-gi-ma-lam-lon.md) | tủ đựng gì mà làm lớn? | khac | CD | 101.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0020](../knowledge/comments-qltk/8432/CMT-0020-binh-tu-thung-tu-bep-chuan-sau-600.md) | binh từ thùng tủ bếp chuẩn sâu 600! | fur-co-dinh, fur-roi | CD | 101.2 | LR | KTS | ai-y-do | nhap |
+| [CMT-0021](../knowledge/comments-qltk/8432/CMT-0021-chi-module-thung-sink-lam-van-nhua.md) | chỉ module thùng sink làm ván nhựa! | fur-co-dinh, wc, vat-lieu | CD | 101.2 | CS | KTS | ai-vatlieu | nhap |
+| [CMT-0022](../knowledge/comments-qltk/8432/CMT-0022-module-900x600.md) | module 900x600 | fur-co-dinh | CD | 101.2 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0023](../knowledge/comments-qltk/8432/CMT-0023-module-900x600.md) | module 900x600 | fur-co-dinh | CD | 101.2 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0024](../knowledge/comments-qltk/8432/CMT-0024-dung-hatch-trong-ruot.md) | đừng hatch trong ruột! | fur-co-dinh | CD | 101.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0025](../knowledge/comments-qltk/8432/CMT-0025-dung-hatch-trong-ruot.md) | đừng hatch trong ruột! | fur-co-dinh | CD | 101.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0026](../knowledge/comments-qltk/8432/CMT-0026-khong-can-ve.md) | không cần vẽ! | khac | CD | 101.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0027](../knowledge/comments-qltk/8432/CMT-0027-dim-nhieu-qu-khong-doc-duoc-muon-dim-gi.md) | dim nhiều qu, không đọc được muốn dim gì? | kich-thuoc | CD | 101.3 | CS | KTV | ai-giacong | nhap |
+| [CMT-0028](../knowledge/comments-qltk/8432/CMT-0028-phai-binh-module-giong-nhau.md) | phải binh module giống nhau! | fur-co-dinh | CD | 101.3 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0029](../knowledge/comments-qltk/8432/CMT-0029-binh-theo-module-tu-bep.md) | binh theo module tủ bếp! | fur-co-dinh, fur-roi | CD | 101.3 | LR | KTS | ai-y-do | nhap |
+| [CMT-0030](../knowledge/comments-qltk/8432/CMT-0030-dim-gi.md) | dim gì? | kich-thuoc | CD | 101.3 | CS | KTV | ai-giacong | nhap |
+| [CMT-0031](../knowledge/comments-qltk/8432/CMT-0031-khong-dim-chi-chit.md) | không dim chi chít! | kich-thuoc | CD | 101.3 | CS | KTV | ai-giacong | nhap |
+| [CMT-0032](../knowledge/comments-qltk/8432/CMT-0032-chon-phu-kien-lap-tu.md) | chọn phụ kiện lắp tủ? | khac | CD | 101.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0033](../knowledge/comments-qltk/8432/CMT-0033-dung-hatch-trong-ruot.md) | đừng hatch trong ruột! | fur-co-dinh | CD | 101.3 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0034](../knowledge/comments-qltk/8432/CMT-0034-mat-dung-thay-gi-ve-nay-khong-ve-tum-lum.md) | mặt đứng thấy gì vẽ nấy, không vẽ tùm lum! | khac | CD | 101.3 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0035](../knowledge/comments-qltk/8432/CMT-0035-ve-chi-tiet-1-canh-cua.md) | vẽ chi tiết 1 cánh cửa! | khac | CD | 101.3 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0036](../knowledge/comments-qltk/8432/CMT-0036-cho-nay-phai-nho-ra.md) | chỗ này phải nhô ra! | khac | CD | 101.4 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0037](../knowledge/comments-qltk/8432/CMT-0037-dim-te-le-khong-biet-muon-dim-gi-luon.md) | dim tè le! không biết muốn dim gì luôn! | kich-thuoc | CD | 101.4 | CS | KTV | ai-giacong | nhap |
+| [CMT-0038](../knowledge/comments-qltk/8432/CMT-0038-tam-nay-em-su-dung-9-thoi.md) | tấm này em sử dụng 9 thôi! | khac | CD | 101.4 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0039](../knowledge/comments-qltk/8432/CMT-0039-khuc-nay-em-xai-tam-9mm-thoi.md) | khúc này em xài tấm 9mm thôi! | khac | CD | 101.4 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0040](../knowledge/comments-qltk/8432/CMT-0040-khong-hatch-vat-lieu-trong-tu.md) | không hatch vật liệu trong tủ! | fur-co-dinh | CD | 102.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0041](../knowledge/comments-qltk/8432/CMT-0041-dong-bo-tat-ca-profile-canh-tu-20x60.md) | đồng bộ tất cả profile cánh tủ 20x60! | fur-co-dinh | CD | 102.1 | KN | KTS | ai-giacong | nhap |
+| [CMT-0042](../knowledge/comments-qltk/8432/CMT-0042-kich-thuoc-tu-lanh.md) | kích thước tủ lạnh? | fur-co-dinh, fur-roi | CD | 102.1 | LR | KTS | ai-y-do | nhap |
+| [CMT-0043](../knowledge/comments-qltk/8432/CMT-0043-thiet-bi-ve-net-dut.md) | thiết bị vẽ nét đứt! | khac | CD | 102.1 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0044](../knowledge/comments-qltk/8432/CMT-0044-chon-duong-noi-qua-kho-van.md) | chọn đường nối, quá khổ ván! | fur-co-dinh, fur-roi | CD | 102.1 | CS | KTS | ai-giacong | nhap |
+| [CMT-0045](../knowledge/comments-qltk/8432/CMT-0045-binh-chia-dot-ke-ngang-nhau.md) | binh chia đợt kệ ngang nhau? | khac | CD | 102.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0046](../knowledge/comments-qltk/8432/CMT-0046-chi-lien-ket-vo-dau.md) | chỉ liên kết vô đâu? | fur-co-dinh, fur-roi | CD | 102.1 | CS | KTS | ai-giacong | nhap |
+| [CMT-0047](../knowledge/comments-qltk/8432/CMT-0047-dim-du-kich-thuoc-canh-tu.md) | dim đủ kích thước cánh tủ | khac | CD | 102.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0048](../knowledge/comments-qltk/8432/CMT-0048-khong-ve.md) | không vẽ! | khac | CD | 102.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0049](../knowledge/comments-qltk/8432/CMT-0049-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 102.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0050](../knowledge/comments-qltk/8432/CMT-0050-thiet-bi-ve-net-dut.md) | thiết bị vẽ nét đứt! | khac | CD | 102.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0051](../knowledge/comments-qltk/8432/CMT-0051-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 102.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0052](../knowledge/comments-qltk/8432/CMT-0052-ve-gi.md) | vẽ gì? | khac | CD | 102.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0053](../knowledge/comments-qltk/8432/CMT-0053-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 102.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0054](../knowledge/comments-qltk/8432/CMT-0054-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 102.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0055](../knowledge/comments-qltk/8432/CMT-0055-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 102.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0056](../knowledge/comments-qltk/8432/CMT-0056-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 102.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0057](../knowledge/comments-qltk/8432/CMT-0057-guong-phai-lien-tuc.md) | gương phải liên tục! | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0058](../knowledge/comments-qltk/8432/CMT-0058-khong-khop.md) | không khớp! | kich-thuoc | CD | 103 | NT | KTS | ai-giacong | nhap |
+| [CMT-0059](../knowledge/comments-qltk/8432/CMT-0059-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0060](../knowledge/comments-qltk/8432/CMT-0060-nen-tu-vanity-su-dung-van-nhua-hoac-plywood-khang.md) | nền tủ vanity sử dụng ván nhựa hoặc plywood kháng nước! | fur-co-dinh, wc, vat-lieu | CD | 103 | CS | KTS | ai-vatlieu | nhap |
+| [CMT-0061](../knowledge/comments-qltk/8432/CMT-0061-hop-20x20-hoac-25x25-hoac-inox-dap.md) | hộp 20x20 hoặc 25x25, hoặc inox dập! | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0062](../knowledge/comments-qltk/8432/CMT-0062-moc-treo-inox-hoac-ngam-am-duong.md) | móc treo inox hoặc ngàm âm dương! | fur-co-dinh, fur-roi | CD | 103 | CS | KTS | ai-giacong | nhap |
+| [CMT-0063](../knowledge/comments-qltk/8432/CMT-0063-nhich-tu-vo-1-xiu-de-chong-nuoc.md) | nhích tù vô 1 xíu để chống nước! | fur-co-dinh, wc, vat-lieu | CD | 103 | CS | KTS | ai-vatlieu | nhap |
+| [CMT-0064](../knowledge/comments-qltk/8432/CMT-0064-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0065](../knowledge/comments-qltk/8432/CMT-0065-chi-thach-cao-son-nuoc.md) | chỉ thạch cao sơn nước! | khac | CD | 104.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0066](../knowledge/comments-qltk/8432/CMT-0066-hatch-lai-van-go-doc.md) | hatch lại vân gỗ dọc! | san, vach | CD | 104.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0067](../knowledge/comments-qltk/8432/CMT-0067-nen-binh-cung-kich-thuoc-cau-tao-voi-ke-tu-bep-co.md) | nên binh cùng kích thước & cấu tạo với kệ tủ bếp! có thể thay đổi hình dáng trụ inox! | fur-co-dinh, fur-roi | CD | 104.1 | LR | KTS | ai-y-do | nhap |
+| [CMT-0068](../knowledge/comments-qltk/8432/CMT-0068-tam-mat-top-phu-qua-canh.md) | tấm mặt top phủ qua cánh! | khac | CD | 104.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0069](../knowledge/comments-qltk/8432/CMT-0069-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 104.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0070](../knowledge/comments-qltk/8432/CMT-0070-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 104.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0071](../knowledge/comments-qltk/8432/CMT-0071-kiem-tra-co-can-vach-dau-giuong-khong.md) | kiểm tra có cấn vách đầu giường không? | fur-co-dinh, fur-roi | CD | 104.1 | LR | KTS | ai-y-do | nhap |
+| [CMT-0072](../knowledge/comments-qltk/8432/CMT-0072-nen-lam-go-cnc.md) | nên làm gỗ CNC | fur-co-dinh | CD | 104.1 | KN | KTS | ai-giacong | nhap |
+| [CMT-0073](../knowledge/comments-qltk/8432/CMT-0073-ve-chi-tiet-d-de-biet-canh-cua.md) | vẽ Chi tiết D (để biết cánh cửa) | khac | CD | 104.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0074](../knowledge/comments-qltk/8432/CMT-0074-co-khoa-tu-khong.md) | có khóa tủ không? | fur-co-dinh | CD | 104.1 | LR | KTS | ai-giacong | nhap |
+| [CMT-0075](../knowledge/comments-qltk/8432/CMT-0075-kiem-tra-day-kinh-gl-02.md) | kiểm tra dày kính GL-02? | vat-lieu | CD | 104.1 | LR | KTS | ai-vatlieu | nhap |
+| [CMT-0076](../knowledge/comments-qltk/8432/CMT-0076-ray-gan-canh-truot.md) | ray gắn cánh trượt? | cua | CD | 104.2 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0077](../knowledge/comments-qltk/8432/CMT-0077-khong-can-ve.md) | không cần vẽ! | khac | CD | 104.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0078](../knowledge/comments-qltk/8432/CMT-0078-nen-lam-go-cnc.md) | nên làm gỗ CNC | fur-co-dinh | CD | 104.2 | KN | KTS | ai-giacong | nhap |
+| [CMT-0079](../knowledge/comments-qltk/8432/CMT-0079-binh-tam-nen-di-suot.md) | binh tấm nền đi suốt! | khac | CD | 104.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0080](../knowledge/comments-qltk/8432/CMT-0080-chi-tran-thach-cao-son-nuoc.md) | chỉ trần thạch cao sơn nước! | tran, rem-tham | CD | 104.2 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0081](../knowledge/comments-qltk/8432/CMT-0081-ve-chi-tiet-d-de-biet-canh-cua.md) | vẽ Chi tiết D (để biết cánh cửa) | khac | CD | 104.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0082](../knowledge/comments-qltk/8432/CMT-0082-bo-luon-canh-nay.md) | bỏ luôn cánh này! | khac | CD | 104.2 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0083](../knowledge/comments-qltk/8432/CMT-0083-kiem-tra-day-kinh-gl-02.md) | kiểm tra dày kính GL-02? | vat-lieu | CD | 104.2 | LR | KTS | ai-vatlieu | nhap |
+| [CMT-0084](../knowledge/comments-qltk/8432/CMT-0084-moc-treo-inox-hoac-ngam-am-duong.md) | móc treo inox hoặc ngàm âm dương | fur-co-dinh, fur-roi | CD | 105 | CS | KTS | ai-giacong | nhap |
+| [CMT-0085](../knowledge/comments-qltk/8432/CMT-0085-ve-phu-kien-net-dut.md) | vẽ phụ kiện nét đứt! | khac | CD | 105 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0086](../knowledge/comments-qltk/8432/CMT-0086-binh-bang-nhau-va-chan-so.md) | binh bằng nhau và chẵn số! | kich-thuoc | CD | 106 | CS | KTV | ai-giacong | nhap |
+| [CMT-0087](../knowledge/comments-qltk/8432/CMT-0087-da-quartz-day-15.md) | đá QUARTZ dày 15! | khac | CD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0088](../knowledge/comments-qltk/8432/CMT-0088-da-cat-chi-tiet-khong-dim-chi-chit-o-mat-dung.md) | đã cắt chi tiết, không dim chi chít ở mặt đứng! | kich-thuoc | CD | 106 | CS | KTV | ai-giacong | nhap |
+| [CMT-0089](../knowledge/comments-qltk/8432/CMT-0089-chi-go-a-180x230.md) | CHỈ GỖ a=180X230 | khac | CD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0090](../knowledge/comments-qltk/8432/CMT-0090-chi-go-a-180x230.md) | CHỈ GỖ a=180X230 | khac | CD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0091](../knowledge/comments-qltk/8432/CMT-0091-ve-dong-bo-1-5.md) | vẽ đồng bộ 1/5 | fur-co-dinh | CD | 106 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0092](../knowledge/comments-qltk/8432/CMT-0092-lo-trong-gia-treo-tv.md) | lỗ trống giá treo TV | khac | CD | 106 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0093](../knowledge/comments-qltk/8432/CMT-0093-qua-kho-van.md) | quá khổ ván! | fur-co-dinh, fur-roi | CD | 106 | CS | KTS | ai-giacong | nhap |
+| [CMT-0094](../knowledge/comments-qltk/8432/CMT-0094-chia-xuong-cho-noi-van.md) | chia xương chỗ nối ván! | fur-co-dinh, fur-roi | CD | 106 | CS | KTS | ai-giacong | nhap |
+| [CMT-0095](../knowledge/comments-qltk/8432/CMT-0095-ve-moc-inox-lien-ket-hoac-ngam-am-duong.md) | vẽ móc inox liên kết hoặc ngàm âm dương! | fur-co-dinh, fur-roi | CD | 401 | CS | KTS | ai-giacong | nhap |
+| [CMT-0096](../knowledge/comments-qltk/8432/CMT-0096-don-gian-chi-da.md) | đơn giản chỉ đá! | khac | CD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0097](../knowledge/comments-qltk/8432/CMT-0097-ve-cung-ty-le-bo-cuc-thang-hang-de-so-sanh.md) | vẽ cùng tỷ lệ, bố cục thẳng hàng để so sánh! | khac | CD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0098](../knowledge/comments-qltk/8432/CMT-0098-tinh-chan-lam-roi-dieu-chinh-chieu-cao-canh-tu.md) | tính chẵn lam rồi điều chỉnh chiều cao cánh tủ! | khac | CD | 401 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0099](../knowledge/comments-qltk/8432/CMT-0099-khong-khop.md) | không khớp! | kich-thuoc | CD | 401 | NT | KTS | ai-giacong | nhap |
+| [CMT-0100](../knowledge/comments-qltk/8432/CMT-0100-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 401 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0101](../knowledge/comments-qltk/8432/CMT-0101-dong-bo-chi-tiet-profile-voi-fur-tang-1.md) | đồng bộ chi tiết profile với fur tầng 1! | fur-co-dinh | CD | 402.1 | KN | KTS | ai-giacong | nhap |
+| [CMT-0102](../knowledge/comments-qltk/8432/CMT-0102-go-cnc.md) | gỗ CNC | fur-co-dinh | CD | 402.1 | KN | KTS | ai-giacong | nhap |
+| [CMT-0103](../knowledge/comments-qltk/8432/CMT-0103-co-khoa-tu-khong.md) | có khóa tủ không? | fur-co-dinh | CD | 402.1 | LR | KTS | ai-giacong | nhap |
+| [CMT-0104](../knowledge/comments-qltk/8432/CMT-0104-kiem-tra-day-kinh-ep-vai.md) | kiểm tra dày kính ép vải! | vat-lieu | CD | 402.1 | LR | KTS | ai-vatlieu | nhap |
+| [CMT-0105](../knowledge/comments-qltk/8432/CMT-0105-kiem-tra-day-kinh-ep-vai.md) | kiểm tra dày kính ép vải! | vat-lieu | CD | 402.1 | LR | KTS | ai-vatlieu | nhap |
+| [CMT-0106](../knowledge/comments-qltk/8432/CMT-0106-hatch-lai-van-go-o-cac-do-ngang.md) | hatch lại vân gỗ ở các đố ngang! | san, vach | CD | 402.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0107](../knowledge/comments-qltk/8432/CMT-0107-bo-hatch-trong-ruot-tu.md) | bỏ hatch trong ruột tủ! | fur-co-dinh | CD | 402.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0108](../knowledge/comments-qltk/8432/CMT-0108-bo-hatch.md) | bỏ hatch! | san, vach | CD | 402.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0109](../knowledge/comments-qltk/8432/CMT-0109-canh-khong-dung-tran-duoc.md) | cánh không đụng trần được! | khac | CD | 402.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0110](../knowledge/comments-qltk/8432/CMT-0110-binh-co-ngan-du-treo-ao-dai.md) | binh có ngăn đủ treo áo dài! | fur-co-dinh, wc | CD | 402.2 | CS | KTS | ai-giacong | nhap |
+| [CMT-0111](../knowledge/comments-qltk/8432/CMT-0111-khoa.md) | khóa? | fur-co-dinh | CD | 402.2 | LR | KTS | ai-giacong | nhap |
+| [CMT-0112](../knowledge/comments-qltk/8432/CMT-0112-kiem-tra-day-kinh-ep-vai.md) | kiểm tra dày kính ép vải! | vat-lieu | CD | 402.2 | LR | KTS | ai-vatlieu | nhap |
+| [CMT-0113](../knowledge/comments-qltk/8432/CMT-0113-khong-can-ve.md) | không cần vẽ! | khac | CD | 402.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0114](../knowledge/comments-qltk/8432/CMT-0114-den-o-dau-khong-khop-voi-mat-cat-b-b.md) | đèn ở đâu? không khớp với mặt cắt B-B! | kich-thuoc | CD | 402.2 | NT | KTS | ai-giacong | nhap |
+| [CMT-0115](../knowledge/comments-qltk/8432/CMT-0115-khoa.md) | khóa? | fur-co-dinh | CD | 402.2 | LR | KTS | ai-giacong | nhap |
+| [CMT-0116](../knowledge/comments-qltk/8432/CMT-0116-su-dung-lai-nhung-chi-da-co-nhe.md) | sử dụng lại những chỉ đã có nhé! | fur-co-dinh | CD | 403 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0117](../knowledge/comments-qltk/8432/CMT-0117-khong-hatch.md) | không hatch! | san, vach | CD | 403 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0118](../knowledge/comments-qltk/8432/CMT-0118-khong-hatch.md) | không hatch! | san, vach | CD | 403 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0119](../knowledge/comments-qltk/8432/CMT-0119-doi-vi-tri-cat-b-b.md) | đổi vị trí cắt B-B | fur-co-dinh | CD | 403 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0120](../knowledge/comments-qltk/8432/CMT-0120-khong-dim-chi-chit.md) | không dim chi chít! | kich-thuoc | CD | 404 | CS | KTV | ai-giacong | nhap |
+| [CMT-0121](../knowledge/comments-qltk/8432/CMT-0121-canh-mo-phai-cung-chieu-voi-cua-tu-lanh.md) | cánh mở phải cùng chiều với cửa tủ lạnh! | cua | CD | 404 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0122](../knowledge/comments-qltk/8432/CMT-0122-chi-tiet-khong-on.md) | chi tiết không ổn! | khac | CD | 404 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0123](../knowledge/comments-qltk/8432/CMT-0123-khong-gan-duoc-ban-le.md) | không gắn được bản lề! | fur-co-dinh, fur-roi | CD | 404 | CS | KTS | ai-giacong | nhap |
+| [CMT-0124](../knowledge/comments-qltk/8432/CMT-0124-ve-khong-khop-kho-hieu.md) | vẽ không khớp, khó hiểu! | kich-thuoc | CD | 404 | NT | KTS | ai-giacong | nhap |
+| [CMT-0125](../knowledge/comments-qltk/8432/CMT-0125-khong-hatch.md) | không hatch! | san, vach | CD | 404 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0126](../knowledge/comments-qltk/8432/CMT-0126-khong-hatch.md) | không hatch! | san, vach | CD | 404 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0127](../knowledge/comments-qltk/8432/CMT-0127-nang-thanh-treo-len-1900.md) | nâng thanh treo lên 1900 | fur-co-dinh, wc | CD | 405.1 | CS | KTS | ai-giacong | nhap |
+| [CMT-0128](../knowledge/comments-qltk/8432/CMT-0128-hatch-van-go-doc.md) | hatch vân gỗ dọc! | khac | CD | 405.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0129](../knowledge/comments-qltk/8432/CMT-0129-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 405.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0130](../knowledge/comments-qltk/8432/CMT-0130-khong-hatch-trong-ruot.md) | không hatch trong ruột! | fur-co-dinh | CD | 405.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0131](../knowledge/comments-qltk/8432/CMT-0131-chinh-theo-comment-tu-ao-tang-1.md) | chỉnh theo comment tủ áo tầng 1! | fur-co-dinh | CD | 405.2 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0132](../knowledge/comments-qltk/8432/CMT-0132-binh-dong-bo-chi-tiet-voi-tu-ao-tang-1.md) | binh đồng bộ chi tiết với tủ áo tầng 1! | fur-co-dinh | CD | 405.2 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0133](../knowledge/comments-qltk/8432/CMT-0133-nang-thanh-treo-cao-len.md) | nâng thanh treo cao lên! | fur-co-dinh, wc | CD | 405.2 | CS | KTS | ai-giacong | nhap |
+| [CMT-0134](../knowledge/comments-qltk/8432/CMT-0134-khong-co-cho-du-treo-ao-dai.md) | không có chỗ đủ treo áo dài! | fur-co-dinh, wc | CD | 405.2 | CS | KTS | ai-giacong | nhap |
+| [CMT-0135](../knowledge/comments-qltk/8432/CMT-0135-khoa.md) | khóa? | fur-co-dinh | CD | 405.2 | LR | KTS | ai-giacong | nhap |
+| [CMT-0136](../knowledge/comments-qltk/8432/CMT-0136-dong-bo-chi-tiet.md) | đồng bộ chi tiết! | fur-co-dinh | CD | 406.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0137](../knowledge/comments-qltk/8432/CMT-0137-khoa.md) | khóa? | fur-co-dinh | CD | 406.1 | LR | KTS | ai-giacong | nhap |
+| [CMT-0138](../knowledge/comments-qltk/8432/CMT-0138-canh-tu-mdf-25-chay-profile-roi-son-phu-hoac-dan-g.md) | cánh tủ: MDF 25 chạy profile, rồi sơn phủ hoặc dán giấy luôn! không đóng chỉ gỗ! | fur-co-dinh | CD | 406.1 | KN | KTS | ai-giacong | nhap |
+| [CMT-0139](../knowledge/comments-qltk/8432/CMT-0139-dim-kich-thuoc-tung-module-tu-khong-dim-lung-tung.md) | dim kích thước từng module tủ, không dim lung tung! | kich-thuoc | CD | 406.1 | CS | KTV | ai-giacong | nhap |
+| [CMT-0140](../knowledge/comments-qltk/8432/CMT-0140-chinh-theo-comment-tu-ao-tang-1.md) | chỉnh theo comment tủ áo tầng 1! | fur-co-dinh | CD | 406.2 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0141](../knowledge/comments-qltk/8432/CMT-0141-dong-bo-chi-tiet.md) | đồng bộ chi tiết! | fur-co-dinh | CD | 406.2 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0142](../knowledge/comments-qltk/8432/CMT-0142-khong-can-ve.md) | không cần vẽ! | khac | CD | 406.2 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0143](../knowledge/comments-qltk/8432/CMT-0143-dong-bo-chi-tiet-canh-tu.md) | đồng bộ chi tiết cánh tủ! | fur-co-dinh | CD | 407 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0144](../knowledge/comments-qltk/8432/CMT-0144-mdf-chay-profile-roi-son-phu-luon-khong-dong-chi-g.md) | MDF chạy profile, rồi sơn phủ luôn! không đóng chỉ gỗ! | fur-co-dinh | CD | 407 | KN | KTS | ai-giacong | nhap |
 | [CMT-0562](../knowledge/comments-qltk/8432/CMT-0562-so-luong-ban-ve-trong-ho-so-stt-va-tong-so-ban-ve.md) | số lượng bản vẽ trong hồ sơ, STT và tổng số bản vẽ phải khớp với nhau! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-0563](../knowledge/comments-qltk/8432/CMT-0563-kiem-tra-toan-bo-khung-ten.md) | kiểm tra toàn bộ khung tên! | khung-ten, bia-danh-muc | CD |  | CS | Chủ trì | luat-cung | nhap |
 | [CMT-0564](../knowledge/comments-qltk/8432/CMT-0564-cat-o-bac-7.md) | cắt ở bậc 7 | cau-thang | CD |  | NT | KTS | ai-giacong | nhap |
@@ -6514,13 +6514,13 @@ Tổng: **7035** bản ghi.
 | [CMT-0758](../knowledge/comments-qltk/8432/CMT-0758-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0759](../knowledge/comments-qltk/8432/CMT-0759-ve-du-chi-vach-nhu-m-dung-3-cat-qua.md) | vẽ đủ chỉ vách như M Đứng 3 cắt qua! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0760](../knowledge/comments-qltk/8432/CMT-0760-truc-chu-so-ty-le-nho-lai-cho-phu-hop-voi-hinh-ve.md) | trục & chữ số tỷ lệ nhỏ lại, cho phù hợp với hình vẽ! (chỉnh hết các MBĐV) | dinh-vi | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0761](../knowledge/comments-qltk/8432/CMT-0761-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0762](../knowledge/comments-qltk/8432/CMT-0762-xu-ky-chi-tran.md) | xử ký chỉ trần! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0763](../knowledge/comments-qltk/8432/CMT-0763-co-chi-vach-khong-bo-sung-mdung-2.md) | có chỉ vách không? bổ sung MĐứng 2! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0764](../knowledge/comments-qltk/8432/CMT-0764-ghi-chu-rem-hoac-tat.md) | ghi chú rèm hoặc tắt! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0765](../knowledge/comments-qltk/8432/CMT-0765-ghi-chu-rem-hoac-tat.md) | ghi chú rèm hoặc tắt! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0766](../knowledge/comments-qltk/8432/CMT-0766-nen-binh-dong-bo-cao-do-hoc-rem.md) | nên binh đồng bộ cao độ hốc rèm! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0767](../knowledge/comments-qltk/8432/CMT-0767-khong-phai-rem-cuon-khong-tha-tu-tren-tran.md) | không phải rèm cuộn, không thả từ trên trần! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0761](../knowledge/comments-qltk/8432/CMT-0761-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0762](../knowledge/comments-qltk/8432/CMT-0762-xu-ky-chi-tran.md) | xử ký chỉ trần! | tran, rem-tham | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0763](../knowledge/comments-qltk/8432/CMT-0763-co-chi-vach-khong-bo-sung-mdung-2.md) | có chỉ vách không? bổ sung MĐứng 2! | tran, rem-tham | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0764](../knowledge/comments-qltk/8432/CMT-0764-ghi-chu-rem-hoac-tat.md) | ghi chú rèm hoặc tắt! | dinh-vi, tran | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0765](../knowledge/comments-qltk/8432/CMT-0765-ghi-chu-rem-hoac-tat.md) | ghi chú rèm hoặc tắt! | dinh-vi, tran | DD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0766](../knowledge/comments-qltk/8432/CMT-0766-nen-binh-dong-bo-cao-do-hoc-rem.md) | nên binh đồng bộ cao độ hốc rèm! | tran, rem-tham | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0767](../knowledge/comments-qltk/8432/CMT-0767-khong-phai-rem-cuon-khong-tha-tu-tren-tran.md) | không phải rèm cuộn, không thả từ trên trần! | tran, rem-tham | DD | 101 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0768](../knowledge/comments-qltk/8432/CMT-0768-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0769](../knowledge/comments-qltk/8432/CMT-0769-vach-dau-giuong-nen-trien-khai-theo-fur-fix.md) | vách đầu giường nên triển khai theo fur fix! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-0770](../knowledge/comments-qltk/8432/CMT-0770-khong-khop.md) | không khớp! | kich-thuoc | DD |  | NT | KTS | ai-giacong | nhap |
@@ -6560,13 +6560,13 @@ Tổng: **7035** bản ghi.
 | [CMT-0804](../knowledge/comments-qltk/8432/CMT-0804-binh-chi-o-cau-thang-khong-on-xem-mat-dung-3-tang.md) | binh chỉ ở cầu thang không ổn! (xem Mặt đứng 3 Tầng 1) | cau-thang | DD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-0805](../knowledge/comments-qltk/8432/CMT-0805-ve-cat-dung-view-cau-thang-binh-chi-vach-dung.md) | vẽ cắt đúng view cầu thang, binh chỉ vách đúng! | cau-thang | DD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-0806](../knowledge/comments-qltk/8432/CMT-0806-ve-fur-net-dut.md) | vẽ fur nét đứt! | khac | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0807](../knowledge/comments-qltk/8432/CMT-0807-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0808](../knowledge/comments-qltk/8432/CMT-0808-vach-dau-giuong.md) | VÁCH ĐẦU GIƯỜNG | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0809](../knowledge/comments-qltk/8432/CMT-0809-ghi-chu-chi-vach.md) | ghi chú chỉ vách? | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0810](../knowledge/comments-qltk/8432/CMT-0810-ne-view-thay-tron-cua-khong-thay-tu-nay.md) | né view, thấy trọn cửa, không thấy tủ này! | fur-co-dinh | DD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0811](../knowledge/comments-qltk/8432/CMT-0811-khong-su-dung-giuong-1500.md) | không sử dụng giường 1500! | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0812](../knowledge/comments-qltk/8432/CMT-0812-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0813](../knowledge/comments-qltk/8432/CMT-0813-vach-dau-giuong.md) | VÁCH ĐẦU GIƯỜNG | fur-co-dinh, fur-roi | DD |  | LR | KTS | ai-y-do | nhap |
+| [CMT-0807](../knowledge/comments-qltk/8432/CMT-0807-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD | 205 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0808](../knowledge/comments-qltk/8432/CMT-0808-vach-dau-giuong.md) | VÁCH ĐẦU GIƯỜNG | fur-co-dinh, fur-roi | DD | 205 | LR | KTS | ai-y-do | nhap |
+| [CMT-0809](../knowledge/comments-qltk/8432/CMT-0809-ghi-chu-chi-vach.md) | ghi chú chỉ vách? | tran, rem-tham | DD | 205 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0810](../knowledge/comments-qltk/8432/CMT-0810-ne-view-thay-tron-cua-khong-thay-tu-nay.md) | né view, thấy trọn cửa, không thấy tủ này! | fur-co-dinh | DD | 205 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0811](../knowledge/comments-qltk/8432/CMT-0811-khong-su-dung-giuong-1500.md) | không sử dụng giường 1500! | fur-co-dinh, fur-roi | DD | 205 | LR | KTS | ai-y-do | nhap |
+| [CMT-0812](../knowledge/comments-qltk/8432/CMT-0812-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD | 206 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0813](../knowledge/comments-qltk/8432/CMT-0813-vach-dau-giuong.md) | VÁCH ĐẦU GIƯỜNG | fur-co-dinh, fur-roi | DD | 206 | LR | KTS | ai-y-do | nhap |
 | [CMT-0814](../knowledge/comments-qltk/8432/CMT-0814-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0815](../knowledge/comments-qltk/8432/CMT-0815-giam-net.md) | giảm nét! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0816](../knowledge/comments-qltk/8432/CMT-0816-chia-13-mui-theo-3d.md) | chia 13 múi theo 3D | khac | DD |  | LR | KTS | ai-y-do | nhap |
@@ -6595,7 +6595,7 @@ Tổng: **7035** bản ghi.
 | [CMT-0839](../knowledge/comments-qltk/8432/CMT-0839-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0840](../knowledge/comments-qltk/8432/CMT-0840-2-ben-bang-nhau.md) | 2 bên bằng nhau! | fur-co-dinh | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0841](../knowledge/comments-qltk/8432/CMT-0841-chinh-hoc-rem-vua-sat-cua.md) | chỉnh hốc rèm vừa sát cửa! | tran, rem-tham | DD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0842](../knowledge/comments-qltk/8432/CMT-0842-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0842](../knowledge/comments-qltk/8432/CMT-0842-mbdv-co-fur.md) | MBĐV có fur! | dinh-vi, tran | DD | 103 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0843](../knowledge/comments-qltk/8432/CMT-0843-giam-net-chi-tiet-fur-cho-do-roi.md) | giảm nét chi tiết fur cho đỡ rối! | dinh-vi, tran | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0844](../knowledge/comments-qltk/8432/CMT-0844-giam-ghe-bar.md) | giảm ghế bar! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-0845](../knowledge/comments-qltk/8432/CMT-0845-3d-khong-co-ghe-bar-hoi-lai-concept.md) | 3D: không có ghế bar, Hỏi lại Concept! | khac | CD |  | LR | KTS | ai-y-do | nhap |
@@ -6605,30 +6605,30 @@ Tổng: **7035** bản ghi.
 | [CMT-0849](../knowledge/comments-qltk/8432/CMT-0849-goi-400x400x120.md) | GỐI 400X400X120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0850](../knowledge/comments-qltk/8432/CMT-0850-giang-chan-lam-kim-loai-10x15-son-cung-mau-dep-hon.md) | giằng chân làm kim loại 10x15, sơn cùng màu đẹp hơn, làm gỗ 15x20 sẽ bị gãy! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-0851](../knowledge/comments-qltk/8432/CMT-0851-chua-khe-ranh-o-chan-go-18-du-de-lien-ket-giang-ch.md) | chừa khe rãnh ở chân gỗ 18 đủ để liên kết giằng chân! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0852](../knowledge/comments-qltk/8432/CMT-0852-nen-lam-mat-veneer-vien-chi-go.md) | nên làm mặt veneer, viền chỉ gỗ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0852](../knowledge/comments-qltk/8432/CMT-0852-nen-lam-mat-veneer-vien-chi-go.md) | nên làm mặt veneer, viền chỉ gỗ! | khac | CD | 503 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0853](../knowledge/comments-qltk/8432/CMT-0853-chinh-ty-le-ghe.md) | chỉnh tỷ lệ ghế! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-0854](../knowledge/comments-qltk/8432/CMT-0854-goi-400x400x120.md) | GỐI 400X400X120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0855](../knowledge/comments-qltk/8432/CMT-0855-goi-400x400x120.md) | GỐI 400X400X120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0856](../knowledge/comments-qltk/8432/CMT-0856-ve-ty-le-1-10-ve-du-mat-ben.md) | vẽ tỷ lệ 1/10, vẽ đủ mặt bên! | fur-co-dinh | CD |  | KN | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0857](../knowledge/comments-qltk/8432/CMT-0857-khong-co-gi-dac-biet-de-ve-1-5.md) | không có gì đặc biệt để vẽ 1/5! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0858](../knowledge/comments-qltk/8432/CMT-0858-vach-dau-giuong.md) | VÁCH ĐẦU GIƯỜNG | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
+| [CMT-0856](../knowledge/comments-qltk/8432/CMT-0856-ve-ty-le-1-10-ve-du-mat-ben.md) | vẽ tỷ lệ 1/10, vẽ đủ mặt bên! | fur-co-dinh | CD | 508 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0857](../knowledge/comments-qltk/8432/CMT-0857-khong-co-gi-dac-biet-de-ve-1-5.md) | không có gì đặc biệt để vẽ 1/5! | khac | CD | 508 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0858](../knowledge/comments-qltk/8432/CMT-0858-vach-dau-giuong.md) | VÁCH ĐẦU GIƯỜNG | fur-co-dinh, fur-roi | CD | 508 | LR | KTS | ai-y-do | nhap |
 | [CMT-0859](../knowledge/comments-qltk/8432/CMT-0859-su-dung-nem-kich-thuoc-tieu-chuan.md) | sử dụng nệm kích thước tiêu chuẩn! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-0860](../knowledge/comments-qltk/8432/CMT-0860-ngoi-voi-ban-cao-750.md) | ngồi với bàn cao 750! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-0861](../knowledge/comments-qltk/8432/CMT-0861-chinh-not-dan-nong-mot-cho-dung.md) | chỉnh nốt đan nong mốt cho đúng! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0862](../knowledge/comments-qltk/8432/CMT-0862-kiem-tra-chieu-cao-mat-quay-quay-co-dat-bep-nau-ne.md) | kiểm tra chiều cao mặt quầy! quầy có đặt bếp nấu nên chiều cao thường 900, | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-0863](../knowledge/comments-qltk/8432/CMT-0863-xem-lai-tieu-chuan-bai-training-cua-anh-trung.md) | xem lại tiêu chuẩn bài training của Anh Trung! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0864](../knowledge/comments-qltk/8432/CMT-0864-phong-nay-thieu-tv.md) | phòng này thiếu TV? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0865](../knowledge/comments-qltk/8432/CMT-0865-chi-am-quy-cach.md) | chỉ âm, quy cách? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0866](../knowledge/comments-qltk/8432/CMT-0866-khong-lam-mat-ban-nho-len.md) | không làm mặt bàn nhô lên! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0867](../knowledge/comments-qltk/8432/CMT-0867-sat-gia-co.md) | sắt gia cố | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0868](../knowledge/comments-qltk/8432/CMT-0868-chi-go-20x25-wd-04.md) | CHỈ GỖ 20X25 WD-04 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0865](../knowledge/comments-qltk/8432/CMT-0865-chi-am-quy-cach.md) | chỉ âm, quy cách? | khac | CD | 502 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0866](../knowledge/comments-qltk/8432/CMT-0866-khong-lam-mat-ban-nho-len.md) | không làm mặt bàn nhô lên! | khac | CD | 502 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0867](../knowledge/comments-qltk/8432/CMT-0867-sat-gia-co.md) | sắt gia cố | fur-co-dinh, fur-roi | CD | 502 | CS | KTS | ai-giacong | nhap |
+| [CMT-0868](../knowledge/comments-qltk/8432/CMT-0868-chi-go-20x25-wd-04.md) | CHỈ GỖ 20X25 WD-04 | khac | CD | 502 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0869](../knowledge/comments-qltk/8432/CMT-0869-mat-veneer-vien-chi-go.md) | mặt veneer, viền chỉ gỗ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0870](../knowledge/comments-qltk/8432/CMT-0870-chi-go-20x25-wd-04.md) | CHỈ GỖ 20X25 WD-04 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0871](../knowledge/comments-qltk/8432/CMT-0871-dung-boc-vai-doan-nay-lam-melamine-van-go-cung-mau.md) | đừng bọc vải đoạn này! làm melamine vân gỗ cùng màu WD-04 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0872](../knowledge/comments-qltk/8432/CMT-0872-vat-giuong-lam-mdf-melamin-trang-thoi-chinh-luon-g.md) | vạt giường làm MDF melamin trắng thôi! chỉnh luôn giường ở tầng 1 nha! | fur-co-dinh, fur-roi | CD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-0873](../knowledge/comments-qltk/8432/CMT-0873-truc-thep-gia-co-25x25.md) | trục thép gia cố 25x25 | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0874](../knowledge/comments-qltk/8432/CMT-0874-4-phia-giong-nhau.md) | 4 phía giống nhau! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0875](../knowledge/comments-qltk/8432/CMT-0875-da-lam-day-20-thoi.md) | đá làm dày 20 thôi! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0874](../knowledge/comments-qltk/8432/CMT-0874-4-phia-giong-nhau.md) | 4 phía giống nhau! | fur-co-dinh | CD | 505 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0875](../knowledge/comments-qltk/8432/CMT-0875-da-lam-day-20-thoi.md) | đá làm dày 20 thôi! | khac | CD | 505 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0876](../knowledge/comments-qltk/8432/CMT-0876-chi-go-20x25-wd-04.md) | CHỈ GỖ 20X25 WD-04 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0877](../knowledge/comments-qltk/8432/CMT-0877-veneer-vien-chi-go.md) | veneer viền chỉ gỗ! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0878](../knowledge/comments-qltk/8432/CMT-0878-chi-da-giong-nhau.md) | chỉ đá giống nhau! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
@@ -6636,15 +6636,15 @@ Tổng: **7035** bản ghi.
 | [CMT-0880](../knowledge/comments-qltk/8432/CMT-0880-dim-khong-khop-mb.md) | dim không khớp MB! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-0881](../knowledge/comments-qltk/8432/CMT-0881-tang-kich-thuoc-giang-chan.md) | tăng kích thước giằng chân! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-0882](../knowledge/comments-qltk/8432/CMT-0882-chua-trang-dung-hatch-pt-02-roi-qua.md) | chừa trắng, đừng hatch PT-02, rối quá! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0883](../knowledge/comments-qltk/8432/CMT-0883-mdf-son-khong-son-veneer.md) | MDF sơn, không sơn veneer! | fur-co-dinh | CD |  | KN | KTS | ai-giacong | nhap |
-| [CMT-0884](../knowledge/comments-qltk/8432/CMT-0884-khong-can-ve-net-dut-chi-tiet-ben-trong-giai-doan.md) | không cần vẽ nét đứt chi tiết bên trong! giai đoạn CD sẽ có Mặt cắt! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0885](../knowledge/comments-qltk/8432/CMT-0885-vat-lieu-khong-lien-quan.md) | vật liệu không liên quan?? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0883](../knowledge/comments-qltk/8432/CMT-0883-mdf-son-khong-son-veneer.md) | MDF sơn, không sơn veneer! | fur-co-dinh | CD | 515 | KN | KTS | ai-giacong | nhap |
+| [CMT-0884](../knowledge/comments-qltk/8432/CMT-0884-khong-can-ve-net-dut-chi-tiet-ben-trong-giai-doan.md) | không cần vẽ nét đứt chi tiết bên trong! giai đoạn CD sẽ có Mặt cắt! | san, vach | CD | 515 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0885](../knowledge/comments-qltk/8432/CMT-0885-vat-lieu-khong-lien-quan.md) | vật liệu không liên quan?? | khac | CD | 514 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0886](../knowledge/comments-qltk/8432/CMT-0886-chua-trang-dung-hatch-pt-02-roi-qua.md) | chừa trắng, đừng hatch PT-02, rối quá! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0887](../knowledge/comments-qltk/8432/CMT-0887-3d-co-chi-vien.md) | 3D có chỉ viền! | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0888](../knowledge/comments-qltk/8432/CMT-0888-ve-mat-ben-khong-khop-m-bang.md) | vẽ Mặt bên không khớp M bằng! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0889](../knowledge/comments-qltk/8432/CMT-0889-khong-can-ve-net-dut-chi-tiet-ben-trong-giai-doan.md) | không cần vẽ nét đứt chi tiết bên trong! giai đoạn CD sẽ có Mặt cắt! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0890](../knowledge/comments-qltk/8432/CMT-0890-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0891](../knowledge/comments-qltk/8432/CMT-0891-cung-mat-phang-khong-co-ron-se-rat-xau.md) | cùng mặt phẳng, không có ron sẽ rất xấu! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0887](../knowledge/comments-qltk/8432/CMT-0887-3d-co-chi-vien.md) | 3D có chỉ viền! | khac | CD | 519 | LR | KTS | ai-y-do | nhap |
+| [CMT-0888](../knowledge/comments-qltk/8432/CMT-0888-ve-mat-ben-khong-khop-m-bang.md) | vẽ Mặt bên không khớp M bằng! | kich-thuoc | CD | 519 | NT | KTS | ai-giacong | nhap |
+| [CMT-0889](../knowledge/comments-qltk/8432/CMT-0889-khong-can-ve-net-dut-chi-tiet-ben-trong-giai-doan.md) | không cần vẽ nét đứt chi tiết bên trong! giai đoạn CD sẽ có Mặt cắt! | san, vach | CD | 519 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0890](../knowledge/comments-qltk/8432/CMT-0890-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 518 | CS | KTV | luat-cung | nhap |
+| [CMT-0891](../knowledge/comments-qltk/8432/CMT-0891-cung-mat-phang-khong-co-ron-se-rat-xau.md) | cùng mặt phẳng, không có ron sẽ rất xấu! | san, vach | CD | 518 | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0892](../knowledge/comments-qltk/8432/CMT-0892-kiem-tra-chinh-ro-va-phu-hop-voi-so-luong-ban-ve.md) | kiểm tra: chỉnh rõ và phù hợp với số lượng bản vẽ! | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
 | [CMT-0893](../knowledge/comments-qltk/8432/CMT-0893-khung-ten.md) | khung tên? | khung-ten, bia-danh-muc | DD |  | CS | Chủ trì | luat-cung | nhap |
 | [CMT-0894](../knowledge/comments-qltk/8432/CMT-0894-bang-qghi-chu-chung-nay-danh-cho-fitout-khong-su-d.md) | bảng qghi chú chung này dành cho fitout, không sữ dụng cho fur! | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -6660,10 +6660,10 @@ Tổng: **7035** bản ghi.
 | [CMT-0904](../knowledge/comments-qltk/8432/CMT-0904-chinh-ty-le-chan-chong-lat.md) | chỉnh tỷ lệ chân chống lật! | fur-co-dinh, fur-roi | DD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-0905](../knowledge/comments-qltk/8432/CMT-0905-ho-so-trien-khai-thiet-ke-thi-cong.md) | HỒ SƠ TRIỂN KHAI THIẾT KẾ THI CÔNG | khac | DD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0906](../knowledge/comments-qltk/8432/CMT-0906-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | DD |  | CS | KTV | luat-cung | nhap |
-| [CMT-6954](../knowledge/comments-qltk/8432/CMT-6954-o-cam.md) | ổ cắm? | dien, fur-co-dinh, vach | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6955](../knowledge/comments-qltk/8432/CMT-6955-o-cam.md) | ổ cắm? | dien, fur-co-dinh, vach | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6956](../knowledge/comments-qltk/8432/CMT-6956-o-cam.md) | ổ cắm? | dien, fur-co-dinh, vach | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-6957](../knowledge/comments-qltk/8432/CMT-6957-tv-inch.md) | TV inch? | dien, fur-co-dinh, vach | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6954](../knowledge/comments-qltk/8432/CMT-6954-o-cam.md) | ổ cắm? | dien, fur-co-dinh, vach | CD | 102.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6955](../knowledge/comments-qltk/8432/CMT-6955-o-cam.md) | ổ cắm? | dien, fur-co-dinh, vach | CD | 102.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6956](../knowledge/comments-qltk/8432/CMT-6956-o-cam.md) | ổ cắm? | dien, fur-co-dinh, vach | CD | 102.1 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-6957](../knowledge/comments-qltk/8432/CMT-6957-tv-inch.md) | TV inch? | dien, fur-co-dinh, vach | CD | 106 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0162](../knowledge/comments-qltk/8436/CMT-0162-tu-van-bo-sung-cap-nhat-thiet-ke-noi-that-tang-1-k.md) | TƯ VẤN BỔ SUNG & CẬP NHẬT THIẾT KẾ NỘI THẤT_TẦNG 1 - KHU LOBBY | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0163](../knowledge/comments-qltk/8436/CMT-0163-tang-1-khu-lobby.md) | TẦNG 1 - KHU LOBBY | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0164](../knowledge/comments-qltk/8436/CMT-0164-khong-co-trong-day.md) | không có trong đây? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
@@ -6716,7 +6716,7 @@ Tổng: **7035** bản ghi.
 | [CMT-0211](../knowledge/comments-qltk/8436/CMT-0211-vach-kien-truc-hay-id.md) | vách kiến trúc hay ID? | cua, vach | CD |  | CS | KTV | luat-cung | nhap |
 | [CMT-0212](../knowledge/comments-qltk/8436/CMT-0212-quy-cach-vuong-tron.md) | quy cách vuông, tròn? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0213](../knowledge/comments-qltk/8436/CMT-0213-tu-van-bo-sung-cap-nhat-thiet-ke-noi-that-tang-2-k.md) | TƯ VẤN BỔ SUNG & CẬP NHẬT THIẾT KẾ NỘI THẤT_TẦNG 2 - KHU HỘI NGHỊ | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0214](../knowledge/comments-qltk/8436/CMT-0214-tang-2-khu-hoi-nghi.md) | TẦNG 2 - KHU HỘI NGHỊ | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0214](../knowledge/comments-qltk/8436/CMT-0214-tang-2-khu-hoi-nghi.md) | TẦNG 2 - KHU HỘI NGHỊ | khac | CD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0215](../knowledge/comments-qltk/8436/CMT-0215-thiet-ke-noi-that.md) | THIẾT KẾ NỘI THẤT | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0216](../knowledge/comments-qltk/8436/CMT-0216-tang-2-khu-hoi-nghi.md) | TẦNG 2 - KHU HỘI NGHỊ | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0217](../knowledge/comments-qltk/8436/CMT-0217-dim-day-tuong-de-lam-cua.md) | dim dày tường để làm cửa! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -6754,53 +6754,53 @@ Tổng: **7035** bản ghi.
 | [CMT-0249](../knowledge/comments-qltk/8436/CMT-0249-bac-len-tu-loi-chinh-hoi-concept.md) | bậc lên từ lối chính? hỏi Concept! | cau-thang | CD |  | NT | KTS | ai-giacong | nhap |
 | [CMT-0250](../knowledge/comments-qltk/8436/CMT-0250-tinh-lai-rem-se-che-mot-phan-man-hinh-khi-mo-rem.md) | tính lại: rèm sẽ che một phần màn hình khi mở rèm! | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0251](../knowledge/comments-qltk/8436/CMT-0251-den-san-khau-hoi-vu.md) | đèn sân khấu (hỏi Vũ) | cau-thang | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0252](../knowledge/comments-qltk/8436/CMT-0252-rem-se-che-khuat-1-phan-man-hinh.md) | rèm sẽ che khuất 1 phần màn hình! | tran, rem-tham | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0253](../knowledge/comments-qltk/8436/CMT-0253-bac-cap.md) | bậc cấp? | cau-thang | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0254](../knowledge/comments-qltk/8436/CMT-0254-chua-co-kich-thuoc-san-khau-o-dau-co-the-ve-rong-m.md) | chưa có kích thước sân khấu ở đâu, có thể vẽ rộng MB sân khấu để dim kích thước sân khấu! | cau-thang | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0255](../knowledge/comments-qltk/8436/CMT-0255-neu-tam-tieu-am-thi-phai-ghi-chu.md) | nếu tấm tiêu âm thì phải ghi chú! | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0256](../knowledge/comments-qltk/8436/CMT-0256-kiem-tra-vo-mb-san.md) | kiểm tra vớ MB sàn! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0257](../knowledge/comments-qltk/8436/CMT-0257-vach-tieu-am.md) | VÁCH TIÊU ÂM | vach | CD |  | LR | KTS | ai-vatlieu | nhap |
-| [CMT-0258](../knowledge/comments-qltk/8436/CMT-0258-vach-tieu-am.md) | VÁCH TIÊU ÂM | vach | CD |  | LR | KTS | ai-vatlieu | nhap |
-| [CMT-0259](../knowledge/comments-qltk/8436/CMT-0259-rut-ngan-view-cho-khop-voi-chi-tiet-b.md) | rút ngắn view cho khớp với Chi tiết b | khac | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0252](../knowledge/comments-qltk/8436/CMT-0252-rem-se-che-khuat-1-phan-man-hinh.md) | rèm sẽ che khuất 1 phần màn hình! | tran, rem-tham | CD | 301 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0253](../knowledge/comments-qltk/8436/CMT-0253-bac-cap.md) | bậc cấp? | cau-thang | CD | 301 | NT | KTS | ai-giacong | nhap |
+| [CMT-0254](../knowledge/comments-qltk/8436/CMT-0254-chua-co-kich-thuoc-san-khau-o-dau-co-the-ve-rong-m.md) | chưa có kích thước sân khấu ở đâu, có thể vẽ rộng MB sân khấu để dim kích thước sân khấu! | cau-thang | CD | 301 | NT | KTS | ai-giacong | nhap |
+| [CMT-0255](../knowledge/comments-qltk/8436/CMT-0255-neu-tam-tieu-am-thi-phai-ghi-chu.md) | nếu tấm tiêu âm thì phải ghi chú! | vat-lieu, ky-hieu-quy-uoc | CD | 301 | CS | KTV | luat-cung | nhap |
+| [CMT-0256](../knowledge/comments-qltk/8436/CMT-0256-kiem-tra-vo-mb-san.md) | kiểm tra vớ MB sàn! | khac | CD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0257](../knowledge/comments-qltk/8436/CMT-0257-vach-tieu-am.md) | VÁCH TIÊU ÂM | vach | CD | 301 | LR | KTS | ai-vatlieu | nhap |
+| [CMT-0258](../knowledge/comments-qltk/8436/CMT-0258-vach-tieu-am.md) | VÁCH TIÊU ÂM | vach | CD | 301 | LR | KTS | ai-vatlieu | nhap |
+| [CMT-0259](../knowledge/comments-qltk/8436/CMT-0259-rut-ngan-view-cho-khop-voi-chi-tiet-b.md) | rút ngắn view cho khớp với Chi tiết b | khac | CD | 301 | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0260](../knowledge/comments-qltk/8436/CMT-0260-ron-o-day-hoac-dong-thut-vo-5mm.md) | ron ở đây hoặc đóng thụt vô 5mm! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0261](../knowledge/comments-qltk/8436/CMT-0261-lam-thanh-1-to-hop-chi-dan-veneer.md) | làm thành 1 tổ hợp chỉ dán veneer! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0262](../knowledge/comments-qltk/8436/CMT-0262-dan-giay-qua-ranh-am-nay-rat-kho-phai-co-nep-giang.md) | dán giấy qua rảnh âm này rất khó, phải có nẹp giằng! | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-0263](../knowledge/comments-qltk/8436/CMT-0263-nen-bo-ron.md) | nên bỏ ron! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
 | [CMT-0264](../knowledge/comments-qltk/8436/CMT-0264-vach-tieu-am.md) | VÁCH TIÊU ÂM | vach | CD |  | LR | KTS | ai-vatlieu | nhap |
-| [CMT-0265](../knowledge/comments-qltk/8436/CMT-0265-xuong.md) | xương? | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0266](../knowledge/comments-qltk/8436/CMT-0266-doi-xuong-thach-cao-vao-day.md) | dời xương thạch cao vào đây | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0267](../knowledge/comments-qltk/8436/CMT-0267-md-ung-nay-khong-co-go-2-beb-nep.md) | MĐ ứng này, không có gờ 2 bêb nẹp! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0268](../knowledge/comments-qltk/8436/CMT-0268-chi-tiet-khong-khop.md) | chi tiết không khớp! | kich-thuoc | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0269](../knowledge/comments-qltk/8436/CMT-0269-bac-khong-dung-cong-thuc-di-vap-te.md) | bậc không đúng công thức, đi vấp té! | cau-thang | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0270](../knowledge/comments-qltk/8436/CMT-0270-san-khau-cao-300-lam-2-bac-moi-bac-cao-150.md) | sân khấu cao 300, làm 2 bậc, mỗi bậc cao 150! | cau-thang | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0271](../knowledge/comments-qltk/8436/CMT-0271-kiem-tra-ngach-da-nay-khong-phai-170.md) | kiểm tra: ngạch đá này không phải 170! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0272](../knowledge/comments-qltk/8436/CMT-0272-kiem-tra-day-vach-tren-mb-kien-truc.md) | kiểm tra dày vách trên MB kiến trúc! | hien-trang | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0273](../knowledge/comments-qltk/8436/CMT-0273-ve-lai-xuong-san-khau-cho-dung.md) | vẽ lại xương sân khấu cho đúng! | cau-thang | CD |  | NT | KTS | ai-giacong | nhap |
-| [CMT-0274](../knowledge/comments-qltk/8436/CMT-0274-lien-ket-vo-dau.md) | liên kết vô đâu? | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0275](../knowledge/comments-qltk/8436/CMT-0275-phia-ngoai-vach-kinh-thay-xuong-tran-a.md) | phía ngoài vách kính, thấy xương trần à? | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
-| [CMT-0276](../knowledge/comments-qltk/8436/CMT-0276-bo-ron-nay-di-o-tren-cao-kho-nhin-thay.md) | bỏ ron này đi, ở trên cao khó nhìn thấy! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0277](../knowledge/comments-qltk/8436/CMT-0277-dong-tam-thach-cao-toi-tran-hoan-thien-son-nuoc-tr.md) | đóng tấm thạch cao tới trần, hoàn thiện sơn nước trước! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0278](../knowledge/comments-qltk/8436/CMT-0278-cau-tao-melamine-2-lop-van.md) | cấu tạo melamine 2 lớp ván! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0279](../knowledge/comments-qltk/8436/CMT-0279-cau-tao-melamine-2-lop-van.md) | cấu tạo melamine 2 lớp ván! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0280](../knowledge/comments-qltk/8436/CMT-0280-mau-xanh-la-thach-cao.md) | màu xanh là thạch cao! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0281](../knowledge/comments-qltk/8436/CMT-0281-chi-tiet-h-120x120.md) | Chi tiết h 120x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0282](../knowledge/comments-qltk/8436/CMT-0282-chi-tiet-l-220x120.md) | Chi tiết L 220x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0283](../knowledge/comments-qltk/8436/CMT-0283-chi-tiet-l-120x120.md) | Chi tiết L 120x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0284](../knowledge/comments-qltk/8436/CMT-0284-chi-tiet-l-220x120.md) | Chi tiết L 220x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0285](../knowledge/comments-qltk/8436/CMT-0285-chi-tiet-h-120x120.md) | Chi tiết h 120x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0286](../knowledge/comments-qltk/8436/CMT-0286-chi-tiet-h-120x120.md) | Chi tiết h 120x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0287](../knowledge/comments-qltk/8436/CMT-0287-chi-tiet-h-120x120.md) | Chi tiết H 120x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0288](../knowledge/comments-qltk/8436/CMT-0288-module-hoa-chi-tiet-cau-tao.md) | module hóa chi tiết cấu tạo! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0289](../knowledge/comments-qltk/8436/CMT-0289-nen-bo-ron.md) | nên bỏ ron! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0290](../knowledge/comments-qltk/8436/CMT-0290-chi-tiet-h-100x100.md) | chi tiết H 100x100 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0291](../knowledge/comments-qltk/8436/CMT-0291-chi-tiet-h-120x120.md) | chi tiết H 120x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0292](../knowledge/comments-qltk/8436/CMT-0292-chi-tiet-l-220x120.md) | Chi tiết L 220x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0293](../knowledge/comments-qltk/8436/CMT-0293-chi-tiet-l-120x120.md) | Chi tiết L 120x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0294](../knowledge/comments-qltk/8436/CMT-0294-chi-tiet-h-120x120.md) | chi tiết H 120x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0295](../knowledge/comments-qltk/8436/CMT-0295-kiem-tra-cho-nay-tren-mb-hoan-thien-tran.md) | kiểm tra chỗ này trên MB hoàn thiện trần! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0296](../knowledge/comments-qltk/8436/CMT-0296-chia-ron-vat-lieu.md) | chia ron vật liệu? | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0297](../knowledge/comments-qltk/8436/CMT-0297-chi-tiet-l-220x120.md) | Chi tiết L 220x120 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0298](../knowledge/comments-qltk/8436/CMT-0298-mau-xanh-la-thach-cao-dong-tran.md) | màu xanh là thạch cao đòng trần! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0265](../knowledge/comments-qltk/8436/CMT-0265-xuong.md) | xương? | fur-co-dinh, fur-roi | CD | 301.1 | CS | KTS | ai-giacong | nhap |
+| [CMT-0266](../knowledge/comments-qltk/8436/CMT-0266-doi-xuong-thach-cao-vao-day.md) | dời xương thạch cao vào đây | fur-co-dinh, fur-roi | CD | 301.1 | CS | KTS | ai-giacong | nhap |
+| [CMT-0267](../knowledge/comments-qltk/8436/CMT-0267-md-ung-nay-khong-co-go-2-beb-nep.md) | MĐ ứng này, không có gờ 2 bêb nẹp! | khac | CD | 301.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0268](../knowledge/comments-qltk/8436/CMT-0268-chi-tiet-khong-khop.md) | chi tiết không khớp! | kich-thuoc | CD | 301.1 | NT | KTS | ai-giacong | nhap |
+| [CMT-0269](../knowledge/comments-qltk/8436/CMT-0269-bac-khong-dung-cong-thuc-di-vap-te.md) | bậc không đúng công thức, đi vấp té! | cau-thang | CD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-0270](../knowledge/comments-qltk/8436/CMT-0270-san-khau-cao-300-lam-2-bac-moi-bac-cao-150.md) | sân khấu cao 300, làm 2 bậc, mỗi bậc cao 150! | cau-thang | CD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-0271](../knowledge/comments-qltk/8436/CMT-0271-kiem-tra-ngach-da-nay-khong-phai-170.md) | kiểm tra: ngạch đá này không phải 170! | san, vach | CD | 302 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0272](../knowledge/comments-qltk/8436/CMT-0272-kiem-tra-day-vach-tren-mb-kien-truc.md) | kiểm tra dày vách trên MB kiến trúc! | hien-trang | CD | 302 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0273](../knowledge/comments-qltk/8436/CMT-0273-ve-lai-xuong-san-khau-cho-dung.md) | vẽ lại xương sân khấu cho đúng! | cau-thang | CD | 302 | NT | KTS | ai-giacong | nhap |
+| [CMT-0274](../knowledge/comments-qltk/8436/CMT-0274-lien-ket-vo-dau.md) | liên kết vô đâu? | fur-co-dinh, fur-roi | CD | 303 | CS | KTS | ai-giacong | nhap |
+| [CMT-0275](../knowledge/comments-qltk/8436/CMT-0275-phia-ngoai-vach-kinh-thay-xuong-tran-a.md) | phía ngoài vách kính, thấy xương trần à? | fur-co-dinh, fur-roi | CD | 303 | CS | KTS | ai-giacong | nhap |
+| [CMT-0276](../knowledge/comments-qltk/8436/CMT-0276-bo-ron-nay-di-o-tren-cao-kho-nhin-thay.md) | bỏ ron này đi, ở trên cao khó nhìn thấy! | san, vach | CD | 303 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0277](../knowledge/comments-qltk/8436/CMT-0277-dong-tam-thach-cao-toi-tran-hoan-thien-son-nuoc-tr.md) | đóng tấm thạch cao tới trần, hoàn thiện sơn nước trước! | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0278](../knowledge/comments-qltk/8436/CMT-0278-cau-tao-melamine-2-lop-van.md) | cấu tạo melamine 2 lớp ván! | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0279](../knowledge/comments-qltk/8436/CMT-0279-cau-tao-melamine-2-lop-van.md) | cấu tạo melamine 2 lớp ván! | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0280](../knowledge/comments-qltk/8436/CMT-0280-mau-xanh-la-thach-cao.md) | màu xanh là thạch cao! | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0281](../knowledge/comments-qltk/8436/CMT-0281-chi-tiet-h-120x120.md) | Chi tiết h 120x120 | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0282](../knowledge/comments-qltk/8436/CMT-0282-chi-tiet-l-220x120.md) | Chi tiết L 220x120 | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0283](../knowledge/comments-qltk/8436/CMT-0283-chi-tiet-l-120x120.md) | Chi tiết L 120x120 | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0284](../knowledge/comments-qltk/8436/CMT-0284-chi-tiet-l-220x120.md) | Chi tiết L 220x120 | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0285](../knowledge/comments-qltk/8436/CMT-0285-chi-tiet-h-120x120.md) | Chi tiết h 120x120 | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0286](../knowledge/comments-qltk/8436/CMT-0286-chi-tiet-h-120x120.md) | Chi tiết h 120x120 | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0287](../knowledge/comments-qltk/8436/CMT-0287-chi-tiet-h-120x120.md) | Chi tiết H 120x120 | khac | CD | 303 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0288](../knowledge/comments-qltk/8436/CMT-0288-module-hoa-chi-tiet-cau-tao.md) | module hóa chi tiết cấu tạo! | fur-co-dinh | CD | 303 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0289](../knowledge/comments-qltk/8436/CMT-0289-nen-bo-ron.md) | nên bỏ ron! | san, vach | CD | 303.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0290](../knowledge/comments-qltk/8436/CMT-0290-chi-tiet-h-100x100.md) | chi tiết H 100x100 | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0291](../knowledge/comments-qltk/8436/CMT-0291-chi-tiet-h-120x120.md) | chi tiết H 120x120 | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0292](../knowledge/comments-qltk/8436/CMT-0292-chi-tiet-l-220x120.md) | Chi tiết L 220x120 | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0293](../knowledge/comments-qltk/8436/CMT-0293-chi-tiet-l-120x120.md) | Chi tiết L 120x120 | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0294](../knowledge/comments-qltk/8436/CMT-0294-chi-tiet-h-120x120.md) | chi tiết H 120x120 | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0295](../knowledge/comments-qltk/8436/CMT-0295-kiem-tra-cho-nay-tren-mb-hoan-thien-tran.md) | kiểm tra chỗ này trên MB hoàn thiện trần! | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0296](../knowledge/comments-qltk/8436/CMT-0296-chia-ron-vat-lieu.md) | chia ron vật liệu? | san, vach | CD | 303.1 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [CMT-0297](../knowledge/comments-qltk/8436/CMT-0297-chi-tiet-l-220x120.md) | Chi tiết L 220x120 | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0298](../knowledge/comments-qltk/8436/CMT-0298-mau-xanh-la-thach-cao-dong-tran.md) | màu xanh là thạch cao đòng trần! | khac | CD | 303.1 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0299](../knowledge/comments-qltk/8436/CMT-0299-khi-khong-phan-biet-canh-mo-trai-phai-thi-ghi-chu.md) | khi không phân biệt cánh mở trái/phải thì ghi chú câu này: CHIỀU BẢN LỀ ĐÓNG MỞ CỬA XEM TRÊN MẶT BẰNG VÁCH & C | fur-co-dinh, fur-roi | CD |  | CS | KTS | ai-giacong | nhap |
 | [CMT-0300](../knowledge/comments-qltk/8436/CMT-0300-tu-van-bo-sung-cap-nhat-thiet-ke-noi-that-tang-1-k.md) | TƯ VẤN BỔ SUNG & CẬP NHẬT THIẾT KẾ NỘI THẤT_TẦNG 1 - KHU LOBBY - FURNITURE | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0301](../knowledge/comments-qltk/8436/CMT-0301-concept-chinh-quay-cho-2-nguoi-tiep-tan.md) | Concept chỉnh quầy cho 2 người tiếp tân! | khac | CD |  | LR | KTS | ai-y-do | nhap |
@@ -6968,8 +6968,8 @@ Tổng: **7035** bản ghi.
 | [CMT-0463](../knowledge/comments-qltk/8436/CMT-0463-gop-2-md-bo-cuc-chung-1-ban-ve.md) | gộp 2 MĐ bố cục chung 1 bản vẽ! | bia-danh-muc | CD |  | KN | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0464](../knowledge/comments-qltk/8436/CMT-0464-noi-lien-md-khong-tach-ra.md) | nối liền MĐ, không tách ra! | bia-danh-muc | CD |  | KN | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0465](../knowledge/comments-qltk/8436/CMT-0465-kiem-tra-sai-dinh-vi.md) | kiểm tra sai định vị! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0466](../knowledge/comments-qltk/8436/CMT-0466-tang-1-khu-cafe-lounge.md) | TẦNG 1 - KHU CAFE LOUNGE | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0467](../knowledge/comments-qltk/8436/CMT-0467-tang-1-khu-cafe-lounge.md) | TẦNG 1 - KHU CAFE LOUNGE | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0466](../knowledge/comments-qltk/8436/CMT-0466-tang-1-khu-cafe-lounge.md) | TẦNG 1 - KHU CAFE LOUNGE | khac | CD | 202 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0467](../knowledge/comments-qltk/8436/CMT-0467-tang-1-khu-cafe-lounge.md) | TẦNG 1 - KHU CAFE LOUNGE | khac | CD | 105 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0468](../knowledge/comments-qltk/8436/CMT-0468-dau-nay-co-trang-tri-em-dim-luon-di-luu-y-khop-kic.md) | Đầu này có trang trí, em dim luôn đi! lưu ý khớp kích thước MĐvách! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0469](../knowledge/comments-qltk/8436/CMT-0469-dim-kich-thuoc-vach-thach-cao-dong-moi.md) | dim kích thước vách thạch cao đóng mới? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0470](../knowledge/comments-qltk/8436/CMT-0470-doi-diem-duoi-gach-tl-03-qua-day-se-thay-can-doi-h.md) | dời điểm đuổi gạch TL-03 qua đây sẽ thấy cân đối hơn! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
@@ -6982,7 +6982,7 @@ Tổng: **7035** bản ghi.
 | [CMT-0477](../knowledge/comments-qltk/8436/CMT-0477-ellip-khong-phai-cung-tron-nen-khong-co-r.md) | ellip, không phải cung tròn nên không có R! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0478](../knowledge/comments-qltk/8436/CMT-0478-dim-gi-lung-lung.md) | dim gì lưng lửng? | kich-thuoc | CD |  | CS | KTV | ai-giacong | nhap |
 | [CMT-0479](../knowledge/comments-qltk/8436/CMT-0479-tang-2-ben-de-ty-le-md-vach-giong-3d.md) | tăng 2 bên, để tỷ lệ MĐ vách giống 3D | khac | CD |  | LR | KTS | ai-y-do | nhap |
-| [CMT-0480](../knowledge/comments-qltk/8436/CMT-0480-ty-le-khong-giong-3d.md) | tỷ lệ không giống 3D! | khac | CD |  | LR | KTS | ai-y-do | nhap |
+| [CMT-0480](../knowledge/comments-qltk/8436/CMT-0480-ty-le-khong-giong-3d.md) | tỷ lệ không giống 3D! | khac | CD | 302 | LR | KTS | ai-y-do | nhap |
 | [CMT-0481](../knowledge/comments-qltk/8436/CMT-0481-dong-bo-duoc.md) | đồng bộ được! | fur-co-dinh | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0482](../knowledge/comments-qltk/8436/CMT-0482-thiet-bi-gan-tran-ma-khong-bo-tri-len-tran-tong-la.md) | thiết bị gắn trần mà không bố trí lên trần tổng, là bị cấn đèn & các thiết bị khác! | tran, den-chieu-sang, dieu-hoa | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0483](../knowledge/comments-qltk/8436/CMT-0483-ve-net-tran-vi-co-cac-thiet-bi-gan-tran.md) | vẽ nét trần vì có các thiết bị gắn trần! | tran, den-chieu-sang, dieu-hoa | CD |  | CS | KTS | qc-ban-ve-ttta | nhap |
@@ -6990,12 +6990,12 @@ Tổng: **7035** bản ghi.
 | [CMT-0485](../knowledge/comments-qltk/8436/CMT-0485-xem-lai-voi-ty-le-3d.md) | xem lại với tỷ lệ 3D! | khac | CD |  | LR | KTS | ai-y-do | nhap |
 | [CMT-0486](../knowledge/comments-qltk/8436/CMT-0486-lay-chuan-dau-cua.md) | lấy chuẩn đầu cửa! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0487](../knowledge/comments-qltk/8436/CMT-0487-lien-quan-day-lat-gach-san.md) | liên quan dãy lát gạch sàn! | san, vach | CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
-| [CMT-0488](../knowledge/comments-qltk/8436/CMT-0488-giay-dan-tuong-nay-gioi-han-toi-dau-wp-01-cho-nao.md) | giấy dán tường này giới hạn tới đâu? WP-01 chỗ nào? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0489](../knowledge/comments-qltk/8436/CMT-0489-hoa-van-in-tren-giay-dan-tuong-hay-la-gi.md) | hoa văn in trên giấy dán tường, hay là gì? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0490](../knowledge/comments-qltk/8436/CMT-0490-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD |  | CS | KTV | luat-cung | nhap |
-| [CMT-0491](../knowledge/comments-qltk/8436/CMT-0491-chon-den-dai-khoang-500-550.md) | chọn đèn dài khoảng 500~550 | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0492](../knowledge/comments-qltk/8436/CMT-0492-binh-lai-kich-thuoc-vach.md) | binh lại kích thước vách! | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
-| [CMT-0493](../knowledge/comments-qltk/8436/CMT-0493-chi-tiet-a-chi-tiet-b-co-lien-quan-ve-thang-hang-v.md) | Chi tiết a & Chi tiết b có liên quan, vẽ thẳng hàng và nối lại với nhau, thêm nét của len chân để biết len châ | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0488](../knowledge/comments-qltk/8436/CMT-0488-giay-dan-tuong-nay-gioi-han-toi-dau-wp-01-cho-nao.md) | giấy dán tường này giới hạn tới đâu? WP-01 chỗ nào? | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0489](../knowledge/comments-qltk/8436/CMT-0489-hoa-van-in-tren-giay-dan-tuong-hay-la-gi.md) | hoa văn in trên giấy dán tường, hay là gì? | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0490](../knowledge/comments-qltk/8436/CMT-0490-thieu-ghi-chu.md) | thiếu ghi chú? | vat-lieu, ky-hieu-quy-uoc | CD | 103 | CS | KTV | luat-cung | nhap |
+| [CMT-0491](../knowledge/comments-qltk/8436/CMT-0491-chon-den-dai-khoang-500-550.md) | chọn đèn dài khoảng 500~550 | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0492](../knowledge/comments-qltk/8436/CMT-0492-binh-lai-kich-thuoc-vach.md) | binh lại kích thước vách! | khac | CD | 103 | LR | KTS | qc-ban-ve-ttta | nhap |
+| [CMT-0493](../knowledge/comments-qltk/8436/CMT-0493-chi-tiet-a-chi-tiet-b-co-lien-quan-ve-thang-hang-v.md) | Chi tiết a & Chi tiết b có liên quan, vẽ thẳng hàng và nối lại với nhau, thêm nét của len chân để biết len châ | khac | CD | 301 | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0494](../knowledge/comments-qltk/8436/CMT-0494-cua-nay-da-tinh-cho-phong-hoi-nghi-1-dung-khong.md) | cửa này đã tính cho phòng Hội nghị 1, đúng không? | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
 | [CMT-0495](../knowledge/comments-qltk/8436/CMT-0495-khoa-rieng-khong-chung-voi-tay-nam.md) | khóa riêng, không chung với tay nắm! | fur-co-dinh | CD |  | LR | KTS | ai-giacong | nhap |
 | [CMT-0496](../knowledge/comments-qltk/8436/CMT-0496-phong-hoi-nghi-van-phong-kho-treo-pau-sanh-thuong.md) | PHÒNG HỘI NGHỊ, VĂN PHÒNG, KHO (TREO PAU), SẢNH THƯƠNG MẠI | khac | CD |  | LR | KTS | qc-ban-ve-ttta | nhap |
@@ -7032,7 +7032,7 @@ Tổng: **7035** bản ghi.
 |---|---|---|---|---|---|---|---|---|
 | [CL-0001](../knowledge/checklists/CL-0001-ma-so-to-dung-mau.md) | Mã số tờ trong khung tên đủ 3 cấp và đúng dấu phân cách | khung-ten | SD, DD, CD |  | CS | KTV | luat-cung | nhap |
 
-## Điều khoản tiêu chuẩn, quy chuẩn, quy định nội bộ (7)
+## Điều khoản tiêu chuẩn, quy chuẩn, quy định nội bộ (68)
 
 | ID | Tiêu đề | Hạng mục | Giai đoạn | Tờ | Mức | Vai | Bộ não | Trạng thái |
 |---|---|---|---|---|---|---|---|---|
@@ -7043,6 +7043,67 @@ Tổng: **7035** bản ghi.
 | [STD-0005](../knowledge/standards/STD-0005-wc-cao-do-tran-chan-gach-duoi-tu-tren-xuong.md) | WC: cao độ trần tính chẵn gạch, điểm đuổi gạch từ trên xuống, không cắt viên quá nhỏ (306.6, 306.7) | wc, tran, vach | DD, CD | 306.6, 306.7 | CS | KTS | ai-giacong | nhap |
 | [STD-0006](../knowledge/standards/STD-0006-mb-tran-tong-den-chieu-diem-canh-tam.md) | MB trần tổng (110): đèn chiếu điểm canh tâm bàn, giường, tranh theo MB bố trí vật dụng 108 | tran, den-chieu-sang | SD, DD, CD | 110 | CS | KTS | ai-y-do | nhap |
 | [STD-0007](../knowledge/standards/STD-0007-cd-tach-121-o-cam-122-dien-nhe.md) | Giai đoạn CD tách MB điện thành 121 (ổ cắm điện) và 122 (điện nhẹ) | dien, bia-danh-muc | CD | 120, 121, 122 | NT | Chủ trì | luat-cung | nhap |
+| [STD-0008](../knowledge/standards/STD-0008-thong-tin-tren-ban-ve-msct-ten-cong-trinh-khung-te.md) | Thông tin trên bản vẽ (MSCT, tên công trình, khung tên, nhân sự ký/kiểm) phải khớp hợp đồng đã ký | khung-ten | SD, DD, CD |  | NT | Chủ trì | luat-cung | nhap |
+| [STD-0009](../knowledge/standards/STD-0009-moi-ban-ve-mep-fit-out-built-in-loose-furniture-du.md) | Mọi bản vẽ (MEP, fit-out, built-in, loose furniture) dùng chung một Xref | khac | SD, DD, CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0010](../knowledge/standards/STD-0010-ktv-kiem-net-mo-net-thay-net-in-va-ky-hieu-tham-ch.md) | KTV kiểm nét mờ, nét thấy, nét in và ký hiệu tham chiếu chi tiết trước khi giao bản vẽ cho KTS | khac | SD, DD, CD |  | CS | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0011](../knowledge/standards/STD-0011-ngon-ngu-ban-ve-khong-viet-tat-khi-khong-co-chu-th.md) | Ngôn ngữ bản vẽ: không viết tắt khi không có chú thích, không dùng từ lóng, song ngữ thì tiếng Việt ghi trước | ky-hieu-quy-uoc | SD, DD, CD |  | CS | KTV | luat-cung | nhap |
+| [STD-0012](../knowledge/standards/STD-0012-bo-furniture-tach-rieng-bat-dau-bang-cac-to-000-00.md) | Bộ furniture tách riêng bắt đầu bằng các tờ 000, 001, 108 (A, B, C…), 109 | bia-danh-muc | SD, DD, CD | 000, 001, 108, 109 | CS | KTS | luat-cung | nhap |
+| [STD-0013](../knowledge/standards/STD-0013-ho-so-chua-co-xac-nhan-cua-qlkt-khong-duoc-phat-ha.md) | Hồ sơ chưa có xác nhận của QLKT không được phát hành ra ngoài công ty | khung-ten | SD, DD, CD |  | NT | QLKT | luat-cung | nhap |
+| [STD-0014](../knowledge/standards/STD-0014-cap-nhat-thiet-ke-khoanh-may-vung-sua-dat-tam-giac.md) | Cập nhật thiết kế: khoanh mây vùng sửa, đặt tam giác số lần sửa, ghi bảng revision; lần sau xoá mây cũ, giữ tam giác | revision | DD, CD |  | CS | KTV | luat-cung | nhap |
+| [STD-0015](../knowledge/standards/STD-0015-ty-le-ban-ve-theo-bo-ty-le-chuan-cua-tung-bo-to.md) | Tỷ lệ bản vẽ theo bộ tỷ lệ chuẩn của từng bộ tờ | khac | DD, CD |  | KN | KTV | luat-cung | nhap |
+| [STD-0016](../knowledge/standards/STD-0016-muc-do-chi-tiet-theo-giai-doan-sd-bo-cuc-dd-du-bao.md) | Mức độ chi tiết theo giai đoạn: SD bố cục; DD đủ báo giá, định vị, vật liệu có mã; CD đủ sản xuất, lắp đặt | bia-danh-muc | SD, DD, CD |  | CS | Chủ trì | qc-ban-ve-ttta | nhap |
+| [STD-0017](../knowledge/standards/STD-0017-quy-uoc-do-cao-do-thiet-bi-dien-tu-san-hoan-thien.md) | Quy ước đo cao độ thiết bị điện: từ sàn hoàn thiện đến đáy thiết bị; phương ngang đến tim | dien | DD, CD | 002, 120, 121, 122, 201, 306.7 | CS | KTV | luat-cung | nhap |
+| [STD-0018](../knowledge/standards/STD-0018-bia-000-logo-theo-hop-dong-ten-cong-trinh-dia-diem.md) | Bìa 000: logo theo hợp đồng, tên công trình/địa điểm khớp hợp đồng, hạng mục, mã dự án, tháng/năm xuất | bia-danh-muc | SD, DD, CD | 000 | CS | KTV | luat-cung | nhap |
+| [STD-0019](../knowledge/standards/STD-0019-danh-muc-001-du-so-to-va-so-lan-dieu-chinh-khop-ma.md) | Danh mục 001: đủ số tờ và số lần điều chỉnh, khớp mã/tên tờ bên trong, có ngày xuất (giữ ngày xuất cũ), đúng số thứ tự/tổng | bia-danh-muc | SD, DD, CD | 001 | CS | KTV | luat-cung | nhap |
+| [STD-0020](../knowledge/standards/STD-0020-to-002-bang-ky-hieu-viet-tat-theo-des-03-14-bo-sun.md) | Tờ 002: bảng ký hiệu – viết tắt theo DES-03-14, bổ sung mã mới (CU, RUG, BL, SS, L-, HW-, D-, W1–W7, J-/LF-), ghi hệ mã furniture | ky-hieu-quy-uoc | SD, DD, CD | 002 | CS | KTV | luat-cung | nhap |
+| [STD-0021](../knowledge/standards/STD-0021-to-003-chi-hoa-van-thong-ke-du-loai-kich-thuoc-chi.md) | Tờ 003 chỉ – hoa văn: thống kê đủ loại, kích thước chi tiết và tổng, vật liệu cốt nền/hoàn thiện, dùng cho trần hay tường | ky-hieu-quy-uoc, vat-lieu | SD, DD, CD | 003 | LR | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0022](../knowledge/standards/STD-0022-to-101-dinh-vi-hatch-xam-207-207-207-pham-vi-khong.md) | Tờ 101 định vị: hatch xám (207,207,207) phạm vi không triển khai, ghi chú phạm vi, đủ trục đúng tên kiến trúc, phân khu theo trục | dinh-vi | SD, DD, CD | 101 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0023](../knowledge/standards/STD-0023-to-102-hien-trang-kien-truc-dim-tong-va-thong-thuy.md) | Tờ 102 hiện trạng/kiến trúc: dim tổng và thông thủy giữa tường, vách, cột; không dim chi tiết cấu tạo; trục khớp kiến trúc | hien-trang | DD, CD | 102 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0024](../knowledge/standards/STD-0024-to-103-dap-pha-net-dut-khoanh-may-vi-tri-pha-do-va.md) | Tờ 103 đập phá: nét đứt/khoanh mây vị trí phá dỡ và ghi chú ý nghĩa ký hiệu; gộp vào 102 thì ghi '103 gộp vào 102' ở danh mục | hien-trang | DD, CD | 103 | CS | KTV | luat-cung | nhap |
+| [STD-0025](../knowledge/standards/STD-0025-to-104-ma-vach-w1-w7-cap-1-them-a-b-c-cap-2-them-1.md) | Tờ 104: mã vách W1–W7 (cấp 1 thêm a, b, c; cấp 2 thêm 1, 2, 3); vách trang trí W3a, W3b…; chỉ ghi vách nội thất làm mới | vach | DD, CD | 104 | CS | KTV | luat-cung | nhap |
+| [STD-0026](../knowledge/standards/STD-0026-ma-cua-noi-that-d-01-d-02-khong-dung-id-dv-cua-kie.md) | Mã cửa nội thất D-01, D-02… (không dùng ID-, Dv-); cửa kiến trúc D-00; hậu tố L/R chỉ dùng ở CD theo EN 12519 | cua | SD, DD, CD | 104, 305.1, 305.2 | CS | KTV | luat-cung | nhap |
+| [STD-0027](../knowledge/standards/STD-0027-to-104-khong-khoanh-chi-tiet-cau-tao-vach-tren-mat.md) | Tờ 104: không khoanh chi tiết cấu tạo vách trên mặt bằng; chỉ đặt ký hiệu tham chiếu 305, 306, 307; nét thấy tại chỗ chênh cao độ sàn | vach, cua | DD, CD | 104 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0028](../knowledge/standards/STD-0028-to-105-chi-dim-noi-that-khong-dim-lai-kich-thuoc-c.md) | Tờ 105: chỉ dim nội thất; không dim lại kích thước của 102 (nếu dim phải khớp); dim lỗ tường tại cửa, thông thủy hoàn thiện; WC < 10 m² tách mặt bằng | kich-thuoc, vach | DD, CD | 105 | CS | KTV | ai-giacong | nhap |
+| [STD-0029](../knowledge/standards/STD-0029-to-106-vach-mot-vat-lieu-thi-tag-vat-lieu-vach-2-v.md) | Tờ 106: vách một vật liệu thì tag vật liệu; vách ≥ 2 vật liệu hoặc có trang trí (chỉ, phào, rãnh, panel, đèn hắt, lệch mặt ≥ 10 mm) thì đặt ký hiệu mặt đứng, không tag | vach | SD, DD, CD | 106, 201 | CS | KTV | luat-cung | nhap |
+| [STD-0030](../knowledge/standards/STD-0030-to-107-san-hatch-den-giao-tuong-vach-cao-do-san-ro.md) | Tờ 107 sàn: hatch đến giao tường/vách, cao độ sàn, ron chia vật liệu, ngạch cửa/thang, độ dốc, điểm đuổi (viên cắt > 1/2), phễu thu dim mép → tim | san | SD, DD, CD | 107 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0031](../knowledge/standards/STD-0031-len-chan-tuong-dung-mot-ma-sk-gom-ca-vat-lieu-va-q.md) | Len chân tường dùng một mã SK (gồm cả vật liệu và quy cách), không tag hai mã riêng | san | SD, DD, CD | 107 | KN | KTV | luat-cung | nhap |
+| [STD-0032](../knowledge/standards/STD-0032-to-108-bo-tri-vat-dung-tag-theo-002-va-pl02-bang-g.md) | Tờ 108 bố trí vật dụng: tag theo 002 và PL02; bảng ghi chú 3 nhóm LF- / J- / trang trí; rèm tag ở MB cố định, AW/RUG/cây xanh ở MB rời; chia 108A, 108B… | fur-co-dinh, fur-roi, rem-tham | SD, DD, CD | 108 | CS | KTS | luat-cung | nhap |
+| [STD-0033](../knowledge/standards/STD-0033-to-108-tag-ro-rang-khong-de-len-vat-dung-khac-dat.md) | Tờ 108: tag rõ ràng, không đè lên vật dụng khác, đặt thẳng hàng ngoài khung vật dụng; công trình đơn giản số thứ tự tăng trái → phải, trên → dưới | fur-co-dinh, fur-roi | SD, DD, CD | 108 | KN | KTV | luat-cung | nhap |
+| [STD-0034](../knowledge/standards/STD-0034-to-109-fur-co-dinh-dim-kich-thuoc-tong-va-dinh-vi.md) | Tờ 109: fur cố định dim kích thước tổng và định vị từ vách gần nhất; fur rời không dim tổng, chỉ dim định vị khi liên quan đèn thả, ổ cắm sàn, trục trần, thảm | fur-co-dinh, fur-roi, kich-thuoc | DD, CD | 109 | KN | KTV | ai-giacong | nhap |
+| [STD-0035](../knowledge/standards/STD-0035-to-110-tran-tong-du-thiet-bi-gan-tran-cao-do-va-ch.md) | Tờ 110 trần tổng: đủ thiết bị gắn trần, cao độ và chủng loại trần, fur/TBVS/thang/rèm nét mờ màu 8; không thể hiện phễu thu, cây xanh; lỗ thăm, dạ thang, cao độ đèn treo | tran | SD, DD, CD | 110 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [STD-0036](../knowledge/standards/STD-0036-to-112-kich-thuoc-tran-cao-do-dim-hoc-va-chi-tiet.md) | Tờ 112 kích thước trần: cao độ, dim hốc và chi tiết trần đặc biệt, định vị trần tròn/cong bằng tâm hoặc lưới ô vuông; gộp vào 111 thì ghi ở danh mục | tran, kich-thuoc | DD, CD | 112 | CS | KTV | ai-giacong | nhap |
+| [STD-0037](../knowledge/standards/STD-0037-to-113-dinh-vi-den-dim-tu-vach-hoan-thien-va-tim-t.md) | Tờ 113 định vị đèn: dim từ vách hoàn thiện và tim – tim giữa các đèn, bội số 50 mm; fur, TBVS nét đứt màu 8 | den-chieu-sang, kich-thuoc | DD, CD | 113 | CS | KTV | luat-cung | nhap |
+| [STD-0038](../knowledge/standards/STD-0038-to-114-den-cong-tac-the-hien-cao-do-loai-ky-hieu-c.md) | Tờ 114 đèn & công tắc: thể hiện cao độ, loại, ký hiệu công tắc và rõ công tắc nào bật đèn nào theo ý đồ nội thất | den-chieu-sang, dien | DD, CD | 114 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [STD-0039](../knowledge/standards/STD-0039-to-115-den-san-vach-do-noi-that-cao-do-den-tuong-g.md) | Tờ 115 đèn sàn, vách, đồ nội thất: cao độ đèn tường, ghi chú 'vị trí – kích thước chính xác xem mặt đứng', công tắc đèn vách | den-chieu-sang | DD, CD | 115 | KN | KTV | luat-cung | nhap |
+| [STD-0040](../knowledge/standards/STD-0040-to-116-den-su-co-den-chieu-sang-su-co-exit-chi-huo.md) | Tờ 116 đèn sự cố: đèn chiếu sáng sự cố, EXIT, chỉ hướng; bật fur màu 8 thấy lối thoát; dim khớp định vị đèn chiếu sáng | pccc, den-chieu-sang | DD, CD | 116 | NT | KTS | ai-pccc | nhap |
+| [STD-0041](../knowledge/standards/STD-0041-to-117-118-du-dau-bao-khoi-nhiet-loa-thong-bao-dau.md) | Tờ 117, 118: đủ đầu báo khói/nhiệt, loa thông báo, đầu chữa cháy; dim định vị bội số 50 mm; tắt layer fur, TBVS | pccc | DD, CD | 117, 118 | CS | KTV | ai-pccc | nhap |
+| [STD-0042](../knowledge/standards/STD-0042-to-119-dieu-hoa-du-mieng-gio-sa-ra-seag-fa-ea-va-t.md) | Tờ 119 điều hoà: đủ miệng gió SA, RA, SEAG, FA, EA và thiết bị HVAC trên trần hoàn thiện; dim định vị; tắt fur, TBVS | dieu-hoa | DD, CD | 119 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0043](../knowledge/standards/STD-0043-to-120-122-dien-du-o-cam-dien-du-lieu-wifi-camera.md) | Tờ 120–122 điện: đủ ổ cắm điện, dữ liệu, wifi, camera; cao độ mặt bằng khớp mặt đứng; fur, TBVS nét mờ | dien | DD, CD | 120, 121, 122 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0044](../knowledge/standards/STD-0044-to-201-chi-trien-khai-mat-dung-co-trang-tri-hoac-2.md) | Tờ 201: chỉ triển khai mặt đứng có trang trí hoặc ≥ 2 vật liệu; ký hiệu view đúng vị trí, hướng; cắt qua trần/sàn; mặt đứng duỗi cho vách giao khác 90° | vach | DD, CD | 201 | CS | KTS | qc-ban-ve-ttta | nhap |
+| [STD-0045](../knowledge/standards/STD-0045-to-201-fur-co-dinh-net-dut-outline-mau-8-khong-the.md) | Tờ 201: fur cố định nét đứt outline màu 8, không thể hiện fur rời; đèn, tranh nét đứt kèm mã và cao độ; mặt nạ ổ cắm, thiết bị MEP có dim (trừ SD) | vach, dien | DD, CD | 201 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0046](../knowledge/standards/STD-0046-to-201-khong-tag-chi-tran-va-vat-lieu-hoan-thien-t.md) | Tờ 201: không tag chỉ trần và vật liệu hoàn thiện trần/sàn trên mặt đứng; thể hiện chia tấm, dim module và bề rộng ron | vach, vat-lieu | DD, CD | 201 | CS | KTV | luat-cung | nhap |
+| [STD-0047](../knowledge/standards/STD-0047-to-301-cau-tao-vach-theo-ky-hieu-tham-chieu-tu-104.md) | Tờ 301 cấu tạo vách: theo ký hiệu tham chiếu từ 104; khớp cao độ trần đã triển khai; vẽ giao vách với trần, sàn hoàn thiện; ưu tiên chi tiết thư viện | vach | DD, CD | 301, 104 | CS | KTV | ai-giacong | nhap |
+| [STD-0048](../knowledge/standards/STD-0048-to-302-304-chi-tiet-vach-trang-tri-san-tran-ky-hie.md) | Tờ 302–304 chi tiết vách trang trí, sàn, trần: ký hiệu chi tiết khớp mã tờ tương ứng; chỉ triển khai cấu tạo điển hình; các chi tiết liên quan đặt cạnh nhau | vach, san, tran | DD, CD | 302, 303, 304 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0049](../knowledge/standards/STD-0049-bang-thong-ke-cua-305-1-tu-dd-ky-hieu-khop-104-lo.md) | Bảng thống kê cửa 305.1 (từ DD): ký hiệu khớp 104; lỗ tường R × C; loại cửa, vật liệu cánh; chống cháy/cách âm theo hồ sơ PCCC/spec; phụ kiện HW-xx; vị trí | cua | DD, CD | 305.1, 104 | CS | KTV | luat-cung | nhap |
+| [STD-0050](../knowledge/standards/STD-0050-chi-tiet-cua-305-2-cd-2-mat-dung-neu-hai-mat-khac.md) | Chi tiết cửa 305.2 (CD): 2 mặt đứng nếu hai mặt khác nhau; dim khung bao, độ dày tường dạng danh định ± dung sai; cao độ tay nắm, mắt thần; cánh dày 40/46 mm; không dim bản lề | cua | CD | 305.2 | CS | KTV | ai-giacong | nhap |
+| [STD-0051](../knowledge/standards/STD-0051-cua-chong-chay-cach-am-theo-thong-so-bo-cua-da-kie.md) | Cửa chống cháy, cách âm: theo thông số bộ cửa đã kiểm định (không áp dụng 40/46 mm), kích thước xác nhận với nhà cung cấp trước khi phát hành CD | cua, pccc | CD | 305.1, 305.2 | NT | Chủ trì | ai-pccc | nhap |
+| [STD-0052](../knowledge/standards/STD-0052-chi-tiet-wc-306-1-306-2-ky-hieu-tbvs-khop-bang-tho.md) | Chi tiết WC 306.1–306.2: ký hiệu TBVS khớp bảng thống kê/spec, vẽ đúng thiết bị đã chọn; dim lắp đặt; vách WC dim theo tim và từ mép hoàn thiện tường | wc | DD, CD | 306.1, 306.2 | CS | KTV | luat-cung | nhap |
+| [STD-0053](../knowledge/standards/STD-0053-chi-tiet-wc-306-3-306-5-vach-cemboard-ghi-vi-tri-o.md) | Chi tiết WC 306.3–306.5: vách cemboard ghi vị trí ốp lát thêm; sàn WC ghi hoàn thiện, cao độ, độ dốc, điểm đuổi gạch, phễu thu, ranh giới khô – ướt | wc, san | DD, CD | 306.3, 306.4, 306.5 | CS | KTV | ai-giacong | nhap |
+| [STD-0054](../knowledge/standards/STD-0054-mat-dung-wc-306-7-khong-ghi-ma-tbvs-tbvs-va-fur-co.md) | Mặt đứng WC 306.7: không ghi mã TBVS; TBVS và fur cố định nét đứt trong suốt; thể hiện công tắc, ổ cạo râu, LED; vật liệu khớp MB hoàn thiện vách | wc | DD, CD | 306.7 | CS | KTV | luat-cung | nhap |
+| [STD-0055](../knowledge/standards/STD-0055-chi-tiet-wc-306-8-bon-tam-nam-co-cua-tham-vach-kin.md) | Chi tiết WC 306.8: bồn tắm nằm có cửa thăm; vách kính + cửa kính WC; két nước âm có khung đỡ và hoàn thiện; vách ngăn bồn tiểu nam ghi vật liệu | wc | CD | 306.8 | CS | KTV | ai-giacong | nhap |
+| [STD-0056](../knowledge/standards/STD-0056-chi-tiet-cau-thang-307-khop-kien-truc-cao-do-tay-v.md) | Chi tiết cầu thang 307: khớp kiến trúc; cao độ tay vịn dim từ điểm giữa bậc; cắt qua 3 bậc đầu và tay vịn; lan can hoa văn phức tạp có lưới caro | cau-thang | DD, CD | 307.1, 307.2, 307.3 | CS | KTV | ai-giacong | nhap |
+| [STD-0057](../knowledge/standards/STD-0057-ban-ve-400-500-quy-dinh-chung-tag-vat-lieu-mot-lan.md) | Bản vẽ 400/500 quy định chung: tag vật liệu một lần, không dim trùng (trừ tổng), dim component, chiều mở thể hiện một lần, chiều vân đầy đủ | fur-co-dinh, fur-roi | DD, CD | 400, 500 | CS | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0058](../knowledge/standards/STD-0058-ban-ve-400-500-ho-so-cd-khong-the-hien-do-ho-canh.md) | Bản vẽ 400/500 hồ sơ CD: không thể hiện độ hở cánh (tủ 1000 hai cánh vẽ 2 × 500), ghi chú chung 'độ hở ±2 mm' | fur-co-dinh | CD | 400, 500 | KN | KTV | luat-cung | nhap |
+| [STD-0059](../knowledge/standards/STD-0059-ban-ve-400-tai-xref-mb-fit-out-layer-xref-mau-nhat.md) | Bản vẽ 400: tải Xref MB fit-out, layer Xref màu nhạt số 08, tắt A-Furniture, A-Note, A-PheuThuSan | fur-co-dinh | DD, CD | 400 | KN | KTV | qc-ban-ve-ttta | nhap |
+| [STD-0060](../knowledge/standards/STD-0060-ban-ve-400-500-luon-ghi-loi-vat-lieu-tren-khung-ta.md) | Bản vẽ 400/500: luôn ghi lõi vật liệu trên khung tag vật liệu hoàn thiện; không lặp quy cách đã có trong bảng ghi chú; mỗi bản vẽ có bảng ghi chú vật liệu khớp nội dung | fur-co-dinh, fur-roi, vat-lieu | DD, CD | 400, 500 | CS | KTV | luat-cung | nhap |
+| [STD-0061](../knowledge/standards/STD-0061-ban-ve-400-giong-thang-hang-mb-md-tu-ao-co-2-mat-d.md) | Bản vẽ 400: gióng thẳng hàng MB – MĐ; tủ áo có 2 mặt đứng (có và không cánh) khi chia ngăn phức tạp; mặt cắt bằng cho tủ áo, buffet, tủ bếp; lavabo thể hiện khung xương đỡ | fur-co-dinh | DD, CD | 400 | CS | KTS | ai-giacong | nhap |
+| [STD-0062](../knowledge/standards/STD-0062-ban-ve-400-500-kich-thuoc-tong-d-r-c-khop-fit-out.md) | Bản vẽ 400/500 kích thước: tổng D × R × C khớp fit-out; nhân trắc học (lối đi, mặt ngồi, mặt thao tác); lọt lòng và độ dày đợt kệ; đường cong dim tâm – R hoặc lưới; phân lớp dim chi tiết → module → tổng | fur-co-dinh, fur-roi, kich-thuoc | DD, CD | 400, 500 | CS | KTV | ai-giacong | nhap |
+| [STD-0063](../knowledge/standards/STD-0063-ban-ve-400-500-tich-hop-mep-o-cam-cong-tac-dim-cao.md) | Bản vẽ 400/500 tích hợp MEP: ổ cắm, công tắc dim cao độ từ sàn hoàn thiện đến đáy và từ vách gần nhất đến tâm; hồ sơ CD phải tag mã đèn LED | fur-co-dinh, fur-roi, dien, den-chieu-sang | DD, CD | 400, 500 | CS | KTV | luat-cung | nhap |
+| [STD-0064](../knowledge/standards/STD-0064-ban-mot-chan-tru-canh-hoac-duong-kinh-chan-de-2-3.md) | Bàn một chân trụ: cạnh hoặc đường kính chân đế ≥ 2/3 kích thước nhỏ nhất của mặt bàn; không đạt phải vẽ gia cố chống lật, ghi 'GIA CỐ CHỐNG LẬT' và Chủ trì duyệt | fur-roi | DD, CD | 500 | NT | Chủ trì | ai-giacong | nhap |
+| [STD-0065](../knowledge/standards/STD-0065-ma-furniture-cong-trinh-phuc-tap-j-xyy-lf-xyy-x-ch.md) | Mã furniture: công trình phức tạp J-XYY / LF-XYY (X chủng loại), đơn giản J-ABB / LF-ABB (A tầng/khu); mã phụ a, b, c khi cùng kết cấu và kích thước, khác vật liệu | fur-co-dinh, fur-roi | SD, DD, CD | 002, 108, 400, 500 | CS | Chủ trì | luat-cung | nhap |
+| [STD-0066](../knowledge/standards/STD-0066-ma-ban-ve-furniture-don-gian-t-k-4xx-vd-f1-mr-401.md) | Mã bản vẽ furniture: đơn giản [T]-[K].4xx (vd F1-MR.401), phức tạp [T]-[K].400.<mã fur> (vd F1-MR.400.301); nhiều trang thêm .n | fur-co-dinh, fur-roi, bia-danh-muc | SD, DD, CD | 400, 500 | CS | KTV | luat-cung | nhap |
+| [STD-0067](../knowledge/standards/STD-0067-bia-thong-ke-bo-furniture-dong-bo-fit-out-ten-fur.md) | Bìa, thống kê bộ furniture đồng bộ fit-out; tên fur khớp giữa mặt bằng bố trí, bảng thống kê và khung tên bản vẽ chi tiết | bia-danh-muc, fur-co-dinh, fur-roi | SD, DD, CD | 000, 001, 108, 400, 500 | CS | KTV | luat-cung | nhap |
+| [STD-0068](../knowledge/standards/STD-0068-hang-muc-trang-tri-600-ghi-thong-so-bong-den-mo-ta.md) | Hạng mục trang trí 600: ghi thông số bóng đèn, mô tả vật liệu rõ; kích thước phù hợp khổ vật liệu; có hình ảnh minh hoạ kiểu đèn và ghi rõ nguồn | trang-tri | DD, CD | 600 | LR | KTS | luat-cung | nhap |
 
 ## Phản hồi của người QC trên tool (nhập từ phan-hoi/*.jsonl) (23)
 

@@ -14,7 +14,9 @@ vi_tri: 8361 · tờ ? · trang 107
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: điều chỉnh vị trí thiết bị
 mo_ta_loi: điều chỉnh vị trí thiết bị
 trang_thai_xu_ly: Mở

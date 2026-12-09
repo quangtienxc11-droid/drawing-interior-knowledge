@@ -14,7 +14,9 @@ vi_tri: 8294 · tờ ? · trang 32
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: EP-02 là màu gì?
 mo_ta_loi: EP-02 là màu gì?
 trang_thai_xu_ly: Mở

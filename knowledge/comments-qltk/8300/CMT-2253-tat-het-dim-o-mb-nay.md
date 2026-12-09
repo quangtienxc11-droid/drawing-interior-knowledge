@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 13
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: tắt hết dim ở MB này!
 mo_ta_loi: tắt hết dim ở MB này!
 trang_thai_xu_ly: Mở

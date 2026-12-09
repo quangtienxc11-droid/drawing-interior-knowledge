@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-roi]
 vi_tri: 8361 · tờ ? · trang 23
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: lấy bản vẽ của TTT đã triển khai!
 mo_ta_loi: lấy bản vẽ của TTT đã triển khai!
 trang_thai_xu_ly: Mở

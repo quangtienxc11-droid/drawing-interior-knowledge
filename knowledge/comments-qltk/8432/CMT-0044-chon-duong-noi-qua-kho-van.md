@@ -11,7 +11,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["102.1"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8432 · F1.J-102.1 · trang 6
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chọn đường nối, quá khổ ván!
 mo_ta_loi: chọn đường nối, quá khổ ván!
 trang_thai_xu_ly: Mở

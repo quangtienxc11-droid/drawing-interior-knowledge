@@ -13,12 +13,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh, fur-roi]
 muc: CS
 vai: KTS
 nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Không vẽ móc/ngàm liên kết, giằng chân yếu, khoét sâu làm yếu chân, thiếu chống lật, khoảng hở lắp đặt quá nhỏ, tấm quá khổ ván không chia đường nối, cánh không gắn được bản lề
 cach_sua: Vẽ chi tiết liên kết (móc inox, ngàm âm dương); giằng đủ tiết diện (kim loại 10x15 thay gỗ 15x20); chống lật theo PL02; chia đường nối theo khổ ván; chừa khe lắp
 can_cu:

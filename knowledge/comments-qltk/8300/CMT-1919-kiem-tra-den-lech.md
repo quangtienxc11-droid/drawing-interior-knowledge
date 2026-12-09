@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 36
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: kiểm tra đèn lệch!
 mo_ta_loi: kiểm tra đèn lệch!
 trang_thai_xu_ly: Mở

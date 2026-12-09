@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["105"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8436 · F4-N.105 · trang 3
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: TẦNG 1 - KHU CAFE LOUNGE
 mo_ta_loi: TẦNG 1 - KHU CAFE LOUNGE
 trang_thai_xu_ly: Mở

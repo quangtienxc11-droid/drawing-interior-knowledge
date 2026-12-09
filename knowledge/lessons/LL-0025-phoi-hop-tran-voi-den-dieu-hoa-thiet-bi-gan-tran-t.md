@@ -13,12 +13,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang-tran, mat-bang-mep]
 muc: CS
 vai: KTS
 nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.phoi-hop-den-mep
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Chỉnh trần mà không chỉnh đèn, dim liên quan; thiết bị gắn trần không lên MB trần tổng nên cấn đèn; tự bố trí thiết bị MEP
 cach_sua: Chỉnh trần thì chỉnh đèn và dim theo; mọi thiết bị gắn trần lên MB trần tổng; thiết bị MEP để trống cho team MEP theo concept
 can_cu:

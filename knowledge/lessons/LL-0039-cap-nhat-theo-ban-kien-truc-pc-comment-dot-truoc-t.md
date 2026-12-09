@@ -17,6 +17,7 @@ nhom: Revision
 bo_nao: qc-ban-ve-ttta
 dang_loi: quytrinh.cap-nhat-ban-moi
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 mo_ta_loi: Bản nộp chưa cập nhật bản kiến trúc, phương án đã chốt (PC) hoặc còn comment đợt trước chưa sửa
 cach_sua: Trước khi nộp đối chiếu danh sách comment đợt trước, đóng từng mục; ghi revision và đám mây phần sửa; dùng nền kiến trúc bản mới nhất
 can_cu: []

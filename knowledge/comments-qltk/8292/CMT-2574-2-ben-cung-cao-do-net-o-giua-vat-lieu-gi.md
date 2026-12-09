@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8292 · tờ ? · trang 7
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "2 bên cùng cao độ, \n\nnét ở giữa vật liệu gì?"
 mo_ta_loi: 2 bên cùng cao độ, nét ở giữa vật liệu gì?
 trang_thai_xu_ly: Mở

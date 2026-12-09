@@ -13,6 +13,7 @@ nhom: Revision
 bo_nao: luat-cung
 dang_loi: luat.rev-01
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 danh_gia: dung
 muc_goc: CS
 trang_thai_xu_ly: Mở

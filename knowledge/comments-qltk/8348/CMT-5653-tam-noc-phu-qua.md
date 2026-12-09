@@ -14,7 +14,9 @@ vi_tri: 8348 · tờ ? · trang 5
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: tấm nóc phủ qua!
 mo_ta_loi: tấm nóc phủ qua!
 trang_thai_xu_ly: Mở

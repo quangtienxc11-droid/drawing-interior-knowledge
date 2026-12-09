@@ -18,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Điểm đuổi gạch đặt ở cửa/lối nhìn thấy, ron trần và ron vách không khớp, chia ron nát gạch, gạch khổ lớn lát vùng đổ dốc
 cach_sua: Đặt điểm đuổi phía khuất, cân đối theo cửa; viên đuổi thể hiện ở MB hoàn thiện sàn; ron trần–vách khớp; thảm cuộn không kẻ caro
 can_cu:

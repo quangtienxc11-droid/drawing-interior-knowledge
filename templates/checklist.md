@@ -7,6 +7,7 @@ bo_mon: [chung]
 hang_muc: [khung-ten]
 giai_doan: [SD, DD, CD]
 ma_to: ["000"]
+loai_ban_ve: [bia-quy-uoc]          # tự điền từ mã tờ nếu bỏ trống (vocab loai_ban_ve)
 muc: CS                     # mức khi KHÔNG đạt
 vai: KTV
 nhom: ""                    # nhóm luật như rules.yaml (xem vocab), có thể để trống
@@ -14,6 +15,7 @@ hieu_luc_tu:                # ngày hiệu lực YYYY-MM-DD (nếu có)
 bo_nao: luat-cung
 dang_loi: chung.ma-to-sai-dinh-dang
 kiem_tu_dong: co-the
+kiem_bang: luat             # luat | ai | ca-hai | nguoi; tự suy từ kiem_tu_dong nếu bỏ trống
 cau_hoi: "Mã số tờ có đủ 3 cấp [Tầng]-[Khu].[Số tờ] không?"
 cach_kiem: "Đọc ô mã bản vẽ trong khung tên, so mẫu F1-LB.101"
 dat_khi: "Đúng mẫu ^[A-Z0-9]+-[A-Z0-9]+\\.\\d{3}"

@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang, mat-bang-tran]
 vi_tri: 8379 · tờ ? · trang 5
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.tat-fur-rem-tren-mb
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: tắt fur ở MB kiến trúc!
 mo_ta_loi: tắt fur ở MB kiến trúc!
 trang_thai_xu_ly: Mở

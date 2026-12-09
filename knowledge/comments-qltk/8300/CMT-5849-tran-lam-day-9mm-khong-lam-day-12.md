@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["109"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8300 · F2-B.109 · trang 53
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: trần làm dày 9mm, không làm dày 12!
 mo_ta_loi: trần làm dày 9mm, không làm dày 12!
 trang_thai_xu_ly: Mở

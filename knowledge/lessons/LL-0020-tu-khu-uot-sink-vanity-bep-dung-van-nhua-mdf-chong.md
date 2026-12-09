@@ -12,12 +12,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh, ve-sinh]
 muc: CS
 vai: KTS
 nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.khu-uot-chong-am
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Thùng tủ sink, nền tủ vanity, tủ bếp ghi MDF thường; ốp đá bậc thiếu lớp lót chịu nước
 cach_sua: 'Thùng sink, nền vanity: ván nhựa hoặc plywood kháng nước; tủ bếp còn lại MDF chống ẩm; đá ốp có lớp lót cemboard/ván ép chịu nước 9–12'
 can_cu: []

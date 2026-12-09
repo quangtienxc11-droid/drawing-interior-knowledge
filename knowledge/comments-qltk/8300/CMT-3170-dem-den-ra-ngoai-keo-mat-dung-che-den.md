@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 11
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "đem đèn ra ngoài, \n\nkéo mặt dựng che đèn"
 mo_ta_loi: đem đèn ra ngoài, kéo mặt dựng che đèn
 trang_thai_xu_ly: Mở

@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["103"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8300 · F3-A.103 · trang 24
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: cùng mã cửa sao khác kích thước?
 mo_ta_loi: cùng mã cửa sao khác kích thước?
 trang_thai_xu_ly: Mở

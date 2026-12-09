@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["206"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8364 · F1-LB-206 · trang 28
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: trùng bản vẽ tiếp theo sau!
 mo_ta_loi: trùng bản vẽ tiếp theo sau!
 trang_thai_xu_ly: Mở

@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["404"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8432 · F2.J-404 · trang 6
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: vẽ không khớp, khó hiểu!
 mo_ta_loi: vẽ không khớp, khó hiểu!
 trang_thai_xu_ly: Mở

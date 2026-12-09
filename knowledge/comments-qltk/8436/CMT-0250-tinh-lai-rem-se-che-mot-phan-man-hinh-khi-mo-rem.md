@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8436 · tờ ? · trang 16
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'tính lại: rèm sẽ che một phần màn hình khi mở rèm!'
 mo_ta_loi: 'tính lại: rèm sẽ che một phần màn hình khi mở rèm!'
 trang_thai_xu_ly: Mở

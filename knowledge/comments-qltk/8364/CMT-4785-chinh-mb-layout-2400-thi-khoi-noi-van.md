@@ -11,7 +11,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["302"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F25-SPA-302 · trang 1
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "chỉnh MB layout 2400, \n\nthì khỏi nối ván!"
 mo_ta_loi: chỉnh MB layout 2400, thì khỏi nối ván!
 trang_thai_xu_ly: Mở

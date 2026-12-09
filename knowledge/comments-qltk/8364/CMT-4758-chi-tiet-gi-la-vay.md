@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["304"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F4-BR-304 · trang 36
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: chi tiết gì lạ vậy?
 mo_ta_loi: chi tiết gì lạ vậy?
 trang_thai_xu_ly: Mở

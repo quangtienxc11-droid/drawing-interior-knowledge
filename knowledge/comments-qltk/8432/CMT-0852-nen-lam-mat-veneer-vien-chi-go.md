@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["503"]
+loai_ban_ve: [fur-roi]
 vi_tri: 8432 · 5F1-LF.503 · trang 4
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: nên làm mặt veneer, viền chỉ gỗ!
 mo_ta_loi: nên làm mặt veneer, viền chỉ gỗ!
 trang_thai_xu_ly: Mở

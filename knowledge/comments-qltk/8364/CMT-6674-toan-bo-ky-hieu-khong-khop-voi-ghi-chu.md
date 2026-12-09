@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: toàn bộ ký hiệu không khớp với ghi chú!
 mo_ta_loi: toàn bộ ký hiệu không khớp với ghi chú!
 trang_thai_xu_ly: Mở

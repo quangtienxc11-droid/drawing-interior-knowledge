@@ -14,7 +14,9 @@ vi_tri: 8292 · tờ ? · trang 25
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: sao có C4 ở đây?
 mo_ta_loi: sao có C4 ở đây?
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8332 · tờ ? · trang 9
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: phòng họp này vừa có TV, vừa có màn chiếu?
 mo_ta_loi: phòng họp này vừa có TV, vừa có màn chiếu?
 trang_thai_xu_ly: Mở

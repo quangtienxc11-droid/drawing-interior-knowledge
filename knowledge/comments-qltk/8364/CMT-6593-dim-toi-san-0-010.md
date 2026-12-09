@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["403"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · F25-SPA-403 · trang 28
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: dim tới sàn -0.010
 mo_ta_loi: dim tới sàn -0.010
 trang_thai_xu_ly: Mở

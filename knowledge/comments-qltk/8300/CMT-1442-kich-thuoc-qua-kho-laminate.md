@@ -11,7 +11,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["109"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8300 · F2-A.109 · trang 10
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "kích thước \n\nquá khổ laminate!"
 mo_ta_loi: kích thước quá khổ laminate!
 trang_thai_xu_ly: Mở

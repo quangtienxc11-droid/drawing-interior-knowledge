@@ -14,7 +14,9 @@ vi_tri: 8300 · A-J-05.1 · trang 11
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'ghi như này thì nó là vật liệu gì?
 
 

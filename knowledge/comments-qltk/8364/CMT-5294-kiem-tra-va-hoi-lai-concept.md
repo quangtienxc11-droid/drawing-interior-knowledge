@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: kiểm tra và hỏi lại Concept!
 mo_ta_loi: kiểm tra và hỏi lại Concept!
 trang_thai_xu_ly: Mở

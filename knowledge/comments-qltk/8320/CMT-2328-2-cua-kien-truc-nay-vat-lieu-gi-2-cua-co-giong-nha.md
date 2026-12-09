@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [chi-tiet]
 vi_tri: 8320 · tờ ? · trang 5
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Mã hoá
 bo_nao: luat-cung
 dang_loi: maho.cua-vach-kien-truc
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: "2 cửa kiến trúc này vật liệu gì? \n\n2 cửa có giống nhau không?\n\nnếu cửa nhôm kính thì \n\nnội thất sơn lại được không?"
 mo_ta_loi: 2 cửa kiến trúc này vật liệu gì? 2 cửa có giống nhau không? nếu cửa nhôm kính thì nội thất sơn lại được không?
 trang_thai_xu_ly: Mở

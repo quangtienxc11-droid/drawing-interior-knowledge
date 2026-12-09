@@ -12,6 +12,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8361 · tờ ? · trang 82
 muc: CS
 vai: KTV
@@ -19,6 +20,7 @@ nhom: Ký hiệu
 bo_nao: luat-cung
 dang_loi: ghichu.thieu-ghi-chu-vat-lieu
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: bổ sung ghi chú vật liệu!
 mo_ta_loi: bổ sung ghi chú vật liệu!
 trang_thai_xu_ly: Mở

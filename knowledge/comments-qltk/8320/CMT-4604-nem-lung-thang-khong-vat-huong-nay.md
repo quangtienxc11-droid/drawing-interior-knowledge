@@ -10,7 +10,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["104"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8320 · 800.LF-104 · trang 14
 muc: LR
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: ai-y-do
 dang_loi: congnang.kich-thuoc-su-dung
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: nệm lưng thẳng, không vát hướng này!
 mo_ta_loi: nệm lưng thẳng, không vát hướng này!
 trang_thai_xu_ly: Mở

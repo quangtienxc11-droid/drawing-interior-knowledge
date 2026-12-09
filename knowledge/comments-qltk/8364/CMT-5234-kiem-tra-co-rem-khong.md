@@ -10,7 +10,8 @@ hang_muc:
 - rem-tham
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["202"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8364 · F25-KC-202 · trang 19
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: kiểm tra có rèm không?
 mo_ta_loi: kiểm tra có rèm không?
 trang_thai_xu_ly: Mở

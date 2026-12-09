@@ -12,7 +12,8 @@ hang_muc:
 - dieu-hoa
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["304"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F25-SPA-304 · trang 29
 muc: CS
 vai: KTS
@@ -20,6 +21,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.phoi-hop-den-mep
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chỉnh đèn nằn ngang
 mo_ta_loi: chỉnh đèn nằn ngang
 trang_thai_xu_ly: Mở

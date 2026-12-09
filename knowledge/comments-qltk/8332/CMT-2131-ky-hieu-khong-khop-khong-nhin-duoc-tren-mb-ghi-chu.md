@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-bang]
 vi_tri: 8332 · tờ ? · trang 4
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "ký hiệu không khớp, \n\nkhông nhìn được trên MB,\n\nghi chú W0 cho vách\n\nhiện trạng/kiến trúc"
 mo_ta_loi: ký hiệu không khớp, không nhìn được trên MB, ghi chú W0 cho vách hiện trạng/kiến trúc
 trang_thai_xu_ly: Mở

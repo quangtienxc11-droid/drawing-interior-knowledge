@@ -10,6 +10,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 vi_tri: 8364 · tờ ? · trang 18
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Mã tờ · danh mục
 bo_nao: qc-ban-ve-ttta
 dang_loi: danhmuc.gop-to-bo-cuc
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: bố cục gộp luôn chung bản vẽ trên, bỏ bản vẽ này!
 mo_ta_loi: bố cục gộp luôn chung bản vẽ trên, bỏ bản vẽ này!
 trang_thai_xu_ly: Mở

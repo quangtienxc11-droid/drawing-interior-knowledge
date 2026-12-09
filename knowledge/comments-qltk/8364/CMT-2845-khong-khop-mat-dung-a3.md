@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: không khớp Mặt đứng A3
 mo_ta_loi: không khớp Mặt đứng A3
 trang_thai_xu_ly: Mở

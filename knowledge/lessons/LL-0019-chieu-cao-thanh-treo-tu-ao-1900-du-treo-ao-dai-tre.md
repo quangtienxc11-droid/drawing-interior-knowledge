@@ -13,12 +13,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh, ve-sinh]
 muc: CS
 vai: KTS
 nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: congnang.thanh-treo-chieu-cao
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Thanh treo áo thấp, không có khoang treo áo dài; thanh treo khăn, gương đặt quá cao
 cach_sua: Thanh treo áo ~1900, có khoang áo dài; treo khăn 1200–1400; tâm gương ~1500 từ sàn
 can_cu: []

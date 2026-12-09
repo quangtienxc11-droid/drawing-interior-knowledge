@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-dung]
 vi_tri: 8300 · tờ ? · trang 1
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 3 cái đèn thẳng 1 hàng, chỉ thấy 1 cái!
 mo_ta_loi: 3 cái đèn thẳng 1 hàng, chỉ thấy 1 cái!
 trang_thai_xu_ly: Mở

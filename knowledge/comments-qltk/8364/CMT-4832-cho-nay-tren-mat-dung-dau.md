@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · RE-J-02 · trang 1
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: chỗ này trên Mặt đứng đâu?
 mo_ta_loi: chỗ này trên Mặt đứng đâu?
 trang_thai_xu_ly: Mở

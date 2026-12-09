@@ -14,7 +14,9 @@ vi_tri: 8332 · tờ ? · trang 5
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "vị trí liên quan đến hành lang thoát hiểm, \n\nsao không xây tường mà làm vách thạch cao thường?"
 mo_ta_loi: vị trí liên quan đến hành lang thoát hiểm, sao không xây tường mà làm vách thạch cao thường?
 trang_thai_xu_ly: Mở

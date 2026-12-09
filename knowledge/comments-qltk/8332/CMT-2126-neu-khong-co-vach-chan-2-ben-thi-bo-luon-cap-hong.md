@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8332 · tờ ? · trang 7
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "nếu không có vách chặn 2 bên thì \n\nbỏ luôn cập hông 2 bên đi,\n\nlàm tủ 1800 thôi!"
 mo_ta_loi: nếu không có vách chặn 2 bên thì bỏ luôn cập hông 2 bên đi, làm tủ 1800 thôi!
 trang_thai_xu_ly: Mở

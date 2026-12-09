@@ -10,6 +10,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8361 · tờ ? · trang 2
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.canh-tu-mdf-profile
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: logo CNC MDF phủ melamine màu xám trắng
 mo_ta_loi: logo CNC MDF phủ melamine màu xám trắng
 trang_thai_xu_ly: Mở

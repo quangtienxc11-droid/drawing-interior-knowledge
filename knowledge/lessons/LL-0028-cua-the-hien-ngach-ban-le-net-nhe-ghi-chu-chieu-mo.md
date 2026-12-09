@@ -11,12 +11,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [cua]
 muc: CS
 vai: KTV
 nhom: Cửa · PCCC
 bo_nao: qc-ban-ve-ttta
 dang_loi: cua.nguong-ban-le-chieu-mo
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Không rõ ngạch đá/ngạch cửa ban công, bản lề vẽ đậm hoặc vẽ cả cửa mở vào trong, thiếu ghi chú chiều mở, khung đố không full dày vách
 cach_sua: Vẽ cánh mở để thấy vật liệu ngạch; bản lề nét nhẹ; ghi chú 'chiều bản lề xem MB vách & cửa' khi không phân biệt trái/phải
 can_cu:

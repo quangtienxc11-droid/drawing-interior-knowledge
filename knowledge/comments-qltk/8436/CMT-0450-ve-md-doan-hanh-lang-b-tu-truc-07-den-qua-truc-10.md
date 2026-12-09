@@ -14,7 +14,9 @@ vi_tri: 8436 · tờ ? · trang 18
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: vẽ MĐ đoạn hành lang B từ trục 07 đến qua trục 10 & ngược lại!
 mo_ta_loi: vẽ MĐ đoạn hành lang B từ trục 07 đến qua trục 10 & ngược lại!
 trang_thai_xu_ly: Mở

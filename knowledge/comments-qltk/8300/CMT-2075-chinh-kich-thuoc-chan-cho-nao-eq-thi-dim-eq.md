@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["111"]
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8300 · F3-A.111 · trang 35
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: chỉnh kích thước chẵn, chỗ nào EQ thì dim EQ!
 mo_ta_loi: chỉnh kích thước chẵn, chỗ nào EQ thì dim EQ!
 trang_thai_xu_ly: Mở

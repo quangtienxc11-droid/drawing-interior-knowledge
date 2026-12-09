@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["102"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8348 · 1F.A.102 · trang 6
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: phải khớp tên với MBĐV!
 mo_ta_loi: phải khớp tên với MBĐV!
 trang_thai_xu_ly: Mở

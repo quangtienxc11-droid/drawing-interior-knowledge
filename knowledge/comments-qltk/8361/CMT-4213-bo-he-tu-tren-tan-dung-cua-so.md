@@ -14,7 +14,9 @@ vi_tri: 8361 · tờ ? · trang 158
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: bỏ hệ tủ trên tận dụng cửa sổ
 mo_ta_loi: bỏ hệ tủ trên tận dụng cửa sổ
 trang_thai_xu_ly: Mở

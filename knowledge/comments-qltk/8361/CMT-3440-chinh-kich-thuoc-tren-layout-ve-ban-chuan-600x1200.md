@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-roi]
 vi_tri: 8361 · F1-2-800 · trang 11
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: chỉnh kích thước trên layout về bàn chuẩn 600x1200!
 mo_ta_loi: chỉnh kích thước trên layout về bàn chuẩn 600x1200!
 trang_thai_xu_ly: Mở

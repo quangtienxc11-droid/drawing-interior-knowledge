@@ -15,6 +15,7 @@ muc: CS
 vai: KTS
 bo_nao: qc-ban-ve-ttta
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: ghi khớp với chi tiết!
 mo_ta_loi: ghi khớp với chi tiết!
 trang_thai_xu_ly: Mở

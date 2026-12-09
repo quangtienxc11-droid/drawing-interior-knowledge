@@ -9,7 +9,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["101.1"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8432 · F1.J-101.1 · trang 2
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.canh-tu-mdf-profile
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "3 option đèn tủ bếp:\n\n- tấm đáy dày 25, móc rãnh đèn, \n\n- tấm đáy thụt lên để che đèn\n\n- hoặc chọn đèn profile gắn bếp!"
 mo_ta_loi: '3 option đèn tủ bếp: - tấm đáy dày 25, móc rãnh đèn, - tấm đáy thụt lên để che đèn - hoặc chọn đèn profile gắn bếp!'
 trang_thai_xu_ly: Mở

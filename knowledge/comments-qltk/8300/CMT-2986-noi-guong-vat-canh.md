@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["305.12"]
+loai_ban_ve: [cua]
 vi_tri: 8300 · F1.305.12 · trang 9
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: NỐI GƯƠNG VÁT CẠNH?
 mo_ta_loi: NỐI GƯƠNG VÁT CẠNH?
 trang_thai_xu_ly: Mở

@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-roi]
 vi_tri: 8432 · tờ ? · trang 5
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: đừng bọc vải đoạn này! làm melamine vân gỗ cùng màu WD-04
 mo_ta_loi: đừng bọc vải đoạn này! làm melamine vân gỗ cùng màu WD-04
 trang_thai_xu_ly: Mở

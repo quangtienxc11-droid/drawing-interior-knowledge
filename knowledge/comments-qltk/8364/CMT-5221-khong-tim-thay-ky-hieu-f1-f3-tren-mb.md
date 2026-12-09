@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["302"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F25-GYM-302 · trang 25
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: không tìm thấy ký hiệu F1, F3 trên MB?
 mo_ta_loi: không tìm thấy ký hiệu F1, F3 trên MB?
 trang_thai_xu_ly: Mở

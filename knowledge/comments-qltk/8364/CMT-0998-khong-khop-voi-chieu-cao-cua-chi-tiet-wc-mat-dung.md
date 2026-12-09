@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "không khớp với chiều cao cửa \n\nchi tiết WC mặt đứng A1"
 mo_ta_loi: không khớp với chiều cao cửa chi tiết WC mặt đứng A1
 trang_thai_xu_ly: Mở

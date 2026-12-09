@@ -14,7 +14,9 @@ vi_tri: 8332 · DS-O-01 · trang 8
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: ghi tên từng phòng, từng khu vực!
 mo_ta_loi: ghi tên từng phòng, từng khu vực!
 trang_thai_xu_ly: Mở

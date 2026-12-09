@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [chi-tiet]
 vi_tri: 8332 · tờ ? · trang 4
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: vẽ khung cánh cửa lớn như ID-10 để gắn phụ kiện!
 mo_ta_loi: vẽ khung cánh cửa lớn như ID-10 để gắn phụ kiện!
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 9
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "chỗ này 2 vách cong \n\nkhông giao nhau được!"
 mo_ta_loi: chỗ này 2 vách cong không giao nhau được!
 trang_thai_xu_ly: Mở

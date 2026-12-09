@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["103"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8348 · 2F.D.103 · trang 31
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.thieu-dim
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: dim định vị?
 mo_ta_loi: dim định vị?
 trang_thai_xu_ly: Mở

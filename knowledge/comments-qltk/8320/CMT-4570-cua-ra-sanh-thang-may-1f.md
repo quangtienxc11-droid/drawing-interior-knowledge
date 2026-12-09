@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["202"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8320 · 17F.D.202 · trang 59
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "CỬA RA\n\nSẢNH \n\nTHANG MÁY 1F"
 mo_ta_loi: CỬA RA SẢNH THANG MÁY 1F
 trang_thai_xu_ly: Mở

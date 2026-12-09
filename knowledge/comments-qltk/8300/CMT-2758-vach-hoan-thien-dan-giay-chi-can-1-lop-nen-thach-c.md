@@ -12,6 +12,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh, fur-roi]
 vi_tri: 8300 · tờ ? · trang 53
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "vách hoàn thiện dán giấy \n\nchỉ cần 1 lớp nền thạch cao dày 12mm\n\nkhung xương nhôm của vách thạch cao!"
 mo_ta_loi: vách hoàn thiện dán giấy chỉ cần 1 lớp nền thạch cao dày 12mm khung xương nhôm của vách thạch cao!
 trang_thai_xu_ly: Mở

@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh, fur-roi]
 muc: LR
 vai: KTS
 nhom: Theo loại tờ
 bo_nao: ai-y-do
 dang_loi: congnang.kich-thuoc-su-dung
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Ghế không hợp bàn cao 750, quầy có bếp không cao ~900, lối đi bị cấn, giường kích thước không tiêu chuẩn, bếp không canh giữa máy hút mùi
 cach_sua: Dùng kích thước chuẩn (bàn 750, quầy bếp ~900, nệm tiêu chuẩn); kiểm lối đi; canh bếp giữa chụp hút; số chỗ theo concept
 can_cu: []

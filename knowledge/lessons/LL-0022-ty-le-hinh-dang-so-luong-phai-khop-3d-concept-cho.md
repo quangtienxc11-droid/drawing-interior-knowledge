@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Mặt đứng vách, gương, gạch ốp, số múi, ghế bar… khác 3D; tự ý đổi so với concept
 cach_sua: Đối chiếu 3D/mood board đã duyệt; điểm khác ghi [CẦN LÀM RÕ] hỏi concept trước khi triển khai
 can_cu: []

@@ -6,6 +6,7 @@ trang_thai: nhap
 hang_muc:
 - khung-ten
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 vi_tri: 09-1101 · khung tên, ô Proj.code-Stage-Item (lặp lại trên tờ 09-1111, 09-1121, 09-1131)
 muc: KN
 vai: Chủ trì
@@ -13,6 +14,7 @@ nhom: Khung tên
 bo_nao: luat-cung
 dang_loi: luat.tb-01
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 danh_gia: sai_muc
 muc_goc: CS
 muc_moi: KN

@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Mặt đứng/mặt cắt không khớp MB kích thước hoặc ký hiệu MB trần; chi tiết A, B liên quan nhưng vẽ lệch
 cach_sua: Từ một kích thước gốc chỉnh lại tất cả hình liên quan; chi tiết liên quan vẽ thẳng hàng và nối lại để so
 can_cu: []

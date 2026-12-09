@@ -14,7 +14,9 @@ vi_tri: 8332 · 06-2026 · trang 2
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: có nhiều ký hiệu chi tiết trích nhưng không thấy bản vẽ chi tiết kèm theo!
 mo_ta_loi: có nhiều ký hiệu chi tiết trích nhưng không thấy bản vẽ chi tiết kèm theo!
 trang_thai_xu_ly: Mở

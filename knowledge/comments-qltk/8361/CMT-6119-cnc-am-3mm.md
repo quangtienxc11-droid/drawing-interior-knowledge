@@ -9,7 +9,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["110"]
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8361 · B1.3.110 · trang 8
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.canh-tu-mdf-profile
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: CNC ÂM 3MM
 mo_ta_loi: CNC ÂM 3MM
 trang_thai_xu_ly: Mở

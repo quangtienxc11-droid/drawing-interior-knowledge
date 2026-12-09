@@ -14,7 +14,9 @@ vi_tri: 8294 · tờ ? · trang 21
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'VỊ TRÍ ĐIỀU CHỈNH THIẾT KẾ
 
 

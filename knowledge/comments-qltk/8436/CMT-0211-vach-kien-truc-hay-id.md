@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [cua]
 vi_tri: 8436 · tờ ? · trang 25
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Mã hoá
 bo_nao: luat-cung
 dang_loi: maho.cua-vach-kien-truc
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: vách kiến trúc hay ID?
 mo_ta_loi: vách kiến trúc hay ID?
 trang_thai_xu_ly: Mở

@@ -18,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: đuổi lại gạch làm sao cho mất lỗi này!`
 mo_ta_loi: đuổi lại gạch làm sao cho mất lỗi này!`
 trang_thai_xu_ly: Mở

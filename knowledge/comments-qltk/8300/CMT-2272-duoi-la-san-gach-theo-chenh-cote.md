@@ -17,6 +17,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.net-chenh-cote
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: đuổi lạ sàn gạch theo chênh cote!
 mo_ta_loi: đuổi lạ sàn gạch theo chênh cote!
 trang_thai_xu_ly: Mở

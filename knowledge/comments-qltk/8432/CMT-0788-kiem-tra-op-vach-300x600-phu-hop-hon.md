@@ -14,7 +14,9 @@ vi_tri: 8432 · tờ ? · trang 14
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'kiểm tra: ốp vách 300x600 phù hợp hơn!'
 mo_ta_loi: 'kiểm tra: ốp vách 300x600 phù hợp hơn!'
 trang_thai_xu_ly: Mở

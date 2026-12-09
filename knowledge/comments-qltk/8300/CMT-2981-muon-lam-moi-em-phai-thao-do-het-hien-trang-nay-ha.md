@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 2
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: muốn làm mới em phải tháo dỡ hết hiện trạng này hả?
 mo_ta_loi: muốn làm mới em phải tháo dỡ hết hiện trạng này hả?
 trang_thai_xu_ly: Mở

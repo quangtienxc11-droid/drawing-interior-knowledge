@@ -6,6 +6,7 @@ trang_thai: nhap
 hang_muc:
 - dinh-vi
 ma_to: []
+loai_ban_ve: [mat-bang]
 vi_tri: 09-1131 · toàn bộ mặt bằng
 muc: KN
 vai: KTV
@@ -13,6 +14,7 @@ nhom: Định vị · tham chiếu
 bo_nao: luat-cung
 dang_loi: luat.ref-01
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 danh_gia: sai_muc
 muc_goc: CS
 muc_moi: KN

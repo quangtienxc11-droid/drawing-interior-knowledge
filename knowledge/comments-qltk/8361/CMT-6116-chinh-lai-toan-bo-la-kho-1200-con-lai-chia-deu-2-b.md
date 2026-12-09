@@ -12,7 +12,8 @@ hang_muc:
 - vat-lieu
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["110"]
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8361 · B1.3.110 · trang 7
 muc: CS
 vai: KTV
@@ -20,6 +21,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.chia-tam-kho-vat-lieu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chỉnh lại toàn bộ là khổ 1200, còn lại chia đều 2 bên
 mo_ta_loi: chỉnh lại toàn bộ là khổ 1200, còn lại chia đều 2 bên
 trang_thai_xu_ly: Mở

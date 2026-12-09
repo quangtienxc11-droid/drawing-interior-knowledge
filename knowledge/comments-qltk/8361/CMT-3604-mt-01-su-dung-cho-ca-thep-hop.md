@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-roi]
 vi_tri: 8361 · tờ ? · trang 36
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: MT-01 sử dụng cho cả thép hộp!
 mo_ta_loi: MT-01 sử dụng cho cả thép hộp!
 trang_thai_xu_ly: Mở

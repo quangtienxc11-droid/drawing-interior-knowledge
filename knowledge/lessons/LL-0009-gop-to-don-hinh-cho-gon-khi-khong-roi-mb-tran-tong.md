@@ -10,12 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 muc: KN
 vai: KTS
 nhom: Mã tờ · danh mục
 bo_nao: qc-ban-ve-ttta
 dang_loi: danhmuc.gop-to-bo-cuc
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 mo_ta_loi: Hồ sơ tách nhiều tờ ít nội dung (MB trần tổng và hoàn thiện trần riêng, MĐ một hành lang bị cắt rời)
 cach_sua: Gộp khi không rối và ghi rõ ở 001 ('112 gộp vào 111'); vẽ MĐ suốt, không cắt rời; bỏ MB định vị thừa
 can_cu:

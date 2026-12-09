@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 60
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'cửa này chỉ phù hợp với 1 cửa từ khu A ra Bể bơi_Tầng 3
 
 

@@ -10,7 +10,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["501"]
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · F4-BR-501 · trang 8
 muc: KN
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ty-le-vi-tri-mat-cat
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: vẽ chi tiết cắt qua thanh lam!
 mo_ta_loi: vẽ chi tiết cắt qua thanh lam!
 trang_thai_xu_ly: Mở

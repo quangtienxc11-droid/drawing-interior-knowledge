@@ -10,7 +10,8 @@ hang_muc:
 - rem-tham
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["104.2"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8432 · F1.J-104.2 · trang 10
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "chỉ trần \n\nthạch cao \n\nsơn nước!"
 mo_ta_loi: chỉ trần thạch cao sơn nước!
 trang_thai_xu_ly: Mở

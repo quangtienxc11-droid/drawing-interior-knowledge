@@ -20,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.chia-tam-kho-vat-lieu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: laminate thì phải có mối nối!
 mo_ta_loi: laminate thì phải có mối nối!
 trang_thai_xu_ly: Mở

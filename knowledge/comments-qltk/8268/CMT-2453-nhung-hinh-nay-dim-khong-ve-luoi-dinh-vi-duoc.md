@@ -18,6 +18,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ve-thua-sai-loai-net
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: những hình này dim, không vẽ lưới định vị được!
 mo_ta_loi: những hình này dim, không vẽ lưới định vị được!
 trang_thai_xu_ly: Mở
