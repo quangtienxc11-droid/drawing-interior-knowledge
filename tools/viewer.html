@@ -71,6 +71,9 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid 
 .rv .st{flex-basis:100%;color:var(--mut)}
 .rv textarea{flex-basis:100%;font:inherit;font-size:15px;min-height:64px;padding:8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
 .rvq-duyet{color:var(--KN)}.rvq-sua{color:var(--CS)}.rvq-loai{color:var(--NT)}
+.stlink{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}
+.stlink button{font-size:14px;min-height:36px;padding:4px 10px;border-color:var(--rule)}
+.stlink a{color:var(--mut);margin-left:4px}
 .fix{border-left:3px solid var(--KN);padding-left:10px}
 .fix b{font-size:14px;color:var(--mut);font-weight:400;display:block}
 .meta{font-size:14px;color:var(--mut);margin-top:auto}
@@ -209,7 +212,7 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NAO={'luat-cung':'Luật cứng','ai-vatlieu':'AI Vật liệu','ai-pccc':'AI PCCC','ai-giacong':'AI Gia công','ai-y-do':'AI Ý đồ','qc-ban-ve-ttta':'Người/AI QC'};
 const DG={dung:'Đúng',sai_muc:'Sai mức',sai_vi_tri:'Sai vị trí',khong_phai_loi:'Không phải lỗi'};
-let D=null,cPage=0;const PER=50;
+let D=null,cPage=0;window.__sotay=()=>D&&D.sotay;const PER=50;
 const RVQ={duyet:'Duyệt',sua:'Cần sửa',loai:'Loại'};
 const RV={db:null,user:null,me:null,map:{},names:{},busy:{},open:{}};
 const opt=(el,label,vals,names)=>{el.innerHTML=`<option value="">${esc(label)}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(names?names[v]||v:v)}</option>`).join('')};
@@ -227,6 +230,7 @@ function cardHTML(x){
     ${x.mo_ta_loi?`<div>${esc(x.mo_ta_loi)}</div>`:''}
     ${x.cach_sua?`<div class="fix"><b>Cách làm đúng</b>${esc(x.cach_sua)}</div>`:''}
     ${x.trich_dan?`<details><summary>Trích văn bản</summary><p>${esc(x.trich_dan)}</p></details>`:''}
+    ${D.sotay&&(x.trang||[]).length?`<div class="stlink">${x.trang.map(n=>`<button type="button" class="stbtn" data-p="${+n}">Sổ tay tr.${+n}</button>`).join('')}<a href="${esc(D.sotay.pdf)}#page=${+x.trang[0]}" target="_blank" rel="noopener">Mở PDF gốc</a></div>`:''}
     ${quotes?`<details><summary>Comment QLTK (${x.dem||0})</summary><ul>${quotes}</ul></details>`:''}
     <div class="chips">${(x.loai_ban_ve||[]).map(v=>`<span class="chip">${esc(D.lbv[v]||v)}</span>`).join('')}${x.kiem_bang?`<span class="chip">Kiểm: ${esc(KBN[x.kiem_bang]||x.kiem_bang)}</span>`:''}${x.dang_loi?`<span class="chip" title="${esc(D.dl[x.dang_loi]||'')}">${esc(x.dang_loi)}</span>`:''}</div>
     <div class="meta"><span class="id">${esc(x.id)}</span>${x.vai?` · xử lý: ${esc(x.vai)}`:''}${da?` · ${da}`:''}${(x.can_cu||[]).length?`<br>Căn cứ: ${esc(x.can_cu.join('; '))}`:''}${(x.luat_lien_quan||[]).length?` · Luật ${esc(x.luat_lien_quan.join(', '))}`:''}</div>
@@ -351,7 +355,7 @@ async function initReview(){
 const VIEWS=['bai-hoc','tieu-chuan','comment','phan-hoi','duyet','cach-dung'];
 function route(){
   let h=location.hash.slice(1);let card=null;
-  if(!VIEWS.includes(h)){if(h&&document.getElementById(h))card=h;h='bai-hoc';}
+  if(!VIEWS.includes(h)){const el=h&&document.getElementById(h);if(el)card=h;const sec=el&&el.closest('section[id^="v-"]');h=sec?sec.id.slice(2):'bai-hoc';}
   VIEWS.forEach(v=>{$('#v-'+v).hidden=v!==h});
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
   if(card)document.getElementById(card).scrollIntoView();
@@ -401,6 +405,8 @@ function hien(){const a=ds[i];im.src=a.src;cap.textContent=a.alt+(ds.length>1?` 
 function dong(){lb.classList.remove('on');}
 document.addEventListener('click',e=>{const t=e.target;
  if(t.matches('.shot img')){ds=[...t.closest('.shot').querySelectorAll('img')];i=ds.indexOf(t);hien();lb.classList.add('on');return;}
+ const sb=t.closest('.stbtn');const st=window.__sotay&&window.__sotay();
+ if(sb&&st){ds=Array.from({length:st.so_trang},(_,k)=>({src:`sotay/p${k+1}.jpg`,alt:`Sổ tay TTTA trang ${k+1}`}));i=Math.min(+sb.dataset.p,st.so_trang)-1;hien();lb.classList.add('on');return;}
  if(!lb.classList.contains('on'))return;
  if(t===im){kh.classList.toggle('to');return;}
  const b=t.closest('#lb button');if(b){const k=+b.dataset.k;if(!k)dong();else{i=(i+k+ds.length)%ds.length;hien();}return;}

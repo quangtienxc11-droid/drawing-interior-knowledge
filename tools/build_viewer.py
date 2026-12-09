@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import os
+import re
 import shutil
 import sys
 from collections import Counter, defaultdict
@@ -52,13 +54,34 @@ for r in recs:
         cs = cm_by_dl.get(m["dang_loi"], [])
         d["dem"] = len(cs)
         d["du_an"] = Counter((c.meta.get("nguon") or {}).get("du_an") for c in cs).most_common()
+    if m.get("loai") in ("tieu-chuan", "checklist"):
+        ps = set()
+        for a, b in re.findall(r"tr\.\s*(\d+)(?:\s*[–-]\s*(\d+))?", str(m.get("dieu_khoan", ""))):
+            ps |= set(range(int(a), int(b or a) + 1))
+        if ps:
+            d["trang"] = sorted(ps)
     if m.get("loai") == "phan-hoi-qc":
         d["du_an"] = (m.get("nguon") or {}).get("du_an")
     items.append(d)
 
+# Sổ tay TTTA (PDF gốc không vào git): SOTAY_PDF=<đường dẫn> để kèm ảnh từng trang + PDF vào trang tra cứu
+sotay = None
+pdf = os.environ.get("SOTAY_PDF")
+if pdf and Path(pdf).exists():
+    import pypdfium2 as pdfium
+    (out / "sotay").mkdir(exist_ok=True)
+    doc = pdfium.PdfDocument(pdf)
+    for i in range(len(doc)):
+        dst = out / "sotay" / f"p{i + 1}.jpg"
+        if not dst.exists():
+            pg = doc[i]
+            pg.render(scale=1800 / pg.get_width()).to_pil().convert("RGB").save(dst, quality=78, optimize=True)
+    shutil.copyfile(pdf, out / "sotay" / "SoTay_TTTA.pdf")
+    sotay = {"so_trang": len(doc), "pdf": "sotay/SoTay_TTTA.pdf"}
+
 idx = kb.load_rules_index()
 data = {
-    "muc": vocab["muc"], "items": items,
+    "muc": vocab["muc"], "items": items, "sotay": sotay,
     "lbv": {k: v["ten"] for k, v in vocab.get("loai_ban_ve", {}).items()},
     "kb": vocab.get("kiem_bang", {}),
     "dl": {k: v.get("ten", "") for k, v in kb.load_dang_loi().items()}, "comments": comments,
