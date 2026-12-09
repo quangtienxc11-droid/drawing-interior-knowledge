@@ -1,0 +1,41 @@
+---
+id: CMT-6806
+loai: comment-qltk
+tieu_de: hatch tối vùng không triển khai!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · F4-BR-107 · trang 14
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: 'hatch tối
+
+
+  vùng không triển khai!'
+mo_ta_loi: hatch tối vùng không triển khai!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-09-23'
+  file: 8364_KhachSanCASA_Tang4_TienSanh&HoiNghi(KAChecked).pdf
+  trang: 14
+  rect:
+  - 364.1
+  - 185.0
+  - 541.4
+  - 225.2
+  ma_phan_hoi: 8364_KhachSanCASA_Tang4_TienSanh&HoiNghi(KAChecked).pdf|14|10
+anh: []
+luat_lien_quan: []
+tags: []
+---

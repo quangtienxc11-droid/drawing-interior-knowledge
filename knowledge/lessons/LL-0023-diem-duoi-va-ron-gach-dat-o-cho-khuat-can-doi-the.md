@@ -47,19 +47,19 @@ tags:
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **54** comment, **3** dự án: 8436 (22), 8395 (16), 8432 (16)
+- **589** comment, **13** dự án: 8364 (144), 8332 (104), 8361 (80), 8300 (76), 8320 (45), 8292 (37), 8395 (22), 8436 (22), 8348 (21), 8432 (16), 8379 (11), 8294 (8), 8354 (3)
 
 ### Trích comment
-- "cửa ra ban công có ngạch đá không?" (8395 · A-08.04.104 · trang 5, [CMT-0151](../../knowledge/comments-qltk/8395/CMT-0151-cua-ra-ban-cong-co-ngach-da-khong.md))
-- "kiểm tra vị trí viên đuổi với MB?" (8395 · B-04.01.201 · trang 12, [CMT-0508](../../knowledge/comments-qltk/8395/CMT-0508-kiem-tra-vi-tri-vien-duoi-voi-mb.md))
-- "vẽ cánh cửa mở ra để biết vl hoàn thiện ngạch cửa (nếu có)" (8395 · A-08.04.104 · trang 9, [CMT-0516](../../knowledge/comments-qltk/8395/CMT-0516-ve-canh-cua-mo-ra-de-biet-vl-hoan-thien-ngach-cua.md))
-- "dời đuổi sàn, nhớ kiểm tra ốp gạch Chi tiết WC!" (8395 · A-08.04.104 · trang 9, [CMT-0517](../../knowledge/comments-qltk/8395/CMT-0517-doi-duoi-san-nho-kiem-tra-op-gach-chi-tiet-wc.md))
-- "hat viên đuổi dày thêm!" (8395 · A-08.04.202 · trang 13, [CMT-0526](../../knowledge/comments-qltk/8395/CMT-0526-hat-vien-duoi-day-them.md))
-- "xử lý ngạch cửa?" (8395 · A-08.06.104 · trang 9, [CMT-0535](../../knowledge/comments-qltk/8395/CMT-0535-xu-ly-ngach-cua.md))
-- "gạch lát cùng 1 phương!" (8395 · A-08.06.104 · trang 9, [CMT-0537](../../knowledge/comments-qltk/8395/CMT-0537-gach-lat-cung-1-phuong.md))
-- "đuổi viên này để phía cửa đẹp!" (8395 · D-03.01.104 · trang 8, [CMT-0916](../../knowledge/comments-qltk/8395/CMT-0916-duoi-vien-nay-de-phia-cua-dep.md))
-- "đuổi ở đây không bị điểm xấu, dễ ốp vách!" (8395 · D-03.01.104 · trang 8, [CMT-0917](../../knowledge/comments-qltk/8395/CMT-0917-duoi-o-day-khong-bi-diem-xau-de-op-vach.md))
-- "đuổi bên đây ổn hơn!" (8395 · D-03.06.104 · trang 8, [CMT-0933](../../knowledge/comments-qltk/8395/CMT-0933-duoi-ben-day-on-hon.md))
+- "bổ sung đủ thang bộ, thang máy, cửa đi thông ra các khu vực...? gạch chéo những hộp gen!" (8292 · tờ ? · trang 2, [CMT-2546](../../knowledge/comments-qltk/8292/CMT-2546-bo-sung-du-thang-bo-thang-may-cua-di-thong-ra-cac.md))
+- "RON NỐI GẠCH" (8292 · tờ ? · trang 5, [CMT-2558](../../knowledge/comments-qltk/8292/CMT-2558-ron-noi-gach.md))
+- "fur chỉ trong này" (8292 · tờ ? · trang 8, [CMT-2579](../../knowledge/comments-qltk/8292/CMT-2579-fur-chi-trong-nay.md))
+- "những đường cong sàn có hoàn thiện ron không?" (8292 · tờ ? · trang 8, [CMT-2627](../../knowledge/comments-qltk/8292/CMT-2627-nhung-duong-cong-san-co-hoan-thien-ron-khong.md))
+- "chia ron đá?" (8292 · tờ ? · trang 8, [CMT-2628](../../knowledge/comments-qltk/8292/CMT-2628-chia-ron-da.md))
+- "ron gạch?" (8292 · tờ ? · trang 8, [CMT-2629](../../knowledge/comments-qltk/8292/CMT-2629-ron-gach.md))
+- "phải chia ron đuổi gạch, ron đá!" (8292 · tờ ? · trang 8, [CMT-2630](../../knowledge/comments-qltk/8292/CMT-2630-phai-chia-ron-duoi-gach-ron-da.md))
+- "ghế băng không gạch chéo!" (8292 · tờ ? · trang 9, [CMT-2641](../../knowledge/comments-qltk/8292/CMT-2641-ghe-bang-khong-gach-cheo.md))
+- "đuổi ở đây đẹp hơn!" (8292 · tờ ? · trang 13, [CMT-2648](../../knowledge/comments-qltk/8292/CMT-2648-duoi-o-day-dep-hon.md))
+- "ghi chú điểm đuổi?" (8292 · tờ ? · trang 18, [CMT-2657](../../knowledge/comments-qltk/8292/CMT-2657-ghi-chu-diem-duoi.md))
 <!-- tu-dong:ket-thuc -->

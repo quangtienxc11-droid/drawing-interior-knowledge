@@ -46,19 +46,19 @@ Vẽ cánh mở để thấy vật liệu ngạch; bản lề nét nhẹ; ghi ch
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **14** comment, **2** dự án: 8432 (7), 8436 (7)
+- **85** comment, **10** dự án: 8364 (30), 8361 (14), 8332 (10), 8432 (7), 8436 (7), 8300 (6), 8320 (5), 8379 (3), 8348 (2), 8294 (1)
 
 ### Trích comment
-- "ray gắn cánh trượt?" (8432 · F1.J-104.2 · trang 10, [CMT-0076](../../knowledge/comments-qltk/8432/CMT-0076-ray-gan-canh-truot.md))
-- "cánh mở phải cùng chiều với cửa tủ lạnh!" (8432 · F2.J-404 · trang 6, [CMT-0121](../../knowledge/comments-qltk/8432/CMT-0121-canh-mo-phai-cung-chieu-voi-cua-tu-lanh.md))
-- "nhích đèn giữa cửa!" (8432 · L-09L-09 · trang 10, [CMT-0605](../../knowledge/comments-qltk/8432/CMT-0605-nhich-den-giua-cua.md))
-- "giữa cửa!" (8432 · tờ ? · trang 26, [CMT-0716](../../knowledge/comments-qltk/8432/CMT-0716-giua-cua.md))
-- "kiểm tra: vẽ khung đố cửa full dày vách" (8432 · tờ ? · trang 4, [CMT-0739](../../knowledge/comments-qltk/8432/CMT-0739-kiem-tra-ve-khung-do-cua-full-day-vach.md))
-- "có làm chỉ khung bao cửa không?" (8432 · tờ ? · trang 8, [CMT-0755](../../knowledge/comments-qltk/8432/CMT-0755-co-lam-chi-khung-bao-cua-khong.md))
-- "CÁNH TRƯỢT GIẤU CÁNH" (8436 · J-04-05 · trang 5, [CMT-0332](../../knowledge/comments-qltk/8436/CMT-0332-canh-truot-giau-canh.md))
-- "Tay nắm đâu?" (8436 · J-04-05 · trang 5, [CMT-0335](../../knowledge/comments-qltk/8436/CMT-0335-tay-nam-dau.md))
-- "tay nắm?" (8436 · J-04-05 · trang 7, [CMT-0337](../../knowledge/comments-qltk/8436/CMT-0337-tay-nam.md))
-- "giữa cửa & giữa tranh" (8436 · tờ ? · trang 12, [CMT-0387](../../knowledge/comments-qltk/8436/CMT-0387-giua-cua-giua-tranh.md))
+- "tay nắm cửa mở?" (8294 · tờ ? · trang 75, [CMT-4156](../../knowledge/comments-qltk/8294/CMT-4156-tay-nam-cua-mo.md))
+- "chỉnh đúng chiều mở cửa!" (8300 · F3-A.102 · trang 22, [CMT-1468](../../knowledge/comments-qltk/8300/CMT-1468-chinh-dung-chieu-mo-cua.md))
+- "dời giữa cửa!" (8300 · tờ ? · trang 34, [CMT-1918](../../knowledge/comments-qltk/8300/CMT-1918-doi-giua-cua.md))
+- "giữa cửa!" (8300 · tờ ? · trang 13, [CMT-2228](../../knowledge/comments-qltk/8300/CMT-2228-giua-cua.md))
+- "tay nắm!" (8300 · tờ ? · trang 8, [CMT-3150](../../knowledge/comments-qltk/8300/CMT-3150-tay-nam.md))
+- "ID-215 cửa đi 1 cánh mở" (8300 · F2-B.204 · trang 22, [CMT-5611](../../knowledge/comments-qltk/8300/CMT-5611-id-215-cua-di-1-canh-mo.md))
+- "HW-08 TAY NẮM ÂM" (8320 · tờ ? · trang 6, [CMT-2336](../../knowledge/comments-qltk/8320/CMT-2336-hw-08-tay-nam-am.md))
+- "THỂ HIỆN TAY NẮM" (8320 · tờ ? · trang 8, [CMT-2354](../../knowledge/comments-qltk/8320/CMT-2354-the-hien-tay-nam.md))
+- "không phải cánh trượt!" (8320 · 1F.A.102 · trang 6, [CMT-4419](../../knowledge/comments-qltk/8320/CMT-4419-khong-phai-canh-truot.md))
+- "binh lại chiều mở cửa!" (8320 · 3F.C.104.1 · trang 49, [CMT-4534](../../knowledge/comments-qltk/8320/CMT-4534-binh-lai-chieu-mo-cua.md))
 <!-- tu-dong:ket-thuc -->

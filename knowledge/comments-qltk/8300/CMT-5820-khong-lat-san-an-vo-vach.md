@@ -1,0 +1,41 @@
+---
+id: CMT-5820
+loai: comment-qltk
+tieu_de: không lát sàn ăn vô vách!
+trang_thai: nhap
+bo_mon:
+- fitout
+hang_muc:
+- san
+- vach
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · F2-A.105 · trang 11
+muc: CS
+vai: KTV
+nhom: Theo loại tờ
+bo_nao: qc-ban-ve-ttta
+dang_loi: san.diem-duoi-ron-gach
+kiem_tu_dong: can-ai
+noi_dung_goc: không lát sàn ăn vô vách!
+mo_ta_loi: không lát sàn ăn vô vách!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Anh.NTK
+  ngay: '2026-04-29'
+  file: 8300_WestlakeResidential_Public_Tang2(KAChecked).pdf
+  trang: 11
+  rect:
+  - 386.4
+  - 93.3
+  - 590.4
+  - 113.4
+  ma_phan_hoi: 8300_WestlakeResidential_Public_Tang2(KAChecked).pdf|11|23
+anh: []
+luat_lien_quan: []
+tags: []
+---

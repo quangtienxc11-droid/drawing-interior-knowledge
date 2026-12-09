@@ -1,0 +1,42 @@
+---
+id: CMT-3182
+loai: comment-qltk
+tieu_de: laminate nối ván phải chừa ron và xử lý hoàn thiện ron?
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+- fur-roi
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · tờ ? · trang 20
+muc: CS
+vai: KTS
+nhom: Theo loại tờ
+bo_nao: ai-giacong
+dang_loi: giacong.lien-ket-gia-co
+kiem_tu_dong: can-ai
+noi_dung_goc: laminate nối ván phải chừa ron và xử lý hoàn thiện ron?
+mo_ta_loi: laminate nối ván phải chừa ron và xử lý hoàn thiện ron?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Anh.NTK
+  ngay: '2026-06-17'
+  file: 260613_8300_VinaencoWestlake_FurTang2(KAChecked).pdf
+  trang: 20
+  rect:
+  - 236.8
+  - 489.2
+  - 682.4
+  - 509.6
+  ma_phan_hoi: 260613_8300_VinaencoWestlake_FurTang2(KAChecked).pdf|20|5
+anh: []
+luat_lien_quan: []
+tags: []
+---

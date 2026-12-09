@@ -1,0 +1,39 @@
+---
+id: CMT-4328
+loai: comment-qltk
+tieu_de: không có quy cách inox 20!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8379 · tờ ? · trang 6
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: không có quy cách inox 20!
+mo_ta_loi: không có quy cách inox 20!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8379'
+  nguoi: Anh.NTK
+  ngay: '2026-09-18'
+  file: 260917_8379_IzumiShowUnit_Built-inFur2(KAChecked).pdf
+  trang: 6
+  rect:
+  - 513.9
+  - 771.5
+  - 732.0
+  - 791.2
+  ma_phan_hoi: 260917_8379_IzumiShowUnit_Built-inFur2(KAChecked).pdf|6|53
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

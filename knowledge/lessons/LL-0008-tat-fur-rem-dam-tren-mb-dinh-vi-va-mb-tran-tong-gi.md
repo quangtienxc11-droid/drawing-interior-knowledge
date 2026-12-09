@@ -47,19 +47,19 @@ Theo nội dung từng loại tờ: MB định vị chỉ có trục, vách, đ�
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **59** comment, **3** dự án: 8432 (46), 8395 (12), 8436 (1)
+- **80** comment, **10** dự án: 8432 (46), 8395 (12), 8364 (8), 8292 (3), 8300 (3), 8354 (3), 8332 (2), 8361 (1), 8379 (1), 8436 (1)
 
 ### Trích comment
-- "tắt fur, tắt rèm!" (8395 · B-04.01.106 · trang 11, [CMT-0505](../../knowledge/comments-qltk/8395/CMT-0505-tat-fur-tat-rem.md))
-- "MBĐV có fur!" (8395 · B-04.01.201 · trang 12, [CMT-0506](../../knowledge/comments-qltk/8395/CMT-0506-mbdv-co-fur.md))
-- "tắt nét dầm!" (8395 · A-08.04.103 · trang 8, [CMT-0515](../../knowledge/comments-qltk/8395/CMT-0515-tat-net-dam.md))
-- "tắt rèm!" (8395 · A-08.04.106 · trang 11, [CMT-0522](../../knowledge/comments-qltk/8395/CMT-0522-tat-rem.md))
-- "nếu có MB trần tổng (có MEP) thì tắt fur ở MB này!" (8395 · D-03.01.106 · trang 10, [CMT-0926](../../knowledge/comments-qltk/8395/CMT-0926-neu-co-mb-tran-tong-co-mep-thi-tat-fur-o-mb-nay.md))
-- "nét mờ hoặc tắt!" (8395 · D-03.01.106 · trang 10, [CMT-0927](../../knowledge/comments-qltk/8395/CMT-0927-net-mo-hoac-tat.md))
-- "tắt fur" (8432 · tờ ? · trang 17, [CMT-0648](../../knowledge/comments-qltk/8432/CMT-0648-tat-fur.md))
-- "ghi chú rèm hoặc tắt!" (8432 · PT-02J-101 · trang 9, [CMT-0764](../../knowledge/comments-qltk/8432/CMT-0764-ghi-chu-rem-hoac-tat.md))
-- "giảm nét!" (8432 · tờ ? · trang 10, [CMT-0771](../../knowledge/comments-qltk/8432/CMT-0771-giam-net.md))
-- "giảm nét fur nhẹ!" (8432 · tờ ? · trang 11, [CMT-0776](../../knowledge/comments-qltk/8432/CMT-0776-giam-net-fur-nhe.md))
+- "mặt bằng kiến trúc, có bố trí fur chưa? nếu nội thất bố trí layout thì tắt fur ở MB kiến trúc!" (8292 · tờ ? · trang 3, [CMT-2616](../../knowledge/comments-qltk/8292/CMT-2616-mat-bang-kien-truc-co-bo-tri-fur-chua-neu-noi-that.md))
+- "tắt rèm!" (8292 · tờ ? · trang 6, [CMT-2817](../../knowledge/comments-qltk/8292/CMT-2817-tat-rem.md))
+- "tắt fur đi!" (8300 · tờ ? · trang 18, [CMT-1807](../../knowledge/comments-qltk/8300/CMT-1807-tat-fur-di.md))
+- "mặt bằng này tắt fur!" (8300 · L-07L-07 · trang 30, [CMT-2307](../../knowledge/comments-qltk/8300/CMT-2307-mat-bang-nay-tat-fur.md))
+- "tắt fur để thấy full sàn!" (8332 · tờ ? · trang 7, [CMT-3101](../../knowledge/comments-qltk/8332/CMT-3101-tat-fur-de-thay-full-san.md))
+- "tắt fur!" (8332 · tờ ? · trang 7, [CMT-3119](../../knowledge/comments-qltk/8332/CMT-3119-tat-fur.md))
+- "tắt fur để thấy dim!" (8354 · F1-S.106 · trang 10, [CMT-4101](../../knowledge/comments-qltk/8354/CMT-4101-tat-fur-de-thay-dim.md))
+- "tắt fur để không rối!" (8354 · F1-S.106 · trang 10, [CMT-4102](../../knowledge/comments-qltk/8354/CMT-4102-tat-fur-de-khong-roi.md))
+- "tắt fur, tắt rèm!" (8354 · F1-S.107 · trang 11, [CMT-4103](../../knowledge/comments-qltk/8354/CMT-4103-tat-fur-tat-rem.md))
+- "chưa tắt Fur" (8361 · tờ ? · trang 4, [CMT-6938](../../knowledge/comments-qltk/8361/CMT-6938-chua-tat-fur.md))
 <!-- tu-dong:ket-thuc -->

@@ -1,0 +1,38 @@
+---
+id: CMT-3066
+loai: comment-qltk
+tieu_de: sẽ có PC điển hình
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 1
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: sẽ có PC điển hình
+mo_ta_loi: sẽ có PC điển hình
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-06-04'
+  file: 260606_MBHoanThienVach(KA).pdf
+  trang: 1
+  rect:
+  - 368.9
+  - 709.9
+  - 521.8
+  - 730.3
+  ma_phan_hoi: 260606_MBHoanThienVach(KA).pdf|1|471
+anh: []
+luat_lien_quan: []
+tags: []
+---

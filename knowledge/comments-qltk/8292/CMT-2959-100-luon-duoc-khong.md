@@ -1,0 +1,38 @@
+---
+id: CMT-2959
+loai: comment-qltk
+tieu_de: 100 luôn được không?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8292 · FCL-0.020 · trang 23
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: 100 luôn được không?
+mo_ta_loi: 100 luôn được không?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8292'
+  nguoi: Anh.NTK
+  ngay: '2026-06-04'
+  file: 260529_8292_I_DatGia_Condotel_(KAChecked).pdf
+  trang: 23
+  rect:
+  - 1203.2
+  - 665.2
+  - 1384.5
+  - 684.4
+  ma_phan_hoi: 260529_8292_I_DatGia_Condotel_(KAChecked).pdf|23|13
+anh: []
+luat_lien_quan: []
+tags: []
+---

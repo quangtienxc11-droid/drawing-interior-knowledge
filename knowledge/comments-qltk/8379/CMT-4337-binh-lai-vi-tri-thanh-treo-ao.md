@@ -1,0 +1,43 @@
+---
+id: CMT-4337
+loai: comment-qltk
+tieu_de: binh lại vị trí thanh treo áo!
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+- wc
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8379 · tờ ? · trang 10
+muc: CS
+vai: KTS
+nhom: Theo loại tờ
+bo_nao: ai-giacong
+dang_loi: congnang.thanh-treo-chieu-cao
+kiem_tu_dong: can-ai
+noi_dung_goc: binh lại vị trí thanh treo áo!
+mo_ta_loi: binh lại vị trí thanh treo áo!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8379'
+  nguoi: Anh.NTK
+  ngay: '2026-09-18'
+  file: 260917_8379_IzumiShowUnit_Built-inFur2(KAChecked).pdf
+  trang: 10
+  rect:
+  - 96.7
+  - 622.3
+  - 309.6
+  - 642.0
+  ma_phan_hoi: 260917_8379_IzumiShowUnit_Built-inFur2(KAChecked).pdf|10|39
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

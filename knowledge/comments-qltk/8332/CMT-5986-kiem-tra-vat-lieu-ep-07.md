@@ -1,0 +1,38 @@
+---
+id: CMT-5986
+loai: comment-qltk
+tieu_de: kiểm tra vật liệu EP-07?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 15
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: kiểm tra vật liệu EP-07?
+mo_ta_loi: kiểm tra vật liệu EP-07?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-08-01'
+  file: 8332_HH1OfficeCoLoa_F3MeetingTypical_Fitout(KAChecked).pdf
+  trang: 15
+  rect:
+  - -510.4
+  - -35.9
+  - -319.5
+  - -15.8
+  ma_phan_hoi: 8332_HH1OfficeCoLoa_F3MeetingTypical_Fitout(KAChecked).pdf|15|65
+anh: []
+luat_lien_quan: []
+tags: []
+---

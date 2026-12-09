@@ -1,0 +1,38 @@
+---
+id: CMT-2771
+loai: comment-qltk
+tieu_de: chống thấm hết cho đá luôn!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · F2-A.105 · trang 64
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: chống thấm hết cho đá luôn!
+mo_ta_loi: chống thấm hết cho đá luôn!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Anh.NTK
+  ngay: '2026-05-20'
+  file: 260519_8300_WestlakeRecidential_Public_Tang2(KAChecked).pdf
+  trang: 64
+  rect:
+  - 346.5
+  - 104.6
+  - 573.5
+  - 124.7
+  ma_phan_hoi: 260519_8300_WestlakeRecidential_Public_Tang2(KAChecked).pdf|64|6
+anh: []
+luat_lien_quan: []
+tags: []
+---

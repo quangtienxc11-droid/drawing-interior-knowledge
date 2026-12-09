@@ -425,3 +425,110 @@ chu_de:
     kiem_tu_dong: can-ai
     mo_ta_loi: "Mặt cắt đặt chỗ không thấy cấu tạo; vẽ 1/5 khi không có gì đặc biệt; view cắt cầu thang không đúng vị trí"
     cach_sua: "Đặt mặt cắt qua chỗ có cấu tạo/kích thước thật; tỷ lệ 1/10 đủ cho fur thường, 1/5 cho chi tiết đặc biệt"
+
+  # ---- Bổ sung 09/12/2026 từ 8.853 comment của 11 dự án mới (8268, 8292, 8294, 8300, 8320, 8332,
+  # 8348, 8354, 8361, 8364, 8379). Đặt cuối file nên chỉ bắt comment chưa khớp chủ đề cũ.
+  - dang_loi: congnang.nguoi-khuyet-tat
+    tieu_de: "Phòng, WC tiếp cận (accessible) phải dùng được cho xe lăn"
+    mau: 'xe lăn|khuyết tật|accessible|tay vịn|người già|tiếp cận'
+    bo_mon: [fitout, furniture]
+    hang_muc: [wc, fur-co-dinh]
+    muc: CS
+    vai: KTS
+    nhom: "Theo loại tờ"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Vanity, bồn cầu, cửa, tay vịn trong phòng/WC tiếp cận không đủ khoảng quay xe lăn, chiều cao gầm hoặc vị trí tay vịn"
+    cach_sua: "Kiểm vòng quay xe lăn, gầm vanity thông thủy, chiều cao mặt, tay vịn hai bên bồn cầu, cửa mở ra ngoài hoặc cửa lùa theo QCVN 10 về tiếp cận"
+    can_cu: ["QCVN 10:2014/BXD (công trình đảm bảo người khuyết tật tiếp cận)"]
+
+  - dang_loi: phoihop.o-cam-cong-tac-thiet-bi
+    tieu_de: "Thể hiện ổ cắm, công tắc, nguồn cho thiết bị trên mặt đứng và fur"
+    mau: 'ổ cắm|công tắc|nguồn điện|máy in|cpu|tivi|tv |màn hình|thiết bị điện|đi dây|socket'
+    bo_mon: [fitout, furniture, mep]
+    hang_muc: [dien, fur-co-dinh, vach]
+    muc: CS
+    vai: KTS
+    nhom: "Đối chiếu chéo"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Mặt đứng vách, tủ không có ổ cắm, công tắc, chỗ đặt và nguồn cho thiết bị (máy in, CPU, TV), hoặc vị trí lệch với mặt bằng điện"
+    cach_sua: "Cập nhật ổ cắm, công tắc từ mặt bằng điện lên mặt đứng vách và tủ; chừa hộc, lỗ đi dây, thông gió cho thiết bị âm tủ"
+
+  - dang_loi: kichthuoc.thieu-dim
+    tieu_de: "Thiếu kích thước định vị và kích thước sử dụng"
+    mau: 'cần dim|thiếu dim|bổ sung dim|chưa dim|dim định vị|dim lại|kích thước định vị|thiếu kích thước|bổ sung kích thước|ghi kích thước|kích thước sử dụng|kích thước tổng'
+    bo_mon: [fitout, furniture]
+    hang_muc: [kich-thuoc]
+    muc: CS
+    vai: KTV
+    nhom: "Kích thước"
+    bo_nao: ai-giacong
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Đối tượng (vách ốp, tủ, thiết bị, ô trần) không có kích thước định vị về trục, tường hoặc thiếu kích thước tổng, kích thước sử dụng"
+    cach_sua: "Dim định vị từ trục hoặc mặt hoàn thiện cố định, có kích thước tổng khép kín; chi tiết nhỏ thì phóng tỷ lệ lớn thay vì dim chồng chữ"
+
+  - dang_loi: vatlieu.chia-tam-kho-vat-lieu
+    tieu_de: "Chia tấm theo khổ vật liệu, có mối nối, ron rõ ràng"
+    mau: 'chia tấm|chia .{0,6}tấm|khổ tấm|quá khổ|mối nối|tối ưu|cắt được|ron đá|ron ngang|ron dọc|chia ron|chia đều|chẵn tấm|chia lại'
+    bo_mon: [fitout, furniture]
+    hang_muc: [vach, san, vat-lieu]
+    muc: CS
+    vai: KTV
+    nhom: "Theo loại tờ"
+    bo_nao: ai-vatlieu
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Ốp vách, mặt đá, ván, sơn trên nền ván không thể hiện chia tấm theo khổ vật liệu, không có mối nối hoặc chia lẻ gây hao hụt"
+    cach_sua: "Chia tấm theo khổ thương mại (đá, gỗ, compact, ván), ưu tiên chia đều đối xứng; thể hiện ron, mối nối và chiều vân; tấm quá khổ phải có ron"
+
+  - dang_loi: doichieu.lech-giua-cac-to
+    tieu_de: "Đối tượng có ở tờ này nhưng thiếu hoặc khác ở tờ liên quan"
+    mau: 'không thấy ở|không có ở|sao không thấy|không khớp với|khớp với|đồng bộ với|giống mb|theo mb|không có trên mb|cập nhật lên|chỉnh luôn|xem comment|tương tự ở'
+    bo_mon: [chung]
+    hang_muc: [khac]
+    muc: CS
+    vai: KTS
+    nhom: "Đối chiếu chéo"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Vật liệu, đèn, cửa, fur có ở mặt bằng này nhưng không có hoặc khác ở mặt bằng trần, mặt đứng, chi tiết; comment ở một tờ không được sửa đồng loạt ở tờ tương tự"
+    cach_sua: "Sửa một chỗ thì rà toàn bộ tờ liên quan (MBHT, trần, mặt đứng, chi tiết, thống kê); dùng xref chung để không lệch"
+
+  - dang_loi: quytrinh.cap-nhat-ban-moi
+    tieu_de: "Cập nhật theo bản kiến trúc, PC, comment đợt trước trước khi nộp"
+    mau: 'cập nhật theo|cập nhật lại|cập nhật mb|update|theo pc|theo file cad|bản mới nhất|đợt 1|đợt trước|bản đã kiểm|chưa sửa|chưa chỉnh|chưa cập nhật'
+    bo_mon: [chung]
+    hang_muc: [revision]
+    muc: CS
+    vai: KTS
+    nhom: "Revision"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: thu-cong
+    mo_ta_loi: "Bản nộp chưa cập nhật bản kiến trúc, phương án đã chốt (PC) hoặc còn comment đợt trước chưa sửa"
+    cach_sua: "Trước khi nộp đối chiếu danh sách comment đợt trước, đóng từng mục; ghi revision và đám mây phần sửa; dùng nền kiến trúc bản mới nhất"
+
+  - dang_loi: thehien.truc-dinh-vi-thieu
+    tieu_de: "Mặt bằng, mặt đứng phải có trục định vị và định vị theo trục"
+    mau: 'trục định vị|trục đâu|kiểm tra trục|thiếu trục|định vị theo trục|ghi trục'
+    bo_mon: [fitout]
+    hang_muc: [dinh-vi]
+    muc: CS
+    vai: KTV
+    nhom: "Định vị · tham chiếu"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Mặt bằng, mặt đứng, chi tiết không có trục hoặc trục sai tên so với kiến trúc, không định vị được đối tượng"
+    cach_sua: "Giữ trục kiến trúc (đúng tên, vị trí) trên mọi mặt bằng và mặt đứng; dim định vị từ trục"
+
+  - dang_loi: furniture.loai-fur-sai
+    tieu_de: "Phân loại đúng fur cố định (built-in) và fur rời (loose)"
+    mau: 'fur loose|loose fur|built-in|builtin|fur fit|fur rời|fur cố định|mua ngoài|armchair|sofa|ghế'
+    bo_mon: [furniture, ffe]
+    hang_muc: [fur-roi, fur-co-dinh]
+    muc: LR
+    vai: KTS
+    nhom: "Mã hoá"
+    bo_nao: qc-ban-ve-ttta
+    kiem_tu_dong: can-ai
+    mo_ta_loi: "Đồ rời xếp vào bộ fur cố định hoặc ngược lại, đặt sai tên loại (armchair, sofa), lẫn đồ mua ngoài với đồ sản xuất"
+    cach_sua: "Fur cố định mã J-, vào bộ built-in; fur rời mã LF-, vào bộ loose; đồ mua ngoài ghi rõ, không triển khai chi tiết sản xuất"

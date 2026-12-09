@@ -46,7 +46,7 @@ Ghi độ dày kính theo spec; kiểm khe ngàm/nẹp đủ dày; thanh liên k
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
 - **8** comment, **1** dự án: 8432 (8)
 

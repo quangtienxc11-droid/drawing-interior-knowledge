@@ -46,19 +46,19 @@ Binh cao độ trần/hốc rèm đồng bộ; chỉ trần ghi ở MBHT trần;
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **27** comment, **3** dự án: 8432 (23), 8436 (3), 8395 (1)
+- **133** comment, **12** dự án: 8364 (49), 8432 (23), 8332 (16), 8300 (12), 8361 (10), 8292 (9), 8379 (6), 8436 (3), 8320 (2), 8294 (1), 8354 (1), 8395 (1)
 
 ### Trích comment
-- "có rèm?" (8395 · A-08.04.201 · trang 12, [CMT-0524](../../knowledge/comments-qltk/8395/CMT-0524-co-rem.md))
-- "chỉ trần thạch cao sơn nước!" (8432 · F1.J-104.2 · trang 10, [CMT-0080](../../knowledge/comments-qltk/8432/CMT-0080-chi-tran-thach-cao-son-nuoc.md))
-- "ghi chú chỉ trần!" (8432 · tờ ? · trang 9, [CMT-0598](../../knowledge/comments-qltk/8432/CMT-0598-ghi-chu-chi-tran.md))
-- "cao độ?" (8432 · tờ ? · trang 5, [CMT-0744](../../knowledge/comments-qltk/8432/CMT-0744-cao-do.md))
-- "kiểm tra: không phải rèm cuộn!" (8432 · tờ ? · trang 6, [CMT-0747](../../knowledge/comments-qltk/8432/CMT-0747-kiem-tra-khong-phai-rem-cuon.md))
-- "chỉ trần thể hiện bên đây!" (8432 · tờ ? · trang 7, [CMT-0748](../../knowledge/comments-qltk/8432/CMT-0748-chi-tran-the-hien-ben-day.md))
-- "chỉ trần ghi bên MBHT trần!" (8432 · tờ ? · trang 7, [CMT-0749](../../knowledge/comments-qltk/8432/CMT-0749-chi-tran-ghi-ben-mbht-tran.md))
-- "chỉ nhựa để làm vách, chỉ trần làm chỉ thạch cao!" (8432 · tờ ? · trang 7, [CMT-0751](../../knowledge/comments-qltk/8432/CMT-0751-chi-nhua-de-lam-vach-chi-tran-lam-chi-thach-cao.md))
-- "sao không cho trần cao đồng bộ bằng nhau?" (8432 · tờ ? · trang 7, [CMT-0752](../../knowledge/comments-qltk/8432/CMT-0752-sao-khong-cho-tran-cao-dong-bo-bang-nhau.md))
-- "2 trần nên cao = nhau để 2 chỉ trần giống nhau!" (8432 · tờ ? · trang 8, [CMT-0756](../../knowledge/comments-qltk/8432/CMT-0756-2-tran-nen-cao-nhau-de-2-chi-tran-giong-nhau.md))
+- "có rèm cửa không?" (8292 · tờ ? · trang 6, [CMT-2568](../../knowledge/comments-qltk/8292/CMT-2568-co-rem-cua-khong.md))
+- "2 bên cùng cao độ, nét ở giữa vật liệu gì?" (8292 · tờ ? · trang 7, [CMT-2574](../../knowledge/comments-qltk/8292/CMT-2574-2-ben-cung-cao-do-net-o-giua-vat-lieu-gi.md))
+- "2 bên cùng cao độ, cùng vật liệu hoàn thiện đường cong làm vật liệu gì?" (8292 · tờ ? · trang 7, [CMT-2575](../../knowledge/comments-qltk/8292/CMT-2575-2-ben-cung-cao-do-cung-vat-lieu-hoan-thien-duong-c.md))
+- "sai cao độ" (8292 · tờ ? · trang 10, [CMT-2595](../../knowledge/comments-qltk/8292/CMT-2595-sai-cao-do.md))
+- "dim cao độ đèn" (8292 · tờ ? · trang 14, [CMT-2942](../../knowledge/comments-qltk/8292/CMT-2942-dim-cao-do-den.md))
+- "mặt đứng phải có cao độ trần khớp với MB trần!" (8292 · tờ ? · trang 14, [CMT-2945](../../knowledge/comments-qltk/8292/CMT-2945-mat-dung-phai-co-cao-do-tran-khop-voi-mb-tran.md))
+- "Cao độ đèn" (8292 · tờ ? · trang 18, [CMT-2951](../../knowledge/comments-qltk/8292/CMT-2951-cao-do-den.md))
+- "cao độ?" (8292 · tờ ? · trang 15, [CMT-3303](../../knowledge/comments-qltk/8292/CMT-3303-cao-do.md))
+- "cao độ trần?" (8292 · tờ ? · trang 19, [CMT-3315](../../knowledge/comments-qltk/8292/CMT-3315-cao-do-tran.md))
+- "2 bên cùng cao độ, nét này là gì?" (8294 · tờ ? · trang 16, [CMT-3240](../../knowledge/comments-qltk/8294/CMT-3240-2-ben-cung-cao-do-net-nay-la-gi.md))
 <!-- tu-dong:ket-thuc -->

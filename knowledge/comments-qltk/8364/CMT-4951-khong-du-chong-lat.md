@@ -1,0 +1,42 @@
+---
+id: CMT-4951
+loai: comment-qltk
+tieu_de: không đủ chống lật!
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+- fur-roi
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · LB-LF-16 · trang 7
+muc: CS
+vai: KTS
+nhom: Theo loại tờ
+bo_nao: ai-giacong
+dang_loi: giacong.lien-ket-gia-co
+kiem_tu_dong: can-ai
+noi_dung_goc: không đủ chống lật!
+mo_ta_loi: không đủ chống lật!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-10-13'
+  file: 261010_8364_LooseFur_Public(KAChecked).pdf
+  trang: 7
+  rect:
+  - 413.7
+  - 454.4
+  - 570.7
+  - 474.5
+  ma_phan_hoi: 261010_8364_LooseFur_Public(KAChecked).pdf|7|35
+anh: []
+luat_lien_quan: []
+tags: []
+---

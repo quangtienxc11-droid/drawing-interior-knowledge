@@ -1,0 +1,39 @@
+---
+id: CMT-6891
+loai: comment-qltk
+tieu_de: không gia giảm ở đây!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 3
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: không gia giảm ở đây!
+mo_ta_loi: không gia giảm ở đây!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-08-03'
+  file: J501ab-419-420-503-504-424-425-426-427-505-506(KAChecked).pdf
+  trang: 3
+  rect:
+  - 437.5
+  - 364.9
+  - 615.3
+  - 384.9
+  ma_phan_hoi: J501ab-419-420-503-504-424-425-426-427-505-506(KAChecked).pdf|3|10
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

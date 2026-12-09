@@ -1,0 +1,38 @@
+---
+id: CMT-1504
+loai: comment-qltk
+tieu_de: KHU BỂ BƠI NGOÀI TRỜI
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · F3-A.106 · trang 36
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: KHU BỂ BƠI NGOÀI TRỜI
+mo_ta_loi: KHU BỂ BƠI NGOÀI TRỜI
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Anh.NTK
+  ngay: '2025-09-20'
+  file: 250919_8300_khuPublic_T2,3(KAChecked).pdf
+  trang: 36
+  rect:
+  - 1011.3
+  - 296.6
+  - 1107.5
+  - 306.6
+  ma_phan_hoi: 250919_8300_khuPublic_T2,3(KAChecked).pdf|36|5
+anh: []
+luat_lien_quan: []
+tags: []
+---

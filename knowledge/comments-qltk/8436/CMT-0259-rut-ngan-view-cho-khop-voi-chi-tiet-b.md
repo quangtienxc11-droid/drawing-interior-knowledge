@@ -11,10 +11,10 @@ giai_doan:
 - CD
 ma_to: []
 vi_tri: 8436 · 5F2-HN.301 · trang 17
-muc: LR
+muc: CS
 vai: KTS
 bo_nao: qc-ban-ve-ttta
-kiem_tu_dong: thu-cong
+kiem_tu_dong: can-ai
 noi_dung_goc: rút ngắn view cho khớp với Chi tiết b
 mo_ta_loi: rút ngắn view cho khớp với Chi tiết b
 trang_thai_xu_ly: Mở
@@ -35,4 +35,6 @@ nguon:
 anh: []
 luat_lien_quan: []
 tags: []
+dang_loi: doichieu.lech-giua-cac-to
+nhom: Đối chiếu chéo
 ---

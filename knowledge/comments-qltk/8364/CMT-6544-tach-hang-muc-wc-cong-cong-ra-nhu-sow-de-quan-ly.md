@@ -1,0 +1,38 @@
+---
+id: CMT-6544
+loai: comment-qltk
+tieu_de: Tách hạng mục WC công cộng ra như SOW để quản lý!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · tờ ? · trang 1
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: Tách hạng mục WC công cộng ra như SOW để quản lý!
+mo_ta_loi: Tách hạng mục WC công cộng ra như SOW để quản lý!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-09-21'
+  file: 8364_KhachSanCASA_Tang25_Spa(KAChecked).pdf
+  trang: 1
+  rect:
+  - 185.2
+  - 213.8
+  - 489.1
+  - 227.2
+  ma_phan_hoi: 8364_KhachSanCASA_Tang25_Spa(KAChecked).pdf|1|3
+anh: []
+luat_lien_quan: []
+tags: []
+---

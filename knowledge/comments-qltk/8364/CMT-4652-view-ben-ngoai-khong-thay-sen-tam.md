@@ -1,0 +1,38 @@
+---
+id: CMT-4652
+loai: comment-qltk
+tieu_de: view bên ngoài không thấy sen tắm!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · tờ ? · trang 17
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: view bên ngoài không thấy sen tắm!
+mo_ta_loi: view bên ngoài không thấy sen tắm!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-09-28'
+  file: 260928_8364_KhachSanCASA_P.601A(KAChecked).pdf
+  trang: 17
+  rect:
+  - 399.9
+  - 570.4
+  - 591.9
+  - 583.6
+  ma_phan_hoi: 260928_8364_KhachSanCASA_P.601A(KAChecked).pdf|17|15
+anh: []
+luat_lien_quan: []
+tags: []
+---

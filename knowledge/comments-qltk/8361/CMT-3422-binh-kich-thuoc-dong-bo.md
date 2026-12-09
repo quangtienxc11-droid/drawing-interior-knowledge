@@ -1,0 +1,42 @@
+---
+id: CMT-3422
+loai: comment-qltk
+tieu_de: binh kích thước đồng bộ!
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 84
+muc: CS
+vai: KTS
+nhom: Đối chiếu chéo
+bo_nao: qc-ban-ve-ttta
+dang_loi: furniture.dong-bo-chi-tiet
+kiem_tu_dong: can-ai
+noi_dung_goc: binh kích thước đồng bộ!
+mo_ta_loi: binh kích thước đồng bộ!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-07-13'
+  file: 260710_8361_Built-InFur(KAChecked).pdf
+  trang: 84
+  rect:
+  - 245.6
+  - 322.0
+  - 445.4
+  - 342.0
+  ma_phan_hoi: 260710_8361_Built-InFur(KAChecked).pdf|84|7
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

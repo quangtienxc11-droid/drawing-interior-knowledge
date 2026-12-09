@@ -44,7 +44,7 @@ Chỉ hatch mặt hoàn thiện nhìn thấy (cánh, hông ngoài, đố). Ruộ
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
 - **20** comment, **1** dự án: 8432 (20)
 

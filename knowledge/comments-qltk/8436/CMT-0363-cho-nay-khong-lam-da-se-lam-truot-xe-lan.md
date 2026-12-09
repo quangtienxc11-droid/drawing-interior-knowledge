@@ -4,17 +4,19 @@ loai: comment-qltk
 tieu_de: chỗ này không làm đá sẽ làm trượt xe lăn!
 trang_thai: nhap
 bo_mon:
-- chung
+- fitout
+- furniture
 hang_muc:
-- khac
+- wc
+- fur-co-dinh
 giai_doan:
 - CD
 ma_to: []
 vi_tri: 8436 · tờ ? · trang 6
-muc: LR
+muc: CS
 vai: KTS
 bo_nao: qc-ban-ve-ttta
-kiem_tu_dong: thu-cong
+kiem_tu_dong: can-ai
 noi_dung_goc: chỗ này không làm đá sẽ làm trượt xe lăn!
 mo_ta_loi: chỗ này không làm đá sẽ làm trượt xe lăn!
 trang_thai_xu_ly: Mở
@@ -36,4 +38,6 @@ anh: []
 luat_lien_quan: []
 tags:
 - giai-doan-suy-ra
+dang_loi: congnang.nguoi-khuyet-tat
+nhom: Theo loại tờ
 ---

@@ -1,0 +1,39 @@
+---
+id: CMT-2909
+loai: comment-qltk
+tieu_de: giấy dán tường vân vải
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 12
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: giấy dán tường vân vải
+mo_ta_loi: giấy dán tường vân vải
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Thong.NHV
+  ngay: '2026-05-23'
+  file: 260527_8361_Ham1_Thuvien_Canteen_sanvuon(KA).pdf
+  trang: 12
+  rect:
+  - 537.3
+  - 280.9
+  - 637.0
+  - 368.4
+  ma_phan_hoi: 260527_8361_Ham1_Thuvien_Canteen_sanvuon(KA).pdf|12|3
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

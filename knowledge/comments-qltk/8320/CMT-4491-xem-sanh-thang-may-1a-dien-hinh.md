@@ -1,0 +1,39 @@
+---
+id: CMT-4491
+loai: comment-qltk
+tieu_de: XEM SẢNH THANG MÁY 1A ĐIỂN HÌNH
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8320 · 2F.D.104 · trang 30
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: XEM SẢNH THANG MÁY 1A ĐIỂN HÌNH
+mo_ta_loi: XEM SẢNH THANG MÁY 1A ĐIỂN HÌNH
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8320'
+  nguoi: Anh.NTK
+  ngay: '2026-10-01'
+  file: 260926_8320_Masterise TGC_Thap C_FITOUT_DD_REV00(KAChecked).pdf
+  trang: 30
+  rect:
+  - -289.7
+  - 161.2
+  - -69.9
+  - 174.6
+  ma_phan_hoi: 260926_8320_Masterise TGC_Thap C_FITOUT_DD_REV00(KAChecked).pdf|30|10
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

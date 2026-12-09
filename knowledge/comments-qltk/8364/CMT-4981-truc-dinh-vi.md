@@ -1,0 +1,41 @@
+---
+id: CMT-4981
+loai: comment-qltk
+tieu_de: trục định vị?
+trang_thai: nhap
+bo_mon:
+- fitout
+hang_muc:
+- dinh-vi
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · F3-RE-410 · trang 10
+muc: CS
+vai: KTV
+nhom: Định vị · tham chiếu
+bo_nao: qc-ban-ve-ttta
+dang_loi: thehien.truc-dinh-vi-thieu
+kiem_tu_dong: can-ai
+noi_dung_goc: trục định vị?
+mo_ta_loi: trục định vị?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-10-13'
+  file: 261012_8364_Tang3_NhaHang_CTVeSinh(KAChecked2).pdf
+  trang: 10
+  rect:
+  - 230.9
+  - 798.8
+  - 251.5
+  - 896.1
+  ma_phan_hoi: 261012_8364_Tang3_NhaHang_CTVeSinh(KAChecked2).pdf|10|0
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

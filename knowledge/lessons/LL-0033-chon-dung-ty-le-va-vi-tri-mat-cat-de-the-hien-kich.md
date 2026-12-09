@@ -46,15 +46,19 @@ Mặt cắt đặt chỗ không thấy cấu tạo; vẽ 1/5 khi không có gì 
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **6** comment, **2** dự án: 8432 (4), 8436 (2)
+- **36** comment, **9** dự án: 8364 (12), 8361 (8), 8300 (4), 8432 (4), 8292 (2), 8332 (2), 8436 (2), 8294 (1), 8379 (1)
 
 ### Trích comment
-- "cắt qua đây để thấy kệ ly!" (8432 · F1.J-101.1 · trang 2, [CMT-0014](../../knowledge/comments-qltk/8432/CMT-0014-cat-qua-day-de-thay-ke-ly.md))
-- "đổi vị trí cắt B-B" (8432 · F2.J-403 · trang 5, [CMT-0119](../../knowledge/comments-qltk/8432/CMT-0119-doi-vi-tri-cat-b-b.md))
-- "né view, thấy trọn cửa, không thấy tủ này!" (8432 · WP-04J-205 · trang 19, [CMT-0810](../../knowledge/comments-qltk/8432/CMT-0810-ne-view-thay-tron-cua-khong-thay-tu-nay.md))
-- "vẽ tỷ lệ 1/10, vẽ đủ mặt bên!" (8432 · 5F1-LF.508 · trang 9, [CMT-0856](../../knowledge/comments-qltk/8432/CMT-0856-ve-ty-le-1-10-ve-du-mat-ben.md))
-- "nét cắt qua trần vẽ đậm lên!" (8436 · tờ ? · trang 14, [CMT-0242](../../knowledge/comments-qltk/8436/CMT-0242-net-cat-qua-tran-ve-dam-len.md))
-- "vẽ cắt qua đây mới có kích thước thật!" (8436 · tờ ? · trang 12, [CMT-0322](../../knowledge/comments-qltk/8436/CMT-0322-ve-cat-qua-day-moi-co-kich-thuoc-that.md))
+- "kiểm tra lại toàn bộ size chữ trên các bản vẽ, bị nhỏ quá so với tỷ lệ 1/100" (8292 · tờ ? · trang 2, [CMT-2675](../../knowledge/comments-qltk/8292/CMT-2675-kiem-tra-lai-toan-bo-size-chu-tren-cac-ban-ve-bi-n.md))
+- "chỗ này cắt qua cửa chứ!" (8292 · tờ ? · trang 31, [CMT-3342](../../knowledge/comments-qltk/8292/CMT-3342-cho-nay-cat-qua-cua-chu.md))
+- "nên cắt qua vị trí có hốc tường & bồn cầu treo!" (8294 · tờ ? · trang 34, [CMT-4153](../../knowledge/comments-qltk/8294/CMT-4153-nen-cat-qua-vi-tri-co-hoc-tuong-bon-cau-treo.md))
+- "chỗ này là cái gì mà cắt qua lạ quá vậy?" (8300 · F3-P.201 · trang 3, [CMT-1539](../../knowledge/comments-qltk/8300/CMT-1539-cho-nay-la-cai-gi-ma-cat-qua-la-qua-vay.md))
+- "không đủ thông tin, phải cắt qua!" (8300 · tờ ? · trang 16, [CMT-3214](../../knowledge/comments-qltk/8300/CMT-3214-khong-du-thong-tin-phai-cat-qua.md))
+- "phải cắt qua đây mới có thông số, kích thước thật để thi công!" (8300 · F1-B.109 · trang 43, [CMT-5816](../../knowledge/comments-qltk/8300/CMT-5816-phai-cat-qua-day-moi-co-thong-so-kich-thuoc-that-d.md))
+- "chọn vị trí cắt chi tiết có kích thước thật mới thi công được! vẽ lại chi tiết cắt!" (8300 · F1-B.109 · trang 44, [CMT-5817](../../knowledge/comments-qltk/8300/CMT-5817-chon-vi-tri-cat-chi-tiet-co-kich-thuoc-that-moi-th.md))
+- "cắt qua khung 100" (8332 · tờ ? · trang 14, [CMT-1209](../../knowledge/comments-qltk/8332/CMT-1209-cat-qua-khung-100.md))
+- "cắt qua đây để có chi tiết viền xung quanh? vật liệu gì mà bo cong được?" (8332 · tờ ? · trang 10, [CMT-3103](../../knowledge/comments-qltk/8332/CMT-3103-cat-qua-day-de-co-chi-tiet-vien-xung-quanh-vat-lie.md))
+- "chỉnh vị trí cắt, chỉ 1 bên có hộc kéo!" (8361 · tờ ? · trang 12, [CMT-3381](../../knowledge/comments-qltk/8361/CMT-3381-chinh-vi-tri-cat-chi-1-ben-co-hoc-keo.md))
 <!-- tu-dong:ket-thuc -->

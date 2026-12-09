@@ -1,0 +1,38 @@
+---
+id: CMT-1661
+loai: comment-qltk
+tieu_de: chia 3 đẹp hơn nè!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 16
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: chia 3 đẹp hơn nè!
+mo_ta_loi: chia 3 đẹp hơn nè!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-09-30'
+  file: 250930_8332_HH1_9F_Fitout_MBMD(KAChecked).pdf
+  trang: 16
+  rect:
+  - 173.2
+  - 1639.5
+  - 193.8
+  - 1789.1
+  ma_phan_hoi: 250930_8332_HH1_9F_Fitout_MBMD(KAChecked).pdf|16|11
+anh: []
+luat_lien_quan: []
+tags: []
+---

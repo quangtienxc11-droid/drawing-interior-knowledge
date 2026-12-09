@@ -46,19 +46,19 @@ Mặt đứng vách, gương, gạch ốp, số múi, ghế bar… khác 3D; t�
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **27** comment, **3** dự án: 8436 (16), 8432 (10), 8395 (1)
+- **157** comment, **13** dự án: 8364 (57), 8361 (35), 8300 (22), 8436 (16), 8432 (10), 8268 (3), 8292 (3), 8332 (3), 8320 (2), 8348 (2), 8395 (2), 8294 (1), 8379 (1)
 
 ### Trích comment
-- "hỏi lại Concept: bố trí 2 tủ lạnh à?" (8395 · D-03.01.105 · trang 9, [CMT-0924](../../knowledge/comments-qltk/8395/CMT-0924-hoi-lai-concept-bo-tri-2-tu-lanh-a.md))
-- "cập nhật sofa 3D!" (8432 · tờ ? · trang 24, [CMT-0702](../../knowledge/comments-qltk/8432/CMT-0702-cap-nhat-sofa-3d.md))
-- "kiểm tra tỷ lệ bồn cầu! (bị nhỏ quá!)" (8432 · tờ ? · trang 11, [CMT-0774](../../knowledge/comments-qltk/8432/CMT-0774-kiem-tra-ty-le-bon-cau-bi-nho-qua.md))
-- "kiểm tra gạch ốp 3D: 300x600?" (8432 · tờ ? · trang 11, [CMT-0775](../../knowledge/comments-qltk/8432/CMT-0775-kiem-tra-gach-op-3d-300x600.md))
-- "kiểm tra tỷ lệ bồn cầu!" (8432 · tờ ? · trang 12, [CMT-0778](../../knowledge/comments-qltk/8432/CMT-0778-kiem-tra-ty-le-bon-cau.md))
-- "kiểm tra hình dáng gương soi với 3D!" (8432 · tờ ? · trang 12, [CMT-0779](../../knowledge/comments-qltk/8432/CMT-0779-kiem-tra-hinh-dang-guong-soi-voi-3d.md))
-- "kiểm tra gạch ốp vách với 3D: 300x600?" (8432 · tờ ? · trang 12, [CMT-0780](../../knowledge/comments-qltk/8432/CMT-0780-kiem-tra-gach-op-vach-voi-3d-300x600.md))
-- "chia 13 múi theo 3D" (8432 · tờ ? · trang 21, [CMT-0816](../../knowledge/comments-qltk/8432/CMT-0816-chia-13-mui-theo-3d.md))
-- "3D: không có ghế bar, Hỏi lại Concept!" (8432 · tờ ? · trang 1, [CMT-0845](../../knowledge/comments-qltk/8432/CMT-0845-3d-khong-co-ghe-bar-hoi-lai-concept.md))
-- "3D có chỉ viền!" (8432 · 5F2-LF.519 · trang 19, [CMT-0887](../../knowledge/comments-qltk/8432/CMT-0887-3d-co-chi-vien.md))
+- "3D: nệm thụt vô" (8268 · tờ ? · trang 2, [CMT-4814](../../knowledge/comments-qltk/8268/CMT-4814-3d-nem-thut-vo.md))
+- "add hình 3D" (8268 · tờ ? · trang 5, [CMT-4827](../../knowledge/comments-qltk/8268/CMT-4827-add-hinh-3d.md))
+- "bỏ mặt đứng sau, add hình 3D" (8268 · tờ ? · trang 6, [CMT-4830](../../knowledge/comments-qltk/8268/CMT-4830-bo-mat-dung-sau-add-hinh-3d.md))
+- "3D: có màn hình led?" (8292 · tờ ? · trang 11, [CMT-2604](../../knowledge/comments-qltk/8292/CMT-2604-3d-co-man-hinh-led.md))
+- "kiểm tra size chữ, nhỏ quá so với tỷ lệ 1/100 đối chiếu với size chữ trên bản vẽ Concept!" (8292 · tờ ? · trang 1, [CMT-2669](../../knowledge/comments-qltk/8292/CMT-2669-kiem-tra-size-chu-nho-qua-so-voi-ty-le-1-100-doi-c.md))
+- "3D: có hoa văn ở đầu cột!" (8292 · tờ ? · trang 8, [CMT-2697](../../knowledge/comments-qltk/8292/CMT-2697-3d-co-hoa-van-o-dau-cot.md))
+- "3D tới trần!" (8294 · tờ ? · trang 64, [CMT-3266](../../knowledge/comments-qltk/8294/CMT-3266-3d-toi-tran.md))
+- "trần MDF là phải xử lý ron, hỏi Concept khe đèn làm trần thạch cao sơn nước được không?" (8300 · F2-A.109 · trang 10, [CMT-1444](../../knowledge/comments-qltk/8300/CMT-1444-tran-mdf-la-phai-xu-ly-ron-hoi-concept-khe-den-lam.md))
+- "hỏi Concept, bể bơi này có vĩ thoát nước tràn không?" (8300 · F3-A.105 · trang 35, [CMT-1501](../../knowledge/comments-qltk/8300/CMT-1501-hoi-concept-be-boi-nay-co-vi-thoat-nuoc-tran-khong.md))
+- "không giống Concept?" (8300 · F3-A.105 · trang 35, [CMT-1502](../../knowledge/comments-qltk/8300/CMT-1502-khong-giong-concept.md))
 <!-- tu-dong:ket-thuc -->

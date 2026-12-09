@@ -46,19 +46,19 @@ Mặt đứng chỉ vẽ thấy; chi tiết bên trong để mặt cắt CD; fur
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **29** comment, **3** dự án: 8432 (19), 8436 (8), 8395 (2)
+- **141** comment, **12** dự án: 8364 (34), 8361 (22), 8432 (19), 8300 (13), 8292 (12), 8320 (10), 8379 (10), 8436 (8), 8332 (7), 8395 (4), 8268 (1), 8348 (1)
 
 ### Trích comment
-- "nét gì á?" (8395 · B-04.01.106 · trang 14, [CMT-0161](../../knowledge/comments-qltk/8395/CMT-0161-net-gi-a.md))
-- "thuộc fur, chỉ vẽ nét đứt!" (8395 · A-08.04.105 · trang 10, [CMT-0520](../../knowledge/comments-qltk/8395/CMT-0520-thuoc-fur-chi-ve-net-dut.md))
-- "không cần vẽ!" (8432 · F1.J-101.2 · trang 3, [CMT-0017](../../knowledge/comments-qltk/8432/CMT-0017-khong-can-ve.md))
-- "mặt đứng thấy gì vẽ nấy, không vẽ tùm lum!" (8432 · F1.J-101.3 · trang 4, [CMT-0034](../../knowledge/comments-qltk/8432/CMT-0034-mat-dung-thay-gi-ve-nay-khong-ve-tum-lum.md))
-- "thiết bị vẽ nét đứt!" (8432 · F1.J-102.1 · trang 6, [CMT-0043](../../knowledge/comments-qltk/8432/CMT-0043-thiet-bi-ve-net-dut.md))
-- "không vẽ!" (8432 · F1.J-102.2 · trang 7, [CMT-0048](../../knowledge/comments-qltk/8432/CMT-0048-khong-ve.md))
-- "vẽ gì?" (8432 · F1.J-102.2 · trang 7, [CMT-0052](../../knowledge/comments-qltk/8432/CMT-0052-ve-gi.md))
-- "vẽ phụ kiện nét đứt!" (8432 · F1.J-105 · trang 11, [CMT-0085](../../knowledge/comments-qltk/8432/CMT-0085-ve-phu-kien-net-dut.md))
-- "nét gì?" (8432 · tờ ? · trang 5, [CMT-0573](../../knowledge/comments-qltk/8432/CMT-0573-net-gi.md))
-- "nét gì? phải đồng bộ tất cả MB" (8432 · tờ ? · trang 8, [CMT-0589](../../knowledge/comments-qltk/8432/CMT-0589-net-gi-phai-dong-bo-tat-ca-mb.md))
+- "những hình này dim, không vẽ lưới định vị được!" (8268 · tờ ? · trang 13, [CMT-2453](../../knowledge/comments-qltk/8268/CMT-2453-nhung-hinh-nay-dim-khong-ve-luoi-dinh-vi-duoc.md))
+- "hoàn thiện? hoặc vẽ nét đứt như fur!" (8292 · tờ ? · trang 5, [CMT-2555](../../knowledge/comments-qltk/8292/CMT-2555-hoan-thien-hoac-ve-net-dut-nhu-fur.md))
+- "nét gì?" (8292 · tờ ? · trang 8, [CMT-2582](../../knowledge/comments-qltk/8292/CMT-2582-net-gi.md))
+- "vẽ nét đứt" (8292 · tờ ? · trang 9, [CMT-2585](../../knowledge/comments-qltk/8292/CMT-2585-ve-net-dut.md))
+- "không vẽ cửa đóng!" (8292 · tờ ? · trang 2, [CMT-2676](../../knowledge/comments-qltk/8292/CMT-2676-khong-ve-cua-dong.md))
+- "không vẽ đóng cửa!" (8292 · tờ ? · trang 6, [CMT-2688](../../knowledge/comments-qltk/8292/CMT-2688-khong-ve-dong-cua.md))
+- "nhớ dùm: vẽ cửa mở, không vẽ cửa đóng (đó là quy định bản vẽ)!" (8292 · tờ ? · trang 6, [CMT-2816](../../knowledge/comments-qltk/8292/CMT-2816-nho-dum-ve-cua-mo-khong-ve-cua-dong-do-la-quy-dinh.md))
+- "vì không vẽ MB WC, nên em định vị ở đây luôn!" (8292 · tờ ? · trang 11, [CMT-2829](../../knowledge/comments-qltk/8292/CMT-2829-vi-khong-ve-mb-wc-nen-em-dinh-vi-o-day-luon.md))
+- "hatch đủ vách, vẽ AW nét đứt!" (8292 · tờ ? · trang 20, [CMT-2952](../../knowledge/comments-qltk/8292/CMT-2952-hatch-du-vach-ve-aw-net-dut.md))
+- "fit fur thể hiện nét đứt ko tag vật liệu" (8292 · tờ ? · trang 27, [CMT-2974](../../knowledge/comments-qltk/8292/CMT-2974-fit-fur-the-hien-net-dut-ko-tag-vat-lieu.md))
 <!-- tu-dong:ket-thuc -->

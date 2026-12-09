@@ -1,0 +1,38 @@
+---
+id: CMT-5769
+loai: comment-qltk
+tieu_de: 4. TRIỂN KHAI CHI TIẾT TRẦN
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · tờ ? · trang 1
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: 4. TRIỂN KHAI CHI TIẾT TRẦN
+mo_ta_loi: 4. TRIỂN KHAI CHI TIẾT TRẦN
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Tan.TN1
+  ngay: '2026-04-18'
+  file: 8300_WestlakeResidential_Public_Tang1(KAChecked).pdf
+  trang: 1
+  rect:
+  - 70.4
+  - 395.8
+  - 270.8
+  - 411.4
+  ma_phan_hoi: 8300_WestlakeResidential_Public_Tang1(KAChecked).pdf|1|4
+anh: []
+luat_lien_quan: []
+tags: []
+---

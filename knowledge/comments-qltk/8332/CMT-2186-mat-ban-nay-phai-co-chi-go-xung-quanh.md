@@ -1,0 +1,39 @@
+---
+id: CMT-2186
+loai: comment-qltk
+tieu_de: mặt bàn này phải có chỉ gỗ xung quanh!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 26
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: mặt bàn này phải có chỉ gỗ xung quanh!
+mo_ta_loi: mặt bàn này phải có chỉ gỗ xung quanh!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-12-01'
+  file: 251128_8332_Funiture_Built-in(KAChecked).pdf
+  trang: 26
+  rect:
+  - 403.9
+  - 515.1
+  - 723.5
+  - 535.3
+  ma_phan_hoi: 251128_8332_Funiture_Built-in(KAChecked).pdf|26|2
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

@@ -1,0 +1,39 @@
+---
+id: CMT-4242
+loai: comment-qltk
+tieu_de: tấm kệ dày 25, không đóng hộp!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8379 · tờ ? · trang 3
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: "tấm kệ dày 25, \n\nkhông đóng hộp!"
+mo_ta_loi: tấm kệ dày 25, không đóng hộp!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8379'
+  nguoi: Anh.NTK
+  ngay: '2026-09-16'
+  file: 260916_8379_IzumiShowUnit_Built-inFur(KAChecked).pdf
+  trang: 3
+  rect:
+  - 832.1
+  - 646.1
+  - 966.2
+  - 686.3
+  ma_phan_hoi: 260916_8379_IzumiShowUnit_Built-inFur(KAChecked).pdf|3|16
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

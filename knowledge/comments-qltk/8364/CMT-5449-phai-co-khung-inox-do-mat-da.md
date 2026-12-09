@@ -1,0 +1,38 @@
+---
+id: CMT-5449
+loai: comment-qltk
+tieu_de: phải có khung inox đỡ mặt đá!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8364 · tờ ? · trang 22
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: phải có khung inox đỡ mặt đá!
+mo_ta_loi: phải có khung inox đỡ mặt đá!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-11-07'
+  file: 261024_8364_Public_FurBuilt-in(KAChecked).pdf
+  trang: 22
+  rect:
+  - 268.6
+  - 554.8
+  - 510.4
+  - 574.9
+  ma_phan_hoi: 261024_8364_Public_FurBuilt-in(KAChecked).pdf|22|57
+anh: []
+luat_lien_quan: []
+tags: []
+---

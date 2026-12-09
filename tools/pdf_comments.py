@@ -82,20 +82,31 @@ def doc_giai_doan(text: str) -> str:
     return ""
 
 
+def _chu_trang(pdf: Path, r: PdfReader, i: int) -> str:
+    """Chữ trên trang i (đếm từ 1). Ưu tiên pdfium (nhanh hơn pypdf nhiều lần trên bản vẽ)."""
+    try:
+        import pypdfium2 as pdfium
+        doc = _CACHE.get(("doc", str(pdf)))
+        if doc is None:
+            doc = _CACHE[("doc", str(pdf))] = pdfium.PdfDocument(str(pdf))
+        return doc[i - 1].get_textpage().get_text_range() or ""
+    except Exception:  # noqa: BLE001
+        try:
+            return r.pages[i - 1].extract_text() or ""
+        except Exception:  # noqa: BLE001
+            return ""
+
+
 def trich(pdf: Path, msct: str, out_dir: Path, anh: bool) -> list[dict]:
     r = PdfReader(str(pdf))
     rows = []
-    try:
-        giai_doan = doc_giai_doan(r.pages[0].extract_text() or "")
-    except Exception:  # noqa: BLE001
-        giai_doan = ""
+    giai_doan = doc_giai_doan(_chu_trang(pdf, r, 1))
     for i, page in enumerate(r.pages, 1):
-        try:
-            text = page.extract_text() or ""
-        except Exception:  # noqa: BLE001
-            text = ""
-        ma_to = doc_ma_to(text)
-        for k, ref in enumerate(page.get("/Annots") or []):
+        annots = page.get("/Annots") or []
+        if not annots:
+            continue
+        ma_to = doc_ma_to(_chu_trang(pdf, r, i))
+        for k, ref in enumerate(annots):
             a = ref.get_object()
             st = str(a.get("/Subtype", ""))
             if st in ("/Popup", "/Link"):

@@ -1,0 +1,39 @@
+---
+id: CMT-2739
+loai: comment-qltk
+tieu_de: đổi qua màu xám
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 2
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: đổi qua màu xám
+mo_ta_loi: đổi qua màu xám
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-05-28'
+  file: 260511_8361_Tang1_SanhDaoTao_VatLieu(KA).pdf
+  trang: 2
+  rect:
+  - 493.9
+  - 96.8
+  - 585.9
+  - 110.1
+  ma_phan_hoi: 260511_8361_Tang1_SanhDaoTao_VatLieu(KA).pdf|2|14
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

@@ -1,0 +1,43 @@
+---
+id: CMT-4794
+loai: comment-qltk
+tieu_de: thanh liên kết cân đối vách!
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+- fur-roi
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · F25-SPA-302.3 · trang 4
+muc: CS
+vai: KTS
+nhom: Theo loại tờ
+bo_nao: ai-giacong
+dang_loi: giacong.lien-ket-gia-co
+kiem_tu_dong: can-ai
+noi_dung_goc: "thanh liên kết \n\ncân đối vách!"
+mo_ta_loi: thanh liên kết cân đối vách!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-10-07'
+  file: 261007_8364_ChiTietSpa(KAChecked).pdf
+  trang: 4
+  rect:
+  - 60.2
+  - 631.9
+  - 172.9
+  - 671.9
+  ma_phan_hoi: 261007_8364_ChiTietSpa(KAChecked).pdf|4|79
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

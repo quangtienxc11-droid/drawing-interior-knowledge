@@ -47,14 +47,19 @@ Bố trí phễu theo ống thoát kiến trúc; ghi hướng và độ dốc v�
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **8** comment, **3** dự án: 8395 (6), 8432 (1), 8436 (1)
+- **43** comment, **8** dự án: 8364 (20), 8300 (9), 8395 (6), 8361 (3), 8332 (2), 8348 (1), 8432 (1), 8436 (1)
 
 ### Trích comment
-- "kiểm tra: phễu sàn có cấn dầm bê tông không?" (8395 · B-04.01.104 · trang 9, [CMT-0504](../../knowledge/comments-qltk/8395/CMT-0504-kiem-tra-pheu-san-co-can-dam-be-tong-khong.md))
-- "dốc này là tắm nước tràn ra ngoài!" (8395 · D-03.01.104 · trang 8, [CMT-0918](../../knowledge/comments-qltk/8395/CMT-0918-doc-nay-la-tam-nuoc-tran-ra-ngoai.md))
-- "line dốc nên giống nhau!" (8395 · D-17.03.105 · trang 9, [CMT-0953](../../knowledge/comments-qltk/8395/CMT-0953-line-doc-nen-giong-nhau.md))
-- "phễu sàn ban công đâu?" (8432 · tờ ? · trang 15, [CMT-0792](../../knowledge/comments-qltk/8432/CMT-0792-pheu-san-ban-cong-dau.md))
-- "kiểm tra phải phễu thu sàn không? đánh dốc sàn về phía phễu thu hoặc ghi chú!" (8436 · tờ ? · trang 15, [CMT-0379](../../knowledge/comments-qltk/8436/CMT-0379-kiem-tra-phai-pheu-thu-san-khong-danh-doc-san-ve-p.md))
+- "thiếu phễu thoát sàn?" (8300 · tờ ? · trang 6, [CMT-1358](../../knowledge/comments-qltk/8300/CMT-1358-thieu-pheu-thoat-san.md))
+- "sao bố trí phễu sàn lơ lửng vậy?" (8300 · tờ ? · trang 6, [CMT-1359](../../knowledge/comments-qltk/8300/CMT-1359-sao-bo-tri-pheu-san-lo-lung-vay.md))
+- "thiếu phễu sàn!" (8300 · tờ ? · trang 6, [CMT-1370](../../knowledge/comments-qltk/8300/CMT-1370-thieu-pheu-san.md))
+- "nếu phễu sàn không phải hiện trạng thì nên bố trí vào góc!" (8300 · tờ ? · trang 6, [CMT-1371](../../knowledge/comments-qltk/8300/CMT-1371-neu-pheu-san-khong-phai-hien-trang-thi-nen-bo-tri.md))
+- "phễu thu bố trí qua phía có hộp gen!" (8300 · tờ ? · trang 6, [CMT-1897](../../knowledge/comments-qltk/8300/CMT-1897-pheu-thu-bo-tri-qua-phia-co-hop-gen.md))
+- "phễu sàn thoát nước về phía hộp gen!" (8300 · tờ ? · trang 31, [CMT-1914](../../knowledge/comments-qltk/8300/CMT-1914-pheu-san-thoat-nuoc-ve-phia-hop-gen.md))
+- "phễu sàn?" (8300 · tờ ? · trang 10, [CMT-2211](../../knowledge/comments-qltk/8300/CMT-2211-pheu-san.md))
+- "đổ dốc đi đâu?" (8300 · tờ ? · trang 10, [CMT-2214](../../knowledge/comments-qltk/8300/CMT-2214-do-doc-di-dau.md))
+- "sao không dốc về hộp gen?" (8300 · tờ ? · trang 10, [CMT-2247](../../knowledge/comments-qltk/8300/CMT-2247-sao-khong-doc-ve-hop-gen.md))
+- "đổi vị trí phễu sàn, vòi xịt và lô giấy được không?" (8332 · tờ ? · trang 1, [CMT-1780](../../knowledge/comments-qltk/8332/CMT-1780-doi-vi-tri-pheu-san-voi-xit-va-lo-giay-duoc-khong.md))
 <!-- tu-dong:ket-thuc -->

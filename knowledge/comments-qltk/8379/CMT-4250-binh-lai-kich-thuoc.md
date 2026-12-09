@@ -1,0 +1,39 @@
+---
+id: CMT-4250
+loai: comment-qltk
+tieu_de: binh lại kích thước!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8379 · tờ ? · trang 4
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: binh lại kích thước!
+mo_ta_loi: binh lại kích thước!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8379'
+  nguoi: Anh.NTK
+  ngay: '2026-09-16'
+  file: 260916_8379_IzumiShowUnit_Built-inFur(KAChecked).pdf
+  trang: 4
+  rect:
+  - 315.1
+  - 89.0
+  - 467.9
+  - 109.1
+  ma_phan_hoi: 260916_8379_IzumiShowUnit_Built-inFur(KAChecked).pdf|4|40
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

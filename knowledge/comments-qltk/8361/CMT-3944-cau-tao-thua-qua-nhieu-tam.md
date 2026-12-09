@@ -1,0 +1,38 @@
+---
+id: CMT-3944
+loai: comment-qltk
+tieu_de: cấu tạo thừa quá nhiều tấm!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 185
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: cấu tạo thừa quá nhiều tấm!
+mo_ta_loi: cấu tạo thừa quá nhiều tấm!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-09-07'
+  file: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf
+  trang: 185
+  rect:
+  - 364.0
+  - 326.7
+  - 589.0
+  - 346.7
+  ma_phan_hoi: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf|185|6
+anh: []
+luat_lien_quan: []
+tags: []
+---

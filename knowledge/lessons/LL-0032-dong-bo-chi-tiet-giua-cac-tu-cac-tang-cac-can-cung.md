@@ -46,19 +46,19 @@ Module hoá cấu tạo, dùng lại chi tiết đã duyệt; khi sửa theo com
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **42** comment, **3** dự án: 8432 (21), 8436 (16), 8395 (5)
+- **487** comment, **13** dự án: 8361 (154), 8364 (131), 8332 (54), 8300 (42), 8320 (25), 8432 (21), 8379 (17), 8436 (16), 8292 (11), 8348 (9), 8395 (5), 8268 (1), 8294 (1)
 
 ### Trích comment
-- "2 tủ này nên vẽ kích thước bằng nhau, mặc dù không triển khai nhưng vẽ rõ ý đồ!" (8395 · D-03.01.105 · trang 9, [CMT-0921](../../knowledge/comments-qltk/8395/CMT-0921-2-tu-nay-nen-ve-kich-thuoc-bang-nhau-mac-du-khong.md))
-- "chỉnh theo com. căn 2PN + 2WC" (8395 · D-03.06.101 · trang 5, [CMT-0931](../../knowledge/comments-qltk/8395/CMT-0931-chinh-theo-com-can-2pn-2wc.md))
-- "vẽ kích thước đồng bộ fur ở căn 2PN+2WC mặc dù fur không triển khai!" (8395 · D-03.06.105 · trang 9, [CMT-0937](../../knowledge/comments-qltk/8395/CMT-0937-ve-kich-thuoc-dong-bo-fur-o-can-2pn-2wc-mac-du-fur.md))
-- "đồng bộ 2 tủ áo kích thước = nhau!" (8395 · D-17.02.105 · trang 9, [CMT-0945](../../knowledge/comments-qltk/8395/CMT-0945-dong-bo-2-tu-ao-kich-thuoc-nhau.md))
-- "bố trí 2 phòng giống nhau!" (8395 · D-17.02.105 · trang 9, [CMT-0946](../../knowledge/comments-qltk/8395/CMT-0946-bo-tri-2-phong-giong-nhau.md))
-- "chỉnh theo comment bên fitout!" (8432 · tờ ? · trang 1, [CMT-0002](../../knowledge/comments-qltk/8432/CMT-0002-chinh-theo-comment-ben-fitout.md))
-- "module 900x600" (8432 · F1.J-101.2 · trang 3, [CMT-0022](../../knowledge/comments-qltk/8432/CMT-0022-module-900x600.md))
-- "phải binh module giống nhau!" (8432 · F1.J-101.3 · trang 4, [CMT-0028](../../knowledge/comments-qltk/8432/CMT-0028-phai-binh-module-giong-nhau.md))
-- "vẽ đồng bộ 1/5" (8432 · F1.J-106 · trang 12, [CMT-0091](../../knowledge/comments-qltk/8432/CMT-0091-ve-dong-bo-1-5.md))
-- "sử dụng lại những chỉ đã có nhé!" (8432 · F2.J-403 · trang 5, [CMT-0116](../../knowledge/comments-qltk/8432/CMT-0116-su-dung-lai-nhung-chi-da-co-nhe.md))
+- "phải giống nhau!" (8268 · tờ ? · trang 13, [CMT-2454](../../knowledge/comments-qltk/8268/CMT-2454-phai-giong-nhau.md))
+- "bục di động phải chia module như fur!" (8292 · tờ ? · trang 6, [CMT-2562](../../knowledge/comments-qltk/8292/CMT-2562-buc-di-dong-phai-chia-module-nhu-fur.md))
+- "kích thước chia tấm compact chẵn và theo module!" (8292 · tờ ? · trang 16, [CMT-2653](../../knowledge/comments-qltk/8292/CMT-2653-kich-thuoc-chia-tam-compact-chan-va-theo-module.md))
+- "chia module" (8292 · tờ ? · trang 6, [CMT-2687](../../knowledge/comments-qltk/8292/CMT-2687-chia-module.md))
+- "để vách cắt bằng nhau!" (8292 · tờ ? · trang 16, [CMT-2723](../../knowledge/comments-qltk/8292/CMT-2723-de-vach-cat-bang-nhau.md))
+- "làm vách compact 1500 thành module giống WC2 luôn!" (8292 · tờ ? · trang 16, [CMT-2725](../../knowledge/comments-qltk/8292/CMT-2725-lam-vach-compact-1500-thanh-module-giong-wc2-luon.md))
+- "làm vách compact 1500 thành module đồng bộ luôn!" (8292 · tờ ? · trang 20, [CMT-2730](../../knowledge/comments-qltk/8292/CMT-2730-lam-vach-compact-1500-thanh-module-dong-bo-luon.md))
+- "đồng bộ mới kiểm soát nổi!" (8292 · tờ ? · trang 1, [CMT-2912](../../knowledge/comments-qltk/8292/CMT-2912-dong-bo-moi-kiem-soat-noi.md))
+- "đồng bộ tên hạng mục!" (8292 · 05-2026 · trang 2, [CMT-2914](../../knowledge/comments-qltk/8292/CMT-2914-dong-bo-ten-hang-muc.md))
+- "đồng bộ tên hạng mục, không ghi tè le!" (8292 · tờ ? · trang 3, [CMT-2915](../../knowledge/comments-qltk/8292/CMT-2915-dong-bo-ten-hang-muc-khong-ghi-te-le.md))
 <!-- tu-dong:ket-thuc -->

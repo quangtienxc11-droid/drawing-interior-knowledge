@@ -45,19 +45,19 @@ Gộp khi không rối và ghi rõ ở 001 ('112 gộp vào 111'); vẽ MĐ su�
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **16** comment, **1** dự án: 8436 (16)
+- **79** comment, **7** dự án: 8364 (33), 8436 (16), 8300 (12), 8361 (9), 8332 (5), 8320 (2), 8348 (2)
 
 ### Trích comment
-- "BỎ MB ĐỊNH VỊ NÀY" (8436 · tờ ? · trang 2, [CMT-0347](../../knowledge/comments-qltk/8436/CMT-0347-bo-mb-dinh-vi-nay.md))
-- "bỏ MBĐV, bố cục dồn 2 hình trong 1 bản vẽ!" (8436 · D-00D-00 · trang 3, [CMT-0357](../../knowledge/comments-qltk/8436/CMT-0357-bo-mbdv-bo-cuc-don-2-hinh-trong-1-ban-ve.md))
-- "GỘP CHUNG TRẦN TỔNG" (8436 · tờ ? · trang 8, [CMT-0370](../../knowledge/comments-qltk/8436/CMT-0370-gop-chung-tran-tong.md))
-- "dồn 2 hình MB chung 1 bản vẽ!" (8436 · tờ ? · trang 11, [CMT-0374](../../knowledge/comments-qltk/8436/CMT-0374-don-2-hinh-mb-chung-1-ban-ve.md))
-- "GOM THÀNH 2 TỜ NHƯ VẬY CHO GỌN" (8436 · tờ ? · trang 12, [CMT-0375](../../knowledge/comments-qltk/8436/CMT-0375-gom-thanh-2-to-nhu-vay-cho-gon.md))
-- "BỎ ĐỊNH VỊ NÀY" (8436 · tờ ? · trang 13, [CMT-0377](../../knowledge/comments-qltk/8436/CMT-0377-bo-dinh-vi-nay.md))
-- "MB TRẦN TỔNG- HOÀN THIỆN TRẦN -> GỘP CHUNG 1 MB" (8436 · tờ ? · trang 16, [CMT-0382](../../knowledge/comments-qltk/8436/CMT-0382-mb-tran-tong-hoan-thien-tran-gop-chung-1-mb.md))
-- "đủ vẽ suốt MĐ, không tách ra!" (8436 · tờ ? · trang 20, [CMT-0453](../../knowledge/comments-qltk/8436/CMT-0453-du-ve-suot-md-khong-tach-ra.md))
-- "gộp 2 MĐ bố cục chung 1 bản vẽ!" (8436 · tờ ? · trang 20, [CMT-0454](../../knowledge/comments-qltk/8436/CMT-0454-gop-2-md-bo-cuc-chung-1-ban-ve.md))
-- "nối liền MĐ, không tách ra!" (8436 · tờ ? · trang 24, [CMT-0460](../../knowledge/comments-qltk/8436/CMT-0460-noi-lien-md-khong-tach-ra.md))
+- "Gộp 2 MB định vị chung lại!" (8300 · tờ ? · trang 1, [CMT-1376](../../knowledge/comments-qltk/8300/CMT-1376-gop-2-mb-dinh-vi-chung-lai.md))
+- "dồn bản vẽ MBĐV chung lại! bỏ bản vẽ này!" (8300 · tờ ? · trang 10, [CMT-1384](../../knowledge/comments-qltk/8300/CMT-1384-don-ban-ve-mbdv-chung-lai-bo-ban-ve-nay.md))
+- "phân biệt vật liệu cấu tạo, không gộp chung được!" (8300 · tờ ? · trang 5, [CMT-1391](../../knowledge/comments-qltk/8300/CMT-1391-phan-biet-vat-lieu-cau-tao-khong-gop-chung-duoc.md))
+- "gộp MBĐV tầng 3 chung lại 1 bản vẽ!" (8300 · F3-B.101 · trang 40, [CMT-1510](../../knowledge/comments-qltk/8300/CMT-1510-gop-mbdv-tang-3-chung-lai-1-ban-ve.md))
+- "không cần ghi chức năng ở bản vẽ này, sẽ bị rối! Có thể gộp luôn MBĐV chung vì bản vẽ ít fur!" (8300 · F3-B.106 · trang 46, [CMT-1523](../../knowledge/comments-qltk/8300/CMT-1523-khong-can-ghi-chuc-nang-o-ban-ve-nay-se-bi-roi-co.md))
+- "Nên gộp chung với bản vẽ MBBT, vì không có nhiều thông tin!" (8300 · F3-B.107 · trang 47, [CMT-1525](../../knowledge/comments-qltk/8300/CMT-1525-nen-gop-chung-voi-ban-ve-mbbt-vi-khong-co-nhieu-th.md))
+- "gộp chung 2 MĐ vô 1 bản vẽ!" (8300 · F3-P.201 · trang 3, [CMT-1537](../../knowledge/comments-qltk/8300/CMT-1537-gop-chung-2-md-vo-1-ban-ve.md))
+- "gộp chung với tầng 2!" (8300 · tờ ? · trang 3, [CMT-1766](../../knowledge/comments-qltk/8300/CMT-1766-gop-chung-voi-tang-2.md))
+- "gộp chung trang sau!" (8300 · tờ ? · trang 4, [CMT-1767](../../knowledge/comments-qltk/8300/CMT-1767-gop-chung-trang-sau.md))
+- "ID-105 gộp chung vô trang này!" (8300 · tờ ? · trang 5, [CMT-1768](../../knowledge/comments-qltk/8300/CMT-1768-id-105-gop-chung-vo-trang-nay.md))
 <!-- tu-dong:ket-thuc -->

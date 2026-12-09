@@ -1,0 +1,39 @@
+---
+id: CMT-4278
+loai: comment-qltk
+tieu_de: đủ để chai rượu chuẩn!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8379 · tờ ? · trang 11
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: đủ để chai rượu chuẩn!
+mo_ta_loi: đủ để chai rượu chuẩn!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8379'
+  nguoi: Anh.NTK
+  ngay: '2026-09-16'
+  file: 260916_8379_IzumiShowUnit_Built-inFur(KAChecked).pdf
+  trang: 11
+  rect:
+  - 523.5
+  - 279.7
+  - 710.4
+  - 299.8
+  ma_phan_hoi: 260916_8379_IzumiShowUnit_Built-inFur(KAChecked).pdf|11|70
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

@@ -48,18 +48,19 @@ Cửa kiến trúc ký hiệu D-00; tường thấp/lan can kiến trúc W0c, W0
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **17** comment, **3** dự án: 8395 (10), 8432 (4), 8436 (3)
+- **41** comment, **10** dự án: 8395 (10), 8292 (7), 8320 (5), 8332 (4), 8364 (4), 8432 (4), 8436 (3), 8361 (2), 8348 (1), 8379 (1)
 
 ### Trích comment
-- "cửa kiến trúc?" (8395 · A-08.04.102 · trang 3, [CMT-0145](../../knowledge/comments-qltk/8395/CMT-0145-cua-kien-truc.md))
-- "hatch ký hiệusọc chéo và ghi chú TƯỜNG BAO KIẾN TRÚC!" (8395 · A-08.04.102 · trang 3, [CMT-0148](../../knowledge/comments-qltk/8395/CMT-0148-hatch-ky-hieusoc-cheo-va-ghi-chu-tuong-bao-kien-tr.md))
-- "ký hiệu D-00 cho cửa kiến trúc!" (8395 · A-08.04.102 · trang 3, [CMT-0149](../../knowledge/comments-qltk/8395/CMT-0149-ky-hieu-d-00-cho-cua-kien-truc.md))
-- "hatch ký hiệu sọc chéo và ghi chú TƯỜNG BAO KIẾN TRÚC!" (8395 · B-04.01.102 · trang 10, [CMT-0152](../../knowledge/comments-qltk/8395/CMT-0152-hatch-ky-hieu-soc-cheo-va-ghi-chu-tuong-bao-kien-t.md))
-- "CỬA SỔ KIẾN TRÚC" (8432 · F1.J-101.1 · trang 2, [CMT-0004](../../knowledge/comments-qltk/8432/CMT-0004-cua-so-kien-truc.md))
-- "vách kiến trúc làm gì có mà W0b?" (8432 · tờ ? · trang 5, [CMT-0567](../../knowledge/comments-qltk/8432/CMT-0567-vach-kien-truc-lam-gi-co-ma-w0b.md))
-- "vách kiến trúc hay ID?" (8436 · tờ ? · trang 25, [CMT-0211](../../knowledge/comments-qltk/8436/CMT-0211-vach-kien-truc-hay-id.md))
-- "W0c: TƯỜNG THẤP KIẾN TRÚC W0d: LAN CAN KIẾN TRÚC" (8436 · D-00D-00 · trang 3, [CMT-0354](../../knowledge/comments-qltk/8436/CMT-0354-w0c-tuong-thap-kien-truc-w0d-lan-can-kien-truc.md))
-- "W0d: LAN CAN KIẾN TRÚC" (8436 · tờ ? · trang 12, [CMT-0376](../../knowledge/comments-qltk/8436/CMT-0376-w0d-lan-can-kien-truc.md))
+- "cửa kiến trúc? không phải cửa hiện trạng?" (8292 · tờ ? · trang 5, [CMT-2622](../../knowledge/comments-qltk/8292/CMT-2622-cua-kien-truc-khong-phai-cua-hien-trang.md))
+- "bổ sung đủ ký hiệu cửa, cả cửa kiến trúc ID-00" (8292 · tờ ? · trang 2, [CMT-2673](../../knowledge/comments-qltk/8292/CMT-2673-bo-sung-du-ky-hieu-cua-ca-cua-kien-truc-id-00.md))
+- "kiểm tra, vẽ cửa kiến trúc cho đúng!" (8292 · tờ ? · trang 4, [CMT-2702](../../knowledge/comments-qltk/8292/CMT-2702-kiem-tra-ve-cua-kien-truc-cho-dung.md))
+- "không khớp vách kiến trúc?" (8292 · tờ ? · trang 7, [CMT-2708](../../knowledge/comments-qltk/8292/CMT-2708-khong-khop-vach-kien-truc.md))
+- "W0b: VÁCH KÍNH KIẾN TRÚC?" (8292 · tờ ? · trang 6, [CMT-2819](../../knowledge/comments-qltk/8292/CMT-2819-w0b-vach-kinh-kien-truc.md))
+- "cửa kiến trúc hay cửa mới?" (8292 · tờ ? · trang 5, [CMT-3279](../../knowledge/comments-qltk/8292/CMT-3279-cua-kien-truc-hay-cua-moi.md))
+- "cửa kiến trúc?" (8292 · tờ ? · trang 5, [CMT-3282](../../knowledge/comments-qltk/8292/CMT-3282-cua-kien-truc.md))
+- "2 cửa kiến trúc này vật liệu gì? 2 cửa có giống nhau không? nếu cửa nhôm kính thì nội thất sơn lại được không?" (8320 · tờ ? · trang 5, [CMT-2328](../../knowledge/comments-qltk/8320/CMT-2328-2-cua-kien-truc-nay-vat-lieu-gi-2-cua-co-giong-nha.md))
+- "tường nào ký hiệu W0a là phải giống tường kiến trúc!" (8320 · tờ ? · trang 19, [CMT-2511](../../knowledge/comments-qltk/8320/CMT-2511-tuong-nao-ky-hieu-w0a-la-phai-giong-tuong-kien-tru.md))
+- "MB có cửa ID-00 ra thang bộ?" (8320 · 3F.D.203 · trang 41, [CMT-4506](../../knowledge/comments-qltk/8320/CMT-4506-mb-co-cua-id-00-ra-thang-bo.md))
 <!-- tu-dong:ket-thuc -->

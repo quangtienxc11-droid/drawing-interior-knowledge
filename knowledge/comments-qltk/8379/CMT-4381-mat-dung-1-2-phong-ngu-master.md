@@ -1,0 +1,38 @@
+---
+id: CMT-4381
+loai: comment-qltk
+tieu_de: MẶT ĐỨNG 1, 2 (PHÒNG NGỦ MASTER)
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8379 · tờ ? · trang 21
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: "MẶT ĐỨNG 1, 2 \n\n(PHÒNG NGỦ MASTER)"
+mo_ta_loi: MẶT ĐỨNG 1, 2 (PHÒNG NGỦ MASTER)
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8379'
+  nguoi: Anh.NTK
+  ngay: '2026-09-19'
+  file: 260918_8379_IzumiShowUnitTH1Fitout(KAChecked).pdf
+  trang: 21
+  rect:
+  - 277.0
+  - -101.8
+  - 412.2
+  - -75.0
+  ma_phan_hoi: 260918_8379_IzumiShowUnitTH1Fitout(KAChecked).pdf|21|3
+anh: []
+luat_lien_quan: []
+tags: []
+---

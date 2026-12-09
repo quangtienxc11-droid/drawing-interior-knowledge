@@ -1,0 +1,39 @@
+---
+id: CMT-4261
+loai: comment-qltk
+tieu_de: tấm đứng không thụt vô!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8379 · tờ ? · trang 6
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: "tấm đứng \n\nkhông thụt vô!"
+mo_ta_loi: tấm đứng không thụt vô!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8379'
+  nguoi: Anh.NTK
+  ngay: '2026-09-16'
+  file: 260916_8379_IzumiShowUnit_Built-inFur(KAChecked).pdf
+  trang: 6
+  rect:
+  - 415.8
+  - 202.6
+  - 528.9
+  - 242.6
+  ma_phan_hoi: 260916_8379_IzumiShowUnit_Built-inFur(KAChecked).pdf|6|19
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

@@ -1,0 +1,39 @@
+---
+id: CMT-4773
+loai: comment-qltk
+tieu_de: chỉnh lại sau khi chỉnh kích thước MB!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · F3-RE-406 · trang 6
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: chỉnh lại sau khi chỉnh kích thước MB!
+mo_ta_loi: chỉnh lại sau khi chỉnh kích thước MB!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-10-05'
+  file: 261005_8364_CTVSKhuNhaHang(KAChecked).pdf
+  trang: 6
+  rect:
+  - 774.0
+  - 343.1
+  - 795.2
+  - 663.8
+  ma_phan_hoi: 261005_8364_CTVSKhuNhaHang(KAChecked).pdf|6|10
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

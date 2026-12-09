@@ -47,15 +47,19 @@ Lấy trục từ Xref kiến trúc, nét đậm theo DES-03-14, tên khớp ki�
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **18** comment, **2** dự án: 8432 (12), 8436 (6)
+- **32** comment, **8** dự án: 8432 (12), 8436 (6), 8332 (5), 8364 (4), 8300 (2), 8268 (1), 8292 (1), 8320 (1)
 
 ### Trích comment
-- "trục định vị đậm lên!" (8432 · L-09L-09 · trang 10, [CMT-0607](../../knowledge/comments-qltk/8432/CMT-0607-truc-dinh-vi-dam-len.md))
-- "trục đậm lên!" (8432 · 01L-01L-01 · trang 18, [CMT-0661](../../knowledge/comments-qltk/8432/CMT-0661-truc-dam-len.md))
-- "trục & chữ số tỷ lệ nhỏ lại, cho phù hợp với hình vẽ! (chỉnh hết các MBĐV)" (8432 · tờ ? · trang 8, [CMT-0760](../../knowledge/comments-qltk/8432/CMT-0760-truc-chu-so-ty-le-nho-lai-cho-phu-hop-voi-hinh-ve.md))
-- "phải khớp tên trục!" (8436 · tờ ? · trang 2, [CMT-0351](../../knowledge/comments-qltk/8436/CMT-0351-phai-khop-ten-truc.md))
-- "trục bị chồng nét!" (8436 · tờ ? · trang 5, [CMT-0358](../../knowledge/comments-qltk/8436/CMT-0358-truc-bi-chong-net.md))
-- "chỉnh nét trục!" (8436 · tờ ? · trang 5, [CMT-0411](../../knowledge/comments-qltk/8436/CMT-0411-chinh-net-truc.md))
+- "đặt lại tên trục 1 số cho khớp với hồ sơ triển khai!" (8268 · tờ ? · trang 5, [CMT-2436](../../knowledge/comments-qltk/8268/CMT-2436-dat-lai-ten-truc-1-so-cho-khop-voi-ho-so-trien-kha.md))
+- "chỉnh nét trục!" (8292 · tờ ? · trang 1, [CMT-2671](../../knowledge/comments-qltk/8292/CMT-2671-chinh-net-truc.md))
+- "sai tên trục và sai vi6 trí trục!" (8300 · F1-B.114 · trang 31, [CMT-5783](../../knowledge/comments-qltk/8300/CMT-5783-sai-ten-truc-va-sai-vi6-tri-truc.md))
+- "chỉnh nét trục đồng bộ!" (8320 · 3F.B.101 · trang 43, [CMT-4511](../../knowledge/comments-qltk/8320/CMT-4511-chinh-net-truc-dong-bo.md))
+- "kiểm tra nét trục, đang bị chồng 2 nét nên rối!" (8332 · DS-O-01 · trang 5, [CMT-1281](../../knowledge/comments-qltk/8332/CMT-1281-kiem-tra-net-truc-dang-bi-chong-2-net-nen-roi.md))
+- "nét trục này OK nè!" (8332 · tờ ? · trang 6, [CMT-1284](../../knowledge/comments-qltk/8332/CMT-1284-net-truc-nay-ok-ne.md))
+- "nét trục" (8332 · DS-O-01 · trang 7, [CMT-1287](../../knowledge/comments-qltk/8332/CMT-1287-net-truc.md))
+- "chỉnh hết nét trục dọc để không rối!" (8332 · DS-O-01 · trang 10, [CMT-1295](../../knowledge/comments-qltk/8332/CMT-1295-chinh-het-net-truc-doc-de-khong-roi.md))
+- "trục định vị đậm lên! size số dim lớn hơn!" (8364 · tờ ? · trang 4, [CMT-0989](../../knowledge/comments-qltk/8364/CMT-0989-truc-dinh-vi-dam-len-size-so-dim-lon-hon.md))
+- "chỉnh tên trục!" (8364 · F6-HL-100 · trang 4, [CMT-6255](../../knowledge/comments-qltk/8364/CMT-6255-chinh-ten-truc.md))
 <!-- tu-dong:ket-thuc -->

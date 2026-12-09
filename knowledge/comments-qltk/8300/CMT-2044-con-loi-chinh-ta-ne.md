@@ -1,0 +1,38 @@
+---
+id: CMT-2044
+loai: comment-qltk
+tieu_de: còn lỗi chính tả nè!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · F1-A.109 · trang 3
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: còn lỗi chính tả nè!
+mo_ta_loi: còn lỗi chính tả nè!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Anh.NTK
+  ngay: '2025-11-07'
+  file: 251107_8300_KhuPublic_ MBTranTang1,2,3(KAChecked).pdf
+  trang: 3
+  rect:
+  - 624.3
+  - 99.2
+  - 775.3
+  - 119.2
+  ma_phan_hoi: 251107_8300_KhuPublic_ MBTranTang1,2,3(KAChecked).pdf|3|37
+anh: []
+luat_lien_quan: []
+tags: []
+---

@@ -1,0 +1,39 @@
+---
+id: CMT-1627
+loai: comment-qltk
+tieu_de: TOLE DẬP DÀY 1.5mm
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 2
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: TOLE DẬP DÀY 1.5mm
+mo_ta_loi: TOLE DẬP DÀY 1.5mm
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-09-29'
+  file: 250929_8332_HH1_Fitout_TypicalDetail(KAChecked).pdf
+  trang: 2
+  rect:
+  - 272.5
+  - 831.7
+  - 286.1
+  - 966.5
+  ma_phan_hoi: 250929_8332_HH1_Fitout_TypicalDetail(KAChecked).pdf|2|60
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

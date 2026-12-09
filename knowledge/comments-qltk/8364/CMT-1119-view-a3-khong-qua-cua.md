@@ -1,0 +1,38 @@
+---
+id: CMT-1119
+loai: comment-qltk
+tieu_de: view A3 không qua cửa!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · tờ ? · trang 14
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: view A3 không qua cửa!
+mo_ta_loi: view A3 không qua cửa!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-04-14'
+  file: 01_8364_PremierDongA_p.605B(KAChecked).pdf
+  trang: 14
+  rect:
+  - 826.9
+  - 455.0
+  - 1019.9
+  - 475.0
+  ma_phan_hoi: 01_8364_PremierDongA_p.605B(KAChecked).pdf|14|37
+anh: []
+luat_lien_quan: []
+tags: []
+---

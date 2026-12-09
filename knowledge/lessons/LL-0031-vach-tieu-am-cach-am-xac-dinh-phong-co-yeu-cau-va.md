@@ -44,12 +44,19 @@ Lập danh sách phòng có yêu cầu âm học; ghi chú tấm tiêu âm/cấu
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **8** comment, **1** dự án: 8436 (8)
+- **32** comment, **4** dự án: 8332 (18), 8436 (8), 8348 (3), 8361 (3)
 
 ### Trích comment
-- "VÁCH TIÊU ÂM" (8436 · tờ ? · trang 14, [CMT-0245](../../knowledge/comments-qltk/8436/CMT-0245-vach-tieu-am.md))
-- "CÁCH ÂM?" (8436 · tờ ? · trang 27, [CMT-0499](../../knowledge/comments-qltk/8436/CMT-0499-cach-am.md))
-- "kiểm tra phòng nào có yêu cầu cách âm?" (8436 · tờ ? · trang 27, [CMT-0500](../../knowledge/comments-qltk/8436/CMT-0500-kiem-tra-phong-nao-co-yeu-cau-cach-am.md))
+- "vách kính cách âm là vách kính có khung!" (8332 · tờ ? · trang 13, [CMT-1201](../../knowledge/comments-qltk/8332/CMT-1201-vach-kinh-cach-am-la-vach-kinh-co-khung.md))
+- "lưu ý cửa cách âm và khung kính cách âm!" (8332 · tờ ? · trang 11, [CMT-1411](../../knowledge/comments-qltk/8332/CMT-1411-luu-y-cua-cach-am-va-khung-kinh-cach-am.md))
+- "vách kính cách âm phải có khung!" (8332 · tờ ? · trang 14, [CMT-1600](../../knowledge/comments-qltk/8332/CMT-1600-vach-kinh-cach-am-phai-co-khung.md))
+- "cửa cách âm vách kính có cách âm không?" (8332 · tờ ? · trang 16, [CMT-1620](../../knowledge/comments-qltk/8332/CMT-1620-cua-cach-am-vach-kinh-co-cach-am-khong.md))
+- "thêm vách thạch cao cách âm" (8332 · tờ ? · trang 4, [CMT-2129](../../knowledge/comments-qltk/8332/CMT-2129-them-vach-thach-cao-cach-am.md))
+- "phải có khung để cách âm!" (8332 · tờ ? · trang 13, [CMT-2191](../../knowledge/comments-qltk/8332/CMT-2191-phai-co-khung-de-cach-am.md))
+- "kính 2 lớp cách âm phải có khung hộp!" (8332 · tờ ? · trang 12, [CMT-3109](../../knowledge/comments-qltk/8332/CMT-3109-kinh-2-lop-cach-am-phai-co-khung-hop.md))
+- "khung kính hộp cách âm?" (8332 · tờ ? · trang 15, [CMT-3114](../../knowledge/comments-qltk/8332/CMT-3114-khung-kinh-hop-cach-am.md))
+- "W2a là vách thạch cao cách âm! chỗ này muốn làm cái gì?" (8332 · tờ ? · trang 5, [CMT-5899](../../knowledge/comments-qltk/8332/CMT-5899-w2a-la-vach-thach-cao-cach-am-cho-nay-muon-lam-cai.md))
+- "chỗ này cách âm làm chi?" (8332 · tờ ? · trang 6, [CMT-5943](../../knowledge/comments-qltk/8332/CMT-5943-cho-nay-cach-am-lam-chi.md))
 <!-- tu-dong:ket-thuc -->
