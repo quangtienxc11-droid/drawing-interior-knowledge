@@ -1,0 +1,41 @@
+---
+id: CMT-3821
+loai: comment-qltk
+tieu_de: cắt qua tim để có kích thước thật!
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 87
+muc: KN
+vai: KTV
+nhom: Theo loại tờ
+bo_nao: qc-ban-ve-ttta
+dang_loi: thehien.ty-le-vi-tri-mat-cat
+kiem_tu_dong: can-ai
+noi_dung_goc: cắt qua tim để có kích thước thật!
+mo_ta_loi: cắt qua tim để có kích thước thật!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-09-05'
+  file: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf
+  trang: 87
+  rect:
+  - 237.9
+  - 153.8
+  - 505.6
+  - 173.9
+  ma_phan_hoi: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf|87|14
+anh: []
+luat_lien_quan: []
+tags: []
+---

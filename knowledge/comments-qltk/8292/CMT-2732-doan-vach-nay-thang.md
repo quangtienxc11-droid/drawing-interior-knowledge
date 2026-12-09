@@ -1,0 +1,38 @@
+---
+id: CMT-2732
+loai: comment-qltk
+tieu_de: đoạn vách này thẳng!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8292 · tờ ? · trang 25
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: đoạn vách này thẳng!
+mo_ta_loi: đoạn vách này thẳng!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8292'
+  nguoi: Anh.NTK
+  ngay: '2026-05-07'
+  file: 260507_8292_DatGia_Tang1(KAChecked).pdf
+  trang: 25
+  rect:
+  - 90.7
+  - 905.7
+  - 110.8
+  - 1077.8
+  ma_phan_hoi: 260507_8292_DatGia_Tang1(KAChecked).pdf|25|12
+anh: []
+luat_lien_quan: []
+tags: []
+---

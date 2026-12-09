@@ -1,0 +1,42 @@
+---
+id: CMT-3423
+loai: comment-qltk
+tieu_de: đồng bộ
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 86
+muc: CS
+vai: KTS
+nhom: Đối chiếu chéo
+bo_nao: qc-ban-ve-ttta
+dang_loi: furniture.dong-bo-chi-tiet
+kiem_tu_dong: can-ai
+noi_dung_goc: đồng bộ
+mo_ta_loi: đồng bộ
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-07-13'
+  file: 260710_8361_Built-InFur(KAChecked).pdf
+  trang: 86
+  rect:
+  - 393.1
+  - 593.3
+  - 463.1
+  - 613.4
+  ma_phan_hoi: 260710_8361_Built-InFur(KAChecked).pdf|86|10
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

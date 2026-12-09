@@ -1,0 +1,39 @@
+---
+id: CMT-1315
+loai: comment-qltk
+tieu_de: bị lỗi len chân?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 6
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: bị lỗi len chân?
+mo_ta_loi: bị lỗi len chân?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-09-09'
+  file: 250909_8332_HH1OfficeCoLoa_1F_FITOUT_MB(KAChecked).pdf
+  trang: 6
+  rect:
+  - 226.0
+  - 199.0
+  - 346.0
+  - 219.1
+  ma_phan_hoi: 250909_8332_HH1OfficeCoLoa_1F_FITOUT_MB(KAChecked).pdf|6|24
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

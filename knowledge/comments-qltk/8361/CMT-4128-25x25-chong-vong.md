@@ -1,0 +1,39 @@
+---
+id: CMT-4128
+loai: comment-qltk
+tieu_de: 25x25 chống võng!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 34
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: 25x25 chống võng!
+mo_ta_loi: 25x25 chống võng!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-08-12'
+  file: 260812_8361_LooseFur(Sub)(KAChecked).pdf
+  trang: 34
+  rect:
+  - 579.9
+  - 503.0
+  - 731.9
+  - 523.1
+  ma_phan_hoi: 260812_8361_LooseFur(Sub)(KAChecked).pdf|34|34
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

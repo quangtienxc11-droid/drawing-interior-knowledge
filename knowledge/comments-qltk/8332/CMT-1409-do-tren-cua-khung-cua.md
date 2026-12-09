@@ -1,0 +1,39 @@
+---
+id: CMT-1409
+loai: comment-qltk
+tieu_de: đố trên của khung cửa?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 11
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: đố trên của khung cửa?
+mo_ta_loi: đố trên của khung cửa?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-09-19'
+  file: 250918_8332_HH1_32F_Fitout_MBMD(KAChecked).pdf
+  trang: 11
+  rect:
+  - 60.8
+  - 1456.0
+  - 80.9
+  - 1646.0
+  ma_phan_hoi: 250918_8332_HH1_32F_Fitout_MBMD(KAChecked).pdf|11|58
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

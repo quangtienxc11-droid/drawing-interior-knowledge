@@ -49,19 +49,19 @@ Dùng block khung tên chung; quy ước 'A - B' (cách đều hai bên dấu -)
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **15** comment, **3** dự án: 8395 (8), 8432 (4), 8436 (3)
+- **27** comment, **9** dự án: 8395 (9), 8432 (4), 8332 (3), 8436 (3), 8300 (2), 8361 (2), 8364 (2), 8320 (1), 8379 (1)
 
 ### Trích comment
-- "đồng bộ cách ghi tên DA & tên hạng mục" (8395 · tờ ? · trang 1, [CMT-0501](../../knowledge/comments-qltk/8395/CMT-0501-dong-bo-cach-ghi-ten-da-ten-hang-muc.md))
-- "chỉnh lỗi word khoảng trắng trước & sau dấu -" (8395 · D-03.01 · trang 1, [CMT-0907](../../knowledge/comments-qltk/8395/CMT-0907-chinh-loi-word-khoang-trang-truoc-sau-dau.md))
-- "Lỗi word" (8395 · D-03.01.201 · trang 2, [CMT-0908](../../knowledge/comments-qltk/8395/CMT-0908-loi-word.md))
-- "khoảng trắng trước & sau" (8395 · tờ ? · trang 1, [CMT-0928](../../knowledge/comments-qltk/8395/CMT-0928-khoang-trang-truoc-sau.md))
-- "chỉnh khoảng trắng trước & sau dấu -" (8395 · tờ ? · trang 1, [CMT-0939](../../knowledge/comments-qltk/8395/CMT-0939-chinh-khoang-trang-truoc-sau-dau.md))
-- "kiểm tra toàn bộ khung tên!" (8432 · A-08.04 · trang 2, [CMT-0563](../../knowledge/comments-qltk/8432/CMT-0563-kiem-tra-toan-bo-khung-ten.md))
-- "kiểm tra: chỉnh rõ và phù hợp với số lượng bản vẽ!" (8432 · tờ ? · trang 2, [CMT-0892](../../knowledge/comments-qltk/8432/CMT-0892-kiem-tra-chinh-ro-va-phu-hop-voi-so-luong-ban-ve.md))
-- "khung tên?" (8432 · tờ ? · trang 3, [CMT-0893](../../knowledge/comments-qltk/8432/CMT-0893-khung-ten.md))
-- "BỒ SUNG : BÌA, GHI CHÚ KÝ HIỆU, DANH MỤC THỐNG KẾ BẢN VẼ" (8436 · tờ ? · trang 1, [CMT-0342](../../knowledge/comments-qltk/8436/CMT-0342-bo-sung-bia-ghi-chu-ky-hieu-danh-muc-thong-ke-ban.md))
-- "khoảng trắng!" (8436 · tờ ? · trang 1, [CMT-0547](../../knowledge/comments-qltk/8436/CMT-0547-khoang-trang.md))
+- "khoảng trắng!" (8300 · tờ ? · trang 1, [CMT-1937](../../knowledge/comments-qltk/8300/CMT-1937-khoang-trang.md))
+- "lệch khung tên!" (8300 · tờ ? · trang 34, [CMT-2314](../../knowledge/comments-qltk/8300/CMT-2314-lech-khung-ten.md))
+- "kiểm tra đủ số lượng bản vẽ, trước khi gửi CĐT!" (8320 · 17F.C.201 · trang 2, [CMT-4415](../../knowledge/comments-qltk/8320/CMT-4415-kiem-tra-du-so-luong-ban-ve-truoc-khi-gui-cdt.md))
+- "chỉnh tất cả khung tên!" (8332 · 09-2025 · trang 2, [CMT-1318](../../knowledge/comments-qltk/8332/CMT-1318-chinh-tat-ca-khung-ten.md))
+- "kiểm tra đồng bộ tất cả khung tên!" (8332 · 09-2025 · trang 2, [CMT-1543](../../knowledge/comments-qltk/8332/CMT-1543-kiem-tra-dong-bo-tat-ca-khung-ten.md))
+- "kiểm soát luôn khung tên từ đầu!" (8361 · F1-1.104 · trang 1, [CMT-2995](../../knowledge/comments-qltk/8361/CMT-2995-kiem-soat-luon-khung-ten-tu-dau.md))
+- "đồng bộ ghi cách khung tên các WC!" (8361 · tờ ? · trang 1, [CMT-6040](../../knowledge/comments-qltk/8361/CMT-6040-dong-bo-ghi-cach-khung-ten-cac-wc.md))
+- "kiểm tra: số lượng bản vẽ đang là 60? thiếu đâu 4 tờ?" (8364 · F1-LB-302.2 · trang 4, [CMT-5167](../../knowledge/comments-qltk/8364/CMT-5167-kiem-tra-so-luong-ban-ve-dang-la-60-thieu-dau-4-to.md))
+- "hoàn chỉnh khung tên nếu tách riêng hạng mục, hoặc ghép với hạng mục khác!" (8364 · tờ ? · trang 2, [CMT-6159](../../knowledge/comments-qltk/8364/CMT-6159-hoan-chinh-khung-ten-neu-tach-rieng-hang-muc-hoac.md))
+- "nhớ kiểm tra, đánh dấu lại số lượng bản vẽ trước khi giao CĐT!" (8379 · 08-2026 · trang 2, [CMT-4219](../../knowledge/comments-qltk/8379/CMT-4219-nho-kiem-tra-danh-dau-lai-so-luong-ban-ve-truoc-kh.md))
 <!-- tu-dong:ket-thuc -->

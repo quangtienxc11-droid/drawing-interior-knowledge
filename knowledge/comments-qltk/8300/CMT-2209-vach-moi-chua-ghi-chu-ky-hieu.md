@@ -1,0 +1,38 @@
+---
+id: CMT-2209
+loai: comment-qltk
+tieu_de: vách mới, chưa ghi chú ký hiệu?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · tờ ? · trang 8
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: vách mới, chưa ghi chú ký hiệu?
+mo_ta_loi: vách mới, chưa ghi chú ký hiệu?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Anh.NTK
+  ngay: '2025-12-18'
+  file: 251219_8300_CanC2_Tang17(KAChecked).pdf
+  trang: 8
+  rect:
+  - 605.9
+  - 198.1
+  - 866.4
+  - 217.9
+  ma_phan_hoi: 251219_8300_CanC2_Tang17(KAChecked).pdf|8|41
+anh: []
+luat_lien_quan: []
+tags: []
+---

@@ -1,0 +1,38 @@
+---
+id: CMT-1071
+loai: comment-qltk
+tieu_de: không có bộ xả âm!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · tờ ? · trang 16
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: không có bộ xả âm!
+mo_ta_loi: không có bộ xả âm!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-04-14'
+  file: 01_8364_PremierDongA_p.601B(KAChecked).pdf
+  trang: 16
+  rect:
+  - 712.2
+  - 573.8
+  - 869.2
+  - 593.9
+  ma_phan_hoi: 01_8364_PremierDongA_p.601B(KAChecked).pdf|16|36
+anh: []
+luat_lien_quan: []
+tags: []
+---

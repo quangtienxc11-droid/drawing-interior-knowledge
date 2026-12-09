@@ -4,17 +4,21 @@ loai: comment-qltk
 tieu_de: vị trí công tắc đèn? nguồn điện?
 trang_thai: nhap
 bo_mon:
-- chung
+- fitout
+- furniture
+- mep
 hang_muc:
-- khac
+- dien
+- fur-co-dinh
+- vach
 giai_doan:
 - CD
 ma_to: []
 vi_tri: 8436 · tờ ? · trang 3
-muc: LR
+muc: CS
 vai: KTS
 bo_nao: qc-ban-ve-ttta
-kiem_tu_dong: thu-cong
+kiem_tu_dong: can-ai
 noi_dung_goc: vị trí công tắc đèn? nguồn điện?
 mo_ta_loi: vị trí công tắc đèn? nguồn điện?
 trang_thai_xu_ly: Mở
@@ -35,4 +39,6 @@ nguon:
 anh: []
 luat_lien_quan: []
 tags: []
+dang_loi: phoihop.o-cam-cong-tac-thiet-bi
+nhom: Đối chiếu chéo
 ---

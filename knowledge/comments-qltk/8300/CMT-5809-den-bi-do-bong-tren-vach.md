@@ -1,0 +1,38 @@
+---
+id: CMT-5809
+loai: comment-qltk
+tieu_de: đèn bị đổ bóng trên vách!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · tờ ? · trang 41
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: đèn bị đổ bóng trên vách!
+mo_ta_loi: đèn bị đổ bóng trên vách!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Anh.NTK
+  ngay: '2026-05-14'
+  file: 8300_WestlakeResidential_Public_Tang1(KAChecked2).pdf
+  trang: 41
+  rect:
+  - 243.7
+  - 763.5
+  - 446.7
+  - 783.6
+  ma_phan_hoi: 8300_WestlakeResidential_Public_Tang1(KAChecked2).pdf|41|4
+anh: []
+luat_lien_quan: []
+tags: []
+---

@@ -1,0 +1,38 @@
+---
+id: CMT-6623
+loai: comment-qltk
+tieu_de: VỆ SINH CÔNG CỘNG
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · F25-SPA-408 · trang 33
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: VỆ SINH CÔNG CỘNG
+mo_ta_loi: VỆ SINH CÔNG CỘNG
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-09-21'
+  file: 8364_KhachSanCASA_Tang25_Spa(KAChecked).pdf
+  trang: 33
+  rect:
+  - 1025.3
+  - 364.0
+  - 1152.8
+  - 377.1
+  ma_phan_hoi: 8364_KhachSanCASA_Tang25_Spa(KAChecked).pdf|33|30
+anh: []
+luat_lien_quan: []
+tags: []
+---

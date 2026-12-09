@@ -1,0 +1,38 @@
+---
+id: CMT-4944
+loai: comment-qltk
+tieu_de: kiểm tra vật liệu?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · LB-LF-13 · trang 6
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: kiểm tra vật liệu?
+mo_ta_loi: kiểm tra vật liệu?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-10-13'
+  file: 261010_8364_LooseFur_Public(KAChecked).pdf
+  trang: 6
+  rect:
+  - 837.2
+  - 140.9
+  - 973.7
+  - 160.9
+  ma_phan_hoi: 261010_8364_LooseFur_Public(KAChecked).pdf|6|32
+anh: []
+luat_lien_quan: []
+tags: []
+---

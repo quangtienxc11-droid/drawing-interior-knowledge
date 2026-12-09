@@ -1,0 +1,38 @@
+---
+id: CMT-5961
+loai: comment-qltk
+tieu_de: line bị chồng lên chữ!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 10
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: line bị chồng lên chữ!
+mo_ta_loi: line bị chồng lên chữ!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-08-01'
+  file: 8332_HH1OfficeCoLoa_F3MeetingTypical_Fitout(KAChecked).pdf
+  trang: 10
+  rect:
+  - -638.6
+  - -19.7
+  - -467.5
+  - 0.0
+  ma_phan_hoi: 8332_HH1OfficeCoLoa_F3MeetingTypical_Fitout(KAChecked).pdf|10|10
+anh: []
+luat_lien_quan: []
+tags: []
+---

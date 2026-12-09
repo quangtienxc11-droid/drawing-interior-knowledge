@@ -1,0 +1,39 @@
+---
+id: CMT-2164
+loai: comment-qltk
+tieu_de: chân R nhỏ quá, MDF không bo được!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 3
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: chân R nhỏ quá, MDF không bo được!
+mo_ta_loi: chân R nhỏ quá, MDF không bo được!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-12-01'
+  file: 251128_8332_Funiture_Built-in(KAChecked).pdf
+  trang: 3
+  rect:
+  - 255.7
+  - 48.5
+  - 563.5
+  - 68.6
+  ma_phan_hoi: 251128_8332_Funiture_Built-in(KAChecked).pdf|3|9
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

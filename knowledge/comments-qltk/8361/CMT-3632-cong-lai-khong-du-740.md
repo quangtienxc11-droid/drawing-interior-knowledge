@@ -1,0 +1,39 @@
+---
+id: CMT-3632
+loai: comment-qltk
+tieu_de: cộng lại không đủ 740?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 18
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: cộng lại không đủ 740?
+mo_ta_loi: cộng lại không đủ 740?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-08-07'
+  file: 260805_8361_LooseFur3(KAChecked).pdf
+  trang: 18
+  rect:
+  - 152.7
+  - 762.2
+  - 318.1
+  - 780.1
+  ma_phan_hoi: 260805_8361_LooseFur3(KAChecked).pdf|18|14
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

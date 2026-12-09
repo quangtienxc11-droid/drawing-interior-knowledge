@@ -1,0 +1,39 @@
+---
+id: CMT-1264
+loai: comment-qltk
+tieu_de: lùi bàn họp lại!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 7
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: lùi bàn họp lại!
+mo_ta_loi: lùi bàn họp lại!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-08-23'
+  file: 250822_8332_HH1_8F_VanPhongCEO(KAchecked).pdf
+  trang: 7
+  rect:
+  - 317.9
+  - 553.3
+  - 433.9
+  - 573.4
+  ma_phan_hoi: 250822_8332_HH1_8F_VanPhongCEO(KAchecked).pdf|7|16
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

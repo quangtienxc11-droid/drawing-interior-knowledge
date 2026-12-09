@@ -1,0 +1,38 @@
+---
+id: CMT-2734
+loai: comment-qltk
+tieu_de: chấm view F3 sai!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8292 · tờ ? · trang 25
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: chấm view F3 sai!
+mo_ta_loi: chấm view F3 sai!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8292'
+  nguoi: Anh.NTK
+  ngay: '2026-05-07'
+  file: 260507_8292_DatGia_Tang1(KAChecked).pdf
+  trang: 25
+  rect:
+  - 1420.1
+  - 211.4
+  - 1440.2
+  - 355.3
+  ma_phan_hoi: 260507_8292_DatGia_Tang1(KAChecked).pdf|25|28
+anh: []
+luat_lien_quan: []
+tags: []
+---

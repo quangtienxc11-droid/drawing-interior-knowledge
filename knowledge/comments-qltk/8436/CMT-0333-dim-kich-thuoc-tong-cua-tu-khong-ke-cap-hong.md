@@ -4,17 +4,18 @@ loai: comment-qltk
 tieu_de: dim kích thước tổng của tủ không kể cập hông!
 trang_thai: nhap
 bo_mon:
-- chung
+- fitout
+- furniture
 hang_muc:
-- khac
+- kich-thuoc
 giai_doan:
 - CD
 ma_to: []
 vi_tri: 8436 · J-04-05 · trang 5
-muc: LR
-vai: KTS
-bo_nao: qc-ban-ve-ttta
-kiem_tu_dong: thu-cong
+muc: CS
+vai: KTV
+bo_nao: ai-giacong
+kiem_tu_dong: can-ai
 noi_dung_goc: dim kích thước tổng của tủ không kể cập hông!
 mo_ta_loi: dim kích thước tổng của tủ không kể cập hông!
 trang_thai_xu_ly: Mở
@@ -35,4 +36,6 @@ nguon:
 anh: []
 luat_lien_quan: []
 tags: []
+dang_loi: kichthuoc.thieu-dim
+nhom: Kích thước
 ---

@@ -1,0 +1,42 @@
+---
+id: CMT-6987
+loai: comment-qltk
+tieu_de: BÀN SOFA
+trang_thai: nhap
+bo_mon:
+- furniture
+- ffe
+hang_muc:
+- fur-roi
+- fur-co-dinh
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8436 · tờ ? · trang 3
+muc: LR
+vai: KTS
+nhom: Mã hoá
+bo_nao: qc-ban-ve-ttta
+dang_loi: furniture.loai-fur-sai
+kiem_tu_dong: can-ai
+noi_dung_goc: BÀN SOFA
+mo_ta_loi: BÀN SOFA
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8436'
+  nguoi: Anh.NTK
+  ngay: '2026-08-19'
+  file: 260817_8436_Tang1-KhuLobby_Fur(KAChecked).pdf
+  trang: 3
+  rect:
+  - 1076.4
+  - 216.3
+  - 1137.0
+  - 229.7
+  ma_phan_hoi: 260817_8436_Tang1-KhuLobby_Fur(KAChecked).pdf|3|4
+anh: []
+luat_lien_quan: []
+tags: []
+---

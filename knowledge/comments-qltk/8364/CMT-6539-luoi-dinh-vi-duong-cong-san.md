@@ -1,0 +1,38 @@
+---
+id: CMT-6539
+loai: comment-qltk
+tieu_de: LƯỚI ĐỊNH VỊ ĐƯỜNG CONG SÀN
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · tờ ? · trang 8
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: "LƯỚI ĐỊNH VỊ \n\nĐƯỜNG CONG SÀN"
+mo_ta_loi: LƯỚI ĐỊNH VỊ ĐƯỜNG CONG SÀN
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-09-21'
+  file: 8364_KhachSanCASA_Tang25_KidsClub(KAChecked).pdf
+  trang: 8
+  rect:
+  - 159.3
+  - 720.6
+  - 245.2
+  - 740.7
+  ma_phan_hoi: 8364_KhachSanCASA_Tang25_KidsClub(KAChecked).pdf|8|4
+anh: []
+luat_lien_quan: []
+tags: []
+---

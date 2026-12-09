@@ -1,0 +1,38 @@
+---
+id: CMT-5310
+loai: comment-qltk
+tieu_de: không chừa dư đế phía này, đi vấp chân!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8364 · F3-RE-302.2 · trang 30
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: không chừa dư đế phía này, đi vấp chân!
+mo_ta_loi: không chừa dư đế phía này, đi vấp chân!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-10-28'
+  file: 261020_8364_Tang3_NhaHang(KAChecked).pdf
+  trang: 30
+  rect:
+  - 89.1
+  - 225.7
+  - 417.2
+  - 246.2
+  ma_phan_hoi: 261020_8364_Tang3_NhaHang(KAChecked).pdf|30|46
+anh: []
+luat_lien_quan: []
+tags: []
+---

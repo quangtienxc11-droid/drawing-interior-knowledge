@@ -1,0 +1,38 @@
+---
+id: CMT-1067
+loai: comment-qltk
+tieu_de: vách kính sao dày 20?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · tờ ? · trang 15
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: vách kính sao dày 20?
+mo_ta_loi: vách kính sao dày 20?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-04-13'
+  file: 01_8364_PremierDongA_p.601B(KAChecked).pdf
+  trang: 15
+  rect:
+  - 621.9
+  - 420.7
+  - 802.4
+  - 441.2
+  ma_phan_hoi: 01_8364_PremierDongA_p.601B(KAChecked).pdf|15|34
+anh: []
+luat_lien_quan: []
+tags: []
+---

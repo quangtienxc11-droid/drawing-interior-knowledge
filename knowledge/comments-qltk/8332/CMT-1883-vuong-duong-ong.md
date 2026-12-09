@@ -1,0 +1,39 @@
+---
+id: CMT-1883
+loai: comment-qltk
+tieu_de: vướng đường ống!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 23
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: vướng đường ống!
+mo_ta_loi: vướng đường ống!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-10-09'
+  file: 251009_8332_BuiltinFur_F1,2,3,5,9,16,31,32.pdf
+  trang: 23
+  rect:
+  - 376.6
+  - 336.4
+  - 528.2
+  - 356.5
+  ma_phan_hoi: 251009_8332_BuiltinFur_F1,2,3,5,9,16,31,32.pdf|23|13
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

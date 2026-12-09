@@ -48,19 +48,19 @@ Bổ sung ghi chú cho mọi mã; đối chiếu bảng vật liệu/ký hiệu 
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **29** comment, **2** dự án: 8432 (17), 8436 (12)
+- **146** comment, **11** dự án: 8364 (37), 8300 (35), 8361 (19), 8432 (17), 8436 (12), 8292 (7), 8348 (7), 8320 (4), 8332 (4), 8268 (2), 8294 (2)
 
 ### Trích comment
-- "ghi chú nếu không sơn lót!" (8432 · tờ ? · trang 6, [CMT-0577](../../knowledge/comments-qltk/8432/CMT-0577-ghi-chu-neu-khong-son-lot.md))
-- "ghi sai!" (8432 · tờ ? · trang 8, [CMT-0584](../../knowledge/comments-qltk/8432/CMT-0584-ghi-sai.md))
-- "thiếu ghi chú!" (8432 · S1.9S1.10 · trang 11, [CMT-0609](../../knowledge/comments-qltk/8432/CMT-0609-thieu-ghi-chu.md))
-- "thiếu ghi chú: L01; L02; L03; L05; LT-14" (8432 · 01L-01L-01 · trang 19, [CMT-0671](../../knowledge/comments-qltk/8432/CMT-0671-thieu-ghi-chu-l01-l02-l03-l05-lt-14.md))
-- "thiếu L-04" (8432 · tờ ? · trang 27, [CMT-0725](../../knowledge/comments-qltk/8432/CMT-0725-thieu-l-04.md))
-- "ghi chú & đặt tên chỉ vách, phần vách ngoài sơn nước EP-02, chỉ vách nên làm chỉ nhựa sơn nước luôn!" (8432 · tờ ? · trang 8, [CMT-0754](../../knowledge/comments-qltk/8432/CMT-0754-ghi-chu-dat-ten-chi-vach-phan-vach-ngoai-son-nuoc.md))
-- "thiếu L-06?" (8436 · 08L-08L-08 · trang 10, [CMT-0171](../../knowledge/comments-qltk/8436/CMT-0171-thieu-l-06.md))
-- "thiếu ghi chú bàn tiệc & ghế tiệc? Ghi chú nếu không thiết kế!" (8436 · tờ ? · trang 10, [CMT-0230](../../knowledge/comments-qltk/8436/CMT-0230-thieu-ghi-chu-ban-tiec-ghe-tiec-ghi-chu-neu-khong.md))
-- "thiếu ghi chú L-02?" (8436 · L-01L-01 · trang 12, [CMT-0235](../../knowledge/comments-qltk/8436/CMT-0235-thieu-ghi-chu-l-02.md))
-- "nếu tấm tiêu âm thì phải ghi chú!" (8436 · 5F2-HN.301 · trang 17, [CMT-0255](../../knowledge/comments-qltk/8436/CMT-0255-neu-tam-tieu-am-thi-phai-ghi-chu.md))
+- "thiếu ghi chú!" (8268 · tờ ? · trang 15, [CMT-2457](../../knowledge/comments-qltk/8268/CMT-2457-thieu-ghi-chu.md))
+- "bổ sung ghi chú?" (8268 · tờ ? · trang 6, [CMT-4831](../../knowledge/comments-qltk/8268/CMT-4831-bo-sung-ghi-chu.md))
+- "đặt tên fur lại đúng chức năng!" (8292 · tờ ? · trang 6, [CMT-2567](../../knowledge/comments-qltk/8292/CMT-2567-dat-ten-fur-lai-dung-chuc-nang.md))
+- "thiếu ghi chú thảm?" (8292 · tờ ? · trang 9, [CMT-2639](../../knowledge/comments-qltk/8292/CMT-2639-thieu-ghi-chu-tham.md))
+- "bổ sung đủ ghi chú ký hiệu mã số fur!" (8292 · tờ ? · trang 14, [CMT-2651](../../knowledge/comments-qltk/8292/CMT-2651-bo-sung-du-ghi-chu-ky-hieu-ma-so-fur.md))
+- "bổ sung đủ ghi chú ký hiệu mã số/ tên fur!" (8292 · tờ ? · trang 19, [CMT-2662](../../knowledge/comments-qltk/8292/CMT-2662-bo-sung-du-ghi-chu-ky-hieu-ma-so-ten-fur.md))
+- "thiếu ghi chú vật liệu hoàn thiện vách?" (8292 · tờ ? · trang 16, [CMT-2724](../../knowledge/comments-qltk/8292/CMT-2724-thieu-ghi-chu-vat-lieu-hoan-thien-vach.md))
+- "thiếu ghi chú vật liệu?" (8292 · tờ ? · trang 24, [CMT-2970](../../knowledge/comments-qltk/8292/CMT-2970-thieu-ghi-chu-vat-lieu.md))
+- "không khớp ghi chú?" (8300 · F3-A.204 · trang 19, [CMT-1738](../../knowledge/comments-qltk/8300/CMT-1738-khong-khop-ghi-chu.md))
+- "thiếu ghi chú L-02!" (8300 · tờ ? · trang 8, [CMT-2004](../../knowledge/comments-qltk/8300/CMT-2004-thieu-ghi-chu-l-02.md))
 <!-- tu-dong:ket-thuc -->

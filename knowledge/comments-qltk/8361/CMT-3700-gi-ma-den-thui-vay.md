@@ -1,0 +1,38 @@
+---
+id: CMT-3700
+loai: comment-qltk
+tieu_de: gì mà đen thui vậy?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · B1-3.101 · trang 18
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: gì mà đen thui vậy?
+mo_ta_loi: gì mà đen thui vậy?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-08-11'
+  file: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf
+  trang: 18
+  rect:
+  - 1012.7
+  - 515.4
+  - 1170.6
+  - 536.8
+  ma_phan_hoi: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf|18|168
+anh: []
+luat_lien_quan: []
+tags: []
+---

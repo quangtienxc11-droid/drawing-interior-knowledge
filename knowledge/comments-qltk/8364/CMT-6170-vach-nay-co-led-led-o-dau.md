@@ -1,0 +1,38 @@
+---
+id: CMT-6170
+loai: comment-qltk
+tieu_de: vách này có led! led ở đâu?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8364 · tờ ? · trang 8
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: vách này có led! led ở đâu?
+mo_ta_loi: vách này có led! led ở đâu?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-11-13'
+  file: 8364_KhachSanCASA_CabinTMDienHinh(KAChecked).pdf
+  trang: 8
+  rect:
+  - 723.3
+  - 611.8
+  - 944.1
+  - 631.4
+  ma_phan_hoi: 8364_KhachSanCASA_CabinTMDienHinh(KAChecked).pdf|8|25
+anh: []
+luat_lien_quan: []
+tags: []
+---

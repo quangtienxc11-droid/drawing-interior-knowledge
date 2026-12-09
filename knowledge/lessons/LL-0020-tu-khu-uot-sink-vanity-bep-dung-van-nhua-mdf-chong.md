@@ -46,16 +46,19 @@ Thùng sink, nền vanity: ván nhựa hoặc plywood kháng nước; tủ bếp
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **7** comment, **2** dự án: 8432 (5), 8436 (2)
+- **30** comment, **8** dự án: 8300 (6), 8361 (6), 8432 (5), 8364 (4), 8320 (3), 8292 (2), 8379 (2), 8436 (2)
 
 ### Trích comment
-- "chỉ thùng tủ sink làm ván nhựa, còn lại làm MDF chống ẩm hoặc plywood!" (8432 · F1.J-101.1 · trang 2, [CMT-0008](../../knowledge/comments-qltk/8432/CMT-0008-chi-thung-tu-sink-lam-van-nhua-con-lai-lam-mdf-cho.md))
-- "SỬ DỤNG MDF CHỐNG ẨM CHO TỦ BẾP" (8432 · F1.J-101.1 · trang 2, [CMT-0009](../../knowledge/comments-qltk/8432/CMT-0009-su-dung-mdf-chong-am-cho-tu-bep.md))
-- "chỉ module thùng sink làm ván nhựa!" (8432 · F1.J-101.2 · trang 3, [CMT-0021](../../knowledge/comments-qltk/8432/CMT-0021-chi-module-thung-sink-lam-van-nhua.md))
-- "nền tủ vanity sử dụng ván nhựa hoặc plywood kháng nước!" (8432 · F1.J-103 · trang 8, [CMT-0060](../../knowledge/comments-qltk/8432/CMT-0060-nen-tu-vanity-su-dung-van-nhua-hoac-plywood-khang.md))
-- "nhích tù vô 1 xíu để chống nước!" (8432 · F1.J-103 · trang 8, [CMT-0063](../../knowledge/comments-qltk/8432/CMT-0063-nhich-tu-vo-1-xiu-de-chong-nuoc.md))
-- "MDF CHỐNG ẨM 40x150" (8436 · tờ ? · trang 19, [CMT-0182](../../knowledge/comments-qltk/8436/CMT-0182-mdf-chong-am-40x150.md))
-- "phải có lớp lót: cemboard hoặc ván ép chịu nước" (8436 · tờ ? · trang 25, [CMT-0209](../../knowledge/comments-qltk/8436/CMT-0209-phai-co-lop-lot-cemboard-hoac-van-ep-chiu-nuoc.md))
+- "sơn hiệu ứng có cần ốp vách cemboard không? hay chỉ cần làm thạch cao chống ẩm là được rồi!" (8292 · tờ ? · trang 5, [CMT-2624](../../knowledge/comments-qltk/8292/CMT-2624-son-hieu-ung-co-can-op-vach-cemboard-khong-hay-chi.md))
+- "sao phải làm cemboard?" (8292 · tờ ? · trang 7, [CMT-2709](../../knowledge/comments-qltk/8292/CMT-2709-sao-phai-lam-cemboard.md))
+- "toàn bộ làm MDF chống ẩm nhé!" (8300 · tờ ? · trang 7, [CMT-1949](../../knowledge/comments-qltk/8300/CMT-1949-toan-bo-lam-mdf-chong-am-nhe.md))
+- "toàn bộ fur khu vực bể bơi ngoài trời làm ván ép chống ẩm nhé!" (8300 · tờ ? · trang 11, [CMT-1961](../../knowledge/comments-qltk/8300/CMT-1961-toan-bo-fur-khu-vuc-be-boi-ngoai-troi-lam-van-ep-c.md))
+- "toàn bộ fur làm MDF chống ẩm?" (8300 · tờ ? · trang 15, [CMT-1971](../../knowledge/comments-qltk/8300/CMT-1971-toan-bo-fur-lam-mdf-chong-am.md))
+- "khu vực này phải sử dụng ổ cắm chống nước!" (8300 · F3-P.113 · trang 44, [CMT-2087](../../knowledge/comments-qltk/8300/CMT-2087-khu-vuc-nay-phai-su-dung-o-cam-chong-nuoc.md))
+- "gương 5mm có cấu tạo 2 lớp: 1 ván nền và 1 lớp ván lót gương! - lớp ván nền 9mm - lớp lót gương dày 6~9mm tùy thuộc kích thước gương!" (8300 · tờ ? · trang 58, [CMT-2768](../../knowledge/comments-qltk/8300/CMT-2768-guong-5mm-co-cau-tao-2-lop-1-van-nen-va-1-lop-van.md))
+- "MDF CHỐNG ẨM?" (8300 · tờ ? · trang 18, [CMT-3215](../../knowledge/comments-qltk/8300/CMT-3215-mdf-chong-am.md))
+- "tấm cemboard 9mm" (8320 · tờ ? · trang 9, [CMT-2361](../../knowledge/comments-qltk/8320/CMT-2361-tam-cemboard-9mm.md))
+- "CHỐNG ẨM" (8320 · tờ ? · trang 9, [CMT-2362](../../knowledge/comments-qltk/8320/CMT-2362-chong-am.md))
 <!-- tu-dong:ket-thuc -->

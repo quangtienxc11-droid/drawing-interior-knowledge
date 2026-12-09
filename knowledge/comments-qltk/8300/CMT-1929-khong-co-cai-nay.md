@@ -1,0 +1,38 @@
+---
+id: CMT-1929
+loai: comment-qltk
+tieu_de: không có cái này!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · tờ ? · trang 46
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: không có cái này!
+mo_ta_loi: không có cái này!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Anh.NTK
+  ngay: '2025-10-15'
+  file: 251016_8300_CanD1(KAChecked).pdf
+  trang: 46
+  rect:
+  - 69.7
+  - 642.8
+  - 210.2
+  - 663.0
+  ma_phan_hoi: 251016_8300_CanD1(KAChecked).pdf|46|2
+anh: []
+luat_lien_quan: []
+tags: []
+---

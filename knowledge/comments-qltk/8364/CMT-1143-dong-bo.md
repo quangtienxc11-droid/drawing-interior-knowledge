@@ -1,0 +1,41 @@
+---
+id: CMT-1143
+loai: comment-qltk
+tieu_de: đồng bộ!
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · tờ ? · trang 11
+muc: CS
+vai: KTS
+nhom: Đối chiếu chéo
+bo_nao: qc-ban-ve-ttta
+dang_loi: furniture.dong-bo-chi-tiet
+kiem_tu_dong: can-ai
+noi_dung_goc: đồng bộ!
+mo_ta_loi: đồng bộ!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-04-14'
+  file: 01_8364_PremierDongA_p.607(KAChecked).pdf
+  trang: 11
+  rect:
+  - 333.8
+  - 73.4
+  - 403.8
+  - 93.5
+  ma_phan_hoi: 01_8364_PremierDongA_p.607(KAChecked).pdf|11|7
+anh: []
+luat_lien_quan: []
+tags: []
+---

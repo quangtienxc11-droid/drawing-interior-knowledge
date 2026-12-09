@@ -1,0 +1,38 @@
+---
+id: CMT-5888
+loai: comment-qltk
+tieu_de: TTTA thiết kế, còn thiếu bảng Ghi chú ký hiệu nữa!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 3
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: TTTA thiết kế, còn thiếu bảng Ghi chú ký hiệu nữa!
+mo_ta_loi: TTTA thiết kế, còn thiếu bảng Ghi chú ký hiệu nữa!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2025-08-02'
+  file: 8332_HH1OfficeCoLoa_F1Bank&Lobby_Fitout(KAChecked).pdf
+  trang: 3
+  rect:
+  - -68.1
+  - -678.9
+  - 338.8
+  - -658.8
+  ma_phan_hoi: 8332_HH1OfficeCoLoa_F1Bank&Lobby_Fitout(KAChecked).pdf|3|0
+anh: []
+luat_lien_quan: []
+tags: []
+---

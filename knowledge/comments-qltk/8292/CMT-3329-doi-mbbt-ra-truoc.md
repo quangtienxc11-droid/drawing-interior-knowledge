@@ -1,0 +1,38 @@
+---
+id: CMT-3329
+loai: comment-qltk
+tieu_de: đổi MBBT ra trước!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8292 · tờ ? · trang 27
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: đổi MBBT ra trước!
+mo_ta_loi: đổi MBBT ra trước!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8292'
+  nguoi: Anh.NTK
+  ngay: '2026-07-06'
+  file: 260706_8292_DatGia_Condotel_1F(KAChecked).pdf
+  trang: 27
+  rect:
+  - -270.6
+  - 83.4
+  - -116.9
+  - 103.5
+  ma_phan_hoi: 260706_8292_DatGia_Condotel_1F(KAChecked).pdf|27|20
+anh: []
+luat_lien_quan: []
+tags: []
+---

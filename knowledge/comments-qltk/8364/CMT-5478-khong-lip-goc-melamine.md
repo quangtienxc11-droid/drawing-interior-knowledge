@@ -1,0 +1,38 @@
+---
+id: CMT-5478
+loai: comment-qltk
+tieu_de: không líp góc melamine!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8364 · GYM-J-02 · trang 37
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: không líp góc melamine!
+mo_ta_loi: không líp góc melamine!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-11-09'
+  file: 261024_8364_Public_FurBuilt-in(KAChecked).pdf
+  trang: 37
+  rect:
+  - 296.1
+  - 591.0
+  - 503.9
+  - 612.1
+  ma_phan_hoi: 261024_8364_Public_FurBuilt-in(KAChecked).pdf|37|28
+anh: []
+luat_lien_quan: []
+tags: []
+---

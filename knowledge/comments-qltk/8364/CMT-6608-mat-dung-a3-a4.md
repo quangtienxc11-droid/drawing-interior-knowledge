@@ -1,0 +1,38 @@
+---
+id: CMT-6608
+loai: comment-qltk
+tieu_de: MẶT ĐỨNG A3, A4
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · F25-SPA-405 · trang 30
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: MẶT ĐỨNG A3, A4
+mo_ta_loi: MẶT ĐỨNG A3, A4
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-09-21'
+  file: 8364_KhachSanCASA_Tang25_Spa(KAChecked).pdf
+  trang: 30
+  rect:
+  - 1036.0
+  - 321.0
+  - 1140.9
+  - 334.2
+  ma_phan_hoi: 8364_KhachSanCASA_Tang25_Spa(KAChecked).pdf|30|25
+anh: []
+luat_lien_quan: []
+tags: []
+---

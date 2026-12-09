@@ -1,0 +1,41 @@
+---
+id: CMT-2776
+loai: comment-qltk
+tieu_de: chỗ này sẽ bị hoàn thiện 2 màu EP-02 & PT-106?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · F2-A.109 · trang 68
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: 'chỗ này sẽ bị hoàn thiện 2 màu
+
+
+  EP-02 & PT-106?'
+mo_ta_loi: chỗ này sẽ bị hoàn thiện 2 màu EP-02 & PT-106?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Anh.NTK
+  ngay: '2026-05-20'
+  file: 260519_8300_WestlakeRecidential_Public_Tang2(KAChecked).pdf
+  trang: 68
+  rect:
+  - 301.8
+  - 555.5
+  - 551.8
+  - 595.7
+  ma_phan_hoi: 260519_8300_WestlakeRecidential_Public_Tang2(KAChecked).pdf|68|8
+anh: []
+luat_lien_quan: []
+tags: []
+---

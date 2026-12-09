@@ -1,0 +1,43 @@
+---
+id: CMT-6069
+loai: comment-qltk
+tieu_de: kiểm tra vị trí phễu thu sàn!
+trang_thai: nhap
+bo_mon:
+- fitout
+- mep
+hang_muc:
+- wc
+- san
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 1
+muc: NT
+vai: KTS
+nhom: Đối chiếu chéo
+bo_nao: ai-giacong
+dang_loi: wc.phieu-thu-do-doc
+kiem_tu_dong: can-ai
+noi_dung_goc: kiểm tra vị trí phễu thu sàn!
+mo_ta_loi: kiểm tra vị trí phễu thu sàn!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-07-21'
+  file: 8361_BVVS_ChiTietWCPhong Hoc_Tang2(KAChecked).pdf
+  trang: 1
+  rect:
+  - 1649.6
+  - 827.2
+  - 1939.2
+  - 854.1
+  ma_phan_hoi: 8361_BVVS_ChiTietWCPhong Hoc_Tang2(KAChecked).pdf|1|23
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

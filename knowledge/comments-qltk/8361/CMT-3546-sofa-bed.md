@@ -1,0 +1,43 @@
+---
+id: CMT-3546
+loai: comment-qltk
+tieu_de: SOFA BED
+trang_thai: nhap
+bo_mon:
+- furniture
+- ffe
+hang_muc:
+- fur-roi
+- fur-co-dinh
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 13
+muc: LR
+vai: KTS
+nhom: Mã hoá
+bo_nao: qc-ban-ve-ttta
+dang_loi: furniture.loai-fur-sai
+kiem_tu_dong: can-ai
+noi_dung_goc: SOFA BED
+mo_ta_loi: SOFA BED
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-08-04'
+  file: 260730_8361_LooseFur(KAChecked).pdf
+  trang: 13
+  rect:
+  - 1015.9
+  - 300.6
+  - 1106.8
+  - 320.7
+  ma_phan_hoi: 260730_8361_LooseFur(KAChecked).pdf|13|33
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

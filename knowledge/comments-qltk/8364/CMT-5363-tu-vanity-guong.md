@@ -1,0 +1,38 @@
+---
+id: CMT-5363
+loai: comment-qltk
+tieu_de: TỦ VANITY + GƯƠNG
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8364 · F4-BR-407 · trang 43
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: TỦ VANITY + GƯƠNG
+mo_ta_loi: TỦ VANITY + GƯƠNG
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Trang.TTT
+  ngay: '2026-10-24'
+  file: 261020_8364_Tang4_BallRoom(KAChecked).pdf
+  trang: 43
+  rect:
+  - 594.5
+  - 65.0
+  - 689.8
+  - 74.8
+  ma_phan_hoi: 261020_8364_Tang4_BallRoom(KAChecked).pdf|43|2
+anh: []
+luat_lien_quan: []
+tags: []
+---

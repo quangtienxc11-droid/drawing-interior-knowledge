@@ -1,0 +1,38 @@
+---
+id: CMT-3113
+loai: comment-qltk
+tieu_de: kiểm tra kích thước khớp MB!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8332 · tờ ? · trang 14
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: kiểm tra kích thước khớp MB!
+mo_ta_loi: kiểm tra kích thước khớp MB!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8332'
+  nguoi: Anh.NTK
+  ngay: '2026-06-11'
+  file: 260610_8332_HH1_4F_Fitout_MeetingRooms_CD(KAChecked).pdf
+  trang: 14
+  rect:
+  - 363.2
+  - 2023.6
+  - 383.3
+  - 2261.1
+  ma_phan_hoi: 260610_8332_HH1_4F_Fitout_MeetingRooms_CD(KAChecked).pdf|14|14
+anh: []
+luat_lien_quan: []
+tags: []
+---

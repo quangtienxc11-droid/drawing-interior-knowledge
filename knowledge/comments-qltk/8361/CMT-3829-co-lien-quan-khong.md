@@ -1,0 +1,38 @@
+---
+id: CMT-3829
+loai: comment-qltk
+tieu_de: có liên quan không?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 90
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: có liên quan không?
+mo_ta_loi: có liên quan không?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-09-07'
+  file: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf
+  trang: 90
+  rect:
+  - 448.2
+  - 383.1
+  - 609.3
+  - 403.2
+  ma_phan_hoi: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf|90|10
+anh: []
+luat_lien_quan: []
+tags: []
+---

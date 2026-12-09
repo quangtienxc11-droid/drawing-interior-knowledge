@@ -1,0 +1,38 @@
+---
+id: CMT-3913
+loai: comment-qltk
+tieu_de: binh liền 1 tủ, không binh 2 hông!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 160
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: binh liền 1 tủ, không binh 2 hông!
+mo_ta_loi: binh liền 1 tủ, không binh 2 hông!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-09-04'
+  file: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf
+  trang: 160
+  rect:
+  - 230.0
+  - 241.6
+  - 495.0
+  - 261.7
+  ma_phan_hoi: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf|160|4
+anh: []
+luat_lien_quan: []
+tags: []
+---

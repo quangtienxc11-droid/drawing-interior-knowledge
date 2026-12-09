@@ -1,0 +1,39 @@
+---
+id: CMT-2700
+loai: comment-qltk
+tieu_de: dựng trục đứng lên!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8292 · tờ ? · trang 9
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: dựng trục đứng lên!
+mo_ta_loi: dựng trục đứng lên!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8292'
+  nguoi: Anh.NTK
+  ngay: '2026-04-10'
+  file: 260410_8292_DatGia_Tang2_NhaHangBien(KAChecked).pdf
+  trang: 9
+  rect:
+  - -529.5
+  - 354.4
+  - -370.9
+  - 374.1
+  ma_phan_hoi: 260410_8292_DatGia_Tang2_NhaHangBien(KAChecked).pdf|9|26
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

@@ -47,19 +47,19 @@ Dùng đúng pattern và màu nét theo bảng ký hiệu 002; hatch nét mờ; 
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **26** comment, **2** dự án: 8436 (14), 8432 (12)
+- **73** comment, **10** dự án: 8436 (14), 8320 (13), 8432 (12), 8364 (9), 8361 (8), 8332 (5), 8300 (4), 8348 (4), 8292 (3), 8379 (1)
 
 ### Trích comment
-- "hatch lại vân gỗ dọc!" (8432 · F1.J-104.1 · trang 9, [CMT-0066](../../knowledge/comments-qltk/8432/CMT-0066-hatch-lai-van-go-doc.md))
-- "hatch lại vân gỗ ở các đố ngang!" (8432 · F2.J-402.1 · trang 3, [CMT-0106](../../knowledge/comments-qltk/8432/CMT-0106-hatch-lai-van-go-o-cac-do-ngang.md))
-- "bỏ hatch!" (8432 · F2.J-402.1 · trang 3, [CMT-0108](../../knowledge/comments-qltk/8432/CMT-0108-bo-hatch.md))
-- "không hatch!" (8432 · F2.J-403 · trang 5, [CMT-0117](../../knowledge/comments-qltk/8432/CMT-0117-khong-hatch.md))
-- "hatch giống nhau & giống ký hiệu ở ghi chú!" (8432 · tờ ? · trang 3, [CMT-0734](../../knowledge/comments-qltk/8432/CMT-0734-hatch-giong-nhau-giong-ky-hieu-o-ghi-chu.md))
-- "hatch giống nhau!" (8432 · tờ ? · trang 13, [CMT-0783](../../knowledge/comments-qltk/8432/CMT-0783-hatch-giong-nhau.md))
-- "chỉnh hatch cộ bê tông!" (8432 · tờ ? · trang 24, [CMT-0831](../../knowledge/comments-qltk/8432/CMT-0831-chinh-hatch-co-be-tong.md))
-- "chừa trắng, đừng hatch PT-02, rối quá!" (8432 · tờ ? · trang 14, [CMT-0882](../../knowledge/comments-qltk/8432/CMT-0882-chua-trang-dung-hatch-pt-02-roi-qua.md))
-- "KIỂM TRA LẠI NÉT HACH ĐÁ-GACH BỊ ĐẬM" (8436 · tờ ? · trang 6, [CMT-0359](../../knowledge/comments-qltk/8436/CMT-0359-kiem-tra-lai-net-hach-da-gach-bi-dam.md))
-- "hatch lỗi!" (8436 · tờ ? · trang 6, [CMT-0362](../../knowledge/comments-qltk/8436/CMT-0362-hatch-loi.md))
+- "không hatch trần cong, hatch sẽ bị rối!" (8292 · tờ ? · trang 10, [CMT-2599](../../knowledge/comments-qltk/8292/CMT-2599-khong-hatch-tran-cong-hatch-se-bi-roi.md))
+- "bỏ hatch đen thui!" (8292 · tờ ? · trang 9, [CMT-2930](../../knowledge/comments-qltk/8292/CMT-2930-bo-hatch-den-thui.md))
+- "không hatch đen thui!" (8292 · tờ ? · trang 18, [CMT-2948](../../knowledge/comments-qltk/8292/CMT-2948-khong-hatch-den-thui.md))
+- "không hatch tối!" (8300 · F2-A.108 · trang 9, [CMT-1439](../../knowledge/comments-qltk/8300/CMT-1439-khong-hatch-toi.md))
+- "chừa trắng không hatch tối!" (8300 · F2-A.108 · trang 9, [CMT-1440](../../knowledge/comments-qltk/8300/CMT-1440-chua-trang-khong-hatch-toi.md))
+- "hatch không khớp vật liệu! hatch lại!" (8300 · tờ ? · trang 15, [CMT-1698](../../knowledge/comments-qltk/8300/CMT-1698-hatch-khong-khop-vat-lieu-hatch-lai.md))
+- "hatch lại hướng bo cong" (8300 · tờ ? · trang 5, [CMT-3199](../../knowledge/comments-qltk/8300/CMT-3199-hatch-lai-huong-bo-cong.md))
+- "hatch phân biệt phần cắt & phần thấy, chừa trắng phần thấy! hatch đúng quy định vật liệu!" (8320 · tờ ? · trang 15, [CMT-2405](../../knowledge/comments-qltk/8320/CMT-2405-hatch-phan-biet-phan-cat-phan-thay-chua-trang-phan.md))
+- "chừa trắng!" (8320 · tờ ? · trang 15, [CMT-2407](../../knowledge/comments-qltk/8320/CMT-2407-chua-trang.md))
+- "để trắng, không hatch solid" (8320 · tờ ? · trang 19, [CMT-2420](../../knowledge/comments-qltk/8320/CMT-2420-de-trang-khong-hatch-solid.md))
 <!-- tu-dong:ket-thuc -->

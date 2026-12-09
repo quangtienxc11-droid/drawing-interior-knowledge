@@ -1,0 +1,41 @@
+---
+id: CMT-6024
+loai: comment-qltk
+tieu_de: kiểm tra, khớp với MB phía trên?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 5
+muc: CS
+vai: KTS
+nhom: Đối chiếu chéo
+bo_nao: qc-ban-ve-ttta
+dang_loi: doichieu.lech-giua-cac-to
+kiem_tu_dong: can-ai
+noi_dung_goc: kiểm tra, khớp với MB phía trên?
+mo_ta_loi: kiểm tra, khớp với MB phía trên?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-07-28'
+  file: 8361_BVVS_ChiTietTran(KAChecked).pdf
+  trang: 5
+  rect:
+  - 138.6
+  - 597.5
+  - 518.7
+  - 626.8
+  ma_phan_hoi: 8361_BVVS_ChiTietTran(KAChecked).pdf|5|13
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

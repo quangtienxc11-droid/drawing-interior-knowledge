@@ -1,0 +1,41 @@
+---
+id: CMT-2644
+loai: comment-qltk
+tieu_de: mấy vòng tròn là gì? định vị tâm?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8292 · tờ ? · trang 11
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: 'mấy vòng tròn là gì?
+
+
+  định vị tâm?'
+mo_ta_loi: mấy vòng tròn là gì? định vị tâm?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8292'
+  nguoi: Anh.NTK
+  ngay: '2026-04-23'
+  file: 260410_8292_DatGia_Tang1_SanhHoiNghi, SanhNhaHang&WCKhach(KAChecked).pdf
+  trang: 11
+  rect:
+  - 204.3
+  - 606.2
+  - 244.4
+  - 769.2
+  ma_phan_hoi: 260410_8292_DatGia_Tang1_SanhHoiNghi, SanhNhaHang&WCKhach(KAChecked).pdf|11|30
+anh: []
+luat_lien_quan: []
+tags: []
+---

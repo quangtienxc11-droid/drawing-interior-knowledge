@@ -1,0 +1,39 @@
+---
+id: CMT-4279
+loai: comment-qltk
+tieu_de: không có tấm này?
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8379 · tờ ? · trang 11
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: không có tấm này?
+mo_ta_loi: không có tấm này?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8379'
+  nguoi: Anh.NTK
+  ngay: '2026-09-16'
+  file: 260916_8379_IzumiShowUnit_Built-inFur(KAChecked).pdf
+  trang: 11
+  rect:
+  - 812.1
+  - 749.1
+  - 964.1
+  - 769.2
+  ma_phan_hoi: 260916_8379_IzumiShowUnit_Built-inFur(KAChecked).pdf|11|73
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

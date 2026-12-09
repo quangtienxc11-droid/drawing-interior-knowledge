@@ -1,0 +1,40 @@
+---
+id: CMT-3813
+loai: comment-qltk
+tieu_de: vẽ khóa tủ
+trang_thai: nhap
+bo_mon:
+- furniture
+hang_muc:
+- fur-co-dinh
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 85
+muc: LR
+vai: KTS
+nhom: Theo loại tờ
+bo_nao: ai-giacong
+dang_loi: giacong.khoa-tu
+kiem_tu_dong: can-ai
+noi_dung_goc: vẽ khóa tủ
+mo_ta_loi: vẽ khóa tủ
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-09-05'
+  file: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf
+  trang: 85
+  rect:
+  - 273.9
+  - 581.1
+  - 357.4
+  - 601.2
+  ma_phan_hoi: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf|85|0
+anh: []
+luat_lien_quan: []
+tags: []
+---

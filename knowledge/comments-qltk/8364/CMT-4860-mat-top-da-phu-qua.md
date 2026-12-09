@@ -1,0 +1,39 @@
+---
+id: CMT-4860
+loai: comment-qltk
+tieu_de: mặt top đá phủ qua!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · RE-J-04 · trang 8
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: mặt top đá phủ qua!
+mo_ta_loi: mặt top đá phủ qua!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-10-16'
+  file: 261010_8364_Built-InFur_Dot1(KAChecked).pdf
+  trang: 8
+  rect:
+  - 38.7
+  - 745.2
+  - 200.2
+  - 765.3
+  ma_phan_hoi: 261010_8364_Built-InFur_Dot1(KAChecked).pdf|8|24
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

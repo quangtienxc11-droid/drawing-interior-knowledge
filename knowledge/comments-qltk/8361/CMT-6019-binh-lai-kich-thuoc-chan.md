@@ -1,0 +1,39 @@
+---
+id: CMT-6019
+loai: comment-qltk
+tieu_de: binh lại kích thước chẵn!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 4
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: binh lại kích thước chẵn!
+mo_ta_loi: binh lại kích thước chẵn!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-07-22'
+  file: 8361_BVVS_ChiTietTran(KAChecked).pdf
+  trang: 4
+  rect:
+  - 449.0
+  - 773.1
+  - 733.8
+  - 802.8
+  ma_phan_hoi: 8361_BVVS_ChiTietTran(KAChecked).pdf|4|24
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

@@ -48,19 +48,19 @@ Chỉnh trần thì chỉnh đèn và dim theo; mọi thiết bị gắn trần 
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **26** comment, **2** dự án: 8432 (21), 8436 (5)
+- **49** comment, **9** dự án: 8432 (21), 8300 (11), 8364 (6), 8436 (5), 8292 (2), 8320 (1), 8332 (1), 8354 (1), 8379 (1)
 
 ### Trích comment
-- "HỆ THỐNG ĐIỀU HÒA KHÔNG KHÍ" (8432 · tờ ? · trang 12, [CMT-0615](../../knowledge/comments-qltk/8432/CMT-0615-he-thong-dieu-hoa-khong-khi.md))
-- "ĐHKK" (8432 · tờ ? · trang 12, [CMT-0616](../../knowledge/comments-qltk/8432/CMT-0616-dhkk.md))
-- "chỉnh đèn liên quan, khi chỉnh trần!" (8432 · 01L-01L-01 · trang 18, [CMT-0662](../../knowledge/comments-qltk/8432/CMT-0662-chinh-den-lien-quan-khi-chinh-tran.md))
-- "chỉnh khi chỉnh trần!" (8432 · 01L-01L-01 · trang 18, [CMT-0663](../../knowledge/comments-qltk/8432/CMT-0663-chinh-khi-chinh-tran.md))
-- "HỆ THỐNG ĐHKK" (8432 · tờ ? · trang 20, [CMT-0676](../../knowledge/comments-qltk/8432/CMT-0676-he-thong-dhkk.md))
-- "chỉnh đèn cân đối!" (8432 · tờ ? · trang 26, [CMT-0715](../../knowledge/comments-qltk/8432/CMT-0715-chinh-den-can-doi.md))
-- "chỉnh & bổ sung dim sau khi chỉnh đèn cân đối!" (8432 · tờ ? · trang 26, [CMT-0718](../../knowledge/comments-qltk/8432/CMT-0718-chinh-bo-sung-dim-sau-khi-chinh-den-can-doi.md))
-- "chỉnh dim sau khi chỉnh đèn cân đối!" (8432 · tờ ? · trang 28, [CMT-0729](../../knowledge/comments-qltk/8432/CMT-0729-chinh-dim-sau-khi-chinh-den-can-doi.md))
-- "chỉnh lại bố trí theo đèn trần!" (8436 · tờ ? · trang 4, [CMT-0303](../../knowledge/comments-qltk/8436/CMT-0303-chinh-lai-bo-tri-theo-den-tran.md))
-- "BỎ LINE ĐÈN" (8436 · tờ ? · trang 16, [CMT-0381](../../knowledge/comments-qltk/8436/CMT-0381-bo-line-den.md))
+- "chỉnh đèn nét đứt ko che trần" (8292 · tờ ? · trang 13, [CMT-2938](../../knowledge/comments-qltk/8292/CMT-2938-chinh-den-net-dut-ko-che-tran.md))
+- "trần tổng phải có cao độ trần và ghi chú đèn? Các thiết bị MEP trên trần?" (8292 · tờ ? · trang 13, [CMT-2939](../../knowledge/comments-qltk/8292/CMT-2939-tran-tong-phai-co-cao-do-tran-va-ghi-chu-den-cac-t.md))
+- "chỉnh line đèn này cân đối với vách TV" (8300 · tờ ? · trang 9, [CMT-1372](../../knowledge/comments-qltk/8300/CMT-1372-chinh-line-den-nay-can-doi-voi-vach-tv.md))
+- "bổ sung đủ đèn và MEP!" (8300 · F3-A.108 · trang 29, [CMT-1487](../../knowledge/comments-qltk/8300/CMT-1487-bo-sung-du-den-va-mep.md))
+- "chỉnh đèn bị lệch trần & lệch fur!" (8300 · tờ ? · trang 9, [CMT-1899](../../knowledge/comments-qltk/8300/CMT-1899-chinh-den-bi-lech-tran-lech-fur.md))
+- "chỉnh đèn!" (8300 · tờ ? · trang 9, [CMT-1900](../../knowledge/comments-qltk/8300/CMT-1900-chinh-den.md))
+- "lấy đúng mô tả đèn của MEP để tránh nhầm lẫn!" (8300 · tờ ? · trang 43, [CMT-1926](../../knowledge/comments-qltk/8300/CMT-1926-lay-dung-mo-ta-den-cua-mep-de-tranh-nham-lan.md))
+- "lấy đúng mô tả đèn của MEP!" (8300 · tờ ? · trang 44, [CMT-1928](../../knowledge/comments-qltk/8300/CMT-1928-lay-dung-mo-ta-den-cua-mep.md))
+- "chỉnh đèn sau khi chỉnh trần!" (8300 · F2-A.110 · trang 19, [CMT-2064](../../knowledge/comments-qltk/8300/CMT-2064-chinh-den-sau-khi-chinh-tran.md))
+- "chỉnh đèn cân đối với vách!" (8300 · F3-B.111 · trang 48, [CMT-2092](../../knowledge/comments-qltk/8300/CMT-2092-chinh-den-can-doi-voi-vach.md))
 <!-- tu-dong:ket-thuc -->

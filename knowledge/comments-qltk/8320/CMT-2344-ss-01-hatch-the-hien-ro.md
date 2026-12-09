@@ -1,0 +1,38 @@
+---
+id: CMT-2344
+loai: comment-qltk
+tieu_de: SS-01 HATCH THỂ HIỆN RÕ
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8320 · tờ ? · trang 7
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: SS-01 HATCH THỂ HIỆN RÕ
+mo_ta_loi: SS-01 HATCH THỂ HIỆN RÕ
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8320'
+  nguoi: Hao.TV
+  ngay: '2026-10-01'
+  file: 2601001_8320_MasteriseTGC_ThapC_Detail(KAChecked).pdf
+  trang: 7
+  rect:
+  - 808.8
+  - 777.8
+  - 906.4
+  - 840.4
+  ma_phan_hoi: 2601001_8320_MasteriseTGC_ThapC_Detail(KAChecked).pdf|7|33
+anh: []
+luat_lien_quan: []
+tags: []
+---

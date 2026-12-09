@@ -1,0 +1,41 @@
+---
+id: CMT-6644
+loai: comment-qltk
+tieu_de: hatch tối, không triển khai, hiển thị thang máy!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8364 · RT-PB-302 · trang 6
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: 'hatch tối, không triển khai,
+
+
+  hiển thị thang máy!'
+mo_ta_loi: hatch tối, không triển khai, hiển thị thang máy!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8364'
+  nguoi: Anh.NTK
+  ngay: '2026-09-24'
+  file: 8364_KhachSanCASA_Tang26_RooftopBar(KAChecked).pdf
+  trang: 6
+  rect:
+  - 131.6
+  - 399.5
+  - 272.5
+  - 426.3
+  ma_phan_hoi: 8364_KhachSanCASA_Tang26_RooftopBar(KAChecked).pdf|6|19
+anh: []
+luat_lien_quan: []
+tags: []
+---

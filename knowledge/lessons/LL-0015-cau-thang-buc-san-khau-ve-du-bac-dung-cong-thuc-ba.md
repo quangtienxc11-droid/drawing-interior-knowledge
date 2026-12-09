@@ -47,19 +47,19 @@ Vẽ đủ bậc ở cả tầng trên; số bậc khớp kiến trúc; bậc ~1
 
 <!-- tu-dong:bat-dau -->
 ## Số liệu từ comment QLTK
-_Tự sinh bởi `kb.py import-comments` ngày 08/12/2026; sửa phần ngoài khối này._
+_Tự sinh bởi `kb.py import-comments` ngày 09/12/2026; sửa phần ngoài khối này._
 
-- **56** comment, **2** dự án: 8432 (29), 8436 (27)
+- **81** comment, **9** dự án: 8432 (29), 8436 (27), 8300 (6), 8364 (5), 8292 (4), 8379 (4), 8320 (3), 8361 (2), 8294 (1)
 
 ### Trích comment
-- "cắt ở bậc 7" (8432 · tờ ? · trang 5, [CMT-0564](../../knowledge/comments-qltk/8432/CMT-0564-cat-o-bac-7.md))
-- "từ bậc 8 vẽ nét đứt!" (8432 · tờ ? · trang 5, [CMT-0565](../../knowledge/comments-qltk/8432/CMT-0565-tu-bac-8-ve-net-dut.md))
-- "vẽ tay vịn cầu thang!" (8432 · tờ ? · trang 6, [CMT-0579](../../knowledge/comments-qltk/8432/CMT-0579-ve-tay-vin-cau-thang.md))
-- "dạ cầu thang đâu?" (8432 · tờ ? · trang 9, [CMT-0591](../../knowledge/comments-qltk/8432/CMT-0591-da-cau-thang-dau.md))
-- "dạ cầu thang?" (8432 · tờ ? · trang 9, [CMT-0592](../../knowledge/comments-qltk/8432/CMT-0592-da-cau-thang.md))
-- "lên tầng 2 thì thấy đủ bậc thang!" (8432 · tờ ? · trang 13, [CMT-0619](../../knowledge/comments-qltk/8432/CMT-0619-len-tang-2-thi-thay-du-bac-thang.md))
-- "vẽ đủ cầu thang" (8432 · tờ ? · trang 15, [CMT-0632](../../knowledge/comments-qltk/8432/CMT-0632-ve-du-cau-thang.md))
-- "vẽ cầu thang, còn tầng 3" (8432 · tờ ? · trang 17, [CMT-0656](../../knowledge/comments-qltk/8432/CMT-0656-ve-cau-thang-con-tang-3.md))
-- "vẽ đúng cầu thang" (8432 · 01L-01L-01 · trang 18, [CMT-0665](../../knowledge/comments-qltk/8432/CMT-0665-ve-dung-cau-thang.md))
-- "Tầng 3 cầu thang kết thúc, vẽ lại cho đúng!" (8432 · tờ ? · trang 21, [CMT-0683](../../knowledge/comments-qltk/8432/CMT-0683-tang-3-cau-thang-ket-thuc-ve-lai-cho-dung.md))
+- "cầu thang bộ?" (8292 · tờ ? · trang 1, [CMT-2538](../../knowledge/comments-qltk/8292/CMT-2538-cau-thang-bo.md))
+- "vẽ cầu thang!" (8292 · tờ ? · trang 5, [CMT-2559](../../knowledge/comments-qltk/8292/CMT-2559-ve-cau-thang.md))
+- "có VNDĐ thì không sử dụng bục sân khấu ở đây!" (8292 · tờ ? · trang 11, [CMT-2605](../../knowledge/comments-qltk/8292/CMT-2605-co-vndd-thi-khong-su-dung-buc-san-khau-o-day.md))
+- "cầu thang nét thấy!" (8292 · tờ ? · trang 3, [CMT-2617](../../knowledge/comments-qltk/8292/CMT-2617-cau-thang-net-thay.md))
+- "nét bậc cấp?" (8294 · tờ ? · trang 52, [CMT-3272](../../knowledge/comments-qltk/8294/CMT-3272-net-bac-cap.md))
+- "vẽ rõ nét bậc cấp!" (8300 · tờ ? · trang 42, [CMT-1515](../../knowledge/comments-qltk/8300/CMT-1515-ve-ro-net-bac-cap.md))
+- "thấy dạ thang hoặc bít luôn tới sàn? bỏ cầu thang luôn đi, vẽ chi cho khó!" (8300 · tờ ? · trang 18, [CMT-1907](../../knowledge/comments-qltk/8300/CMT-1907-thay-da-thang-hoac-bit-luon-toi-san-bo-cau-thang-l.md))
+- "view này không thấy cầu thang!" (8300 · tờ ? · trang 42, [CMT-1925](../../knowledge/comments-qltk/8300/CMT-1925-view-nay-khong-thay-cau-thang.md))
+- "đèn lệch bậc!" (8300 · tờ ? · trang 16, [CMT-2287](../../knowledge/comments-qltk/8300/CMT-2287-den-lech-bac.md))
+- "kiểm tra từng thành phần phải có đủ kích thước để thi công! - nệm ngồi - nệm lưng - tay vịn..." (8300 · tờ ? · trang 24, [CMT-3229](../../knowledge/comments-qltk/8300/CMT-3229-kiem-tra-tung-thanh-phan-phai-co-du-kich-thuoc-de.md))
 <!-- tu-dong:ket-thuc -->

@@ -1,0 +1,42 @@
+---
+id: CMT-3537
+loai: comment-qltk
+tieu_de: giống nhau!
+trang_thai: nhap
+bo_mon:
+- furniture
+- fitout
+hang_muc:
+- fur-co-dinh
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 11
+muc: CS
+vai: KTS
+nhom: Đối chiếu chéo
+bo_nao: qc-ban-ve-ttta
+dang_loi: furniture.dong-bo-chi-tiet
+kiem_tu_dong: can-ai
+noi_dung_goc: giống nhau!
+mo_ta_loi: giống nhau!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-08-04'
+  file: 260730_8361_LooseFur(KAChecked).pdf
+  trang: 11
+  rect:
+  - 109.0
+  - 178.1
+  - 203.1
+  - 198.2
+  ma_phan_hoi: 260730_8361_LooseFur(KAChecked).pdf|11|51
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

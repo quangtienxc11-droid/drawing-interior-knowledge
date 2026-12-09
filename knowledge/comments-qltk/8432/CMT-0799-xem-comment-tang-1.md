@@ -11,10 +11,10 @@ giai_doan:
 - DD
 ma_to: []
 vi_tri: 8432 · tờ ? · trang 17
-muc: LR
+muc: CS
 vai: KTS
 bo_nao: qc-ban-ve-ttta
-kiem_tu_dong: thu-cong
+kiem_tu_dong: can-ai
 noi_dung_goc: xem comment tầng 1!
 mo_ta_loi: xem comment tầng 1!
 trang_thai_xu_ly: Mở
@@ -35,4 +35,6 @@ nguon:
 anh: []
 luat_lien_quan: []
 tags: []
+dang_loi: doichieu.lech-giua-cac-to
+nhom: Đối chiếu chéo
 ---

@@ -1,0 +1,44 @@
+---
+id: CMT-3763
+loai: comment-qltk
+tieu_de: dưới quầy có tủ CPU, hay tủ MOBILE không?
+trang_thai: nhap
+bo_mon:
+- fitout
+- furniture
+- mep
+hang_muc:
+- dien
+- fur-co-dinh
+- vach
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 56
+muc: CS
+vai: KTS
+nhom: Đối chiếu chéo
+bo_nao: qc-ban-ve-ttta
+dang_loi: phoihop.o-cam-cong-tac-thiet-bi
+kiem_tu_dong: can-ai
+noi_dung_goc: dưới quầy có tủ CPU, hay tủ MOBILE không?
+mo_ta_loi: dưới quầy có tủ CPU, hay tủ MOBILE không?
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-08-13'
+  file: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf
+  trang: 56
+  rect:
+  - 570.8
+  - 469.8
+  - 813.9
+  - 483.2
+  ma_phan_hoi: 260810_8361_BenhVienVietSing_Built-in-Fur(KAChecked).pdf|56|0
+anh: []
+luat_lien_quan: []
+tags: []
+---

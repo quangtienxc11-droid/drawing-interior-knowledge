@@ -1,0 +1,38 @@
+---
+id: CMT-5841
+loai: comment-qltk
+tieu_de: đổi ngược miệng gió qua bên này
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · F2-A.109 · trang 50
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: đổi ngược miệng gió qua bên này
+mo_ta_loi: đổi ngược miệng gió qua bên này
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Tan.TN1
+  ngay: '2026-04-25'
+  file: 8300_WestlakeResidential_Public_Tang2(KAChecked).pdf
+  trang: 50
+  rect:
+  - 412.8
+  - 354.8
+  - 675.2
+  - 594.9
+  ma_phan_hoi: 8300_WestlakeResidential_Public_Tang2(KAChecked).pdf|50|4
+anh: []
+luat_lien_quan: []
+tags: []
+---

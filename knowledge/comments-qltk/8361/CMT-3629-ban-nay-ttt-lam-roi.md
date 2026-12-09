@@ -1,0 +1,39 @@
+---
+id: CMT-3629
+loai: comment-qltk
+tieu_de: bàn này TTT làm rồi!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- CD
+ma_to: []
+vi_tri: 8361 · tờ ? · trang 14
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: bàn này TTT làm rồi!
+mo_ta_loi: bàn này TTT làm rồi!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8361'
+  nguoi: Anh.NTK
+  ngay: '2026-08-07'
+  file: 260805_8361_LooseFur3(KAChecked).pdf
+  trang: 14
+  rect:
+  - 762.4
+  - 537.1
+  - 909.8
+  - 554.9
+  ma_phan_hoi: 260805_8361_LooseFur3(KAChecked).pdf|14|19
+anh: []
+luat_lien_quan: []
+tags:
+- giai-doan-suy-ra
+---

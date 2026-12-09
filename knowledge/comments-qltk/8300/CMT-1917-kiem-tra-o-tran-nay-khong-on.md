@@ -1,0 +1,41 @@
+---
+id: CMT-1917
+loai: comment-qltk
+tieu_de: kiểm tra ô trần này không ổn!
+trang_thai: nhap
+bo_mon:
+- chung
+hang_muc:
+- khac
+giai_doan:
+- DD
+ma_to: []
+vi_tri: 8300 · tờ ? · trang 34
+muc: LR
+vai: KTS
+bo_nao: qc-ban-ve-ttta
+kiem_tu_dong: thu-cong
+noi_dung_goc: 'kiểm tra ô trần
+
+
+  này không ổn!'
+mo_ta_loi: kiểm tra ô trần này không ổn!
+trang_thai_xu_ly: Mở
+can_cu: []
+nguon:
+  loai: comment-qltk
+  du_an: '8300'
+  nguoi: Anh.NTK
+  ngay: '2025-10-16'
+  file: 251016_8300_CanD1(KAChecked).pdf
+  trang: 34
+  rect:
+  - 464.0
+  - 399.9
+  - 579.0
+  - 440.0
+  ma_phan_hoi: 251016_8300_CanD1(KAChecked).pdf|34|12
+anh: []
+luat_lien_quan: []
+tags: []
+---
