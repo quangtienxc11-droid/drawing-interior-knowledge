@@ -1,6 +1,6 @@
 {
   "tao_luc": "2026-12-09",
-  "so_ban_ghi": 7035,
+  "so_ban_ghi": 7096,
   "ban_ghi": [
     {
       "id": "CL-0001",
@@ -333795,6 +333795,3233 @@
       ],
       "path": "knowledge/standards/STD-0007-cd-tach-121-o-cam-122-dien-nhe.md",
       "noi_dung": "## Diễn giải\nKiểm được từ danh mục 001 và giai đoạn khung tên: giai đoạn CD mà 001 có 120 nhưng không có 121/122 thì báo. Thiếu tờ bắt buộc của giai đoạn nên mức Nghiêm trọng (qc-ban-ve-ttta §9)."
+    },
+    {
+      "id": "STD-0008",
+      "loai": "tieu-chuan",
+      "tieu_de": "Thông tin trên bản vẽ (MSCT, tên công trình, khung tên, nhân sự ký/kiểm) phải khớp hợp đồng đã ký",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "khung-ten"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [],
+      "muc": "NT",
+      "vai": "Chủ trì",
+      "nhom": "Hồ sơ nền",
+      "bo_nao": "luat-cung",
+      "dang_loi": "khungten.khop-hop-dong",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Thống nhất chung (tr.4)",
+      "trich_dan": "Nội dung thông tin trong bản vẽ phải khớp với hợp đồng được ký kết; Chủ trì cung cấp thông tin đúng từ hợp đồng (MSCT, tên công trình, khung tên, nhân sự ký/kiểm) cho KTS và KTV ngay khi triển khai.",
+      "mo_ta_loi": "Khung tên, bìa ghi tên công trình, MSCT, chủ đầu tư hoặc nhân sự ký/kiểm khác với hợp đồng",
+      "cach_sua": "Lấy thông tin từ hợp đồng do thư ký cung cấp ngay từ đầu; đối chiếu khung tên với hợp đồng trước mỗi đợt phát hành",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Thống nhất chung (tr.4)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "TB-04",
+        "TB-03"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0008-thong-tin-tren-ban-ve-msct-ten-cong-trinh-khung-te.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nNội dung thông tin trong bản vẽ phải khớp với hợp đồng được ký kết; Chủ trì cung cấp thông tin đúng từ hợp đồng (MSCT, tên công trình, khung tên, nhân sự ký/kiểm) cho KTS và KTV ngay khi triển khai.\n\n## Lỗi hay gặp\nKhung tên, bìa ghi tên công trình, MSCT, chủ đầu tư hoặc nhân sự ký/kiểm khác với hợp đồng\n\n## Cách làm đúng\nLấy thông tin từ hợp đồng do thư ký cung cấp ngay từ đầu; đối chiếu khung tên với hợp đồng trước mỗi đợt phát hành\n\n## Luật trong tool QC\nTB-04, TB-03 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0009",
+      "loai": "tieu-chuan",
+      "tieu_de": "Mọi bản vẽ (MEP, fit-out, built-in, loose furniture) dùng chung một Xref",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "khac"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Kiểm trên CAD",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "cad.xref-chung",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Thống nhất chung (tr.4)",
+      "trich_dan": "Tất cả bản vẽ đều thực hiện trên 1 Xref cho cả MEP, fit-out, built-in furniture, loose furniture.",
+      "mo_ta_loi": "Mỗi bộ (MEP, fit-out, fur) vẽ trên nền riêng nên vách, trần, fur lệch nhau giữa các tờ",
+      "cach_sua": "Dùng một Xref mặt bằng chung; cập nhật Xref thì mọi bộ tự cập nhật",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Thống nhất chung (tr.4)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "CAD-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0009-moi-ban-ve-mep-fit-out-built-in-loose-furniture-du.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nTất cả bản vẽ đều thực hiện trên 1 Xref cho cả MEP, fit-out, built-in furniture, loose furniture.\n\n## Lỗi hay gặp\nMỗi bộ (MEP, fit-out, fur) vẽ trên nền riêng nên vách, trần, fur lệch nhau giữa các tờ\n\n## Cách làm đúng\nDùng một Xref mặt bằng chung; cập nhật Xref thì mọi bộ tự cập nhật\n\n## Luật trong tool QC\nCAD-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0010",
+      "loai": "tieu-chuan",
+      "tieu_de": "KTV kiểm nét mờ, nét thấy, nét in và ký hiệu tham chiếu chi tiết trước khi giao bản vẽ cho KTS",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "khac"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Định vị · tham chiếu",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "thamchieu.ky-hieu-chi-tiet",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Thống nhất chung (tr.4)",
+      "trich_dan": "Kỹ thuật viên kiểm tra các nét mờ, nét thấy, nét in trước khi giao bản vẽ; luôn kiểm tra và chịu trách nhiệm về các ký hiệu chi tiết tham chiếu và trình bày hồ sơ.",
+      "mo_ta_loi": "Ký hiệu tham chiếu trỏ sai tờ hoặc tờ không tồn tại; nét in sai độ đậm, nét thấy/nét mờ lẫn lộn",
+      "cach_sua": "Trước khi giao: rà mọi ký hiệu tham chiếu hai chiều (ký hiệu ↔ chi tiết), in thử kiểm độ đậm nét",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Thống nhất chung (tr.4)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "REF-01",
+        "XR-01",
+        "SET-06"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0010-ktv-kiem-net-mo-net-thay-net-in-va-ky-hieu-tham-ch.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nKỹ thuật viên kiểm tra các nét mờ, nét thấy, nét in trước khi giao bản vẽ; luôn kiểm tra và chịu trách nhiệm về các ký hiệu chi tiết tham chiếu và trình bày hồ sơ.\n\n## Lỗi hay gặp\nKý hiệu tham chiếu trỏ sai tờ hoặc tờ không tồn tại; nét in sai độ đậm, nét thấy/nét mờ lẫn lộn\n\n## Cách làm đúng\nTrước khi giao: rà mọi ký hiệu tham chiếu hai chiều (ký hiệu ↔ chi tiết), in thử kiểm độ đậm nét\n\n## Luật trong tool QC\nREF-01, XR-01, SET-06 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0011",
+      "loai": "tieu-chuan",
+      "tieu_de": "Ngôn ngữ bản vẽ: không viết tắt khi không có chú thích, không dùng từ lóng, song ngữ thì tiếng Việt ghi trước",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "ky-hieu-quy-uoc"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Ký hiệu",
+      "bo_nao": "luat-cung",
+      "dang_loi": "ghichu.viet-tat-ngon-ngu",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Thống nhất chung (tr.4)",
+      "trich_dan": "Không viết tắt mà không có chú thích, quy định cụ thể; không dùng từ ngữ lóng; hồ sơ song ngữ luôn lấy tiếng Việt làm chuẩn, tiếng Việt ghi trước (trừ khi hợp đồng quy định khác).",
+      "mo_ta_loi": "Ghi chú có chữ viết tắt không có trong bảng 002, hoặc hồ sơ song ngữ ghi tiếng Anh trước",
+      "cach_sua": "Bổ sung viết tắt vào bảng 002 hoặc viết đầy đủ; đảo thứ tự Việt trước Anh",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Thống nhất chung (tr.4)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "TXT-02",
+        "TXT-03",
+        "ABB-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0011-ngon-ngu-ban-ve-khong-viet-tat-khi-khong-co-chu-th.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nKhông viết tắt mà không có chú thích, quy định cụ thể; không dùng từ ngữ lóng; hồ sơ song ngữ luôn lấy tiếng Việt làm chuẩn, tiếng Việt ghi trước (trừ khi hợp đồng quy định khác).\n\n## Lỗi hay gặp\nGhi chú có chữ viết tắt không có trong bảng 002, hoặc hồ sơ song ngữ ghi tiếng Anh trước\n\n## Cách làm đúng\nBổ sung viết tắt vào bảng 002 hoặc viết đầy đủ; đảo thứ tự Việt trước Anh\n\n## Luật trong tool QC\nTXT-02, TXT-03, ABB-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0012",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bộ furniture tách riêng bắt đầu bằng các tờ 000, 001, 108 (A, B, C…), 109",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "bia-danh-muc"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "000",
+        "001",
+        "108",
+        "109"
+      ],
+      "muc": "CS",
+      "vai": "KTS",
+      "nhom": "Mã tờ · danh mục",
+      "bo_nao": "luat-cung",
+      "dang_loi": "danhmuc.bo-fur-tach-rieng",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Thống nhất chung, điều 07 (tr.4)",
+      "trich_dan": "Trường hợp công trình tách riêng fit-out và furniture, bộ bản vẽ furniture (gồm đồ cố định và đồ rời) bắt đầu bằng các tờ số 000, 001, 108 (A, B, C…), 109.",
+      "mo_ta_loi": "Bộ fur nộp riêng nhưng thiếu bìa, danh mục hoặc mặt bằng bố trí/định vị vật dụng",
+      "cach_sua": "Đặt 000, 001, 108x, 109 ở đầu bộ fur trước các tờ 400/500",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Thống nhất chung, điều 07 (tr.4)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SET-07"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0012-bo-furniture-tach-rieng-bat-dau-bang-cac-to-000-00.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nTrường hợp công trình tách riêng fit-out và furniture, bộ bản vẽ furniture (gồm đồ cố định và đồ rời) bắt đầu bằng các tờ số 000, 001, 108 (A, B, C…), 109.\n\n## Lỗi hay gặp\nBộ fur nộp riêng nhưng thiếu bìa, danh mục hoặc mặt bằng bố trí/định vị vật dụng\n\n## Cách làm đúng\nĐặt 000, 001, 108x, 109 ở đầu bộ fur trước các tờ 400/500\n\n## Luật trong tool QC\nSET-07 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0013",
+      "loai": "tieu-chuan",
+      "tieu_de": "Hồ sơ chưa có xác nhận của QLKT không được phát hành ra ngoài công ty",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "khung-ten"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [],
+      "muc": "NT",
+      "vai": "QLKT",
+      "nhom": "Phát hành",
+      "bo_nao": "luat-cung",
+      "dang_loi": "phathanh.xac-nhan-qlkt",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Thống nhất chung, điều 10 (tr.4)",
+      "trich_dan": "Hồ sơ chưa có xác nhận của QLKT không được phát hành ra ngoài công ty; kích thước lẻ phải được QLKT duyệt (điều 09).",
+      "mo_ta_loi": "Khung tên trống ô kiểm/duyệt của QLKT nhưng hồ sơ đã gửi khách hoặc nhà thầu",
+      "cach_sua": "QLKT ký kiểm trước khi xuất; ghi ngày phát hành vào danh mục 001",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Thống nhất chung, điều 10 (tr.4)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "REL-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0013-ho-so-chua-co-xac-nhan-cua-qlkt-khong-duoc-phat-ha.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nHồ sơ chưa có xác nhận của QLKT không được phát hành ra ngoài công ty; kích thước lẻ phải được QLKT duyệt (điều 09).\n\n## Lỗi hay gặp\nKhung tên trống ô kiểm/duyệt của QLKT nhưng hồ sơ đã gửi khách hoặc nhà thầu\n\n## Cách làm đúng\nQLKT ký kiểm trước khi xuất; ghi ngày phát hành vào danh mục 001\n\n## Luật trong tool QC\nREL-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0014",
+      "loai": "tieu-chuan",
+      "tieu_de": "Cập nhật thiết kế: khoanh mây vùng sửa, đặt tam giác số lần sửa, ghi bảng revision; lần sau xoá mây cũ, giữ tam giác",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "revision"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Revision",
+      "bo_nao": "luat-cung",
+      "dang_loi": "revision.may-tam-giac-bang",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Thống nhất chung, điều 11 (tr.4)",
+      "trich_dan": "Khi cập nhật thiết kế: khoanh mây vùng sửa, đặt tam giác ghi số lần sửa (△1, △2…) và ghi vào bảng revision của khung tên; lần phát hành sau xoá mây cũ, giữ tam giác.",
+      "mo_ta_loi": "Bản sửa không có mây/tam giác, bảng revision không có dòng tương ứng, hoặc còn mây của lần trước",
+      "cach_sua": "Mỗi lần phát hành: thêm dòng revision, mây chỉ khoanh vùng sửa lần này, giữ tam giác các lần trước",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Thống nhất chung, điều 11 (tr.4)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "REV-01",
+        "REV-02",
+        "REV-03",
+        "REV-04"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0014-cap-nhat-thiet-ke-khoanh-may-vung-sua-dat-tam-giac.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nKhi cập nhật thiết kế: khoanh mây vùng sửa, đặt tam giác ghi số lần sửa (△1, △2…) và ghi vào bảng revision của khung tên; lần phát hành sau xoá mây cũ, giữ tam giác.\n\n## Lỗi hay gặp\nBản sửa không có mây/tam giác, bảng revision không có dòng tương ứng, hoặc còn mây của lần trước\n\n## Cách làm đúng\nMỗi lần phát hành: thêm dòng revision, mây chỉ khoanh vùng sửa lần này, giữ tam giác các lần trước\n\n## Luật trong tool QC\nREV-01, REV-02, REV-03, REV-04 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0015",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tỷ lệ bản vẽ theo bộ tỷ lệ chuẩn của từng bộ tờ",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "khac"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [],
+      "muc": "KN",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "luat-cung",
+      "dang_loi": "thehien.ty-le-chuan",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Tra cứu nhanh (tr.5)",
+      "trich_dan": "201: 1/20, 1/25, 1/50 · 300 chi tiết: 1/1, 1/2, 1/5, 1/10; 302 MB, MĐ 1/20; 305 MĐ 1/20, cắt 1/5 · 400: MB, MĐ, MC 1/10, 1/20, 1/25, 1/50, chi tiết 1/2, 1/5 · 500: 1/10, 1/20, 1/25, chi tiết 1/2, 1/5.",
+      "mo_ta_loi": "Mặt đứng vách 1/30, chi tiết 1/15… ngoài bộ tỷ lệ chuẩn, khó đo và không đồng bộ",
+      "cach_sua": "Chọn tỷ lệ trong bảng tra cứu nhanh; ghi tỷ lệ dưới mỗi hình",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Tra cứu nhanh (tr.5)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SCALE-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0015-ty-le-ban-ve-theo-bo-ty-le-chuan-cua-tung-bo-to.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\n201: 1/20, 1/25, 1/50 · 300 chi tiết: 1/1, 1/2, 1/5, 1/10; 302 MB, MĐ 1/20; 305 MĐ 1/20, cắt 1/5 · 400: MB, MĐ, MC 1/10, 1/20, 1/25, 1/50, chi tiết 1/2, 1/5 · 500: 1/10, 1/20, 1/25, chi tiết 1/2, 1/5.\n\n## Lỗi hay gặp\nMặt đứng vách 1/30, chi tiết 1/15… ngoài bộ tỷ lệ chuẩn, khó đo và không đồng bộ\n\n## Cách làm đúng\nChọn tỷ lệ trong bảng tra cứu nhanh; ghi tỷ lệ dưới mỗi hình\n\n## Luật trong tool QC\nSCALE-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0016",
+      "loai": "tieu-chuan",
+      "tieu_de": "Mức độ chi tiết theo giai đoạn: SD bố cục; DD đủ báo giá, định vị, vật liệu có mã; CD đủ sản xuất, lắp đặt",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "bia-danh-muc"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [],
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "nhom": "Mã tờ · danh mục",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "danhmuc.thieu-to-theo-giai-doan",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Tra cứu nhanh – Giai đoạn (tr.5)",
+      "trich_dan": "SD – Sơ phác: bố cục, vật liệu chủ đạo, kích thước tổng · DD – Kỹ thuật: đủ để báo giá/xin phép, định vị và kích thước chính, vật liệu có mã · CD – Thi công: đủ để sản xuất, lắp đặt (cấu tạo, liên kết, phụ kiện). Định nghĩa theo mức độ chi tiết, không theo loại hợp đồng.",
+      "mo_ta_loi": "Hồ sơ ghi CD nhưng thiếu cấu tạo, liên kết, phụ kiện; hoặc hồ sơ DD vật liệu chưa có mã; thiếu tờ bắt buộc của giai đoạn",
+      "cach_sua": "Đối chiếu ma trận tờ theo giai đoạn của danh mục DES-03-13 trước khi phát hành",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Tra cứu nhanh – Giai đoạn (tr.5)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SET-04",
+        "TB-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0016-muc-do-chi-tiet-theo-giai-doan-sd-bo-cuc-dd-du-bao.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nSD – Sơ phác: bố cục, vật liệu chủ đạo, kích thước tổng · DD – Kỹ thuật: đủ để báo giá/xin phép, định vị và kích thước chính, vật liệu có mã · CD – Thi công: đủ để sản xuất, lắp đặt (cấu tạo, liên kết, phụ kiện). Định nghĩa theo mức độ chi tiết, không theo loại hợp đồng.\n\n## Lỗi hay gặp\nHồ sơ ghi CD nhưng thiếu cấu tạo, liên kết, phụ kiện; hoặc hồ sơ DD vật liệu chưa có mã; thiếu tờ bắt buộc của giai đoạn\n\n## Cách làm đúng\nĐối chiếu ma trận tờ theo giai đoạn của danh mục DES-03-13 trước khi phát hành\n\n## Luật trong tool QC\nSET-04, TB-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0017",
+      "loai": "tieu-chuan",
+      "tieu_de": "Quy ước đo cao độ thiết bị điện: từ sàn hoàn thiện đến đáy thiết bị; phương ngang đến tim",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "mep"
+      ],
+      "hang_muc": [
+        "dien"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "002",
+        "120",
+        "121",
+        "122",
+        "201",
+        "306.7"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Kích thước",
+      "bo_nao": "luat-cung",
+      "dang_loi": "dien.cao-do-den-day-thiet-bi",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 002 (tr.6), tờ 120 (tr.12), PL01 tờ 201 (tr.51)",
+      "trich_dan": "Ghi quy ước đo cao độ thiết bị điện ở tờ 002: từ sàn hoàn thiện đến đáy thiết bị; phương ngang đến tim. Ví dụ sai: dim ổ cắm tới tim ổ cắm theo phương đứng.",
+      "mo_ta_loi": "Mặt đứng dim cao độ ổ cắm, công tắc tới tim thiết bị; tờ 002 không ghi quy ước",
+      "cach_sua": "Dim phương đứng tới đáy thiết bị, phương ngang tới tim; ghi quy ước ở 002",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 002 (tr.6), tờ 120 (tr.12), PL01 tờ 201 (tr.51)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "LEG-03",
+        "XR-07"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0017-quy-uoc-do-cao-do-thiet-bi-dien-tu-san-hoan-thien.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nGhi quy ước đo cao độ thiết bị điện ở tờ 002: từ sàn hoàn thiện đến đáy thiết bị; phương ngang đến tim. Ví dụ sai: dim ổ cắm tới tim ổ cắm theo phương đứng.\n\n## Lỗi hay gặp\nMặt đứng dim cao độ ổ cắm, công tắc tới tim thiết bị; tờ 002 không ghi quy ước\n\n## Cách làm đúng\nDim phương đứng tới đáy thiết bị, phương ngang tới tim; ghi quy ước ở 002\n\n## Luật trong tool QC\nLEG-03, XR-07 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0018",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bìa 000: logo theo hợp đồng, tên công trình/địa điểm khớp hợp đồng, hạng mục, mã dự án, tháng/năm xuất",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "bia-danh-muc"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "000"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Hồ sơ nền",
+      "bo_nao": "luat-cung",
+      "dang_loi": "bia.thieu-thong-tin",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Danh mục, tờ 000 (tr.6); PL02 (tr.65)",
+      "trich_dan": "Logo công ty TTTA/TTTC theo hợp đồng; tên công trình/địa điểm khớp hợp đồng đã ký; hạng mục phân chia theo hợp đồng; mã số dự án; thời gian xuất hồ sơ (tháng/năm).",
+      "mo_ta_loi": "Bìa thiếu mã dự án, tháng/năm, hoặc logo/tên công trình khác hợp đồng",
+      "cach_sua": "Dùng mẫu bìa chuẩn, điền đủ 5 thông tin và đối chiếu hợp đồng",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Danh mục, tờ 000 (tr.6); PL02 (tr.65)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "COV-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0018-bia-000-logo-theo-hop-dong-ten-cong-trinh-dia-diem.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nLogo công ty TTTA/TTTC theo hợp đồng; tên công trình/địa điểm khớp hợp đồng đã ký; hạng mục phân chia theo hợp đồng; mã số dự án; thời gian xuất hồ sơ (tháng/năm).\n\n## Lỗi hay gặp\nBìa thiếu mã dự án, tháng/năm, hoặc logo/tên công trình khác hợp đồng\n\n## Cách làm đúng\nDùng mẫu bìa chuẩn, điền đủ 5 thông tin và đối chiếu hợp đồng\n\n## Luật trong tool QC\nCOV-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0019",
+      "loai": "tieu-chuan",
+      "tieu_de": "Danh mục 001: đủ số tờ và số lần điều chỉnh, khớp mã/tên tờ bên trong, có ngày xuất (giữ ngày xuất cũ), đúng số thứ tự/tổng",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "bia-danh-muc"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "001"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Mã tờ · danh mục",
+      "bo_nao": "luat-cung",
+      "dang_loi": "danhmuc.khop-to-ben-trong",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Danh mục, tờ 001 (tr.6)",
+      "trich_dan": "Thống kê đầy đủ số lượng bản vẽ triển khai và số lần điều chỉnh; khớp với tên mã bản vẽ bên trong hồ sơ; luôn có ngày/tháng/năm xuất (xuất lại vẫn giữ thời gian xuất cũ); kiểm tra số thứ tự bản vẽ/tổng bản vẽ.",
+      "mo_ta_loi": "Danh mục ghi tờ không có trong bộ hoặc tên khác khung tên; ngày xuất bị ghi đè; số thứ tự nhảy",
+      "cach_sua": "Sinh danh mục từ sheet set; thêm cột ngày cho mỗi lần xuất, không xoá cột cũ",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Danh mục, tờ 001 (tr.6)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SET-02",
+        "SET-03",
+        "BL-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0019-danh-muc-001-du-so-to-va-so-lan-dieu-chinh-khop-ma.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThống kê đầy đủ số lượng bản vẽ triển khai và số lần điều chỉnh; khớp với tên mã bản vẽ bên trong hồ sơ; luôn có ngày/tháng/năm xuất (xuất lại vẫn giữ thời gian xuất cũ); kiểm tra số thứ tự bản vẽ/tổng bản vẽ.\n\n## Lỗi hay gặp\nDanh mục ghi tờ không có trong bộ hoặc tên khác khung tên; ngày xuất bị ghi đè; số thứ tự nhảy\n\n## Cách làm đúng\nSinh danh mục từ sheet set; thêm cột ngày cho mỗi lần xuất, không xoá cột cũ\n\n## Luật trong tool QC\nSET-02, SET-03, BL-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0020",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 002: bảng ký hiệu – viết tắt theo DES-03-14, bổ sung mã mới (CU, RUG, BL, SS, L-, HW-, D-, W1–W7, J-/LF-), ghi hệ mã furniture",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "chung"
+      ],
+      "hang_muc": [
+        "ky-hieu-quy-uoc"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "002"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Ký hiệu",
+      "bo_nao": "luat-cung",
+      "dang_loi": "kyhieu.bang-002-du-ma",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Danh mục, tờ 002 (tr.6); PL02 (tr.63)",
+      "trich_dan": "Bảng ký hiệu – viết tắt theo DES-03-14 (2019), bổ sung: CU rèm vải · RUG thảm rời · BL rèm cuộn/mành sáo · SS inox (MT: kim loại khác) · L- đèn · HW- phụ kiện cửa · D- cửa · W1–W7 vách · J-/LF- vật dụng cố định/rời. Ghi hệ mã furniture (đơn giản/phức tạp) do Chủ trì chọn; QLKT kiểm. Hồ sơ CD dùng quy ước của TVTK thì không có tờ này.",
+      "mo_ta_loi": "Bản vẽ dùng tiền tố mã (RUG, CU, HW-…) không có trong bảng 002, hoặc 002 không ghi hệ mã fur đã chọn",
+      "cach_sua": "Cập nhật 002 theo bộ mã mới; ghi rõ 'Hệ mã furniture: công trình đơn giản (J-ABB) / phức tạp (J-XYY)'",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Danh mục, tờ 002 (tr.6); PL02 (tr.63)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "LEG-01",
+        "LEG-02"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0020-to-002-bang-ky-hieu-viet-tat-theo-des-03-14-bo-sun.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nBảng ký hiệu – viết tắt theo DES-03-14 (2019), bổ sung: CU rèm vải · RUG thảm rời · BL rèm cuộn/mành sáo · SS inox (MT: kim loại khác) · L- đèn · HW- phụ kiện cửa · D- cửa · W1–W7 vách · J-/LF- vật dụng cố định/rời. Ghi hệ mã furniture (đơn giản/phức tạp) do Chủ trì chọn; QLKT kiểm. Hồ sơ CD dùng quy ước của TVTK thì không có tờ này.\n\n## Lỗi hay gặp\nBản vẽ dùng tiền tố mã (RUG, CU, HW-…) không có trong bảng 002, hoặc 002 không ghi hệ mã fur đã chọn\n\n## Cách làm đúng\nCập nhật 002 theo bộ mã mới; ghi rõ 'Hệ mã furniture: công trình đơn giản (J-ABB) / phức tạp (J-XYY)'\n\n## Luật trong tool QC\nLEG-01, LEG-02 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0021",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 003 chỉ – hoa văn: thống kê đủ loại, kích thước chi tiết và tổng, vật liệu cốt nền/hoàn thiện, dùng cho trần hay tường",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "ky-hieu-quy-uoc",
+        "vat-lieu"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "003"
+      ],
+      "muc": "LR",
+      "vai": "KTV",
+      "nhom": "Ký hiệu",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "kyhieu.thong-ke-chi-hoa-van",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Danh mục, tờ 003 (tr.6)",
+      "trich_dan": "Thống kê đầy đủ các loại hoa văn, chỉ tường, trần, sàn; kích thước chi tiết, kích thước tổng; ghi chú rõ vật liệu cốt nền và vật liệu hoàn thiện; ghi chú rõ chỉ dùng cho trần hay tường.",
+      "mo_ta_loi": "Chỉ, phào trên mặt đứng/trần không có trong bảng 003, hoặc bảng thiếu vật liệu cốt, kích thước",
+      "cach_sua": "Mỗi mã chỉ có mặt cắt, kích thước, vật liệu cốt + hoàn thiện và phạm vi dùng",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Danh mục, tờ 003 (tr.6)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "nguon-2-so-tay",
+        "chua-thanh-luat"
+      ],
+      "path": "knowledge/standards/STD-0021-to-003-chi-hoa-van-thong-ke-du-loai-kich-thuoc-chi.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThống kê đầy đủ các loại hoa văn, chỉ tường, trần, sàn; kích thước chi tiết, kích thước tổng; ghi chú rõ vật liệu cốt nền và vật liệu hoàn thiện; ghi chú rõ chỉ dùng cho trần hay tường.\n\n## Lỗi hay gặp\nChỉ, phào trên mặt đứng/trần không có trong bảng 003, hoặc bảng thiếu vật liệu cốt, kích thước\n\n## Cách làm đúng\nMỗi mã chỉ có mặt cắt, kích thước, vật liệu cốt + hoàn thiện và phạm vi dùng\n\n## Luật trong tool QC\nChưa có luật. Ứng viên cho AI kiểm hoặc người kiểm."
+    },
+    {
+      "id": "STD-0022",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 101 định vị: hatch xám (207,207,207) phạm vi không triển khai, ghi chú phạm vi, đủ trục đúng tên kiến trúc, phân khu theo trục",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "dinh-vi"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "101"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Định vị · tham chiếu",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "thehien.hatch-pham-vi-khong-trien-khai",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 101 (tr.7); PL01 (tr.21)",
+      "trich_dan": "Hatch khu vực không triển khai: hatch xám màu 207,207,207. Ghi chú khu vực triển khai: khoanh và ghi tên hạng mục/khu vực (Tầng…/Lô…/Tháp…). Thể hiện toàn bộ trục và kích thước giữa các trục, đúng tên trục hồ sơ kiến trúc; mặt bằng lớn chia phân khu theo trục, ghi tên trục giới hạn mỗi phân khu. Toàn bộ bản vẽ đều gắn trục định vị.",
+      "mo_ta_loi": "Không phân biệt phạm vi triển khai; thiếu trục hoặc tên trục khác kiến trúc; phân khu không theo trục",
+      "cach_sua": "Hatch xám vùng ngoài phạm vi, khoanh + ghi tên khu triển khai; giữ nguyên hệ trục kiến trúc trên mọi mặt bằng",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 101 (tr.7); PL01 (tr.21)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "GRID-01",
+        "SH-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0022-to-101-dinh-vi-hatch-xam-207-207-207-pham-vi-khong.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nHatch khu vực không triển khai: hatch xám màu 207,207,207. Ghi chú khu vực triển khai: khoanh và ghi tên hạng mục/khu vực (Tầng…/Lô…/Tháp…). Thể hiện toàn bộ trục và kích thước giữa các trục, đúng tên trục hồ sơ kiến trúc; mặt bằng lớn chia phân khu theo trục, ghi tên trục giới hạn mỗi phân khu. Toàn bộ bản vẽ đều gắn trục định vị.\n\n## Lỗi hay gặp\nKhông phân biệt phạm vi triển khai; thiếu trục hoặc tên trục khác kiến trúc; phân khu không theo trục\n\n## Cách làm đúng\nHatch xám vùng ngoài phạm vi, khoanh + ghi tên khu triển khai; giữ nguyên hệ trục kiến trúc trên mọi mặt bằng\n\n## Luật trong tool QC\nGRID-01, SH-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0023",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 102 hiện trạng/kiến trúc: dim tổng và thông thủy giữa tường, vách, cột; không dim chi tiết cấu tạo; trục khớp kiến trúc",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "kien-truc"
+      ],
+      "hang_muc": [
+        "hien-trang"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "102"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Kích thước",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "hientrang.dim-tong-thong-thuy",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 102 (tr.7); PL01 (tr.22–23)",
+      "trich_dan": "Công trình cải tạo lấy theo hiện trạng; xây mới lấy theo kiến trúc. Dim kích thước tổng và thông thủy (lọt lòng) giữa tường, vách, cột; không dim chi tiết cấu tạo. Thể hiện đủ trục/kích thước khớp hồ sơ kiến trúc; ghi ký hiệu tường/vách kiến trúc; nét thấy tại vị trí chênh cao độ sàn.",
+      "mo_ta_loi": "Tờ 102 dim cả chi tiết cấu tạo, thiếu kích thước thông thủy, hoặc lệch với hồ sơ kiến trúc",
+      "cach_sua": "Chỉ dim tổng và thông thủy; đối chiếu trục, kích thước với bản kiến trúc mới nhất",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 102 (tr.7); PL01 (tr.22–23)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "DIM-03"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0023-to-102-hien-trang-kien-truc-dim-tong-va-thong-thuy.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nCông trình cải tạo lấy theo hiện trạng; xây mới lấy theo kiến trúc. Dim kích thước tổng và thông thủy (lọt lòng) giữa tường, vách, cột; không dim chi tiết cấu tạo. Thể hiện đủ trục/kích thước khớp hồ sơ kiến trúc; ghi ký hiệu tường/vách kiến trúc; nét thấy tại vị trí chênh cao độ sàn.\n\n## Lỗi hay gặp\nTờ 102 dim cả chi tiết cấu tạo, thiếu kích thước thông thủy, hoặc lệch với hồ sơ kiến trúc\n\n## Cách làm đúng\nChỉ dim tổng và thông thủy; đối chiếu trục, kích thước với bản kiến trúc mới nhất\n\n## Luật trong tool QC\nDIM-03 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0024",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 103 đập phá: nét đứt/khoanh mây vị trí phá dỡ và ghi chú ý nghĩa ký hiệu; gộp vào 102 thì ghi '103 gộp vào 102' ở danh mục",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "hien-trang"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "103"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "luat-cung",
+      "dang_loi": "hientrang.ghi-chu-pha-do",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 103 (tr.7)",
+      "trich_dan": "Thể hiện thay đổi so với hiện trạng bằng nét đứt hoặc khoanh mây vị trí đập phá tháo dỡ; ghi chú rõ ký hiệu nét đứt hay mây là gì. MB hiện trạng đi kèm MB đập phá; MB kiến trúc đi kèm MB điều chỉnh. Được gộp với 102 khi Chủ trì quyết định; danh mục 001 ghi rõ '103 gộp vào 102'.",
+      "mo_ta_loi": "Tờ phá dỡ không có chú thích nét đứt/mây; gộp tờ nhưng danh mục không ghi",
+      "cach_sua": "Thêm legend 'Nét đứt: phá dỡ'; ghi '103 gộp vào 102' trong 001",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 103 (tr.7)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-02",
+        "SET-05"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0024-to-103-dap-pha-net-dut-khoanh-may-vi-tri-pha-do-va.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThể hiện thay đổi so với hiện trạng bằng nét đứt hoặc khoanh mây vị trí đập phá tháo dỡ; ghi chú rõ ký hiệu nét đứt hay mây là gì. MB hiện trạng đi kèm MB đập phá; MB kiến trúc đi kèm MB điều chỉnh. Được gộp với 102 khi Chủ trì quyết định; danh mục 001 ghi rõ '103 gộp vào 102'.\n\n## Lỗi hay gặp\nTờ phá dỡ không có chú thích nét đứt/mây; gộp tờ nhưng danh mục không ghi\n\n## Cách làm đúng\nThêm legend 'Nét đứt: phá dỡ'; ghi '103 gộp vào 102' trong 001\n\n## Luật trong tool QC\nSH-02, SET-05 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0025",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 104: mã vách W1–W7 (cấp 1 thêm a, b, c; cấp 2 thêm 1, 2, 3); vách trang trí W3a, W3b…; chỉ ghi vách nội thất làm mới",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "vach"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "104"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Mã hoá",
+      "bo_nao": "luat-cung",
+      "dang_loi": "maho.ma-vach-w",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 104 (tr.7); PL01 (tr.24–25)",
+      "trich_dan": "W1 vách xây mới · W2 thạch cao · W3 ốp thêm/trang trí · W4 kính · W5 compact · W6 cemboard · W7 ngăn di động. Chia cấp 1 thêm a, b, c (W2a TC cách âm); cấp 2 thêm 1, 2, 3 (W2a1). Vách trang trí mỗi loại một mã W3a, W3b. Chỉ ghi ký hiệu vách nội thất làm mới; tường, vách hiện trạng thể hiện bằng hatch theo legend tờ 102.",
+      "mo_ta_loi": "Mã vách tự đặt ngoài hệ W1–W7, ghi cấu tạo cả tường kiến trúc hiện trạng",
+      "cach_sua": "Đổi mã về hệ W; chỉ tag vách mới của nội thất",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 104 (tr.7); PL01 (tr.24–25)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "CODE-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0025-to-104-ma-vach-w1-w7-cap-1-them-a-b-c-cap-2-them-1.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nW1 vách xây mới · W2 thạch cao · W3 ốp thêm/trang trí · W4 kính · W5 compact · W6 cemboard · W7 ngăn di động. Chia cấp 1 thêm a, b, c (W2a TC cách âm); cấp 2 thêm 1, 2, 3 (W2a1). Vách trang trí mỗi loại một mã W3a, W3b. Chỉ ghi ký hiệu vách nội thất làm mới; tường, vách hiện trạng thể hiện bằng hatch theo legend tờ 102.\n\n## Lỗi hay gặp\nMã vách tự đặt ngoài hệ W1–W7, ghi cấu tạo cả tường kiến trúc hiện trạng\n\n## Cách làm đúng\nĐổi mã về hệ W; chỉ tag vách mới của nội thất\n\n## Luật trong tool QC\nCODE-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0026",
+      "loai": "tieu-chuan",
+      "tieu_de": "Mã cửa nội thất D-01, D-02… (không dùng ID-, Dv-); cửa kiến trúc D-00; hậu tố L/R chỉ dùng ở CD theo EN 12519",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "cua"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "104",
+        "305.1",
+        "305.2"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Mã hoá",
+      "bo_nao": "luat-cung",
+      "dang_loi": "maho.cua-vach-kien-truc",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 104 (tr.7); PL01 (tr.24–26)",
+      "trich_dan": "Mã cửa nội thất dùng D-01, D-02…; không dùng ID-, Dv-. Cửa kiến trúc là D-00 (có tác động nội thất thì bổ sung mặt đứng hoặc thể hiện ở bảng thống kê cửa). SD/DD không phân biệt trái/phải. CD: cửa cùng mã khác chiều mở thêm hậu tố L/R (D-03L, D-03R) theo EN 12519; bảng thống kê cửa thể hiện sơ đồ chiều mở.",
+      "mo_ta_loi": "Mã cửa dạng ID-01, Dv-01; dùng L/R ở giai đoạn DD; CD có cửa khác chiều mở nhưng cùng mã",
+      "cach_sua": "Chuẩn hoá mã D-xx; thêm L/R ở CD và vẽ sơ đồ chiều mở trong 305.1",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 104 (tr.7); PL01 (tr.24–26)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "CODE-03",
+        "DOOR-04",
+        "DOOR-02"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0026-ma-cua-noi-that-d-01-d-02-khong-dung-id-dv-cua-kie.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nMã cửa nội thất dùng D-01, D-02…; không dùng ID-, Dv-. Cửa kiến trúc là D-00 (có tác động nội thất thì bổ sung mặt đứng hoặc thể hiện ở bảng thống kê cửa). SD/DD không phân biệt trái/phải. CD: cửa cùng mã khác chiều mở thêm hậu tố L/R (D-03L, D-03R) theo EN 12519; bảng thống kê cửa thể hiện sơ đồ chiều mở.\n\n## Lỗi hay gặp\nMã cửa dạng ID-01, Dv-01; dùng L/R ở giai đoạn DD; CD có cửa khác chiều mở nhưng cùng mã\n\n## Cách làm đúng\nChuẩn hoá mã D-xx; thêm L/R ở CD và vẽ sơ đồ chiều mở trong 305.1\n\n## Luật trong tool QC\nCODE-03, DOOR-04, DOOR-02 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0027",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 104: không khoanh chi tiết cấu tạo vách trên mặt bằng; chỉ đặt ký hiệu tham chiếu 305, 306, 307; nét thấy tại chỗ chênh cao độ sàn",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "vach",
+        "cua"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "104"
+      ],
+      "muc": "KN",
+      "vai": "KTV",
+      "nhom": "Định vị · tham chiếu",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "thamchieu.ky-hieu-chi-tiet",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 104 (tr.7); PL01 (tr.24)",
+      "trich_dan": "Không khoanh chi tiết cấu tạo vách trên mặt bằng; chỉ đặt ký hiệu tham chiếu 305, 306, 307 (cầu thang, vệ sinh, hồ nước trang trí…). Thể hiện nét thấy tại vị trí chênh lệch cao độ sàn. Mặt bằng nhiều khu, nhiều mã cửa thì tách bố trí cửa và chi tiết cửa thành bộ riêng.",
+      "mo_ta_loi": "Mặt bằng 104 khoanh nhiều chi tiết cấu tạo, thiếu ký hiệu tham chiếu tới chi tiết WC, thang, cửa",
+      "cach_sua": "Chỉ đặt ký hiệu tham chiếu; kiểm hai chiều với 305/306/307",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 104 (tr.7); PL01 (tr.24)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "XR-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0027-to-104-khong-khoanh-chi-tiet-cau-tao-vach-tren-mat.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nKhông khoanh chi tiết cấu tạo vách trên mặt bằng; chỉ đặt ký hiệu tham chiếu 305, 306, 307 (cầu thang, vệ sinh, hồ nước trang trí…). Thể hiện nét thấy tại vị trí chênh lệch cao độ sàn. Mặt bằng nhiều khu, nhiều mã cửa thì tách bố trí cửa và chi tiết cửa thành bộ riêng.\n\n## Lỗi hay gặp\nMặt bằng 104 khoanh nhiều chi tiết cấu tạo, thiếu ký hiệu tham chiếu tới chi tiết WC, thang, cửa\n\n## Cách làm đúng\nChỉ đặt ký hiệu tham chiếu; kiểm hai chiều với 305/306/307\n\n## Luật trong tool QC\nXR-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0028",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 105: chỉ dim nội thất; không dim lại kích thước của 102 (nếu dim phải khớp); dim lỗ tường tại cửa, thông thủy hoàn thiện; WC < 10 m² tách mặt bằng",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "kich-thuoc",
+        "vach"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "105"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Kích thước",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "doichieu.kich-thuoc-khong-khop",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 105 (tr.8); PL01 (tr.27–28)",
+      "trich_dan": "Chỉ dim kích thước, định vị của nội thất (vách, tường, cửa). Không dim các nội dung đã dim ở 102 (nếu dim thì phải khớp). Không dim độ dày cấu tạo vách, trừ tường/vách tại vị trí có cửa mới. Tại cửa đi dim theo lỗ tường; dim thông thủy hoàn thiện vách. WC < 10 m² tách mặt bằng kích thước sang bộ chi tiết vệ sinh. Nét thấy tại chỗ chênh cao độ sàn.",
+      "mo_ta_loi": "Kích thước trên 105 khác 102 cùng vị trí; dim độ dày mọi vách; thiếu kích thước lỗ cửa",
+      "cach_sua": "Xoá dim trùng 102; dim lỗ tường cửa mới và thông thủy sau hoàn thiện",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 105 (tr.8); PL01 (tr.27–28)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "DIM-03"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0028-to-105-chi-dim-noi-that-khong-dim-lai-kich-thuoc-c.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nChỉ dim kích thước, định vị của nội thất (vách, tường, cửa). Không dim các nội dung đã dim ở 102 (nếu dim thì phải khớp). Không dim độ dày cấu tạo vách, trừ tường/vách tại vị trí có cửa mới. Tại cửa đi dim theo lỗ tường; dim thông thủy hoàn thiện vách. WC < 10 m² tách mặt bằng kích thước sang bộ chi tiết vệ sinh. Nét thấy tại chỗ chênh cao độ sàn.\n\n## Lỗi hay gặp\nKích thước trên 105 khác 102 cùng vị trí; dim độ dày mọi vách; thiếu kích thước lỗ cửa\n\n## Cách làm đúng\nXoá dim trùng 102; dim lỗ tường cửa mới và thông thủy sau hoàn thiện\n\n## Luật trong tool QC\nDIM-03 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0029",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 106: vách một vật liệu thì tag vật liệu; vách ≥ 2 vật liệu hoặc có trang trí (chỉ, phào, rãnh, panel, đèn hắt, lệch mặt ≥ 10 mm) thì đặt ký hiệu mặt đứng, không tag",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "vach"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "106",
+        "201"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Đối chiếu chéo",
+      "bo_nao": "luat-cung",
+      "dang_loi": "vach.tag-hay-mat-dung",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 106 (tr.8); PL01 (tr.29–30)",
+      "trich_dan": "Vách chỉ một vật liệu/không trang trí: ghi chú ký hiệu vật liệu hoàn thiện. Vách ≥ 2 vật liệu/có yếu tố trang trí: không ghi ký hiệu hoàn thiện, thể hiện ký hiệu định vị mặt đứng vách. Yếu tố trang trí: chỉ, phào, rãnh, ốp panel, đèn hắt hoặc lệch mặt phẳng ≥ 10 mm.",
+      "mo_ta_loi": "Vách có ký hiệu mặt đứng vẫn bị tag vật liệu; vách nhiều vật liệu không có ký hiệu mặt đứng hoặc không có tờ 201 tương ứng",
+      "cach_sua": "Mỗi vách chọn một trong hai: tag vật liệu hoặc ký hiệu mặt đứng; kiểm 106 ↔ 201",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 106 (tr.8); PL01 (tr.29–30)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-03",
+        "XR-02"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0029-to-106-vach-mot-vat-lieu-thi-tag-vat-lieu-vach-2-v.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nVách chỉ một vật liệu/không trang trí: ghi chú ký hiệu vật liệu hoàn thiện. Vách ≥ 2 vật liệu/có yếu tố trang trí: không ghi ký hiệu hoàn thiện, thể hiện ký hiệu định vị mặt đứng vách. Yếu tố trang trí: chỉ, phào, rãnh, ốp panel, đèn hắt hoặc lệch mặt phẳng ≥ 10 mm.\n\n## Lỗi hay gặp\nVách có ký hiệu mặt đứng vẫn bị tag vật liệu; vách nhiều vật liệu không có ký hiệu mặt đứng hoặc không có tờ 201 tương ứng\n\n## Cách làm đúng\nMỗi vách chọn một trong hai: tag vật liệu hoặc ký hiệu mặt đứng; kiểm 106 ↔ 201\n\n## Luật trong tool QC\nSH-03, XR-02 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0030",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 107 sàn: hatch đến giao tường/vách, cao độ sàn, ron chia vật liệu, ngạch cửa/thang, độ dốc, điểm đuổi (viên cắt > 1/2), phễu thu dim mép → tim",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "san"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "107"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "san.diem-duoi-ron-gach",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 107 (tr.8); PL01 (tr.31)",
+      "trich_dan": "Ghi chú ký hiệu hoàn thiện sàn, cao độ sàn các khu vực, ron chia vật liệu, ngạch cửa, ngạch cầu thang. Thể hiện độ dốc, điểm đuổi sàn, ram dốc/cầu thang (cắt qua thang thì thể hiện hoàn thiện gầm thang, cao độ cắt bậc H1200). Hatch vật liệu đến vị trí giao sàn – tường/vách. Chỉ thể hiện phễu thu trên 107, dim từ mép hoàn thiện đến tim. Chọn điểm đuổi để viên cắt lớn hơn 1/2 viên.",
+      "mo_ta_loi": "Thiếu cao độ, điểm đuổi gạch hoặc độ dốc; viên cắt nhỏ ở mép phòng; phễu thu không định vị",
+      "cach_sua": "Đặt điểm đuổi từ tâm/cửa sao cho viên mép ≥ 1/2; ghi cao độ, dốc, dim phễu thu từ mép hoàn thiện",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 107 (tr.8); PL01 (tr.31)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "nguon-2-so-tay",
+        "chua-thanh-luat"
+      ],
+      "path": "knowledge/standards/STD-0030-to-107-san-hatch-den-giao-tuong-vach-cao-do-san-ro.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nGhi chú ký hiệu hoàn thiện sàn, cao độ sàn các khu vực, ron chia vật liệu, ngạch cửa, ngạch cầu thang. Thể hiện độ dốc, điểm đuổi sàn, ram dốc/cầu thang (cắt qua thang thì thể hiện hoàn thiện gầm thang, cao độ cắt bậc H1200). Hatch vật liệu đến vị trí giao sàn – tường/vách. Chỉ thể hiện phễu thu trên 107, dim từ mép hoàn thiện đến tim. Chọn điểm đuổi để viên cắt lớn hơn 1/2 viên.\n\n## Lỗi hay gặp\nThiếu cao độ, điểm đuổi gạch hoặc độ dốc; viên cắt nhỏ ở mép phòng; phễu thu không định vị\n\n## Cách làm đúng\nĐặt điểm đuổi từ tâm/cửa sao cho viên mép ≥ 1/2; ghi cao độ, dốc, dim phễu thu từ mép hoàn thiện\n\n## Luật trong tool QC\nChưa có luật. Ứng viên cho AI kiểm hoặc người kiểm."
+    },
+    {
+      "id": "STD-0031",
+      "loai": "tieu-chuan",
+      "tieu_de": "Len chân tường dùng một mã SK (gồm cả vật liệu và quy cách), không tag hai mã riêng",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "san"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "107"
+      ],
+      "muc": "KN",
+      "vai": "KTV",
+      "nhom": "Mã hoá",
+      "bo_nao": "luat-cung",
+      "dang_loi": "maho.len-chan-tuong-sk",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 107 (tr.8); PL01 (tr.32)",
+      "trich_dan": "Ghi chú ký hiệu các loại len chân tường (SK) – mã len bao gồm cả vật liệu và quy cách, không tag hai mã riêng; vật liệu hoàn thiện len thể hiện trong phần ghi chú. Tách riêng MB len chân tường nếu MB quá phức tạp.",
+      "mo_ta_loi": "Một đoạn len chân tường có hai tag (vật liệu + quy cách)",
+      "cach_sua": "Gộp thành một mã SK-xx; mô tả vật liệu, chiều cao trong bảng ghi chú",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 107 (tr.8); PL01 (tr.32)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "CODE-05"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0031-len-chan-tuong-dung-mot-ma-sk-gom-ca-vat-lieu-va-q.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nGhi chú ký hiệu các loại len chân tường (SK) – mã len bao gồm cả vật liệu và quy cách, không tag hai mã riêng; vật liệu hoàn thiện len thể hiện trong phần ghi chú. Tách riêng MB len chân tường nếu MB quá phức tạp.\n\n## Lỗi hay gặp\nMột đoạn len chân tường có hai tag (vật liệu + quy cách)\n\n## Cách làm đúng\nGộp thành một mã SK-xx; mô tả vật liệu, chiều cao trong bảng ghi chú\n\n## Luật trong tool QC\nCODE-05 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0032",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 108 bố trí vật dụng: tag theo 002 và PL02; bảng ghi chú 3 nhóm LF- / J- / trang trí; rèm tag ở MB cố định, AW/RUG/cây xanh ở MB rời; chia 108A, 108B…",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh",
+        "fur-roi",
+        "rem-tham"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "108"
+      ],
+      "muc": "CS",
+      "vai": "KTS",
+      "nhom": "Mã hoá",
+      "bo_nao": "luat-cung",
+      "dang_loi": "fur.phan-nhom-tag-108",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 108 (tr.8); PL01 (tr.33); PL02 (tr.67)",
+      "trich_dan": "Vật dụng rời: không liên kết, di chuyển được (LF-). Vật dụng cố định: liên kết trần – vách – sàn (J-). Trang trí: rèm (CU, BL) tag ở MB vật dụng cố định; tranh (AW), thảm (RUG), cây xanh tag ở MB vật dụng rời; đèn xem bộ MEP. Cập nhật đúng kích thước fur và vách đã triển khai chi tiết. Chia nhiều tờ thì đánh 108A, 108B, 108C. Công trình phức tạp tách MB cố định và MB rời; công trình đơn giản có thể gộp.",
+      "mo_ta_loi": "Rèm tag ở MB đồ rời, thảm tag ở MB cố định; bảng ghi chú không chia nhóm; kích thước fur trên 108 khác bản vẽ chi tiết 400/500",
+      "cach_sua": "Tách tag đúng mặt bằng; cập nhật block fur từ bản vẽ chi tiết",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 108 (tr.8); PL01 (tr.33); PL02 (tr.67)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-05",
+        "SH-16",
+        "XR-03",
+        "CODE-02"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0032-to-108-bo-tri-vat-dung-tag-theo-002-va-pl02-bang-g.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nVật dụng rời: không liên kết, di chuyển được (LF-). Vật dụng cố định: liên kết trần – vách – sàn (J-). Trang trí: rèm (CU, BL) tag ở MB vật dụng cố định; tranh (AW), thảm (RUG), cây xanh tag ở MB vật dụng rời; đèn xem bộ MEP. Cập nhật đúng kích thước fur và vách đã triển khai chi tiết. Chia nhiều tờ thì đánh 108A, 108B, 108C. Công trình phức tạp tách MB cố định và MB rời; công trình đơn giản có thể gộp.\n\n## Lỗi hay gặp\nRèm tag ở MB đồ rời, thảm tag ở MB cố định; bảng ghi chú không chia nhóm; kích thước fur trên 108 khác bản vẽ chi tiết 400/500\n\n## Cách làm đúng\nTách tag đúng mặt bằng; cập nhật block fur từ bản vẽ chi tiết\n\n## Luật trong tool QC\nSH-05, SH-16, XR-03, CODE-02 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0033",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 108: tag rõ ràng, không đè lên vật dụng khác, đặt thẳng hàng ngoài khung vật dụng; công trình đơn giản số thứ tự tăng trái → phải, trên → dưới",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh",
+        "fur-roi"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "108"
+      ],
+      "muc": "KN",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "luat-cung",
+      "dang_loi": "fur.tag-de-doc",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "PL02 MB bố trí vật dụng (tr.67)",
+      "trich_dan": "Ký hiệu mã (tag) phải rõ ràng, không chồng chéo lên vật dụng khác; tag đặt thẳng hàng, ngoài khung vật dụng, dễ đọc. Công trình đơn giản: số thứ tự tăng dần từ trái qua phải, từ trên xuống dưới.",
+      "mo_ta_loi": "Tag đè lên đồ khác, nằm trong khung vật dụng; số thứ tự nhảy lung tung",
+      "cach_sua": "Kéo tag ra ngoài, gióng hàng; đánh lại số theo trái → phải, trên → dưới",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · PL02 MB bố trí vật dụng (tr.67)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-04",
+        "SH-15"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0033-to-108-tag-ro-rang-khong-de-len-vat-dung-khac-dat.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nKý hiệu mã (tag) phải rõ ràng, không chồng chéo lên vật dụng khác; tag đặt thẳng hàng, ngoài khung vật dụng, dễ đọc. Công trình đơn giản: số thứ tự tăng dần từ trái qua phải, từ trên xuống dưới.\n\n## Lỗi hay gặp\nTag đè lên đồ khác, nằm trong khung vật dụng; số thứ tự nhảy lung tung\n\n## Cách làm đúng\nKéo tag ra ngoài, gióng hàng; đánh lại số theo trái → phải, trên → dưới\n\n## Luật trong tool QC\nSH-04, SH-15 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0034",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 109: fur cố định dim kích thước tổng và định vị từ vách gần nhất; fur rời không dim tổng, chỉ dim định vị khi liên quan đèn thả, ổ cắm sàn, trục trần, thảm",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh",
+        "fur-roi",
+        "kich-thuoc"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "109"
+      ],
+      "muc": "KN",
+      "vai": "KTV",
+      "nhom": "Kích thước",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "kichthuoc.dinh-vi-fur-109",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 109 (tr.9); PL01 (tr.34); PL02 (tr.69)",
+      "trich_dan": "Fur cố định: dim kích thước tổng thể (Dài × Rộng), định vị từ vách/tường hoàn thiện gần nhất. Fur rời: không dim kích thước tổng; chỉ dim định vị (từ vách hoàn thiện gần nhất đến tâm hoặc mép, ghi rõ trên dim) khi liên quan đèn thả, ổ cắm sàn/bàn, trục đối xứng trần, thảm định hình. Dim rõ ràng, không chồng chéo.",
+      "mo_ta_loi": "Dim kích thước tổng của từng ghế, sofa rời; fur cố định thiếu định vị",
+      "cach_sua": "Bỏ dim tổng fur rời; chỉ giữ định vị cần thiết; fur cố định đủ D × R và định vị",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 109 (tr.9); PL01 (tr.34); PL02 (tr.69)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "nguon-2-so-tay",
+        "chua-thanh-luat"
+      ],
+      "path": "knowledge/standards/STD-0034-to-109-fur-co-dinh-dim-kich-thuoc-tong-va-dinh-vi.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nFur cố định: dim kích thước tổng thể (Dài × Rộng), định vị từ vách/tường hoàn thiện gần nhất. Fur rời: không dim kích thước tổng; chỉ dim định vị (từ vách hoàn thiện gần nhất đến tâm hoặc mép, ghi rõ trên dim) khi liên quan đèn thả, ổ cắm sàn/bàn, trục đối xứng trần, thảm định hình. Dim rõ ràng, không chồng chéo.\n\n## Lỗi hay gặp\nDim kích thước tổng của từng ghế, sofa rời; fur cố định thiếu định vị\n\n## Cách làm đúng\nBỏ dim tổng fur rời; chỉ giữ định vị cần thiết; fur cố định đủ D × R và định vị\n\n## Luật trong tool QC\nChưa có luật. Ứng viên cho AI kiểm hoặc người kiểm."
+    },
+    {
+      "id": "STD-0035",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 110 trần tổng: đủ thiết bị gắn trần, cao độ và chủng loại trần, fur/TBVS/thang/rèm nét mờ màu 8; không thể hiện phễu thu, cây xanh; lỗ thăm, dạ thang, cao độ đèn treo",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "mep"
+      ],
+      "hang_muc": [
+        "tran"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "110"
+      ],
+      "muc": "CS",
+      "vai": "KTS",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "tran.dong-bo-cao-do-chi-hoc-rem",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 110 (tr.9); PL01 (tr.35–36)",
+      "trich_dan": "Thể hiện toàn bộ thiết bị gắn trên trần (kiểm công năng, thẩm mỹ); cao độ và chủng loại trần; fur, TBVS, cầu thang, rèm nét mờ (màu 8); không thể hiện phễu thu sàn, cây xanh; chú ý dạ cầu thang, lỗ thăm trần; đèn trang trí bổ sung cao độ treo/cao độ đáy đèn.",
+      "mo_ta_loi": "Trần tổng thiếu miệng gió, đầu báo, lỗ thăm; còn phễu thu sàn, cây xanh; thiếu cao độ đèn treo",
+      "cach_sua": "Bật layer theo quy định, xref MEP trần lên đủ; tắt phễu thu, cây xanh",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 110 (tr.9); PL01 (tr.35–36)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-06",
+        "CAD-03"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0035-to-110-tran-tong-du-thiet-bi-gan-tran-cao-do-va-ch.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThể hiện toàn bộ thiết bị gắn trên trần (kiểm công năng, thẩm mỹ); cao độ và chủng loại trần; fur, TBVS, cầu thang, rèm nét mờ (màu 8); không thể hiện phễu thu sàn, cây xanh; chú ý dạ cầu thang, lỗ thăm trần; đèn trang trí bổ sung cao độ treo/cao độ đáy đèn.\n\n## Lỗi hay gặp\nTrần tổng thiếu miệng gió, đầu báo, lỗ thăm; còn phễu thu sàn, cây xanh; thiếu cao độ đèn treo\n\n## Cách làm đúng\nBật layer theo quy định, xref MEP trần lên đủ; tắt phễu thu, cây xanh\n\n## Luật trong tool QC\nSH-06, CAD-03 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0036",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 112 kích thước trần: cao độ, dim hốc và chi tiết trần đặc biệt, định vị trần tròn/cong bằng tâm hoặc lưới ô vuông; gộp vào 111 thì ghi ở danh mục",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "tran",
+        "kich-thuoc"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "112"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Kích thước",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "tran.dinh-vi-tran-cong",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 112 (tr.9); PL01 (tr.39)",
+      "trich_dan": "Thể hiện cao độ trần; dim hốc trần, chi tiết trần đặc biệt, trần trang trí cần định vị; định vị trần hình tròn/đoạn cong hình học; trần cong đặc biệt định vị bằng lưới ô vuông; kích thước theo điều 09, ưu tiên chẵn khổ vật liệu. Gộp với 111 khi Chủ trì quyết định, ghi '112 gộp vào 111' ở 001.",
+      "mo_ta_loi": "Trần cong không có tâm/bán kính hoặc lưới định vị; hốc trần không dim",
+      "cach_sua": "Dim tâm, R hoặc lưới 500/1000 cho trần cong; dim hốc từ vách hoàn thiện",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 112 (tr.9); PL01 (tr.39)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SET-05",
+        "DIM-02"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0036-to-112-kich-thuoc-tran-cao-do-dim-hoc-va-chi-tiet.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThể hiện cao độ trần; dim hốc trần, chi tiết trần đặc biệt, trần trang trí cần định vị; định vị trần hình tròn/đoạn cong hình học; trần cong đặc biệt định vị bằng lưới ô vuông; kích thước theo điều 09, ưu tiên chẵn khổ vật liệu. Gộp với 111 khi Chủ trì quyết định, ghi '112 gộp vào 111' ở 001.\n\n## Lỗi hay gặp\nTrần cong không có tâm/bán kính hoặc lưới định vị; hốc trần không dim\n\n## Cách làm đúng\nDim tâm, R hoặc lưới 500/1000 cho trần cong; dim hốc từ vách hoàn thiện\n\n## Luật trong tool QC\nSET-05, DIM-02 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0037",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 113 định vị đèn: dim từ vách hoàn thiện và tim – tim giữa các đèn, bội số 50 mm; fur, TBVS nét đứt màu 8",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "mep"
+      ],
+      "hang_muc": [
+        "den-chieu-sang",
+        "kich-thuoc"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "113"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Kích thước",
+      "bo_nao": "luat-cung",
+      "dang_loi": "den.dinh-vi-boi-so-50",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 113 (tr.10); PL01 (tr.40)",
+      "trich_dan": "Dim kích thước và định vị đèn từ vách hoàn thiện và tim – tim giữa các đèn; kích thước định vị theo điều 09 (bội số 50 mm); đèn trang trí treo trần đúng kích thước trên mặt bằng; bật layer fur nét đứt nhạt; KTS kiểm công năng, thẩm mỹ, ánh sáng.",
+      "mo_ta_loi": "Định vị đèn lẻ (vd 1237); dim từ mép trần thay vì vách hoàn thiện; đèn treo vẽ sai kích thước",
+      "cach_sua": "Làm tròn định vị về bội 50 (lẻ phải EQ hoặc QLKT duyệt); dim chuỗi tim – tim",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 113 (tr.10); PL01 (tr.40)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "DIM-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0037-to-113-dinh-vi-den-dim-tu-vach-hoan-thien-va-tim-t.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nDim kích thước và định vị đèn từ vách hoàn thiện và tim – tim giữa các đèn; kích thước định vị theo điều 09 (bội số 50 mm); đèn trang trí treo trần đúng kích thước trên mặt bằng; bật layer fur nét đứt nhạt; KTS kiểm công năng, thẩm mỹ, ánh sáng.\n\n## Lỗi hay gặp\nĐịnh vị đèn lẻ (vd 1237); dim từ mép trần thay vì vách hoàn thiện; đèn treo vẽ sai kích thước\n\n## Cách làm đúng\nLàm tròn định vị về bội 50 (lẻ phải EQ hoặc QLKT duyệt); dim chuỗi tim – tim\n\n## Luật trong tool QC\nDIM-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0038",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 114 đèn & công tắc: thể hiện cao độ, loại, ký hiệu công tắc và rõ công tắc nào bật đèn nào theo ý đồ nội thất",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "mep"
+      ],
+      "hang_muc": [
+        "den-chieu-sang",
+        "dien"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "114"
+      ],
+      "muc": "CS",
+      "vai": "KTS",
+      "nhom": "Đối chiếu chéo",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "den.cong-tac-dieu-khien",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 114 (tr.10); PL01 (tr.41)",
+      "trich_dan": "Thể hiện các loại đèn trên trần; cao độ công tắc, các loại công tắc, ký hiệu công tắc; thể hiện rõ công tắc nào bật tắt đèn nào (ý đồ điều khiển đèn theo TVTK nội thất); fur, TBVS nét mờ hoặc chấm nhạt; kích thước theo điều 09.",
+      "mo_ta_loi": "Không có đường nối công tắc – nhóm đèn, thiếu cao độ công tắc",
+      "cach_sua": "Nối nhóm đèn với công tắc/thiết bị điều khiển; ghi cao độ đến đáy công tắc",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 114 (tr.10); PL01 (tr.41)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "XR-07"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0038-to-114-den-cong-tac-the-hien-cao-do-loai-ky-hieu-c.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThể hiện các loại đèn trên trần; cao độ công tắc, các loại công tắc, ký hiệu công tắc; thể hiện rõ công tắc nào bật tắt đèn nào (ý đồ điều khiển đèn theo TVTK nội thất); fur, TBVS nét mờ hoặc chấm nhạt; kích thước theo điều 09.\n\n## Lỗi hay gặp\nKhông có đường nối công tắc – nhóm đèn, thiếu cao độ công tắc\n\n## Cách làm đúng\nNối nhóm đèn với công tắc/thiết bị điều khiển; ghi cao độ đến đáy công tắc\n\n## Luật trong tool QC\nXR-07 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0039",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 115 đèn sàn, vách, đồ nội thất: cao độ đèn tường, ghi chú 'vị trí – kích thước chính xác xem mặt đứng', công tắc đèn vách",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "mep"
+      ],
+      "hang_muc": [
+        "den-chieu-sang"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "115"
+      ],
+      "muc": "KN",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "luat-cung",
+      "dang_loi": "den.ghi-chu-xem-mat-dung",
+      "kiem_tu_dong": "co-the",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 115 (tr.10); PL01 (tr.42)",
+      "trich_dan": "Thể hiện đèn gắn sàn, vách, đồ nội thất (fur nét nhạt); cao độ đèn tường; ghi chú 'Vị trí – kích thước đèn chính xác xem bản vẽ mặt đứng'; thể hiện công tắc đèn vách; KTS kiểm công năng, thẩm mỹ, ánh sáng.",
+      "mo_ta_loi": "Tờ 115 thiếu ghi chú dẫn sang mặt đứng; đèn tường không có cao độ",
+      "cach_sua": "Thêm ghi chú chuẩn; ghi cao độ đèn tường và công tắc điều khiển",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 115 (tr.10); PL01 (tr.42)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "nguon-2-so-tay",
+        "chua-thanh-luat"
+      ],
+      "path": "knowledge/standards/STD-0039-to-115-den-san-vach-do-noi-that-cao-do-den-tuong-g.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThể hiện đèn gắn sàn, vách, đồ nội thất (fur nét nhạt); cao độ đèn tường; ghi chú 'Vị trí – kích thước đèn chính xác xem bản vẽ mặt đứng'; thể hiện công tắc đèn vách; KTS kiểm công năng, thẩm mỹ, ánh sáng.\n\n## Lỗi hay gặp\nTờ 115 thiếu ghi chú dẫn sang mặt đứng; đèn tường không có cao độ\n\n## Cách làm đúng\nThêm ghi chú chuẩn; ghi cao độ đèn tường và công tắc điều khiển\n\n## Luật trong tool QC\nChưa có luật. Ứng viên cho AI kiểm hoặc người kiểm."
+    },
+    {
+      "id": "STD-0040",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 116 đèn sự cố: đèn chiếu sáng sự cố, EXIT, chỉ hướng; bật fur màu 8 thấy lối thoát; dim khớp định vị đèn chiếu sáng",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "pccc"
+      ],
+      "hang_muc": [
+        "pccc",
+        "den-chieu-sang"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "116"
+      ],
+      "muc": "NT",
+      "vai": "KTS",
+      "nhom": "Cửa · PCCC",
+      "bo_nao": "ai-pccc",
+      "dang_loi": "pccc.den-su-co-exit",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 116 (tr.10); PL01 (tr.43)",
+      "trich_dan": "Thể hiện đèn chiếu sáng sự cố âm trần, đèn EXIT thoát hiểm gắn tường, EXIT chỉ hướng; dim kích thước (bội số 50 mm); bật layer fur nét mờ (màu 8) để thấy lối thoát hiểm, tắt TBVS; dim khớp với định vị đèn chiếu sáng 113.",
+      "mo_ta_loi": "Thiếu đèn EXIT tại cửa thoát, đèn chỉ hướng tại chỗ rẽ; định vị đèn sự cố lệch 113",
+      "cach_sua": "Rà lối thoát nạn trên nền fur, đặt EXIT/chỉ hướng theo QCVN 06; dim theo lưới đèn 113",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 116 (tr.10); PL01 (tr.43)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "XR-05",
+        "SH-14"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0040-to-116-den-su-co-den-chieu-sang-su-co-exit-chi-huo.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThể hiện đèn chiếu sáng sự cố âm trần, đèn EXIT thoát hiểm gắn tường, EXIT chỉ hướng; dim kích thước (bội số 50 mm); bật layer fur nét mờ (màu 8) để thấy lối thoát hiểm, tắt TBVS; dim khớp với định vị đèn chiếu sáng 113.\n\n## Lỗi hay gặp\nThiếu đèn EXIT tại cửa thoát, đèn chỉ hướng tại chỗ rẽ; định vị đèn sự cố lệch 113\n\n## Cách làm đúng\nRà lối thoát nạn trên nền fur, đặt EXIT/chỉ hướng theo QCVN 06; dim theo lưới đèn 113\n\n## Luật trong tool QC\nXR-05, SH-14 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0041",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 117, 118: đủ đầu báo khói/nhiệt, loa thông báo, đầu chữa cháy; dim định vị bội số 50 mm; tắt layer fur, TBVS",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "mep",
+        "pccc"
+      ],
+      "hang_muc": [
+        "pccc"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "117",
+        "118"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Cửa · PCCC",
+      "bo_nao": "ai-pccc",
+      "dang_loi": "pccc.dau-bao-chua-chay",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 117–118 (tr.11); PL01 (tr.44–45)",
+      "trich_dan": "117: đầu báo khói, đầu báo nhiệt (nếu có), loa thông báo. 118: đầy đủ đầu chữa cháy. Dim kích thước định vị theo điều 09 (bội số 50 mm); tắt layer fur, TBVS.",
+      "mo_ta_loi": "Đầu báo/đầu phun không dim; trùng vị trí đèn hoặc miệng gió trên trần tổng",
+      "cach_sua": "Dim định vị; phối hợp với 110 tránh va chạm đèn, miệng gió",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 117–118 (tr.11); PL01 (tr.44–45)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-14",
+        "DIM-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0041-to-117-118-du-dau-bao-khoi-nhiet-loa-thong-bao-dau.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\n117: đầu báo khói, đầu báo nhiệt (nếu có), loa thông báo. 118: đầy đủ đầu chữa cháy. Dim kích thước định vị theo điều 09 (bội số 50 mm); tắt layer fur, TBVS.\n\n## Lỗi hay gặp\nĐầu báo/đầu phun không dim; trùng vị trí đèn hoặc miệng gió trên trần tổng\n\n## Cách làm đúng\nDim định vị; phối hợp với 110 tránh va chạm đèn, miệng gió\n\n## Luật trong tool QC\nSH-14, DIM-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0042",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 119 điều hoà: đủ miệng gió SA, RA, SEAG, FA, EA và thiết bị HVAC trên trần hoàn thiện; dim định vị; tắt fur, TBVS",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "mep"
+      ],
+      "hang_muc": [
+        "dieu-hoa"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "119"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "tran.phoi-hop-den-mep",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 119 (tr.11); PL01 (tr.46)",
+      "trich_dan": "Thể hiện đầy đủ miệng gió cấp SA, hồi RA, hút khói SEAG, gió tươi FA, thải EA và thiết bị HVAC lắp trên trần hoàn thiện; dim kích thước định vị (bội số 50 mm); tắt layer fur, TBVS.",
+      "mo_ta_loi": "Thiếu miệng gió hồi, hút khói; miệng gió không dim hoặc va đèn, khe trần",
+      "cach_sua": "Đối chiếu bản HVAC, đưa đủ miệng gió lên trần; dim theo module trần",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 119 (tr.11); PL01 (tr.46)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "DIM-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0042-to-119-dieu-hoa-du-mieng-gio-sa-ra-seag-fa-ea-va-t.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThể hiện đầy đủ miệng gió cấp SA, hồi RA, hút khói SEAG, gió tươi FA, thải EA và thiết bị HVAC lắp trên trần hoàn thiện; dim kích thước định vị (bội số 50 mm); tắt layer fur, TBVS.\n\n## Lỗi hay gặp\nThiếu miệng gió hồi, hút khói; miệng gió không dim hoặc va đèn, khe trần\n\n## Cách làm đúng\nĐối chiếu bản HVAC, đưa đủ miệng gió lên trần; dim theo module trần\n\n## Luật trong tool QC\nDIM-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0043",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 120–122 điện: đủ ổ cắm điện, dữ liệu, wifi, camera; cao độ mặt bằng khớp mặt đứng; fur, TBVS nét mờ",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "mep"
+      ],
+      "hang_muc": [
+        "dien"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "120",
+        "121",
+        "122"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Đối chiếu chéo",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "phoihop.o-cam-cong-tac-thiet-bi",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 120–122 (tr.12); PL01 (tr.47–49)",
+      "trich_dan": "Thể hiện đầy đủ ổ cắm điện, ổ cắm dữ liệu, wifi, camera; cao độ mặt bằng khớp với mặt đứng; tắt layer không cần thiết, bật fur + TBVS nét mờ hoặc chấm nhạt; cao độ đo từ sàn hoàn thiện đến đáy thiết bị.",
+      "mo_ta_loi": "Ổ cắm trên mặt bằng không có trên mặt đứng hoặc khác cao độ; thiếu ổ cho thiết bị (TV, máy in)",
+      "cach_sua": "Đối chiếu từng ổ cắm với mặt đứng 201/306.7/400; bổ sung ổ cho thiết bị theo bố trí fur",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 120–122 (tr.12); PL01 (tr.47–49)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "XR-07",
+        "LEG-03"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0043-to-120-122-dien-du-o-cam-dien-du-lieu-wifi-camera.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThể hiện đầy đủ ổ cắm điện, ổ cắm dữ liệu, wifi, camera; cao độ mặt bằng khớp với mặt đứng; tắt layer không cần thiết, bật fur + TBVS nét mờ hoặc chấm nhạt; cao độ đo từ sàn hoàn thiện đến đáy thiết bị.\n\n## Lỗi hay gặp\nỔ cắm trên mặt bằng không có trên mặt đứng hoặc khác cao độ; thiếu ổ cho thiết bị (TV, máy in)\n\n## Cách làm đúng\nĐối chiếu từng ổ cắm với mặt đứng 201/306.7/400; bổ sung ổ cho thiết bị theo bố trí fur\n\n## Luật trong tool QC\nXR-07, LEG-03 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0044",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 201: chỉ triển khai mặt đứng có trang trí hoặc ≥ 2 vật liệu; ký hiệu view đúng vị trí, hướng; cắt qua trần/sàn; mặt đứng duỗi cho vách giao khác 90°",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "vach"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "201"
+      ],
+      "muc": "CS",
+      "vai": "KTS",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "matdung.pham-vi-trien-khai",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 201 (tr.13); PL01 (tr.50)",
+      "trich_dan": "Chỉ triển khai mặt đứng có yếu tố trang trí (chỉ, phào, rãnh, ốp panel, đèn hắt, lệch mặt phẳng ≥ 10 mm) hoặc từ hai vật liệu trở lên. Ký hiệu thể hiện đúng vị trí, hướng nhìn. Mặt đứng cắt qua trần/sàn tại vị trí view. Vách giao nhau khác 90° thể hiện mặt đứng duỗi, dim kích thước thật, ký hiệu không đồng phẳng tại điểm dóng. Liên quan trần bê tông hoặc dầm thấp ảnh hưởng cao độ trần thì thể hiện cả trần bê tông. Dấu cắt chi tiết thể hiện trực tiếp trên mặt đứng.",
+      "mo_ta_loi": "Vẽ mặt đứng cho vách sơn trơn; ký hiệu mặt đứng sai hướng; vách xiên không duỗi; thiếu dầm thấp",
+      "cach_sua": "Lọc vách cần mặt đứng theo tiêu chí; kiểm ký hiệu view; thêm trần BT, dầm khi ảnh hưởng cao độ",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 201 (tr.13); PL01 (tr.50)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "XR-02"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0044-to-201-chi-trien-khai-mat-dung-co-trang-tri-hoac-2.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nChỉ triển khai mặt đứng có yếu tố trang trí (chỉ, phào, rãnh, ốp panel, đèn hắt, lệch mặt phẳng ≥ 10 mm) hoặc từ hai vật liệu trở lên. Ký hiệu thể hiện đúng vị trí, hướng nhìn. Mặt đứng cắt qua trần/sàn tại vị trí view. Vách giao nhau khác 90° thể hiện mặt đứng duỗi, dim kích thước thật, ký hiệu không đồng phẳng tại điểm dóng. Liên quan trần bê tông hoặc dầm thấp ảnh hưởng cao độ trần thì thể hiện cả trần bê tông. Dấu cắt chi tiết thể hiện trực tiếp trên mặt đứng.\n\n## Lỗi hay gặp\nVẽ mặt đứng cho vách sơn trơn; ký hiệu mặt đứng sai hướng; vách xiên không duỗi; thiếu dầm thấp\n\n## Cách làm đúng\nLọc vách cần mặt đứng theo tiêu chí; kiểm ký hiệu view; thêm trần BT, dầm khi ảnh hưởng cao độ\n\n## Luật trong tool QC\nXR-02 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0045",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 201: fur cố định nét đứt outline màu 8, không thể hiện fur rời; đèn, tranh nét đứt kèm mã và cao độ; mặt nạ ổ cắm, thiết bị MEP có dim (trừ SD)",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "mep"
+      ],
+      "hang_muc": [
+        "vach",
+        "dien"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "201"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "thehien.tat-fur-rem-tren-mb",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 201 (tr.13); PL01 (tr.50)",
+      "trich_dan": "Mặt đứng chỉ thể hiện fur liền tường bằng nét đứt (hidden), đơn giản, chỉ outline, màu số 8; không thể hiện fur rời. Đèn trần trang trí, đèn sàn, tranh thể hiện nét đứt, kèm mã đèn và dim cao độ lắp đặt. Thể hiện mặt nạ ổ cắm, thiết bị gắn tường liên quan MEP, có kích thước từ thiết bị đến sàn và đến vách (trừ SD).",
+      "mo_ta_loi": "Mặt đứng vẽ cả ghế, sofa rời; tủ vẽ chi tiết che vách; ổ cắm không dim",
+      "cach_sua": "Đổi fur cố định sang nét đứt màu 8, xoá fur rời; dim ổ cắm đến đáy và đến vách",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 201 (tr.13); PL01 (tr.50)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "CAD-03",
+        "XR-07"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0045-to-201-fur-co-dinh-net-dut-outline-mau-8-khong-the.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nMặt đứng chỉ thể hiện fur liền tường bằng nét đứt (hidden), đơn giản, chỉ outline, màu số 8; không thể hiện fur rời. Đèn trần trang trí, đèn sàn, tranh thể hiện nét đứt, kèm mã đèn và dim cao độ lắp đặt. Thể hiện mặt nạ ổ cắm, thiết bị gắn tường liên quan MEP, có kích thước từ thiết bị đến sàn và đến vách (trừ SD).\n\n## Lỗi hay gặp\nMặt đứng vẽ cả ghế, sofa rời; tủ vẽ chi tiết che vách; ổ cắm không dim\n\n## Cách làm đúng\nĐổi fur cố định sang nét đứt màu 8, xoá fur rời; dim ổ cắm đến đáy và đến vách\n\n## Luật trong tool QC\nCAD-03, XR-07 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0046",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 201: không tag chỉ trần và vật liệu hoàn thiện trần/sàn trên mặt đứng; thể hiện chia tấm, dim module và bề rộng ron",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "vach",
+        "vat-lieu"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "201"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "luat-cung",
+      "dang_loi": "matdung.khong-tag-tran-san",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "PL01 tờ 201 (tr.50–51)",
+      "trich_dan": "Không tag chỉ trần và vật liệu hoàn thiện trần/sàn trên mặt đứng (ví dụ sai: tag EP-02 là vật liệu trần). Thể hiện đường chia tấm theo khổ vật liệu, dim module tấm và ghi bề rộng ron – mối nối.",
+      "mo_ta_loi": "Mặt đứng có tag vật liệu trần (EP-, CL-) hoặc sàn; ốp vách không chia tấm",
+      "cach_sua": "Xoá tag trần/sàn; chia tấm theo khổ, dim module và ron",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · PL01 tờ 201 (tr.50–51)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-08"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0046-to-201-khong-tag-chi-tran-va-vat-lieu-hoan-thien-t.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nKhông tag chỉ trần và vật liệu hoàn thiện trần/sàn trên mặt đứng (ví dụ sai: tag EP-02 là vật liệu trần). Thể hiện đường chia tấm theo khổ vật liệu, dim module tấm và ghi bề rộng ron – mối nối.\n\n## Lỗi hay gặp\nMặt đứng có tag vật liệu trần (EP-, CL-) hoặc sàn; ốp vách không chia tấm\n\n## Cách làm đúng\nXoá tag trần/sàn; chia tấm theo khổ, dim module và ron\n\n## Luật trong tool QC\nSH-08 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0047",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 301 cấu tạo vách: theo ký hiệu tham chiếu từ 104; khớp cao độ trần đã triển khai; vẽ giao vách với trần, sàn hoàn thiện; ưu tiên chi tiết thư viện",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "vach"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "301",
+        "104"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Định vị · tham chiếu",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "chitiet.giao-tran-san",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 301 (tr.14)",
+      "trich_dan": "Chi tiết vách theo ký hiệu tham chiếu từ MB cấu tạo vách & cửa; chi tiết khớp nội dung đã triển khai (cao độ trần, vách); phải vẽ giao vách với trần, sàn hoàn thiện; ưu tiên chi tiết vách điển hình lấy từ thư viện, chỉnh cho phù hợp.",
+      "mo_ta_loi": "Chi tiết vách dừng ở cao độ trần cũ; không thể hiện chân vách, đỉnh vách",
+      "cach_sua": "Vẽ đủ từ sàn hoàn thiện đến trần/sàn trên; đối chiếu cao độ 111",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 301 (tr.14)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "XR-01",
+        "XR-06"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0047-to-301-cau-tao-vach-theo-ky-hieu-tham-chieu-tu-104.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nChi tiết vách theo ký hiệu tham chiếu từ MB cấu tạo vách & cửa; chi tiết khớp nội dung đã triển khai (cao độ trần, vách); phải vẽ giao vách với trần, sàn hoàn thiện; ưu tiên chi tiết vách điển hình lấy từ thư viện, chỉnh cho phù hợp.\n\n## Lỗi hay gặp\nChi tiết vách dừng ở cao độ trần cũ; không thể hiện chân vách, đỉnh vách\n\n## Cách làm đúng\nVẽ đủ từ sàn hoàn thiện đến trần/sàn trên; đối chiếu cao độ 111\n\n## Luật trong tool QC\nXR-01, XR-06 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0048",
+      "loai": "tieu-chuan",
+      "tieu_de": "Tờ 302–304 chi tiết vách trang trí, sàn, trần: ký hiệu chi tiết khớp mã tờ tương ứng; chỉ triển khai cấu tạo điển hình; các chi tiết liên quan đặt cạnh nhau",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "vach",
+        "san",
+        "tran"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "302",
+        "303",
+        "304"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Định vị · tham chiếu",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "thamchieu.ky-hieu-chi-tiet",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 302–304 (tr.14); PL01 (tr.52–54)",
+      "trich_dan": "302: theo ký hiệu tham chiếu ở mặt đứng; vẽ giao vách với trần, sàn hoàn thiện. 303: khu vực, cao độ sàn; nẹp giao hai vật liệu; ngạch cửa; len chân tường thể hiện cả tường và sàn hoàn thiện. 304: giao trần khác vật liệu/cao độ; hốc màn, hốc đèn; cắt các chi tiết gần nhau để thấy tương quan. Ký hiệu chi tiết phải khớp mã bản vẽ tương ứng; chỉ triển khai chi tiết cấu tạo điển hình; bố cục chi tiết liên quan đặt cạnh nhau.",
+      "mo_ta_loi": "Ký hiệu chi tiết trỏ sai tờ; chi tiết rời rạc nhiều tờ; thiếu nẹp giao vật liệu, hốc rèm",
+      "cach_sua": "Rà ký hiệu hai chiều; nhóm chi tiết cùng vị trí trên một tờ",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 302–304 (tr.14); PL01 (tr.52–54)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "XR-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0048-to-302-304-chi-tiet-vach-trang-tri-san-tran-ky-hie.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\n302: theo ký hiệu tham chiếu ở mặt đứng; vẽ giao vách với trần, sàn hoàn thiện. 303: khu vực, cao độ sàn; nẹp giao hai vật liệu; ngạch cửa; len chân tường thể hiện cả tường và sàn hoàn thiện. 304: giao trần khác vật liệu/cao độ; hốc màn, hốc đèn; cắt các chi tiết gần nhau để thấy tương quan. Ký hiệu chi tiết phải khớp mã bản vẽ tương ứng; chỉ triển khai chi tiết cấu tạo điển hình; bố cục chi tiết liên quan đặt cạnh nhau.\n\n## Lỗi hay gặp\nKý hiệu chi tiết trỏ sai tờ; chi tiết rời rạc nhiều tờ; thiếu nẹp giao vật liệu, hốc rèm\n\n## Cách làm đúng\nRà ký hiệu hai chiều; nhóm chi tiết cùng vị trí trên một tờ\n\n## Luật trong tool QC\nXR-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0049",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bảng thống kê cửa 305.1 (từ DD): ký hiệu khớp 104; lỗ tường R × C; loại cửa, vật liệu cánh; chống cháy/cách âm theo hồ sơ PCCC/spec; phụ kiện HW-xx; vị trí",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "pccc"
+      ],
+      "hang_muc": [
+        "cua"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "305.1",
+        "104"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Cửa · PCCC",
+      "bo_nao": "luat-cung",
+      "dang_loi": "cua.bang-thong-ke-du-cot",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 305 (tr.14); PL01 (tr.55)",
+      "trich_dan": "305.1 bảng thống kê cửa: ký hiệu cửa khớp 104; kích thước lỗ tường Rộng × Cao (mm); loại cửa, vật liệu cánh (gỗ, kính, kim loại…); yêu cầu chống cháy/cách âm ghi theo hồ sơ thiết kế PCCC/spec; phụ kiện theo mã HW-xx (theo spec); vị trí lắp đặt; dim cao độ tay nắm, kích thước tấm panel trang trí (nếu có).",
+      "mo_ta_loi": "Bảng thống kê thiếu cột chống cháy, phụ kiện; mã cửa trong bảng khác mặt bằng 104",
+      "cach_sua": "Dùng mẫu bảng đủ cột; xuất từ block thuộc tính để khớp 104",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 305 (tr.14); PL01 (tr.55)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-09",
+        "XR-04",
+        "DOOR-02"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0049-bang-thong-ke-cua-305-1-tu-dd-ky-hieu-khop-104-lo.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\n305.1 bảng thống kê cửa: ký hiệu cửa khớp 104; kích thước lỗ tường Rộng × Cao (mm); loại cửa, vật liệu cánh (gỗ, kính, kim loại…); yêu cầu chống cháy/cách âm ghi theo hồ sơ thiết kế PCCC/spec; phụ kiện theo mã HW-xx (theo spec); vị trí lắp đặt; dim cao độ tay nắm, kích thước tấm panel trang trí (nếu có).\n\n## Lỗi hay gặp\nBảng thống kê thiếu cột chống cháy, phụ kiện; mã cửa trong bảng khác mặt bằng 104\n\n## Cách làm đúng\nDùng mẫu bảng đủ cột; xuất từ block thuộc tính để khớp 104\n\n## Luật trong tool QC\nSH-09, XR-04, DOOR-02 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0050",
+      "loai": "tieu-chuan",
+      "tieu_de": "Chi tiết cửa 305.2 (CD): 2 mặt đứng nếu hai mặt khác nhau; dim khung bao, độ dày tường dạng danh định ± dung sai; cao độ tay nắm, mắt thần; cánh dày 40/46 mm; không dim bản lề",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "cua"
+      ],
+      "giai_doan": [
+        "CD"
+      ],
+      "ma_to": [
+        "305.2"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Cửa · PCCC",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "cua.nguong-ban-le-chieu-mo",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 305 (tr.14); PL01 (tr.56–57)",
+      "trich_dan": "Thể hiện 2 mặt đứng nếu cửa có 2 mặt khác nhau; mặt cắt đứng, cắt bằng. Dim khung bao và độ dày tường dạng giá trị danh định ± dung sai (vd 120 ±10, đo thực tế). Dim cao độ tay nắm, mắt thần, chốt an toàn; kích thước lỗ tường khớp bảng thống kê. Độ dày cánh 40 mm (cùi chỏ nổi), 46 mm (cùi chỏ âm). Không vẽ riêng chỉ, khung bao trừ khi có yêu cầu; không dim vị trí bản lề. Chặn cửa mặc định gắn sàn; gắn tường khi sàn chống thấm, sưởi sàn hoặc theo thương hiệu.",
+      "mo_ta_loi": "Độ dày tường ghi cứng không dung sai; thiếu cao độ tay nắm; dim vị trí bản lề; cánh sai độ dày",
+      "cach_sua": "Ghi giá trị ± dung sai; dim phụ kiện ảnh hưởng thẩm mỹ; bỏ dim bản lề",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 305 (tr.14); PL01 (tr.56–57)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "DOOR-03",
+        "XR-04"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0050-chi-tiet-cua-305-2-cd-2-mat-dung-neu-hai-mat-khac.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThể hiện 2 mặt đứng nếu cửa có 2 mặt khác nhau; mặt cắt đứng, cắt bằng. Dim khung bao và độ dày tường dạng giá trị danh định ± dung sai (vd 120 ±10, đo thực tế). Dim cao độ tay nắm, mắt thần, chốt an toàn; kích thước lỗ tường khớp bảng thống kê. Độ dày cánh 40 mm (cùi chỏ nổi), 46 mm (cùi chỏ âm). Không vẽ riêng chỉ, khung bao trừ khi có yêu cầu; không dim vị trí bản lề. Chặn cửa mặc định gắn sàn; gắn tường khi sàn chống thấm, sưởi sàn hoặc theo thương hiệu.\n\n## Lỗi hay gặp\nĐộ dày tường ghi cứng không dung sai; thiếu cao độ tay nắm; dim vị trí bản lề; cánh sai độ dày\n\n## Cách làm đúng\nGhi giá trị ± dung sai; dim phụ kiện ảnh hưởng thẩm mỹ; bỏ dim bản lề\n\n## Luật trong tool QC\nDOOR-03, XR-04 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0051",
+      "loai": "tieu-chuan",
+      "tieu_de": "Cửa chống cháy, cách âm: theo thông số bộ cửa đã kiểm định (không áp dụng 40/46 mm), kích thước xác nhận với nhà cung cấp trước khi phát hành CD",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "pccc"
+      ],
+      "hang_muc": [
+        "cua",
+        "pccc"
+      ],
+      "giai_doan": [
+        "CD"
+      ],
+      "ma_to": [
+        "305.1",
+        "305.2"
+      ],
+      "muc": "NT",
+      "vai": "Chủ trì",
+      "nhom": "Cửa · PCCC",
+      "bo_nao": "ai-pccc",
+      "dang_loi": "pccc.cua-chong-chay-kiem-dinh",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "PL01 tờ 305.2 (tr.57)",
+      "trich_dan": "Cửa chống cháy, cửa cách âm: lấy theo thông số của bộ cửa đã được kiểm định; không áp dụng độ dày 40/46 mm. Kích thước phải được xác nhận với nhà cung cấp trước khi phát hành CD.",
+      "mo_ta_loi": "Cửa chống cháy vẽ theo cửa gỗ thường; không có xác nhận nhà cung cấp",
+      "cach_sua": "Lấy shop drawing/chứng nhận kiểm định của NCC; ghi chú xác nhận trong bảng 305.1",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · PL01 tờ 305.2 (tr.57)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-10"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0051-cua-chong-chay-cach-am-theo-thong-so-bo-cua-da-kie.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nCửa chống cháy, cửa cách âm: lấy theo thông số của bộ cửa đã được kiểm định; không áp dụng độ dày 40/46 mm. Kích thước phải được xác nhận với nhà cung cấp trước khi phát hành CD.\n\n## Lỗi hay gặp\nCửa chống cháy vẽ theo cửa gỗ thường; không có xác nhận nhà cung cấp\n\n## Cách làm đúng\nLấy shop drawing/chứng nhận kiểm định của NCC; ghi chú xác nhận trong bảng 305.1\n\n## Luật trong tool QC\nSH-10 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0052",
+      "loai": "tieu-chuan",
+      "tieu_de": "Chi tiết WC 306.1–306.2: ký hiệu TBVS khớp bảng thống kê/spec, vẽ đúng thiết bị đã chọn; dim lắp đặt; vách WC dim theo tim và từ mép hoàn thiện tường",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "wc"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "306.1",
+        "306.2"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "luat-cung",
+      "dang_loi": "wc.tbvs-khop-spec",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 306 (tr.15); PL01 (tr.58–59)",
+      "trich_dan": "306.1: thể hiện ký hiệu thiết bị; mã TBVS khớp bảng thống kê TBVS (theo spec); vẽ thiết bị khớp thiết bị chọn theo spec. 306.2: kích thước lắp đặt thiết bị, tường, phòng tắm đứng, bồn tắm; vách WC (kính, compact…) dim theo tim và từ mép hoàn thiện tường; vị trí định vị theo spec nhà sản xuất và tiêu chuẩn thương hiệu (dự án khách sạn).",
+      "mo_ta_loi": "Block bồn cầu, lavabo khác model spec; mã TBVS không có trong bảng; vách WC dim từ mép thô",
+      "cach_sua": "Dùng block theo model spec; dim từ mép hoàn thiện; đối chiếu tiêu chuẩn thương hiệu",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 306 (tr.15); PL01 (tr.58–59)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-18"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0052-chi-tiet-wc-306-1-306-2-ky-hieu-tbvs-khop-bang-tho.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\n306.1: thể hiện ký hiệu thiết bị; mã TBVS khớp bảng thống kê TBVS (theo spec); vẽ thiết bị khớp thiết bị chọn theo spec. 306.2: kích thước lắp đặt thiết bị, tường, phòng tắm đứng, bồn tắm; vách WC (kính, compact…) dim theo tim và từ mép hoàn thiện tường; vị trí định vị theo spec nhà sản xuất và tiêu chuẩn thương hiệu (dự án khách sạn).\n\n## Lỗi hay gặp\nBlock bồn cầu, lavabo khác model spec; mã TBVS không có trong bảng; vách WC dim từ mép thô\n\n## Cách làm đúng\nDùng block theo model spec; dim từ mép hoàn thiện; đối chiếu tiêu chuẩn thương hiệu\n\n## Luật trong tool QC\nSH-18 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0053",
+      "loai": "tieu-chuan",
+      "tieu_de": "Chi tiết WC 306.3–306.5: vách cemboard ghi vị trí ốp lát thêm; sàn WC ghi hoàn thiện, cao độ, độ dốc, điểm đuổi gạch, phễu thu, ranh giới khô – ướt",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "wc",
+        "san"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "306.3",
+        "306.4",
+        "306.5"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "wc.phieu-thu-do-doc",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 306 (tr.15)",
+      "trich_dan": "306.3: vách vệ sinh bằng cement board thì ghi các vị trí ốp lát thêm. 306.4: ký hiệu hoàn thiện vách. 306.5: ký hiệu hoàn thiện, cao độ sàn, độ dốc sàn, điểm đuổi gạch, phễu thu sàn, cắt các vị trí khô – ướt.",
+      "mo_ta_loi": "Sàn WC không có độ dốc về phễu, không tách khô – ướt; thiếu điểm đuổi gạch",
+      "cach_sua": "Ghi cao độ, mũi tên dốc về phễu; ranh giới khô – ướt; điểm đuổi theo phễu",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 306 (tr.15)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "nguon-2-so-tay",
+        "chua-thanh-luat"
+      ],
+      "path": "knowledge/standards/STD-0053-chi-tiet-wc-306-3-306-5-vach-cemboard-ghi-vi-tri-o.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\n306.3: vách vệ sinh bằng cement board thì ghi các vị trí ốp lát thêm. 306.4: ký hiệu hoàn thiện vách. 306.5: ký hiệu hoàn thiện, cao độ sàn, độ dốc sàn, điểm đuổi gạch, phễu thu sàn, cắt các vị trí khô – ướt.\n\n## Lỗi hay gặp\nSàn WC không có độ dốc về phễu, không tách khô – ướt; thiếu điểm đuổi gạch\n\n## Cách làm đúng\nGhi cao độ, mũi tên dốc về phễu; ranh giới khô – ướt; điểm đuổi theo phễu\n\n## Luật trong tool QC\nChưa có luật. Ứng viên cho AI kiểm hoặc người kiểm."
+    },
+    {
+      "id": "STD-0054",
+      "loai": "tieu-chuan",
+      "tieu_de": "Mặt đứng WC 306.7: không ghi mã TBVS; TBVS và fur cố định nét đứt trong suốt; thể hiện công tắc, ổ cạo râu, LED; vật liệu khớp MB hoàn thiện vách",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "wc"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "306.7"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "luat-cung",
+      "dang_loi": "wc.mat-dung-khong-ma-tbvs",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 306.7 (tr.15); PL01 (tr.60–61)",
+      "trich_dan": "Thể hiện TBVS khớp spec (không ghi mã TBVS trên mặt đứng); toàn bộ TBVS – fur cố định vẽ nét đứt, trong suốt (không che vách ốp); thể hiện mặt nạ công tắc, ổ cắm cạo râu, nét đèn LED, đèn trang trí; vật liệu hoàn thiện khớp MB hoàn thiện vách; cao độ, vị trí thiết bị theo spec nhà sản xuất và tiêu chuẩn thương hiệu.",
+      "mo_ta_loi": "Mặt đứng WC có tag mã bồn cầu/lavabo; tủ vanity vẽ đặc che gạch ốp; thiếu ổ cạo râu",
+      "cach_sua": "Xoá mã TBVS; đổi sang nét đứt; bổ sung thiết bị điện theo 120",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 306.7 (tr.15); PL01 (tr.60–61)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-11",
+        "XR-07"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0054-mat-dung-wc-306-7-khong-ghi-ma-tbvs-tbvs-va-fur-co.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThể hiện TBVS khớp spec (không ghi mã TBVS trên mặt đứng); toàn bộ TBVS – fur cố định vẽ nét đứt, trong suốt (không che vách ốp); thể hiện mặt nạ công tắc, ổ cắm cạo râu, nét đèn LED, đèn trang trí; vật liệu hoàn thiện khớp MB hoàn thiện vách; cao độ, vị trí thiết bị theo spec nhà sản xuất và tiêu chuẩn thương hiệu.\n\n## Lỗi hay gặp\nMặt đứng WC có tag mã bồn cầu/lavabo; tủ vanity vẽ đặc che gạch ốp; thiếu ổ cạo râu\n\n## Cách làm đúng\nXoá mã TBVS; đổi sang nét đứt; bổ sung thiết bị điện theo 120\n\n## Luật trong tool QC\nSH-11, XR-07 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0055",
+      "loai": "tieu-chuan",
+      "tieu_de": "Chi tiết WC 306.8: bồn tắm nằm có cửa thăm; vách kính + cửa kính WC; két nước âm có khung đỡ và hoàn thiện; vách ngăn bồn tiểu nam ghi vật liệu",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout"
+      ],
+      "hang_muc": [
+        "wc"
+      ],
+      "giai_doan": [
+        "CD"
+      ],
+      "ma_to": [
+        "306.8"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "wc.chi-tiet-306-8",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 306.8 (tr.15)",
+      "trich_dan": "Chi tiết hốc tường trang trí, két nước âm, bục trang trí, vách ngăn bồn tiểu nam, bồn tắm, vách kính vệ sinh: bồn tắm nằm có cửa thăm; vách kính + cửa kính vệ sinh; két nước âm có khung đỡ + hoàn thiện; vách ngăn bồn tiểu nam ghi vật liệu hoàn thiện.",
+      "mo_ta_loi": "Bồn tắm xây kín không có cửa thăm; két âm không có khung đỡ",
+      "cach_sua": "Bổ sung cửa thăm, khung đỡ két, chi tiết bản lề/ron vách kính",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 306.8 (tr.15)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "nguon-2-so-tay",
+        "chua-thanh-luat"
+      ],
+      "path": "knowledge/standards/STD-0055-chi-tiet-wc-306-8-bon-tam-nam-co-cua-tham-vach-kin.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nChi tiết hốc tường trang trí, két nước âm, bục trang trí, vách ngăn bồn tiểu nam, bồn tắm, vách kính vệ sinh: bồn tắm nằm có cửa thăm; vách kính + cửa kính vệ sinh; két nước âm có khung đỡ + hoàn thiện; vách ngăn bồn tiểu nam ghi vật liệu hoàn thiện.\n\n## Lỗi hay gặp\nBồn tắm xây kín không có cửa thăm; két âm không có khung đỡ\n\n## Cách làm đúng\nBổ sung cửa thăm, khung đỡ két, chi tiết bản lề/ron vách kính\n\n## Luật trong tool QC\nChưa có luật. Ứng viên cho AI kiểm hoặc người kiểm."
+    },
+    {
+      "id": "STD-0056",
+      "loai": "tieu-chuan",
+      "tieu_de": "Chi tiết cầu thang 307: khớp kiến trúc; cao độ tay vịn dim từ điểm giữa bậc; cắt qua 3 bậc đầu và tay vịn; lan can hoa văn phức tạp có lưới caro",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "fitout",
+        "kien-truc"
+      ],
+      "hang_muc": [
+        "cau-thang"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "307.1",
+        "307.2",
+        "307.3"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "cauthang.thieu-sai-bac",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 tờ 307 (tr.16)",
+      "trich_dan": "307.1–307.2: khớp bản vẽ kiến trúc, lát/ốp hoàn thiện; cao độ tay vịn dim từ điểm giữa bậc thang. 307.3: bậc thang, tay nắm, lan can, chi tiết giao với trần, dạ cầu thang; vẽ chi tiết cắt qua 3 bậc đầu tiên, cắt qua tay vịn và vị trí đặc biệt; hoa văn lan can phức tạp thể hiện lưới caro phóng to.",
+      "mo_ta_loi": "Số bậc, chiều cao bậc khác kiến trúc; tay vịn dim từ mũi bậc; thiếu chi tiết bậc đầu",
+      "cach_sua": "Đối chiếu kiến trúc; dim tay vịn từ giữa bậc; bổ sung mặt cắt 3 bậc đầu",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 tờ 307 (tr.16)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "nguon-2-so-tay",
+        "chua-thanh-luat"
+      ],
+      "path": "knowledge/standards/STD-0056-chi-tiet-cau-thang-307-khop-kien-truc-cao-do-tay-v.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\n307.1–307.2: khớp bản vẽ kiến trúc, lát/ốp hoàn thiện; cao độ tay vịn dim từ điểm giữa bậc thang. 307.3: bậc thang, tay nắm, lan can, chi tiết giao với trần, dạ cầu thang; vẽ chi tiết cắt qua 3 bậc đầu tiên, cắt qua tay vịn và vị trí đặc biệt; hoa văn lan can phức tạp thể hiện lưới caro phóng to.\n\n## Lỗi hay gặp\nSố bậc, chiều cao bậc khác kiến trúc; tay vịn dim từ mũi bậc; thiếu chi tiết bậc đầu\n\n## Cách làm đúng\nĐối chiếu kiến trúc; dim tay vịn từ giữa bậc; bổ sung mặt cắt 3 bậc đầu\n\n## Luật trong tool QC\nChưa có luật. Ứng viên cho AI kiểm hoặc người kiểm."
+    },
+    {
+      "id": "STD-0057",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bản vẽ 400/500 quy định chung: tag vật liệu một lần, không dim trùng (trừ tổng), dim component, chiều mở thể hiện một lần, chiều vân đầy đủ",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh",
+        "fur-roi"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "400",
+        "500"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "furniture.dong-bo-chi-tiet",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "PL02 Quy định chung bản vẽ furniture (tr.71)",
+      "trich_dan": "Mức độ: CD nội bộ đủ để xưởng sản xuất; không vẽ thừa chi tiết cấu tạo khi chưa chắc xưởng làm theo cách đó. Bố cục: Mặt đứng – Mặt bên – Mặt bằng – Mặt cắt – Chi tiết – Phối cảnh. Tag vật liệu một lần; vật liệu dùng chung đưa thành ghi chú. Không dim trùng lặp (trừ tổng); dim component để xưởng không phải cộng trừ; dim đuổi khoảng cách. Chiều mở cánh, hộc kéo thể hiện một lần; chiều vân gỗ thể hiện đầy đủ. Phụ kiện: có thể thêm bảng danh sách; hardware đặc biệt do khách chỉ định chèn hình ảnh.",
+      "mo_ta_loi": "Cùng vật liệu tag ở mọi mặt; dim lặp ở mặt đứng và mặt cắt; thiếu chiều vân gỗ",
+      "cach_sua": "Tag một lần, chuyển vật liệu chung thành ghi chú; dim component, bỏ dim trùng",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · PL02 Quy định chung bản vẽ furniture (tr.71)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "FUR-01",
+        "FUR-03"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0057-ban-ve-400-500-quy-dinh-chung-tag-vat-lieu-mot-lan.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nMức độ: CD nội bộ đủ để xưởng sản xuất; không vẽ thừa chi tiết cấu tạo khi chưa chắc xưởng làm theo cách đó. Bố cục: Mặt đứng – Mặt bên – Mặt bằng – Mặt cắt – Chi tiết – Phối cảnh. Tag vật liệu một lần; vật liệu dùng chung đưa thành ghi chú. Không dim trùng lặp (trừ tổng); dim component để xưởng không phải cộng trừ; dim đuổi khoảng cách. Chiều mở cánh, hộc kéo thể hiện một lần; chiều vân gỗ thể hiện đầy đủ. Phụ kiện: có thể thêm bảng danh sách; hardware đặc biệt do khách chỉ định chèn hình ảnh.\n\n## Lỗi hay gặp\nCùng vật liệu tag ở mọi mặt; dim lặp ở mặt đứng và mặt cắt; thiếu chiều vân gỗ\n\n## Cách làm đúng\nTag một lần, chuyển vật liệu chung thành ghi chú; dim component, bỏ dim trùng\n\n## Luật trong tool QC\nFUR-01, FUR-03 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0058",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bản vẽ 400/500 hồ sơ CD: không thể hiện độ hở cánh (tủ 1000 hai cánh vẽ 2 × 500), ghi chú chung 'độ hở ±2 mm'",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh"
+      ],
+      "giai_doan": [
+        "CD"
+      ],
+      "ma_to": [
+        "400",
+        "500"
+      ],
+      "muc": "KN",
+      "vai": "KTV",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "luat-cung",
+      "dang_loi": "furniture.do-ho-canh",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "PL02 Quy định chung (tr.71)",
+      "trich_dan": "Bản vẽ CD không thể hiện độ hở (tủ rộng 1000 có 2 cánh thì vẽ 2 × 500); ghi chú chung 'Độ hở giữa ngăn kéo, cánh và hông ±2mm'. Kích thước sản xuất (vd 496 × 1796) thuộc bảng tính kỹ thuật của xưởng.",
+      "mo_ta_loi": "Cánh tủ dim 496, 498…; không có ghi chú độ hở",
+      "cach_sua": "Dim theo module danh định; thêm ghi chú độ hở chung",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · PL02 Quy định chung (tr.71)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "FUR-02"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0058-ban-ve-400-500-ho-so-cd-khong-the-hien-do-ho-canh.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nBản vẽ CD không thể hiện độ hở (tủ rộng 1000 có 2 cánh thì vẽ 2 × 500); ghi chú chung 'Độ hở giữa ngăn kéo, cánh và hông ±2mm'. Kích thước sản xuất (vd 496 × 1796) thuộc bảng tính kỹ thuật của xưởng.\n\n## Lỗi hay gặp\nCánh tủ dim 496, 498…; không có ghi chú độ hở\n\n## Cách làm đúng\nDim theo module danh định; thêm ghi chú độ hở chung\n\n## Luật trong tool QC\nFUR-02 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0059",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bản vẽ 400: tải Xref MB fit-out, layer Xref màu nhạt số 08, tắt A-Furniture, A-Note, A-PheuThuSan",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "400"
+      ],
+      "muc": "KN",
+      "vai": "KTV",
+      "nhom": "Kiểm trên CAD",
+      "bo_nao": "qc-ban-ve-ttta",
+      "dang_loi": "cad.xref-fur",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "PL02 Vật dụng cố định (tr.72)",
+      "trich_dan": "Luôn tải Xref mặt bằng fit-out vào bản vẽ; toàn bộ layer Xref chuyển về tông màu nhạt (số 08) để làm nổi nét fur; tắt các nét Xref không cần thiết: A-Furniture, A-Note, A-PheuThuSan…",
+      "mo_ta_loi": "Bản vẽ fur vẽ lại vách thủ công, lệch fit-out; nền Xref đậm như nét fur",
+      "cach_sua": "Gắn Xref fit-out, đổi màu layer Xref về 8, freeze layer thừa",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · PL02 Vật dụng cố định (tr.72)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "CAD-02"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0059-ban-ve-400-tai-xref-mb-fit-out-layer-xref-mau-nhat.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nLuôn tải Xref mặt bằng fit-out vào bản vẽ; toàn bộ layer Xref chuyển về tông màu nhạt (số 08) để làm nổi nét fur; tắt các nét Xref không cần thiết: A-Furniture, A-Note, A-PheuThuSan…\n\n## Lỗi hay gặp\nBản vẽ fur vẽ lại vách thủ công, lệch fit-out; nền Xref đậm như nét fur\n\n## Cách làm đúng\nGắn Xref fit-out, đổi màu layer Xref về 8, freeze layer thừa\n\n## Luật trong tool QC\nCAD-02 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0060",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bản vẽ 400/500: luôn ghi lõi vật liệu trên khung tag vật liệu hoàn thiện; không lặp quy cách đã có trong bảng ghi chú; mỗi bản vẽ có bảng ghi chú vật liệu khớp nội dung",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh",
+        "fur-roi",
+        "vat-lieu"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "400",
+        "500"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Mã hoá",
+      "bo_nao": "luat-cung",
+      "dang_loi": "ghichu.thieu-ghi-chu-vat-lieu",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 bộ 400–500 (tr.17–18); PL02 (tr.72, 76)",
+      "trich_dan": "Mỗi bản vẽ phải có bảng ghi chú vật liệu hoàn thiện đầy đủ và khớp nội dung đã triển khai. Luôn ghi chú lõi vật liệu trên khung tag của vật liệu hoàn thiện. Không ghi lặp quy cách hoàn thiện trên khung tag khi đã có trong bảng ghi chú; ghi chú những thông tin chưa có trong bảng.",
+      "mo_ta_loi": "Tag VN-01 không ghi lõi (MDF/HDF/ván ép); mã trên tag không có trong bảng ghi chú của tờ",
+      "cach_sua": "Khung tag dạng 'VN-01 / MDF chống ẩm 18'; đối chiếu mọi tag với bảng ghi chú",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 bộ 400–500 (tr.17–18); PL02 (tr.72, 76)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-12",
+        "CODE-06"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0060-ban-ve-400-500-luon-ghi-loi-vat-lieu-tren-khung-ta.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nMỗi bản vẽ phải có bảng ghi chú vật liệu hoàn thiện đầy đủ và khớp nội dung đã triển khai. Luôn ghi chú lõi vật liệu trên khung tag của vật liệu hoàn thiện. Không ghi lặp quy cách hoàn thiện trên khung tag khi đã có trong bảng ghi chú; ghi chú những thông tin chưa có trong bảng.\n\n## Lỗi hay gặp\nTag VN-01 không ghi lõi (MDF/HDF/ván ép); mã trên tag không có trong bảng ghi chú của tờ\n\n## Cách làm đúng\nKhung tag dạng 'VN-01 / MDF chống ẩm 18'; đối chiếu mọi tag với bảng ghi chú\n\n## Luật trong tool QC\nSH-12, CODE-06 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0061",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bản vẽ 400: gióng thẳng hàng MB – MĐ; tủ áo có 2 mặt đứng (có và không cánh) khi chia ngăn phức tạp; mặt cắt bằng cho tủ áo, buffet, tủ bếp; lavabo thể hiện khung xương đỡ",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "400"
+      ],
+      "muc": "CS",
+      "vai": "KTS",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "giacong.lien-ket-gia-co",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 bộ 400 (tr.17)",
+      "trich_dan": "Bố trí đúng vị trí, gióng thẳng hàng mặt bằng và mặt đứng; dim đúng yêu cầu (tổng – chi tiết); tủ áo thể hiện 2 mặt đứng có cánh và không cánh (nếu chia ngăn phức tạp); mặt cắt bằng cho tủ áo, buffet, tủ bếp; mặt cắt lavabo và gương soi thể hiện khung xương đỡ mặt đá, đỡ lavabo, ghi đủ vật liệu, chú ý kích thước tiêu chuẩn. Kích thước theo điều 09, phù hợp khổ ván, ưu tiên module, ưu tiên chi tiết cấu tạo giống nhau.",
+      "mo_ta_loi": "Mặt đứng tủ áo chỉ vẽ cánh, không thấy chia ngăn; lavabo treo không có khung đỡ",
+      "cach_sua": "Thêm mặt đứng bỏ cánh, mặt cắt bằng; vẽ khung xương thép/hộp đỡ lavabo",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 bộ 400 (tr.17)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "nguon-2-so-tay",
+        "chua-thanh-luat"
+      ],
+      "path": "knowledge/standards/STD-0061-ban-ve-400-giong-thang-hang-mb-md-tu-ao-co-2-mat-d.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nBố trí đúng vị trí, gióng thẳng hàng mặt bằng và mặt đứng; dim đúng yêu cầu (tổng – chi tiết); tủ áo thể hiện 2 mặt đứng có cánh và không cánh (nếu chia ngăn phức tạp); mặt cắt bằng cho tủ áo, buffet, tủ bếp; mặt cắt lavabo và gương soi thể hiện khung xương đỡ mặt đá, đỡ lavabo, ghi đủ vật liệu, chú ý kích thước tiêu chuẩn. Kích thước theo điều 09, phù hợp khổ ván, ưu tiên module, ưu tiên chi tiết cấu tạo giống nhau.\n\n## Lỗi hay gặp\nMặt đứng tủ áo chỉ vẽ cánh, không thấy chia ngăn; lavabo treo không có khung đỡ\n\n## Cách làm đúng\nThêm mặt đứng bỏ cánh, mặt cắt bằng; vẽ khung xương thép/hộp đỡ lavabo\n\n## Luật trong tool QC\nChưa có luật. Ứng viên cho AI kiểm hoặc người kiểm."
+    },
+    {
+      "id": "STD-0062",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bản vẽ 400/500 kích thước: tổng D × R × C khớp fit-out; nhân trắc học (lối đi, mặt ngồi, mặt thao tác); lọt lòng và độ dày đợt kệ; đường cong dim tâm – R hoặc lưới; phân lớp dim chi tiết → module → tổng",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh",
+        "fur-roi",
+        "kich-thuoc"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "400",
+        "500"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Kích thước",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "kichthuoc.phan-lop-dim-fur",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "PL02 Vật dụng cố định (tr.73), Vật dụng rời (tr.77–78)",
+      "trich_dan": "Kích thước tổng thể dim đủ Dài × Rộng × Cao khớp mặt bằng, mặt đứng fit-out. Kích thước nhân trắc học & sử dụng: thông thủy lối đi, chiều cao mặt ngồi, bề mặt thao tác, module/cấu kiện. Hệ tủ/kệ: dim lọt lòng và độ dày đợt kệ. Hình dáng đặc biệt: dim tâm và R; lưới caro 100 mm (≤ 1/20) hoặc 50 mm (1/10, 1/5). Chân ghế/bàn nghiêng: dim vị trí chân tại sàn và tại điểm liên kết (hoặc góc nghiêng). Phân cấp dim: chi tiết (A) sát vật thể → module (B) → tổng thể (C) ngoài cùng, khoảng cách các lớp đều nhau.",
+      "mo_ta_loi": "Thiếu chiều cao tổng hoặc chiều sâu; không dim lọt lòng ngăn; đường cong không có tâm/lưới; dim lộn xộn nhiều lớp",
+      "cach_sua": "Dim 3 chiều tổng; dim lọt lòng + dày đợt; lưới caro cho đường cong; sắp lớp A → B → C",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · PL02 Vật dụng cố định (tr.73), Vật dụng rời (tr.77–78)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "FUR-03"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0062-ban-ve-400-500-kich-thuoc-tong-d-r-c-khop-fit-out.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nKích thước tổng thể dim đủ Dài × Rộng × Cao khớp mặt bằng, mặt đứng fit-out. Kích thước nhân trắc học & sử dụng: thông thủy lối đi, chiều cao mặt ngồi, bề mặt thao tác, module/cấu kiện. Hệ tủ/kệ: dim lọt lòng và độ dày đợt kệ. Hình dáng đặc biệt: dim tâm và R; lưới caro 100 mm (≤ 1/20) hoặc 50 mm (1/10, 1/5). Chân ghế/bàn nghiêng: dim vị trí chân tại sàn và tại điểm liên kết (hoặc góc nghiêng). Phân cấp dim: chi tiết (A) sát vật thể → module (B) → tổng thể (C) ngoài cùng, khoảng cách các lớp đều nhau.\n\n## Lỗi hay gặp\nThiếu chiều cao tổng hoặc chiều sâu; không dim lọt lòng ngăn; đường cong không có tâm/lưới; dim lộn xộn nhiều lớp\n\n## Cách làm đúng\nDim 3 chiều tổng; dim lọt lòng + dày đợt; lưới caro cho đường cong; sắp lớp A → B → C\n\n## Luật trong tool QC\nFUR-03 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0063",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bản vẽ 400/500 tích hợp MEP: ổ cắm, công tắc dim cao độ từ sàn hoàn thiện đến đáy và từ vách gần nhất đến tâm; hồ sơ CD phải tag mã đèn LED",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture",
+        "mep"
+      ],
+      "hang_muc": [
+        "fur-co-dinh",
+        "fur-roi",
+        "dien",
+        "den-chieu-sang"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "400",
+        "500"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Đối chiếu chéo",
+      "bo_nao": "luat-cung",
+      "dang_loi": "fur.tich-hop-mep-led",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 bộ 400 (tr.17); PL02 (tr.74, 78)",
+      "trich_dan": "Thiết bị điện (công tắc, ổ cắm): tích hợp vị trí lên bản vẽ; dim cao độ từ sàn hoàn thiện đến đáy thiết bị và khoảng cách từ bề mặt vách gần nhất đến tâm. Thiết bị chiếu sáng: tích hợp vị trí đèn trang trí; hồ sơ CD phải tag mã đèn LED. Đồ rời có ổ cắm, USB, module điện: định vị như đồ cố định, ghi mã thiết bị.",
+      "mo_ta_loi": "Tủ có đèn LED hắt nhưng không có mã đèn; ổ cắm trong tủ không định vị",
+      "cach_sua": "Lấy vị trí từ 120/114, dim theo quy ước; tag L-xx cho LED",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 bộ 400 (tr.17); PL02 (tr.74, 78)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-13",
+        "XR-07"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0063-ban-ve-400-500-tich-hop-mep-o-cam-cong-tac-dim-cao.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nThiết bị điện (công tắc, ổ cắm): tích hợp vị trí lên bản vẽ; dim cao độ từ sàn hoàn thiện đến đáy thiết bị và khoảng cách từ bề mặt vách gần nhất đến tâm. Thiết bị chiếu sáng: tích hợp vị trí đèn trang trí; hồ sơ CD phải tag mã đèn LED. Đồ rời có ổ cắm, USB, module điện: định vị như đồ cố định, ghi mã thiết bị.\n\n## Lỗi hay gặp\nTủ có đèn LED hắt nhưng không có mã đèn; ổ cắm trong tủ không định vị\n\n## Cách làm đúng\nLấy vị trí từ 120/114, dim theo quy ước; tag L-xx cho LED\n\n## Luật trong tool QC\nSH-13, XR-07 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0064",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bàn một chân trụ: cạnh hoặc đường kính chân đế ≥ 2/3 kích thước nhỏ nhất của mặt bàn; không đạt phải vẽ gia cố chống lật, ghi 'GIA CỐ CHỐNG LẬT' và Chủ trì duyệt",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-roi"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "500"
+      ],
+      "muc": "NT",
+      "vai": "Chủ trì",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "ai-giacong",
+      "dang_loi": "giacong.ban-mot-chan-chong-lat",
+      "kiem_tu_dong": "can-ai",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "PL02 Vật dụng rời (tr.76) – quy ước nội bộ TTTA",
+      "trich_dan": "Bàn 1 chân trụ: cạnh hoặc đường kính chân đế ≥ 2/3 kích thước nhỏ nhất của mặt bàn; không đạt thì vẽ chi tiết gia cố chống lật, ghi chú 'GIA CỐ CHỐNG LẬT', Chủ trì duyệt. Độ dày tấm đỡ mặt bàn a = 3 mm nếu mặt bàn b ≤ 30 mm, a = 5 mm nếu b > 30 mm. Nút chống trầy đặt sát mép ngoài nhất có thể.",
+      "mo_ta_loi": "Bàn tròn D800 chân đế D450 (< 2/3) không có gia cố; tấm đỡ mỏng hơn quy ước",
+      "cach_sua": "Tăng chân đế ≥ 2/3 L hoặc thêm gia cố + ghi chú; chọn a theo b",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · PL02 Vật dụng rời (tr.76) – quy ước nội bộ TTTA"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [],
+      "tags": [
+        "nguon-2-so-tay",
+        "chua-thanh-luat"
+      ],
+      "path": "knowledge/standards/STD-0064-ban-mot-chan-tru-canh-hoac-duong-kinh-chan-de-2-3.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nBàn 1 chân trụ: cạnh hoặc đường kính chân đế ≥ 2/3 kích thước nhỏ nhất của mặt bàn; không đạt thì vẽ chi tiết gia cố chống lật, ghi chú 'GIA CỐ CHỐNG LẬT', Chủ trì duyệt. Độ dày tấm đỡ mặt bàn a = 3 mm nếu mặt bàn b ≤ 30 mm, a = 5 mm nếu b > 30 mm. Nút chống trầy đặt sát mép ngoài nhất có thể.\n\n## Lỗi hay gặp\nBàn tròn D800 chân đế D450 (< 2/3) không có gia cố; tấm đỡ mỏng hơn quy ước\n\n## Cách làm đúng\nTăng chân đế ≥ 2/3 L hoặc thêm gia cố + ghi chú; chọn a theo b\n\n## Luật trong tool QC\nChưa có luật. Ứng viên cho AI kiểm hoặc người kiểm."
+    },
+    {
+      "id": "STD-0065",
+      "loai": "tieu-chuan",
+      "tieu_de": "Mã furniture: công trình phức tạp J-XYY / LF-XYY (X chủng loại), đơn giản J-ABB / LF-ABB (A tầng/khu); mã phụ a, b, c khi cùng kết cấu và kích thước, khác vật liệu",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh",
+        "fur-roi"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "002",
+        "108",
+        "400",
+        "500"
+      ],
+      "muc": "CS",
+      "vai": "Chủ trì",
+      "nhom": "Mã hoá",
+      "bo_nao": "luat-cung",
+      "dang_loi": "maho.ma-fur",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "PL02 Cách đặt mã furniture (tr.63–64)",
+      "trich_dan": "Phức tạp (khách sạn, resort, văn phòng nhiều tầng, TTTM, bệnh viện, trường học; fur lặp nhiều; ≥ 3 tầng hoặc nhiều khối chức năng): J-XYY, LF-XYY (X chủng loại/chức năng, YY số thứ tự). Đơn giản (nhà phố, căn hộ 1–3 PN, văn phòng 1 sàn; fur gần như duy nhất; < 3 tầng/khu): J-ABB, LF-ABB (A tầng/khu vực). Mã phụ: thêm a, b, c sau số khi cùng kết cấu và kích thước, khác vật liệu/màu; khác kích thước hoặc cấu tạo thì cấp số mới. Chủ trì chọn hệ mã khi lập danh mục, ghi ở 002; QLKT kiểm.",
+      "mo_ta_loi": "Lẫn hai hệ mã trong một dự án; tủ khác kích thước dùng chung mã thêm a/b",
+      "cach_sua": "Chọn một hệ mã, ghi ở 002; khác kích thước cấp số mới",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · PL02 Cách đặt mã furniture (tr.63–64)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "CODE-02",
+        "LEG-02"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0065-ma-furniture-cong-trinh-phuc-tap-j-xyy-lf-xyy-x-ch.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nPhức tạp (khách sạn, resort, văn phòng nhiều tầng, TTTM, bệnh viện, trường học; fur lặp nhiều; ≥ 3 tầng hoặc nhiều khối chức năng): J-XYY, LF-XYY (X chủng loại/chức năng, YY số thứ tự). Đơn giản (nhà phố, căn hộ 1–3 PN, văn phòng 1 sàn; fur gần như duy nhất; < 3 tầng/khu): J-ABB, LF-ABB (A tầng/khu vực). Mã phụ: thêm a, b, c sau số khi cùng kết cấu và kích thước, khác vật liệu/màu; khác kích thước hoặc cấu tạo thì cấp số mới. Chủ trì chọn hệ mã khi lập danh mục, ghi ở 002; QLKT kiểm.\n\n## Lỗi hay gặp\nLẫn hai hệ mã trong một dự án; tủ khác kích thước dùng chung mã thêm a/b\n\n## Cách làm đúng\nChọn một hệ mã, ghi ở 002; khác kích thước cấp số mới\n\n## Luật trong tool QC\nCODE-02, LEG-02 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0066",
+      "loai": "tieu-chuan",
+      "tieu_de": "Mã bản vẽ furniture: đơn giản [T]-[K].4xx (vd F1-MR.401), phức tạp [T]-[K].400.<mã fur> (vd F1-MR.400.301); nhiều trang thêm .n",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "fur-co-dinh",
+        "fur-roi",
+        "bia-danh-muc"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "400",
+        "500"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Mã tờ · danh mục",
+      "bo_nao": "luat-cung",
+      "dang_loi": "maho.ma-ban-ve-fur",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 Tra cứu nhanh (tr.5); PL02 (tr.66)",
+      "trich_dan": "Công trình đơn giản: F1-MR.401 (tầng – mã phòng – 401 bản vẽ thuộc bộ 400). Công trình phức tạp bắt buộc dùng mã fur trong mã bản vẽ: F1-MR.400.301 (bộ 400, mã fur J-301). Một món đồ nhiều trang: thêm đuôi .n (F1-MR.401.1, F1-MR.400.301.2).",
+      "mo_ta_loi": "Công trình phức tạp đánh số bản vẽ fur 401, 402… không theo mã fur; trang nối tiếp không có .n",
+      "cach_sua": "Đổi mã bản vẽ theo mã fur; trang tiếp theo thêm .1, .2",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 Tra cứu nhanh (tr.5); PL02 (tr.66)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "CODE-04",
+        "SET-01"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0066-ma-ban-ve-furniture-don-gian-t-k-4xx-vd-f1-mr-401.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nCông trình đơn giản: F1-MR.401 (tầng – mã phòng – 401 bản vẽ thuộc bộ 400). Công trình phức tạp bắt buộc dùng mã fur trong mã bản vẽ: F1-MR.400.301 (bộ 400, mã fur J-301). Một món đồ nhiều trang: thêm đuôi .n (F1-MR.401.1, F1-MR.400.301.2).\n\n## Lỗi hay gặp\nCông trình phức tạp đánh số bản vẽ fur 401, 402… không theo mã fur; trang nối tiếp không có .n\n\n## Cách làm đúng\nĐổi mã bản vẽ theo mã fur; trang tiếp theo thêm .1, .2\n\n## Luật trong tool QC\nCODE-04, SET-01 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0067",
+      "loai": "tieu-chuan",
+      "tieu_de": "Bìa, thống kê bộ furniture đồng bộ fit-out; tên fur khớp giữa mặt bằng bố trí, bảng thống kê và khung tên bản vẽ chi tiết",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "furniture"
+      ],
+      "hang_muc": [
+        "bia-danh-muc",
+        "fur-co-dinh",
+        "fur-roi"
+      ],
+      "giai_doan": [
+        "SD",
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "000",
+        "001",
+        "108",
+        "400",
+        "500"
+      ],
+      "muc": "CS",
+      "vai": "KTV",
+      "nhom": "Đối chiếu chéo",
+      "bo_nao": "luat-cung",
+      "dang_loi": "fur.ten-khop-108-400",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "PL02 Bìa, thống kê bản vẽ (tr.65)",
+      "trich_dan": "Bìa và thống kê bản vẽ đồng bộ với bản vẽ fit-out; tên dự án/công trình khớp hợp đồng; hạng mục/giai đoạn chia phù hợp hợp đồng; tên FUR khớp giữa mặt bằng bố trí, bảng thống kê và khung tên bản vẽ chi tiết vật dụng.",
+      "mo_ta_loi": "J-301 trên 108 là 'Tủ áo' nhưng khung tên chi tiết ghi 'Tủ quần áo âm tường', bảng thống kê ghi tên khác",
+      "cach_sua": "Dùng một danh sách fur gốc (bảng thống kê) để sinh tên cho 108 và khung tên",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · PL02 Bìa, thống kê bản vẽ (tr.65)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "XR-03",
+        "TB-03"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0067-bia-thong-ke-bo-furniture-dong-bo-fit-out-ten-fur.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nBìa và thống kê bản vẽ đồng bộ với bản vẽ fit-out; tên dự án/công trình khớp hợp đồng; hạng mục/giai đoạn chia phù hợp hợp đồng; tên FUR khớp giữa mặt bằng bố trí, bảng thống kê và khung tên bản vẽ chi tiết vật dụng.\n\n## Lỗi hay gặp\nJ-301 trên 108 là 'Tủ áo' nhưng khung tên chi tiết ghi 'Tủ quần áo âm tường', bảng thống kê ghi tên khác\n\n## Cách làm đúng\nDùng một danh sách fur gốc (bảng thống kê) để sinh tên cho 108 và khung tên\n\n## Luật trong tool QC\nXR-03, TB-03 (xem `schema/rules-index.json`)."
+    },
+    {
+      "id": "STD-0068",
+      "loai": "tieu-chuan",
+      "tieu_de": "Hạng mục trang trí 600: ghi thông số bóng đèn, mô tả vật liệu rõ; kích thước phù hợp khổ vật liệu; có hình ảnh minh hoạ kiểu đèn và ghi rõ nguồn",
+      "trang_thai": "nhap",
+      "bo_mon": [
+        "trang-tri"
+      ],
+      "hang_muc": [
+        "trang-tri"
+      ],
+      "giai_doan": [
+        "DD",
+        "CD"
+      ],
+      "ma_to": [
+        "600"
+      ],
+      "muc": "LR",
+      "vai": "KTS",
+      "nhom": "Theo loại tờ",
+      "bo_nao": "luat-cung",
+      "dang_loi": "trangtri.thong-so-hinh-anh",
+      "kiem_tu_dong": "da-co-luat",
+      "hieu_luc_tu": "2026-11-11",
+      "van_ban": "DES-03-13",
+      "phien_ban": "01 (11/2026)",
+      "dieu_khoan": "DES-03-13 bộ 600 (tr.19)",
+      "trich_dan": "Mặt bằng, mặt đứng, mặt bên: ghi thông số bóng đèn, mô tả vật liệu kỹ, rõ ràng; kích thước theo điều 09, phù hợp khổ vật liệu; phóng chi tiết tỷ lệ lớn nếu cần; hình ảnh minh hoạ kiểu đèn (phối cảnh TTTA dựng hoặc ảnh nhà cung cấp; ghi rõ nguồn).",
+      "mo_ta_loi": "Bản vẽ đèn trang trí không có thông số bóng (công suất, nhiệt độ màu), không có ảnh minh hoạ",
+      "cach_sua": "Bổ sung bảng thông số bóng, ảnh minh hoạ kèm nguồn",
+      "can_cu": [
+        "Sổ tay quy chuẩn bản vẽ nội thất TTTA, lần 01 · DES-03-13 bộ 600 (tr.19)"
+      ],
+      "nguon": {
+        "loai": "tieu-chuan",
+        "du_an": "",
+        "nguoi": "Trích SoTay_TTTA.pdf",
+        "ngay": "2026-12-09",
+        "file": "TTTA_KhoTriThuc_Nguon/04_TieuChuan/SoTay_TTTA.pdf"
+      },
+      "anh": [],
+      "luat_lien_quan": [
+        "SH-17"
+      ],
+      "tags": [
+        "nguon-2-so-tay"
+      ],
+      "path": "knowledge/standards/STD-0068-hang-muc-trang-tri-600-ghi-thong-so-bong-den-mo-ta.md",
+      "noi_dung": "## Yêu cầu (trích Sổ tay)\nMặt bằng, mặt đứng, mặt bên: ghi thông số bóng đèn, mô tả vật liệu kỹ, rõ ràng; kích thước theo điều 09, phù hợp khổ vật liệu; phóng chi tiết tỷ lệ lớn nếu cần; hình ảnh minh hoạ kiểu đèn (phối cảnh TTTA dựng hoặc ảnh nhà cung cấp; ghi rõ nguồn).\n\n## Lỗi hay gặp\nBản vẽ đèn trang trí không có thông số bóng (công suất, nhiệt độ màu), không có ảnh minh hoạ\n\n## Cách làm đúng\nBổ sung bảng thông số bóng, ảnh minh hoạ kèm nguồn\n\n## Luật trong tool QC\nSH-17 (xem `schema/rules-index.json`)."
     }
   ]
 }
