@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8300 · tờ ? · trang 9
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: mở rộng mặt làm việc!
 mo_ta_loi: mở rộng mặt làm việc!
 trang_thai_xu_ly: Mở

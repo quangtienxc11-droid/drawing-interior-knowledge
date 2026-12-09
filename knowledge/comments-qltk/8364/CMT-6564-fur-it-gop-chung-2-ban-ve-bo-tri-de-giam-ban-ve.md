@@ -9,7 +9,8 @@ hang_muc:
 - bia-danh-muc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["401"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · F25-SPA-401 · trang 12
 muc: KN
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Mã tờ · danh mục
 bo_nao: qc-ban-ve-ttta
 dang_loi: danhmuc.gop-to-bo-cuc
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: fur ít, gộp chung 2 bản vẽ bố trí để giảm bản vẽ!
 mo_ta_loi: fur ít, gộp chung 2 bản vẽ bố trí để giảm bản vẽ!
 trang_thai_xu_ly: Mở

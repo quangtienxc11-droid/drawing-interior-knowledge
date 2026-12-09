@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [cau-thang]
 muc: NT
 vai: KTS
 nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: cauthang.thieu-sai-bac
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Thiếu bậc, sai số bậc so với kiến trúc, bậc cao không đúng công thức (vấp té), sân khấu cao 300 mà vẽ 3 bậc, thiếu tay vịn
 cach_sua: Vẽ đủ bậc ở cả tầng trên; số bậc khớp kiến trúc; bậc ~150 (sân khấu 300 = 2 bậc); mặt cắt qua giữa bậc thể hiện cấu tạo; vẽ tay vịn
 can_cu:

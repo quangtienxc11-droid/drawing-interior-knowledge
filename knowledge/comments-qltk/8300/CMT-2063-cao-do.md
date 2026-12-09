@@ -10,7 +10,8 @@ hang_muc:
 - rem-tham
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["109"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8300 · F2-A.109 · trang 18
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: cao độ?
 mo_ta_loi: cao độ?
 trang_thai_xu_ly: Mở

@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · PD-J-01 · trang 50
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: đuổi ron gạch từ trên xuống!
 mo_ta_loi: đuổi ron gạch từ trên xuống!
 trang_thai_xu_ly: Mở

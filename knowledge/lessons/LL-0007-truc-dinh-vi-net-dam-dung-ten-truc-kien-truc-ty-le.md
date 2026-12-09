@@ -11,12 +11,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang]
 muc: CS
 vai: KTV
 nhom: Định vị · tham chiếu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.truc-dinh-vi
 kiem_tu_dong: can-ai
+kiem_bang: ca-hai
 mo_ta_loi: Trục định vị mờ, chồng nét, tên trục không khớp kiến trúc, bubble trục quá to hoặc nhỏ so với hình
 cach_sua: Lấy trục từ Xref kiến trúc, nét đậm theo DES-03-14, tên khớp kiến trúc; chỉnh tỷ lệ bubble cho tất cả MB định vị
 can_cu:

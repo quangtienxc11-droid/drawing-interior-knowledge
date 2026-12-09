@@ -6,6 +6,7 @@ trang_thai: nhap
 hang_muc:
 - khung-ten
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 vi_tri: tờ 1 · khung tên
 muc: CS
 vai: Chủ trì
@@ -13,6 +14,7 @@ nhom: Khung tên
 bo_nao: luat-cung
 dang_loi: luat.tb-02
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 danh_gia: dung
 muc_goc: CS
 trang_thai_xu_ly: Mở

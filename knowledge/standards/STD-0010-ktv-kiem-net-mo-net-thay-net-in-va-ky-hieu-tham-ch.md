@@ -18,6 +18,7 @@ nhom: Định vị · tham chiếu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thamchieu.ky-hieu-chi-tiet
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

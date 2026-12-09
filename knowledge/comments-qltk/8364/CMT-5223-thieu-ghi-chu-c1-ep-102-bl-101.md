@@ -11,7 +11,8 @@ hang_muc:
 - ky-hieu-quy-uoc
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["303"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F25-GYM-303 · trang 26
 muc: CS
 vai: KTV
@@ -19,6 +20,7 @@ nhom: Ký hiệu
 bo_nao: luat-cung
 dang_loi: ghichu.thieu-ghi-chu-vat-lieu
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: thiếu ghi chú C1? EP-102? BL-101?
 mo_ta_loi: thiếu ghi chú C1? EP-102? BL-101?
 trang_thai_xu_ly: Mở

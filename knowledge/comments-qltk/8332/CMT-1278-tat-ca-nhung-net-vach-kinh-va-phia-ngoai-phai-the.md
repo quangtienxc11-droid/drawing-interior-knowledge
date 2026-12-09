@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-bang]
 vi_tri: 8332 · DS-O-01 · trang 4
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "tất cả những nét vách kính và phía ngoài phải thể hiện giống MB kiến trúc \n\nvì không có điều chỉnh gì!"
 mo_ta_loi: tất cả những nét vách kính và phía ngoài phải thể hiện giống MB kiến trúc vì không có điều chỉnh gì!
 trang_thai_xu_ly: Mở

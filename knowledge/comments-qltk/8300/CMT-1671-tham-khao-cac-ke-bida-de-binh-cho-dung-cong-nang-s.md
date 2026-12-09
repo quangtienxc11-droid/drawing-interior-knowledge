@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 6
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: tham khảo các kệ bida để binh cho đúng công năng sử dụng!
 mo_ta_loi: tham khảo các kệ bida để binh cho đúng công năng sử dụng!
 trang_thai_xu_ly: Mở

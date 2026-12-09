@@ -11,12 +11,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang]
 muc: CS
 vai: KTV
 nhom: Định vị · tham chiếu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.truc-dinh-vi-thieu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Mặt bằng, mặt đứng, chi tiết không có trục hoặc trục sai tên so với kiến trúc, không định vị được đối tượng
 cach_sua: Giữ trục kiến trúc (đúng tên, vị trí) trên mọi mặt bằng và mặt đứng; dim định vị từ trục
 can_cu: []

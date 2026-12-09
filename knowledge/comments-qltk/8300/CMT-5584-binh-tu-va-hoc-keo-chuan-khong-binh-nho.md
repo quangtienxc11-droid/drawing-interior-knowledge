@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8300 · tờ ? · trang 20
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: binh tủ và hộc kéo chuẩn, không binh nhỏ!
 mo_ta_loi: binh tủ và hộc kéo chuẩn, không binh nhỏ!
 trang_thai_xu_ly: Mở

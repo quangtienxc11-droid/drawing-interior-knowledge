@@ -10,7 +10,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["105"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8395 · D-03.06.105 · trang 9
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.dong-bo-chi-tiet
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'vẽ kích thước đồng bộ fur
 
 

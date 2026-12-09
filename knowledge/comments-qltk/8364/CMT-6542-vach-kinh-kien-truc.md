@@ -10,7 +10,8 @@ hang_muc:
 - hien-trang
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["202"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8364 · F25-KC-202 · trang 19
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "VÁCH KÍNH \n\nKIẾN TRÚC"
 mo_ta_loi: VÁCH KÍNH KIẾN TRÚC
 trang_thai_xu_ly: Mở

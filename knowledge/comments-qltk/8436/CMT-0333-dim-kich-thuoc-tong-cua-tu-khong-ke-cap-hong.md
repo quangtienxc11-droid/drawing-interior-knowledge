@@ -16,6 +16,7 @@ muc: CS
 vai: KTV
 bo_nao: ai-giacong
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: dim kích thước tổng của tủ không kể cập hông!
 mo_ta_loi: dim kích thước tổng của tủ không kể cập hông!
 trang_thai_xu_ly: Mở

@@ -12,7 +12,8 @@ hang_muc:
 - vat-lieu
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["203"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8364 · F6-HL-203 · trang 21
 muc: CS
 vai: KTV
@@ -20,6 +21,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.chia-tam-kho-vat-lieu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chia mối nối laminate?
 mo_ta_loi: chia mối nối laminate?
 trang_thai_xu_ly: Mở

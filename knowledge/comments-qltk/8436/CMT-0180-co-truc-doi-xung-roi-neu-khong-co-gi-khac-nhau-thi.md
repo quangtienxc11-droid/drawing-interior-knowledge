@@ -18,6 +18,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ve-thua-sai-loai-net
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: có trục đối xứng rồi, nếu không có gì khác nhau thì không cần vẽ bản này!
 mo_ta_loi: có trục đối xứng rồi, nếu không có gì khác nhau thì không cần vẽ bản này!
 trang_thai_xu_ly: Mở

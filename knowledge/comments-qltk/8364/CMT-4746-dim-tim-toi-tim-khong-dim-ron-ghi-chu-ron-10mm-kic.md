@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["302"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F4-BR-302 · trang 32
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.dim-chi-chit
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'dim tim tới tim, không dim ron, ghi chú ron 10mm!
 
 

@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8436 · tờ ? · trang 14
 muc: KN
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ty-le-vi-tri-mat-cat
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: nét cắt qua trần vẽ đậm lên!
 mo_ta_loi: nét cắt qua trần vẽ đậm lên!
 trang_thai_xu_ly: Mở

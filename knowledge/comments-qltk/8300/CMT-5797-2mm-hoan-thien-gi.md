@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 34
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 2mm hoàn thiện gì?
 mo_ta_loi: 2mm hoàn thiện gì?
 trang_thai_xu_ly: Mở

@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 muc: KN
 vai: KTV
 nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ty-le-vi-tri-mat-cat
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Mặt cắt đặt chỗ không thấy cấu tạo; vẽ 1/5 khi không có gì đặc biệt; view cắt cầu thang không đúng vị trí
 cach_sua: Đặt mặt cắt qua chỗ có cấu tạo/kích thước thật; tỷ lệ 1/10 đủ cho fur thường, 1/5 cho chi tiết đặc biệt
 can_cu: []

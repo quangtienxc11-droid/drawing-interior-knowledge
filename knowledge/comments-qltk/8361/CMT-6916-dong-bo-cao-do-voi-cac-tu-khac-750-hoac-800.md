@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8361 · tờ ? · trang 12
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'đồng bộ cao độ với các tủ khác: 750 hoặc 800!'
 mo_ta_loi: 'đồng bộ cao độ với các tủ khác: 750 hoặc 800!'
 trang_thai_xu_ly: Mở

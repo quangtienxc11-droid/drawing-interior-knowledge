@@ -14,12 +14,14 @@ giai_doan:
 - CD
 ma_to:
 - '114'
+loai_ban_ve: [mat-bang-mep]
 muc: CS
 vai: KTS
 nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: den.cong-tac-dieu-khien
 kiem_tu_dong: can-ai
+kiem_bang: ca-hai
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

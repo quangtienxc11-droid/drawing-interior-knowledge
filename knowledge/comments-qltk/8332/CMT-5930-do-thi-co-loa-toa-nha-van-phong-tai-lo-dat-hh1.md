@@ -14,7 +14,9 @@ vi_tri: 8332 · 07-2025 · trang 2
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: ĐÔ THỊ CỔ LOA - TÒA NHÀ VĂN PHÒNG TẠI LÔ ĐẤT HH1
 mo_ta_loi: ĐÔ THỊ CỔ LOA - TÒA NHÀ VĂN PHÒNG TẠI LÔ ĐẤT HH1
 trang_thai_xu_ly: Mở

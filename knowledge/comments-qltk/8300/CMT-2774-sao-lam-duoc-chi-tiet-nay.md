@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["105"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8300 · F2-B.105 · trang 66
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: sao làm được chi tiết này?
 mo_ta_loi: sao làm được chi tiết này?
 trang_thai_xu_ly: Mở

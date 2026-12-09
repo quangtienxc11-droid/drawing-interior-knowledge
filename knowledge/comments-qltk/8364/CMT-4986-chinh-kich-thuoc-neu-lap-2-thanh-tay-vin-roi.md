@@ -10,7 +10,8 @@ hang_muc:
 - cau-thang
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["411"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · F3-RE-411 · trang 11
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: cauthang.thieu-sai-bac
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chỉnh kích thước, nếu lắp 2 thanh tay vịn rời!
 mo_ta_loi: chỉnh kích thước, nếu lắp 2 thanh tay vịn rời!
 trang_thai_xu_ly: Mở

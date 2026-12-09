@@ -10,7 +10,8 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["105"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8300 · F3-A.105 · trang 35
 muc: LR
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: hỏi Concept, bể bơi này có vĩ thoát nước tràn không?
 mo_ta_loi: hỏi Concept, bể bơi này có vĩ thoát nước tràn không?
 trang_thai_xu_ly: Mở

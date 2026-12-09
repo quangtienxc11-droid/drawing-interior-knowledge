@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["107.2"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8348 · B1.A.107.2 · trang 17
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "thu phạm vi gọn lại \n\nnhư các MB kia!"
 mo_ta_loi: thu phạm vi gọn lại như các MB kia!
 trang_thai_xu_ly: Mở

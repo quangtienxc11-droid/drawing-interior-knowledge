@@ -17,6 +17,7 @@ nhom: Revision
 bo_nao: qc-ban-ve-ttta
 dang_loi: quytrinh.cap-nhat-ban-moi
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: có cần cập nhật lại địa điểm mới không?
 mo_ta_loi: có cần cập nhật lại địa điểm mới không?
 trang_thai_xu_ly: Mở

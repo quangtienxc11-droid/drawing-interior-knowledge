@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 9
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: nét này ở đâu trên Mặt đứng?
 mo_ta_loi: nét này ở đâu trên Mặt đứng?
 trang_thai_xu_ly: Mở

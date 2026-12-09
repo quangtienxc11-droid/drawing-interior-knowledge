@@ -10,7 +10,8 @@ hang_muc:
 - vach
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["301.13"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8361 · B1.301.13 · trang 13
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: LÀM RON 3X3 HẾT
 mo_ta_loi: LÀM RON 3X3 HẾT
 trang_thai_xu_ly: Mở

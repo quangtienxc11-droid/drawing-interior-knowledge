@@ -14,7 +14,9 @@ vi_tri: 8348 · tờ ? · trang 10
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "cân nhắc khi mặt bàn ăn làm sắt sơn sẽ bong tróc, rỉ sét nhiễm khuẩn! \n\nchỉ gỗ sơn cùng màu được không? hoặc chỉ laminate/chỉ nhựa chọn màu kim loại!"
 mo_ta_loi: cân nhắc khi mặt bàn ăn làm sắt sơn sẽ bong tróc, rỉ sét nhiễm khuẩn! chỉ gỗ sơn cùng màu được không? hoặc chỉ laminate/chỉ nhựa chọn màu kim loại!
 trang_thai_xu_ly: Mở

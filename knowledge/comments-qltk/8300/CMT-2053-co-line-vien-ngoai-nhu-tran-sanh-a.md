@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["109"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8300 · F1-B.109 · trang 10
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: có line viền ngoài như trần sảnh A!
 mo_ta_loi: có line viền ngoài như trần sảnh A!
 trang_thai_xu_ly: Mở

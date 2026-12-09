@@ -10,7 +10,8 @@ hang_muc:
 - vach
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["411"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · F3-RE-411 · trang 11
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: bỏ viên đuổi này!
 mo_ta_loi: bỏ viên đuổi này!
 trang_thai_xu_ly: Mở

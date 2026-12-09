@@ -14,12 +14,14 @@ giai_doan:
 - CD
 ma_to:
 - '003'
+loai_ban_ve: [bia-quy-uoc]
 muc: LR
 vai: KTV
 nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: kyhieu.thong-ke-chi-hoa-van
 kiem_tu_dong: can-ai
+kiem_bang: ai
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

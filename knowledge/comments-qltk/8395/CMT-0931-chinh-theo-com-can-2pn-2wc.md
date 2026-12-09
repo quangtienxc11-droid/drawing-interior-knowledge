@@ -10,7 +10,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["101"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8395 · D-03.06.101 · trang 5
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.dong-bo-chi-tiet
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chỉnh theo com. căn 2PN + 2WC
 mo_ta_loi: chỉnh theo com. căn 2PN + 2WC
 trang_thai_xu_ly: Mở

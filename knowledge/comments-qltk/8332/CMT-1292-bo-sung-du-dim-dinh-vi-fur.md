@@ -18,6 +18,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.thieu-dim
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: bổ sung đủ dim định vị fur!
 mo_ta_loi: bổ sung đủ dim định vị fur!
 trang_thai_xu_ly: Mở

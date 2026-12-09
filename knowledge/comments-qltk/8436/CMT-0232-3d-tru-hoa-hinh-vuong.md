@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: '3D: trụ hoa hình vuông!'
 mo_ta_loi: '3D: trụ hoa hình vuông!'
 trang_thai_xu_ly: Mở

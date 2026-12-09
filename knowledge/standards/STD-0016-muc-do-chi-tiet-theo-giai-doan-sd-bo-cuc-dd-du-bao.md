@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 muc: CS
 vai: Chủ trì
 nhom: Mã tờ · danh mục
 bo_nao: qc-ban-ve-ttta
 dang_loi: danhmuc.thieu-to-theo-giai-doan
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

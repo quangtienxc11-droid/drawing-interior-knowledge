@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 25
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: cắt ngang đây mới đủ thông tin thi công!
 mo_ta_loi: cắt ngang đây mới đủ thông tin thi công!
 trang_thai_xu_ly: Mở

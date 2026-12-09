@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["500"]
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · F4-BR-500 · trang 49
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: phía mặt ngoài cao đến 3000!
 mo_ta_loi: phía mặt ngoài cao đến 3000!
 trang_thai_xu_ly: Mở

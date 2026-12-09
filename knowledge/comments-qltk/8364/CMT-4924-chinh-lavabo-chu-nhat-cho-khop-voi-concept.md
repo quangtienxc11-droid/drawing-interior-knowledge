@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · SPA-J-08 · trang 16
 muc: LR
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chỉnh lavabo chữ nhật cho khớp với Concept!
 mo_ta_loi: chỉnh lavabo chữ nhật cho khớp với Concept!
 trang_thai_xu_ly: Mở

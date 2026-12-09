@@ -10,7 +10,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["110"]
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8361 · B1.1.110 · trang 1
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.dong-bo-chi-tiet
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'đồng bộ chia module vách, chia như này là lỡ ván hết!
 
 

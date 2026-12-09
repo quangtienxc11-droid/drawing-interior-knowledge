@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "Concept chỉnh quầy \n\ncho 2 người tiếp tân!"
 mo_ta_loi: Concept chỉnh quầy cho 2 người tiếp tân!
 trang_thai_xu_ly: Mở

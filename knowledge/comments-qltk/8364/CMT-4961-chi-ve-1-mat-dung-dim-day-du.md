@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · SPA-LF-02 · trang 13
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: chỉ vẽ 1 Mặt đứng & dim đầy đủ!
 mo_ta_loi: chỉ vẽ 1 Mặt đứng & dim đầy đủ!
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8300 · A-LF-03 · trang 20
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: thiếu chiều sâu khi có gối tựa lưng!
 mo_ta_loi: thiếu chiều sâu khi có gối tựa lưng!
 trang_thai_xu_ly: Mở

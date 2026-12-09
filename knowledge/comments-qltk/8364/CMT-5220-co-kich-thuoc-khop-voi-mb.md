@@ -9,7 +9,8 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["302"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F25-GYM-302 · trang 25
 muc: CS
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: doichieu.lech-giua-cac-to
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: có kích thước, khớp với MB!
 mo_ta_loi: có kích thước, khớp với MB!
 trang_thai_xu_ly: Mở

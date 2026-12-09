@@ -20,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.chia-tam-kho-vat-lieu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chia lại tấm và vị trí tranh!
 mo_ta_loi: chia lại tấm và vị trí tranh!
 trang_thai_xu_ly: Mở

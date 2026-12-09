@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: vẽ dây lé phải khớp MB, MĐ, M Bên chứ!
 mo_ta_loi: vẽ dây lé phải khớp MB, MĐ, M Bên chứ!
 trang_thai_xu_ly: Mở

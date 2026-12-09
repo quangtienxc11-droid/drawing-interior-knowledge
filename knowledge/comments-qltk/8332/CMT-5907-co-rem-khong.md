@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8332 · tờ ? · trang 9
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: có rèm không?
 mo_ta_loi: có rèm không?
 trang_thai_xu_ly: Mở

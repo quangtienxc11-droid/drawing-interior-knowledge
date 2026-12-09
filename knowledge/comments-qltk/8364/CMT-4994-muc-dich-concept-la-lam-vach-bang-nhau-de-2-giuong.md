@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · tờ ? · trang 1
 muc: LR
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: mục đích Concept là làm vách bằng nhau, để 2 giường đơn, hoặc 1 giường đôi đều được!
 mo_ta_loi: mục đích Concept là làm vách bằng nhau, để 2 giường đơn, hoặc 1 giường đôi đều được!
 trang_thai_xu_ly: Mở

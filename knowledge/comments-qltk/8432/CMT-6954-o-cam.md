@@ -13,7 +13,8 @@ hang_muc:
 - vach
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["102.1"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8432 · F1.J-102.1 · trang 6
 muc: CS
 vai: KTS
@@ -21,6 +22,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: phoihop.o-cam-cong-tac-thiet-bi
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: ổ cắm?
 mo_ta_loi: ổ cắm?
 trang_thai_xu_ly: Mở

@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["101"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8361 · B2-1.101 · trang 10
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: ghi chú không khớp với bản vẽ!
 mo_ta_loi: ghi chú không khớp với bản vẽ!
 trang_thai_xu_ly: Mở

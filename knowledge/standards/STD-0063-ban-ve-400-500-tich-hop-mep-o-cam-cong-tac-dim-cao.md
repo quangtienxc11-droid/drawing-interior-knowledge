@@ -17,12 +17,14 @@ giai_doan:
 ma_to:
 - '400'
 - '500'
+loai_ban_ve: [fur-co-dinh, fur-roi]
 muc: CS
 vai: KTV
 nhom: Đối chiếu chéo
 bo_nao: luat-cung
 dang_loi: fur.tich-hop-mep-led
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

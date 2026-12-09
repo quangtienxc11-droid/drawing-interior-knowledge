@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-bang, mat-bang-tran]
 vi_tri: 8292 · tờ ? · trang 3
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.tat-fur-rem-tren-mb
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'mặt bằng kiến trúc, có bố trí fur chưa?
 
 

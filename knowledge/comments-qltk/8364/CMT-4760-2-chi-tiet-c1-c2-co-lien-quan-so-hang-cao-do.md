@@ -10,7 +10,8 @@ hang_muc:
 - rem-tham
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["304"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F4-BR-304 · trang 36
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: '2 chi tiết C1 & C2 có liên quan!
 
 

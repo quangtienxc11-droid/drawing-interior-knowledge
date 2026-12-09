@@ -9,7 +9,8 @@ hang_muc:
 - cua
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["102"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8300 · F3-A.102 · trang 22
 muc: CS
 vai: KTV
@@ -17,6 +18,7 @@ nhom: Cửa · PCCC
 bo_nao: qc-ban-ve-ttta
 dang_loi: cua.nguong-ban-le-chieu-mo
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chỉnh đúng chiều mở cửa!
 mo_ta_loi: chỉnh đúng chiều mở cửa!
 trang_thai_xu_ly: Mở

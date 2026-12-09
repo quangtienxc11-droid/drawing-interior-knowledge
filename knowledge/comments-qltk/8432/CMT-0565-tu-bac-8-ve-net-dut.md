@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang]
 vi_tri: 8432 · tờ ? · trang 5
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: cauthang.thieu-sai-bac
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: từ bậc 8 vẽ nét đứt!
 mo_ta_loi: từ bậc 8 vẽ nét đứt!
 trang_thai_xu_ly: Mở

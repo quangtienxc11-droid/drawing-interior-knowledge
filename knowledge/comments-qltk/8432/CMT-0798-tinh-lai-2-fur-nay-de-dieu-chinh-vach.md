@@ -14,7 +14,9 @@ vi_tri: 8432 · tờ ? · trang 16
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: tính lại 2 fur này để điều chỉnh vách!
 mo_ta_loi: tính lại 2 fur này để điều chỉnh vách!
 trang_thai_xu_ly: Mở

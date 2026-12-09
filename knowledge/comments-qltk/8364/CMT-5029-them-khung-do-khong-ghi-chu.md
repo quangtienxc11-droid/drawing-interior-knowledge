@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · GYM-J-02 · trang 14
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: thêm khung đỡ(không ghi chú)
 mo_ta_loi: thêm khung đỡ(không ghi chú)
 trang_thai_xu_ly: Mở

@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · PB-LF-01 · trang 23
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: cập nhật fur lên MBBT!
 mo_ta_loi: cập nhật fur lên MBBT!
 trang_thai_xu_ly: Mở

@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 2 MĐ B1 & B2 đối diện nhau, trục định vị phải khớp với nhau!
 mo_ta_loi: 2 MĐ B1 & B2 đối diện nhau, trục định vị phải khớp với nhau!
 trang_thai_xu_ly: Mở

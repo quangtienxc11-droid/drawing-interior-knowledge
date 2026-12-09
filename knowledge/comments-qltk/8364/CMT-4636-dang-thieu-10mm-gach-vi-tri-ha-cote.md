@@ -18,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: đang thiếu 10mm gạch vị trí hạ cote!
 mo_ta_loi: đang thiếu 10mm gạch vị trí hạ cote!
 trang_thai_xu_ly: Mở

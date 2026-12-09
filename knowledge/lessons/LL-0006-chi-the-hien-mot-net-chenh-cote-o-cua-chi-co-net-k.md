@@ -17,6 +17,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.net-chenh-cote
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Mặt bằng có nét lạ ở ngưỡng cửa, ranh vật liệu không rõ có chênh cote hay không; thiếu cote gốc ±0.000
 cach_sua: Ranh có chênh cote vẽ một nét và ghi cote; không chênh thì không vẽ nét ở cửa. Ghi rõ cote gốc ±0.000 lấy theo kiến trúc
 can_cu: []

@@ -10,6 +10,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [chi-tiet]
 vi_tri: 8320 · tờ ? · trang 7
 muc: LR
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.khoa-tu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "cửa WC không cùng loại ổ khóa \n\nvới các cửa khác!"
 mo_ta_loi: cửa WC không cùng loại ổ khóa với các cửa khác!
 trang_thai_xu_ly: Mở

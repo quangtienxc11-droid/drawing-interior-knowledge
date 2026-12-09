@@ -10,7 +10,8 @@ hang_muc:
 - hien-trang
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["401"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · F1-LB.401 · trang 9
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Định vị · tham chiếu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.hatch-pham-vi-khong-trien-khai
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: không tag ngoài phạm vi triển khai?
 mo_ta_loi: không tag ngoài phạm vi triển khai?
 trang_thai_xu_ly: Mở

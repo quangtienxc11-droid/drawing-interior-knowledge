@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · LB-LF-08 · trang 11
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: 'mặt này là mặt sau, vẽ mặt sau phải mirror lại
 
 

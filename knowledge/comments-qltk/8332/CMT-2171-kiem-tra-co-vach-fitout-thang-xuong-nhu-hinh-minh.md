@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8332 · tờ ? · trang 10
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "kiểm tra: có vách fitout thẳng xuống \n\nnhư hình minh họa không?"
 mo_ta_loi: 'kiểm tra: có vách fitout thẳng xuống như hình minh họa không?'
 trang_thai_xu_ly: Mở

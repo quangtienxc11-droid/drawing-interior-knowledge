@@ -15,12 +15,14 @@ giai_doan:
 ma_to:
 - '400'
 - '500'
+loai_ban_ve: [fur-co-dinh, fur-roi]
 muc: CS
 vai: KTV
 nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.phan-lop-dim-fur
 kiem_tu_dong: can-ai
+kiem_bang: ca-hai
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

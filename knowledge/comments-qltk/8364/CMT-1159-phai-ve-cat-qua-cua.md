@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · tờ ? · trang 5
 muc: KN
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ty-le-vi-tri-mat-cat
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: phải vẽ cắt qua cửa!
 mo_ta_loi: phải vẽ cắt qua cửa!
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8292 · 04-2026 · trang 2
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: tổng chỉ có 20 bản vẽ à!
 mo_ta_loi: tổng chỉ có 20 bản vẽ à!
 trang_thai_xu_ly: Mở

@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: cửa không khớp Mặt đứng A1 vách từ phòng nhìn vào!
 mo_ta_loi: cửa không khớp Mặt đứng A1 vách từ phòng nhìn vào!
 trang_thai_xu_ly: Mở

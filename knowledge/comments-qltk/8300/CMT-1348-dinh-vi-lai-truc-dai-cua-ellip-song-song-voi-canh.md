@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8300 · tờ ? · trang 1
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.thieu-dim
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'định vị lại trục dài của ellip
 
 

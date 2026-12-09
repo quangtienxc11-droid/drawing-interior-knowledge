@@ -10,7 +10,8 @@ hang_muc:
 - tran
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["106"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8395 · A-08.06.106 · trang 11
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.tat-fur-rem-tren-mb
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: tắt rèm!
 mo_ta_loi: tắt rèm!
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 76
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: tầng 2 không có cửa nào, nếu tách riêng hồ sơ thì bỏ bản vẽ này ra!
 mo_ta_loi: tầng 2 không có cửa nào, nếu tách riêng hồ sơ thì bỏ bản vẽ này ra!
 trang_thai_xu_ly: Mở

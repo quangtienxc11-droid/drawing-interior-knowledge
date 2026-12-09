@@ -13,6 +13,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-bang-tran, mat-bang-mep]
 vi_tri: 8292 · tờ ? · trang 13
 muc: CS
 vai: KTS
@@ -20,6 +21,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.phoi-hop-den-mep
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'trần tổng phải có cao độ trần và ghi chú đèn?
 
 

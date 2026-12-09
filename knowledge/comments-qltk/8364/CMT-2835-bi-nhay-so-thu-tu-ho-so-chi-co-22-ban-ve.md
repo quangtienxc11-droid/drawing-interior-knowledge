@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["204"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8364 · F6-HL-204 · trang 3
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: bị nhảy số thứ tự, hồ sơ chỉ có 22 bản vẽ!
 mo_ta_loi: bị nhảy số thứ tự, hồ sơ chỉ có 22 bản vẽ!
 trang_thai_xu_ly: Mở

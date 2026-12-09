@@ -7,12 +7,14 @@ bo_mon: [fitout]
 hang_muc: [wc, tran, vach]
 giai_doan: [DD, CD]
 ma_to: ["306.6", "306.7"]
+loai_ban_ve: [ve-sinh]
 muc: CS
 vai: KTS
 nhom: "Theo loại tờ"
 bo_nao: ai-giacong
 dang_loi: wc.vien-cat-nho-cao-do-tran
 kiem_tu_dong: can-ai
+kiem_bang: ai
 hieu_luc_tu: 2026-11-11
 van_ban: "DES-03-13"
 phien_ban: "261107"

@@ -10,7 +10,8 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["106"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8395 · B-04.01.106 · trang 14
 muc: KN
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ve-thua-sai-loai-net
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: nét gì á?
 mo_ta_loi: nét gì á?
 trang_thai_xu_ly: Mở

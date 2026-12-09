@@ -19,6 +19,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.hatch-loi
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chỉnh hatch cộ bê tông!
 mo_ta_loi: chỉnh hatch cộ bê tông!
 trang_thai_xu_ly: Mở

@@ -9,7 +9,8 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["111"]
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8300 · F3-B.111 · trang 48
 muc: CS
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: doichieu.lech-giua-cac-to
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: xem comment ở MB chiếu sáng!
 mo_ta_loi: xem comment ở MB chiếu sáng!
 trang_thai_xu_ly: Mở

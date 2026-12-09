@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · GYM-J-02 · trang 14
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chia đợt kệ này phải khớp với GYM-J-01
 mo_ta_loi: chia đợt kệ này phải khớp với GYM-J-01
 trang_thai_xu_ly: Mở

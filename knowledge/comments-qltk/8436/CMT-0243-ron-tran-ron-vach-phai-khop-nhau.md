@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: ron trần & ron vách phải khớp nhau!
 mo_ta_loi: ron trần & ron vách phải khớp nhau!
 trang_thai_xu_ly: Mở

@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [cau-thang]
 vi_tri: 8436 · tờ ? · trang 13
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: cauthang.thieu-sai-bac
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: khe rèm sân khấu?
 mo_ta_loi: khe rèm sân khấu?
 trang_thai_xu_ly: Mở

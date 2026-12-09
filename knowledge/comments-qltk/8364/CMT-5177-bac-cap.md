@@ -10,7 +10,8 @@ hang_muc:
 - cau-thang
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["207"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8364 · F1-LB-207 · trang 29
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: cauthang.thieu-sai-bac
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: bậc cấp?
 mo_ta_loi: bậc cấp?
 trang_thai_xu_ly: Mở

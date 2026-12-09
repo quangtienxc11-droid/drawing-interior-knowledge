@@ -14,12 +14,14 @@ giai_doan:
 ma_to:
 - '117'
 - '118'
+loai_ban_ve: [mat-bang-mep]
 muc: CS
 vai: KTV
 nhom: Cửa · PCCC
 bo_nao: ai-pccc
 dang_loi: pccc.dau-bao-chua-chay
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

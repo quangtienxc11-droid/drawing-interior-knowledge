@@ -13,12 +13,14 @@ giai_doan:
 ma_to:
 - '306.1'
 - '306.2'
+loai_ban_ve: [ve-sinh]
 muc: CS
 vai: KTV
 nhom: Theo loại tờ
 bo_nao: luat-cung
 dang_loi: wc.tbvs-khop-spec
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

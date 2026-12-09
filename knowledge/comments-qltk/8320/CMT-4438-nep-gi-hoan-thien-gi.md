@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["202"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8320 · 1F.A.202 · trang 13
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: nẹp gì? hoàn thiện gì?
 mo_ta_loi: nẹp gì? hoàn thiện gì?
 trang_thai_xu_ly: Mở

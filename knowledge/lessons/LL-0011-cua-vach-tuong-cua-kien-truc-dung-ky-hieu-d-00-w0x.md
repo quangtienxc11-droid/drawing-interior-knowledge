@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [cua]
 muc: CS
 vai: KTV
 nhom: Mã hoá
 bo_nao: luat-cung
 dang_loi: maho.cua-vach-kien-truc
 kiem_tu_dong: co-the
+kiem_bang: luat
 mo_ta_loi: Cửa, vách thuộc kiến trúc bị đánh mã như hạng mục nội thất, hoặc thiếu hatch sọc chéo và ghi chú tường bao kiến trúc
 cach_sua: Cửa kiến trúc ký hiệu D-00; tường thấp/lan can kiến trúc W0c, W0d…; tường bao kiến trúc hatch sọc chéo kèm ghi chú
 can_cu:

@@ -15,12 +15,14 @@ giai_doan:
 - CD
 ma_to:
 - '109'
+loai_ban_ve: [mat-bang]
 muc: KN
 vai: KTV
 nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.dinh-vi-fur-109
 kiem_tu_dong: can-ai
+kiem_bang: ai
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

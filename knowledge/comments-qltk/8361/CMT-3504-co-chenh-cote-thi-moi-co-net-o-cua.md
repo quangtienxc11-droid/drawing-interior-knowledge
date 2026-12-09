@@ -9,7 +9,8 @@ hang_muc:
 - san
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["109"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8361 · F6.2.109 · trang 29
 muc: CS
 vai: KTV
@@ -17,6 +18,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.net-chenh-cote
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: có chênh cote thì mới có nét ở cửa!
 mo_ta_loi: có chênh cote thì mới có nét ở cửa!
 trang_thai_xu_ly: Mở

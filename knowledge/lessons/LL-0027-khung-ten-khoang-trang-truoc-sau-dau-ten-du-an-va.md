@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 muc: CS
 vai: Chủ trì
 nhom: Khung tên
 bo_nao: luat-cung
 dang_loi: khungten.chinh-ta-dong-bo-ten
 kiem_tu_dong: co-the
+kiem_bang: luat
 mo_ta_loi: Tên hạng mục thiếu/thừa khoảng trắng quanh dấu '-', tên dự án ghi mỗi tờ một kiểu, STT và tổng số tờ không khớp 001
 cach_sua: Dùng block khung tên chung; quy ước 'A - B' (cách đều hai bên dấu -); kiểm toàn bộ khung tên và 001 trước khi xuất
 can_cu:

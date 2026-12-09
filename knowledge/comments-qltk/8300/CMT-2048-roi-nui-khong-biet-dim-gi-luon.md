@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["111"]
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8300 · F1-A.111 · trang 5
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.dim-chi-chit
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: rối nùi, không biết dim gì luôn!
 mo_ta_loi: rối nùi, không biết dim gì luôn!
 trang_thai_xu_ly: Mở

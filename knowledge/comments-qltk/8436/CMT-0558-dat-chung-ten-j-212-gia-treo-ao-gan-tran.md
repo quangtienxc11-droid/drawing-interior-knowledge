@@ -12,6 +12,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh, ve-sinh]
 vi_tri: 8436 · tờ ? · trang 5
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: congnang.thanh-treo-chieu-cao
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'đặt chung TÊN:
 
 

@@ -11,7 +11,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["102"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8348 · 2F.B.102 · trang 23
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: trần MDF thì phải nối ván quá khổ và không sơn nước!
 mo_ta_loi: trần MDF thì phải nối ván quá khổ và không sơn nước!
 trang_thai_xu_ly: Mở

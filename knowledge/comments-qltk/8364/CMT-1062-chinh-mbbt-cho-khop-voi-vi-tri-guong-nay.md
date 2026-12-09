@@ -17,6 +17,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: doichieu.lech-giua-cac-to
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "chỉnh MBBT cho khớp \n\nvới vị trí gương này!"
 mo_ta_loi: chỉnh MBBT cho khớp với vị trí gương này!
 trang_thai_xu_ly: Mở

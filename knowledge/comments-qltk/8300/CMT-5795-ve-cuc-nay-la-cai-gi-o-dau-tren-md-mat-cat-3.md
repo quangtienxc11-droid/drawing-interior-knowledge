@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 33
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: vẽ cục này là cái gì? ở đâu trên MĐ & mặt cắt 3?
 mo_ta_loi: vẽ cục này là cái gì? ở đâu trên MĐ & mặt cắt 3?
 trang_thai_xu_ly: Mở

@@ -10,6 +10,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · tờ ? · trang 19
 muc: LR
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.khoa-tu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "tay nắm & khóa chuyên dụng \n\ncho bộ cửa nhôm-kính!"
 mo_ta_loi: tay nắm & khóa chuyên dụng cho bộ cửa nhôm-kính!
 trang_thai_xu_ly: Mở

@@ -17,6 +17,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: doichieu.lech-giua-cac-to
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chẳng cái nào khớp với cái nào!
 mo_ta_loi: chẳng cái nào khớp với cái nào!
 trang_thai_xu_ly: Mở

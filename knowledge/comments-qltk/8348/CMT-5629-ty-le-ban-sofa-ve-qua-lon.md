@@ -11,7 +11,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["107"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8348 · 2F.A.107 · trang 10
 muc: LR
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Mã hoá
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.loai-fur-sai
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: tỷ lệ bàn, sofa vẽ quá lớn!
 mo_ta_loi: tỷ lệ bàn, sofa vẽ quá lớn!
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8332 · tờ ? · trang 8
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "nếu là thảm rời thì phải có \n\nvật liệu hoàn thiện nền sàn!"
 mo_ta_loi: nếu là thảm rời thì phải có vật liệu hoàn thiện nền sàn!
 trang_thai_xu_ly: Mở

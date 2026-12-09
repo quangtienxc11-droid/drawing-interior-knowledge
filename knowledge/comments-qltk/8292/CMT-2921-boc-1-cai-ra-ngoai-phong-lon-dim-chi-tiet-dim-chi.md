@@ -18,6 +18,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.dim-chi-chit
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'bóc 1 cái ra ngoài phóng lớn dim chi tiết,
 
 

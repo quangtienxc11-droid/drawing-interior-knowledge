@@ -10,7 +10,8 @@ hang_muc:
 - vach
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["500.1"]
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · F1-LB-500.1 · trang 60
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "kiểm lần 1, Chị đã com. không ghi mô tả trong bảng thống kê, để xem SPEC, \n\nsao mình vẫn cứ ghi vậy em, cái này là quy định thể hiện của công ty á, không tùy tiện được đâu!\n\nđể khi duyệt có thay đổi thì chỉ chỉnh sửa trong SPEC, không ảnh hưởng bản vẽ!"
 mo_ta_loi: kiểm lần 1, Chị đã com. không ghi mô tả trong bảng thống kê, để xem SPEC, sao mình vẫn cứ ghi vậy em, cái này là quy định thể hiện của công ty á, không tùy tiện được đâu! để khi duyệt có thay đổi thì chỉ chỉnh sửa trong SPEC, không ảnh hưởng bản vẽ!
 trang_thai_xu_ly: Mở

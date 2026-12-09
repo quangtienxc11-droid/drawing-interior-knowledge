@@ -7,11 +7,13 @@ bo_mon: [chung]
 hang_muc: [khung-ten, bia-danh-muc]
 giai_doan: [SD, DD, CD]
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 muc: CS
 vai: KTV
 bo_nao: luat-cung
 dang_loi: chung.ma-to-sai-dinh-dang
 kiem_tu_dong: co-the
+kiem_bang: luat
 van_ban: "DES-03-13"
 phien_ban: "261107"
 dieu_khoan: "Thống nhất chung điều 07"

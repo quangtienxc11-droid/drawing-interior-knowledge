@@ -18,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "gạch kích thước lớn \n\nkhông lát đổ dốc được!"
 mo_ta_loi: gạch kích thước lớn không lát đổ dốc được!
 trang_thai_xu_ly: Mở

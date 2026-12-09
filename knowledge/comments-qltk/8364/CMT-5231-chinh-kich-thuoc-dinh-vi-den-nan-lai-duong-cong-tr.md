@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["107"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8364 · F25-KC-107 · trang 12
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.thieu-dim
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: chỉnh kích thước định vị đèn, nắn lại đường cong trần cho phù hợp!
 mo_ta_loi: chỉnh kích thước định vị đèn, nắn lại đường cong trần cho phù hợp!
 trang_thai_xu_ly: Mở

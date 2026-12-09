@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["400"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · F4-BR-400 · trang 26
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Kích thước
 bo_nao: ai-giacong
 dang_loi: kichthuoc.dim-chi-chit
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'kiểm tra phụ kiện, đồng bộ thanh tay vịn tất cả WC,
 
 

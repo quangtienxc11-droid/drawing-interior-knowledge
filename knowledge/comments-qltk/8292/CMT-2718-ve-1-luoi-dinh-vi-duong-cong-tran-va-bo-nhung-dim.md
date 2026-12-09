@@ -14,7 +14,9 @@ vi_tri: 8292 · tờ ? · trang 13
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: vẽ 1 lưới định vị đường cong trần và bỏ những dim đường cong tự do vì sẽ không thể xác định được!
 mo_ta_loi: vẽ 1 lưới định vị đường cong trần và bỏ những dim đường cong tự do vì sẽ không thể xác định được!
 trang_thai_xu_ly: Mở

@@ -10,7 +10,8 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["105"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8432 · F1.J-105 · trang 11
 muc: KN
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ve-thua-sai-loai-net
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: vẽ phụ kiện nét đứt!
 mo_ta_loi: vẽ phụ kiện nét đứt!
 trang_thai_xu_ly: Mở

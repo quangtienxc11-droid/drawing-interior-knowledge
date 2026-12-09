@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 3
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "chỗ này là cái gì \n\nmà quây kín lại vậy?"
 mo_ta_loi: chỗ này là cái gì mà quây kín lại vậy?
 trang_thai_xu_ly: Mở

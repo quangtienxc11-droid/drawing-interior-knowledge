@@ -12,6 +12,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [ve-sinh]
 vi_tri: 8364 · tờ ? · trang 33
 muc: NT
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: wc.phieu-thu-do-doc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 50 là gì xung quanh phễu thu sàn?
 mo_ta_loi: 50 là gì xung quanh phễu thu sàn?
 trang_thai_xu_ly: Mở

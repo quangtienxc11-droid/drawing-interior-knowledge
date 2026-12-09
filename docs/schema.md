@@ -14,13 +14,15 @@ Giá trị hợp lệ của các trường liệt kê nằm trong [`schema/vocab
 | `hang_muc` | ✓ | danh sách | vach, san, tran, cua, wc, fur-co-dinh, fur-roi… |
 | `giai_doan` | ✓ | danh sách | SD, DD, CD |
 | `ma_to` |  | danh sách chuỗi | Mã tờ DES-03-13: "104", "305.2", "108A" |
+| `loai_ban_ve` |  | danh sách | bia-quy-uoc, mat-bang, mat-bang-tran, mat-bang-mep, mat-dung, chi-tiet, cua, ve-sinh, cau-thang, fur-co-dinh, fur-roi, trang-tri. `kb.py chuan-hoa` tự suy từ mã tờ (khoảng mã trong vocab), rồi tên file, rồi hạng mục |
 | `muc` | ✓ | enum | NT Nghiêm trọng, CS Cần sửa, LR Cần làm rõ, KN Khuyến nghị, NP Ngoài phạm vi |
 | `vai` | ✓ | enum | Chủ trì, QLKT, KTS, KTV – người phải xử lý |
 | `nhom` |  | enum | Nhóm luật như trong rules.yaml: Khung tên, Mã tờ · danh mục, Revision… |
 | `hieu_luc_tu` |  | ngày | Ngày hiệu lực của yêu cầu (cổng điều 2); hồ sơ phát hành trước ngày này hạ mức KN |
 | `bo_nao` | ✓ | enum | luat-cung, ai-vatlieu, ai-pccc, ai-giacong, ai-y-do, qc-ban-ve-ttta |
-| `dang_loi` |  | chuỗi | `nhom.ten-ngan`, ví dụ `vatlieu.ma-khong-dinh-nghia`. **Cùng một dạng lỗi phải dùng chung mã** để gom cụm. Bắt buộc khi đã duyệt và `kiem_tu_dong` là co-the/can-ai |
+| `dang_loi` |  | chuỗi | Phải có trong bảng tra **`schema/danh-muc-dang-loi.yaml`** (validate bắt buộc). Comment chưa khớp chủ đề nhận `khac.chua-phan-loai`. **Cùng một dạng lỗi phải dùng chung mã** để gom cụm. Bắt buộc khi đã duyệt và `kiem_tu_dong` là co-the/can-ai |
 | `kiem_tu_dong` |  | enum | co-the, can-ai, thu-cong, da-co-luat |
+| `kiem_bang` |  | enum | luat, ai, ca-hai, nguoi. Tự suy: co-the/da-co-luat → luat; can-ai có `luat_lien_quan` → ca-hai; can-ai → ai; thu-cong → nguoi. Bản nháp được tính lại mỗi lần chuẩn hoá, bản đã duyệt giữ giá trị người sửa |
 | `mo_ta_loi` | ✓ | chuỗi | Lỗi là gì, thấy ở đâu |
 | `cach_sua` |  | chuỗi | Cách sửa đúng |
 | `can_cu` |  | danh sách | Văn bản + điều khoản. Không bịa số trang |
@@ -41,6 +43,10 @@ Giá trị hợp lệ của các trường liệt kê nằm trong [`schema/vocab
 `luat_lien_quan` được kiểm với `rules/` và `schema/rules-index.json` (tạo bằng `kb.py sync-rules`).
 
 ## Đặt mã `dang_loi`
+
+Mã lấy từ bảng tra `schema/danh-muc-dang-loi.yaml`. Cần mã mới: thêm mục `ma`, `ten`, `hang_muc` vào bảng tra trong cùng PR. `hang_muc` cũng là danh sách cố định trong `schema/vocab.yaml`.
+
+Comment trong `vi_tri` có số tờ dạng `F4-BR-400`, `B1.1.110` thì `kb.py chuan-hoa` (và mọi lệnh import) tự tách `ma_to` = `"400"`, `"110"`.
 
 Nhóm gợi ý: `chung`, `khungten`, `danhmuc`, `thamchieu`, `kichthuoc`, `vatlieu`, `vach`, `san`, `tran`, `cua`, `wc`, `furniture`, `giacong`, `pccc`, `mep`, `ydo`, `revision`.
 Trước khi tạo mã mới, tìm trong `exports/index.csv` xem đã có mã tương đương chưa.

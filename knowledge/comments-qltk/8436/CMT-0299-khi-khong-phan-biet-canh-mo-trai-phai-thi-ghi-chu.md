@@ -12,6 +12,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh, fur-roi]
 vi_tri: 8436 · tờ ? · trang 23
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "khi không phân biệt cánh mở trái/phải\n\nthì ghi chú câu này:\n\nCHIỀU BẢN LỀ ĐÓNG MỞ CỬA \n\nXEM TRÊN MẶT BẰNG VÁCH & CỬA"
 mo_ta_loi: 'khi không phân biệt cánh mở trái/phải thì ghi chú câu này: CHIỀU BẢN LỀ ĐÓNG MỞ CỬA XEM TRÊN MẶT BẰNG VÁCH & CỬA'
 trang_thai_xu_ly: Mở

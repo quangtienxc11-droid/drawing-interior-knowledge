@@ -14,7 +14,9 @@ vi_tri: 8348 · tờ ? · trang 6
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: làm tủ 600, lắp hở tường!
 mo_ta_loi: làm tủ 600, lắp hở tường!
 trang_thai_xu_ly: Mở

@@ -7,11 +7,13 @@ bo_mon: [chung]
 hang_muc: [bia-danh-muc, tran]
 giai_doan: [DD, CD]
 ma_to: ["001", "111"]
+loai_ban_ve: [bia-quy-uoc, mat-bang-tran]
 muc: CS
 vai: KTV
 bo_nao: luat-cung
 dang_loi: thamchieu.to-khong-ton-tai
 kiem_tu_dong: co-the
+kiem_bang: luat
 mo_ta_loi: "Tờ 111 ghi 'xem bảng thống kê vật liệu' nhưng hồ sơ không có tờ này"
 cach_sua: "Bổ sung tờ được tham chiếu vào hồ sơ và 001, hoặc sửa ghi chú trỏ đúng tờ"
 can_cu: ["DES-03-13 tờ 001"]

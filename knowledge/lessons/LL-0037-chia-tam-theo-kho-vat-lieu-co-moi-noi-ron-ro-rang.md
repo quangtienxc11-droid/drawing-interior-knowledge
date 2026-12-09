@@ -20,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.chia-tam-kho-vat-lieu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Ốp vách, mặt đá, ván, sơn trên nền ván không thể hiện chia tấm theo khổ vật liệu, không có mối nối hoặc chia lẻ gây hao hụt
 cach_sua: Chia tấm theo khổ thương mại (đá, gỗ, compact, ván), ưu tiên chia đều đối xứng; thể hiện ron, mối nối và chiều vân; tấm quá khổ phải có ron
 can_cu: []

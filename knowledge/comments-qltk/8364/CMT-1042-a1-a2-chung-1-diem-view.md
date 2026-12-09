@@ -14,7 +14,9 @@ vi_tri: 8364 · tờ ? · trang 16
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: A1, A2 chung 1 điểm view!
 mo_ta_loi: A1, A2 chung 1 điểm view!
 trang_thai_xu_ly: Mở

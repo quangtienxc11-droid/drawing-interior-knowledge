@@ -7,12 +7,14 @@ bo_mon: [mep]
 hang_muc: [dien, bia-danh-muc]
 giai_doan: [CD]
 ma_to: ["120", "121", "122"]
+loai_ban_ve: [mat-bang-mep]
 muc: NT
 vai: Chủ trì
 nhom: "Mã tờ · danh mục"
 bo_nao: luat-cung
 dang_loi: danhmuc.cd-thieu-121-122
 kiem_tu_dong: co-the
+kiem_bang: luat
 hieu_luc_tu: 2026-11-11
 van_ban: "DES-03-13-PL01"
 phien_ban: "261107"

@@ -14,6 +14,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-bang-mep, fur-co-dinh]
 vi_tri: 8300 · tờ ? · trang 7
 muc: CS
 vai: KTS
@@ -21,6 +22,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: phoihop.o-cam-cong-tac-thiet-bi
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "khung TV là fur,\n\n không thể hiện ở MB vách!"
 mo_ta_loi: khung TV là fur, không thể hiện ở MB vách!
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8332 · tờ ? · trang 10
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: thiếu MB trần tổng!
 mo_ta_loi: thiếu MB trần tổng!
 trang_thai_xu_ly: Mở

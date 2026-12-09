@@ -3,7 +3,7 @@
 # ghi lý do trong commit, rồi chạy `python tools/kb.py validate`.
 # Mã giá trị khớp với tool QC TTTA và các skill qc-ai / qc-ban-ve-ttta / qc-rut-luat.
 
-version: 0.2.0
+version: 0.3.0
 
 loai:                     # loại bản ghi → thư mục và tiền tố ID
   lesson:       {prefix: LL,  thu_muc: knowledge/lessons,       mo_ta: "Lesson learned, kinh nghiệm rút ra"}
@@ -116,3 +116,26 @@ nguon_loai:
 ma_to_regex: '^[0-6]\d{2}(\.\d+)?[A-Z]?$'
 # dang_loi: <nhóm>.<tên-ngắn> viết thường không dấu, ví dụ vatlieu.ma-khong-dinh-nghia
 dang_loi_regex: '^[a-z0-9]+(\.[a-z0-9-]+)+$'
+
+# Loại bản vẽ, suy ra từ mã tờ theo DES-03-13 (kb.py chuan-hoa tự điền).
+# tu/den: khoảng mã tờ (3 chữ số đầu), xét theo thứ tự, khoảng hẹp đặt trước.
+loai_ban_ve:
+  bia-quy-uoc:   {ten: "Bìa, danh mục, ký hiệu, quy ước", tu: 0,   den: 99}
+  mat-bang-tran: {ten: "Mặt bằng trần",                    tu: 110, den: 112}
+  mat-bang-mep:  {ten: "Mặt bằng MEP phối hợp",            tu: 113, den: 122}
+  mat-bang:      {ten: "Mặt bằng",                         tu: 100, den: 199}
+  mat-dung:      {ten: "Mặt đứng",                         tu: 200, den: 299}
+  cua:           {ten: "Cửa",                              tu: 305, den: 305}
+  ve-sinh:       {ten: "Vệ sinh",                          tu: 306, den: 306}
+  cau-thang:     {ten: "Cầu thang",                        tu: 307, den: 307}
+  chi-tiet:      {ten: "Chi tiết",                         tu: 300, den: 399}
+  fur-co-dinh:   {ten: "Furniture cố định",                tu: 400, den: 499}
+  fur-roi:       {ten: "Furniture rời",                    tu: 500, den: 599}
+  trang-tri:     {ten: "Trang trí",                        tu: 600, den: 699}
+
+# Kiểm bằng gì (bộ lọc chính cho người dùng; kiem_tu_dong giữ chi tiết hơn)
+kiem_bang:
+  luat:   "Luật cứng trong tool QC (đã có hoặc rút được)"
+  ai:     "AI kiểm (cần phán đoán hình học, vật liệu, gia công)"
+  ca-hai: "Luật cứng bắt phần đọc được, AI kiểm phần còn lại"
+  nguoi:  "Người kiểm thủ công"

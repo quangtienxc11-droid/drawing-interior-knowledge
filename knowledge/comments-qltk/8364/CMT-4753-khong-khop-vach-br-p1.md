@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["303"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F4-BR-303 · trang 34
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: không khớp vách BR-P1
 mo_ta_loi: không khớp vách BR-P1
 trang_thai_xu_ly: Mở

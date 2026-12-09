@@ -13,12 +13,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [ve-sinh]
 muc: NT
 vai: KTS
 nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: wc.phieu-thu-do-doc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Thiếu phễu sàn ban công/sân, sàn không dốc về phễu, phễu cấn dầm bê tông, dốc tắm làm nước tràn ra ngoài
 cach_sua: Bố trí phễu theo ống thoát kiến trúc; ghi hướng và độ dốc về phễu; kiểm dầm dưới sàn; chặn nước khu tắm
 can_cu: []

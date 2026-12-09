@@ -9,7 +9,8 @@ hang_muc:
 - san
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["101"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8320 · 3F.C.101 · trang 47
 muc: CS
 vai: KTV
@@ -17,6 +18,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.net-chenh-cote
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: vẽ nét chênh cote (nếu có)
 mo_ta_loi: vẽ nét chênh cote (nếu có)
 trang_thai_xu_ly: Mở

@@ -14,7 +14,9 @@ vi_tri: 8292 · tờ ? · trang 8
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "phải có thêm vật liệu gì nữa, \n\ngương không thể bo cong!"
 mo_ta_loi: phải có thêm vật liệu gì nữa, gương không thể bo cong!
 trang_thai_xu_ly: Mở

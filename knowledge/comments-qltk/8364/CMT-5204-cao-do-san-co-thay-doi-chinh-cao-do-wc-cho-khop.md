@@ -10,7 +10,8 @@ hang_muc:
 - rem-tham
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["409"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · F1-LB-409 · trang 51
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "cao độ sàn có thay đổi, \n\nchỉnh cao độ WC cho khớp!"
 mo_ta_loi: cao độ sàn có thay đổi, chỉnh cao độ WC cho khớp!
 trang_thai_xu_ly: Mở

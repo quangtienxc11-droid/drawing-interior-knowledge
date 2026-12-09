@@ -12,12 +12,14 @@ giai_doan:
 - CD
 ma_to:
 - '400'
+loai_ban_ve: [fur-co-dinh]
 muc: CS
 vai: KTS
 nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

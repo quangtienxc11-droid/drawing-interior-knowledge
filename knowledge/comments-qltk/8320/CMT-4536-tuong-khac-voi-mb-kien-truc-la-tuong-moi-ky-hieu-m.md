@@ -10,7 +10,8 @@ hang_muc:
 - hien-trang
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["104.1"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8320 · 3F.C.104.1 · trang 49
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: tường khác với MB kiến trúc là tường mới! ký hiệu mới & khoanh mây điều chỉnh!
 mo_ta_loi: tường khác với MB kiến trúc là tường mới! ký hiệu mới & khoanh mây điều chỉnh!
 trang_thai_xu_ly: Mở

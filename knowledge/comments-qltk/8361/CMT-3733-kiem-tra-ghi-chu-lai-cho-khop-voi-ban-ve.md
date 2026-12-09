@@ -9,7 +9,8 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["105"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8361 · F4-A.105 · trang 37
 muc: CS
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: doichieu.lech-giua-cac-to
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: kiểm tra ghi chú lại cho khớp với bản vẽ!
 mo_ta_loi: kiểm tra ghi chú lại cho khớp với bản vẽ!
 trang_thai_xu_ly: Mở

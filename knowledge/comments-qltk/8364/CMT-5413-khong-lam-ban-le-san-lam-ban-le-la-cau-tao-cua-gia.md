@@ -11,7 +11,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["507"]
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · F4-BR-507 · trang 32
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: không làm bản lề sàn, làm bản lề lá, cấu tạo cửa giấu khung!
 mo_ta_loi: không làm bản lề sàn, làm bản lề lá, cấu tạo cửa giấu khung!
 trang_thai_xu_ly: Mở

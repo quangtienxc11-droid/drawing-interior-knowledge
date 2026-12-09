@@ -18,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "để đèn phía trong, \n\nvướng ống ánh sáng\n\nbị gián đoạn!"
 mo_ta_loi: để đèn phía trong, vướng ống ánh sáng bị gián đoạn!
 trang_thai_xu_ly: Mở

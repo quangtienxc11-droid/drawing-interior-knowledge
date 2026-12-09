@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["203"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8320 · 1F.A.203 · trang 14
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "binh kích thước đá để chia ít hao đá \n\nvới khổ đá: 1800x2600"
 mo_ta_loi: 'binh kích thước đá để chia ít hao đá với khổ đá: 1800x2600'
 trang_thai_xu_ly: Mở

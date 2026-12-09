@@ -11,7 +11,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["210"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8300 · F2-A.210 · trang 32
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: laminate nối ván là xử lý hoàn thiện ron chứ không nối liền được!
 mo_ta_loi: laminate nối ván là xử lý hoàn thiện ron chứ không nối liền được!
 trang_thai_xu_ly: Mở

@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["302"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · RT-PB-302 · trang 18
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: vách này không tới sàn, vẽ không khớp với M đứng A1!
 mo_ta_loi: vách này không tới sàn, vẽ không khớp với M đứng A1!
 trang_thai_xu_ly: Mở

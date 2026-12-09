@@ -7,12 +7,14 @@ bo_mon: [fitout]
 hang_muc: [vach]
 giai_doan: [DD, CD]
 ma_to: ["201"]
+loai_ban_ve: [mat-dung]
 muc: CS
 vai: KTV
 nhom: "Theo loại tờ"
 bo_nao: ai-giacong
 dang_loi: vach.thieu-chia-tam-ron
 kiem_tu_dong: can-ai
+kiem_bang: ai
 hieu_luc_tu: 2026-11-11
 van_ban: "DES-03-13-PL01"
 phien_ban: "261107"

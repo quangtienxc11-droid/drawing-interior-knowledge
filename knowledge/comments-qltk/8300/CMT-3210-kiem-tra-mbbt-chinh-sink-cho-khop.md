@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["457"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8300 · 567.24.457 · trang 14
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: kiểm tra MBBT, chỉnh sink cho khớp!
 mo_ta_loi: kiểm tra MBBT, chỉnh sink cho khớp!
 trang_thai_xu_ly: Mở

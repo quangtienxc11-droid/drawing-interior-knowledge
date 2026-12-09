@@ -14,7 +14,9 @@ vi_tri: 8292 · tờ ? · trang 3
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: định vị 2 khu WC1 & WC2 để triển khai!
 mo_ta_loi: định vị 2 khu WC1 & WC2 để triển khai!
 trang_thai_xu_ly: Mở

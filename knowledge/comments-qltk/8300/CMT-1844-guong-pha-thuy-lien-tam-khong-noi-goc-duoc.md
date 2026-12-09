@@ -14,7 +14,9 @@ vi_tri: 8300 · A-J-08 · trang 17
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: gương phá thủy liền tấm không nối góc được!
 mo_ta_loi: gương phá thủy liền tấm không nối góc được!
 trang_thai_xu_ly: Mở

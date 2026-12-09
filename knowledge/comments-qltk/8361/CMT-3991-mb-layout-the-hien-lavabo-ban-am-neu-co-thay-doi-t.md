@@ -10,11 +10,14 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8361 · tờ ? · trang 244
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "MB layout thể hiện lavabo bán âm, \n\nnếu có thay đổi thì chỉnh MB layout cho khớp!"
 mo_ta_loi: MB layout thể hiện lavabo bán âm, nếu có thay đổi thì chỉnh MB layout cho khớp!
 trang_thai_xu_ly: Mở

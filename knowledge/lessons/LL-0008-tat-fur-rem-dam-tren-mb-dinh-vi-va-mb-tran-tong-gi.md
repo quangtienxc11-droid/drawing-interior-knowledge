@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang, mat-bang-tran]
 muc: CS
 vai: KTV
 nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.tat-fur-rem-tren-mb
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: MB định vị còn hiện fur, rèm; MB trần tổng (có MEP) còn hiện fur; nét fur đậm làm rối mặt bằng
 cach_sua: 'Theo nội dung từng loại tờ: MB định vị chỉ có trục, vách, định vị; MB trần tổng tắt fur và rèm (hoặc ghi chú rèm); fur trên MB fitout nét mờ'
 can_cu:

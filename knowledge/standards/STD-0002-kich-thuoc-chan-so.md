@@ -7,11 +7,13 @@ bo_mon: [fitout, furniture]
 hang_muc: [kich-thuoc, tran]
 giai_doan: [DD, CD]
 ma_to: ["112", "113"]
+loai_ban_ve: [mat-bang-tran, mat-bang-mep]
 muc: CS
 vai: KTV
 bo_nao: ai-giacong
 dang_loi: kichthuoc.le-khong-duyet
 kiem_tu_dong: can-ai
+kiem_bang: ai
 van_ban: "DES-03-13"
 phien_ban: "261107"
 dieu_khoan: "Thống nhất chung điều 09"

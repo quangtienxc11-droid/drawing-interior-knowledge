@@ -10,7 +10,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["205"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8364 · F4-BR-205 · trang 25
 muc: LR
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: ai-y-do
 dang_loi: congnang.kich-thuoc-su-dung
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "chỉnh điểm view \n\nđể thấy 2 bên lối đi!"
 mo_ta_loi: chỉnh điểm view để thấy 2 bên lối đi!
 trang_thai_xu_ly: Mở

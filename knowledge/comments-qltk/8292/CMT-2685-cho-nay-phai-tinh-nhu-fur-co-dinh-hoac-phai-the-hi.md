@@ -12,6 +12,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-roi, fur-co-dinh]
 vi_tri: 8292 · tờ ? · trang 6
 muc: LR
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Mã hoá
 bo_nao: qc-ban-ve-ttta
 dang_loi: furniture.loai-fur-sai
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'chỗ này phải tính như fur cố định!
 
 

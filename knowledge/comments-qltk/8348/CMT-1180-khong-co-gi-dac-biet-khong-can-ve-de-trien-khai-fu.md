@@ -10,7 +10,8 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["111"]
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8348 · B1.A.111 · trang 18
 muc: KN
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ve-thua-sai-loai-net
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: không có gì đặc biệt không cần vẽ, để triển khai fur!
 mo_ta_loi: không có gì đặc biệt không cần vẽ, để triển khai fur!
 trang_thai_xu_ly: Mở

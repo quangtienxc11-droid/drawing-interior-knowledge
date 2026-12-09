@@ -10,7 +10,8 @@ hang_muc:
 - kich-thuoc
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["201"]
+loai_ban_ve: [mat-dung]
 vi_tri: 8320 · 17F.C.201 · trang 2
 muc: NT
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: phải khớp khung tên!
 mo_ta_loi: phải khớp khung tên!
 trang_thai_xu_ly: Mở

@@ -18,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "GL-02 là kính trong,\n\nsẽ nhìn thấy phía sau,\n\nhoàn thiện mặt vách ntn? \n\nlưới kim loại ở đâu?"
 mo_ta_loi: GL-02 là kính trong, sẽ nhìn thấy phía sau, hoàn thiện mặt vách ntn? lưới kim loại ở đâu?
 trang_thai_xu_ly: Mở

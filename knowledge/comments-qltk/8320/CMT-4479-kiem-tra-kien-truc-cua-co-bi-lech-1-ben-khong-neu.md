@@ -10,7 +10,8 @@ hang_muc:
 - hien-trang
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["101"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8320 · 1F.D.101 · trang 23
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'kiểm tra kiến trúc: cửa có bị lệch 1 bên không?
 
 

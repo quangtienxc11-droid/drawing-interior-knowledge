@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang]
 vi_tri: 8379 · tờ ? · trang 5
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: kiến trúc chưa có thì đừng dim!
 mo_ta_loi: kiến trúc chưa có thì đừng dim!
 trang_thai_xu_ly: Mở

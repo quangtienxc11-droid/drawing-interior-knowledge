@@ -14,7 +14,9 @@ vi_tri: 8300 · A-LF-02 · trang 19
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: không đủ chịu lực!
 mo_ta_loi: không đủ chịu lực!
 trang_thai_xu_ly: Mở

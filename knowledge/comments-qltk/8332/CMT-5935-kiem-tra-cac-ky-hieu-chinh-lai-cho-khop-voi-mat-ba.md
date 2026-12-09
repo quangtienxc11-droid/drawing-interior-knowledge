@@ -18,6 +18,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-giacong
 dang_loi: doichieu.kich-thuoc-khong-khop
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "kiểm tra các ký hiệu, \n\nchỉnh lại cho khớp với Mặt bằng,\n\ncái nào không có thì bỏ đi!\n\nhoặc ghi chú trực tiếp luôn trong bản vẽ!"
 mo_ta_loi: kiểm tra các ký hiệu, chỉnh lại cho khớp với Mặt bằng, cái nào không có thì bỏ đi! hoặc ghi chú trực tiếp luôn trong bản vẽ!
 trang_thai_xu_ly: Mở

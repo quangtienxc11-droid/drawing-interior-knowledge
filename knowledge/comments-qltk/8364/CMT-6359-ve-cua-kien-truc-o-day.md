@@ -10,7 +10,8 @@ hang_muc:
 - vach
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["401"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · F1-LB.401 · trang 7
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Mã hoá
 bo_nao: luat-cung
 dang_loi: maho.cua-vach-kien-truc
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: vẽ cửa kiến trúc ở đây!
 mo_ta_loi: vẽ cửa kiến trúc ở đây!
 trang_thai_xu_ly: Mở

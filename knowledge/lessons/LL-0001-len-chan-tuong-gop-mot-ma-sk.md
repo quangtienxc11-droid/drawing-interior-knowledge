@@ -7,11 +7,13 @@ bo_mon: [fitout]
 hang_muc: [san, vat-lieu]
 giai_doan: [DD, CD]
 ma_to: ["107"]
+loai_ban_ve: [mat-bang]
 muc: CS
 vai: KTV
 bo_nao: ai-vatlieu
 dang_loi: vatlieu.len-chan-tuong-hai-ma
 kiem_tu_dong: co-the
+kiem_bang: luat
 mo_ta_loi: "Trên MB hoàn thiện sàn, len chân tường bị tag hai mã riêng (mã vật liệu + mã quy cách)"
 cach_sua: "Gộp thành một mã SK, vật liệu đưa vào ghi chú"
 can_cu: ["DES-03-13 tờ 107", "PL01 MB hoàn thiện sàn"]

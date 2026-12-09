@@ -11,7 +11,8 @@ hang_muc:
 - vach
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["402.1"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8432 · F2.J-402.1 · trang 3
 muc: CS
 vai: KTV
@@ -19,6 +20,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.hatch-loi
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: hatch lại vân gỗ ở các đố ngang!
 mo_ta_loi: hatch lại vân gỗ ở các đố ngang!
 trang_thai_xu_ly: Mở

@@ -10,7 +10,8 @@ hang_muc:
 - vach
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["304"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F25-SPA-304 · trang 29
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: phải có cao độ trần trong mỗi chi tiết để kiểm soát!
 mo_ta_loi: phải có cao độ trần trong mỗi chi tiết để kiểm soát!
 trang_thai_xu_ly: Mở

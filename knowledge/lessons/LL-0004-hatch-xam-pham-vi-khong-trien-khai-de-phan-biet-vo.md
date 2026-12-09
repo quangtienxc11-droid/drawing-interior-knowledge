@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang]
 muc: CS
 vai: KTV
 nhom: Định vị · tham chiếu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.hatch-pham-vi-khong-trien-khai
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Mặt bằng không phân biệt khu vực ngoài phạm vi hợp đồng, hoặc lấy phạm vi rộng hơn cần thiết
 cach_sua: Hatch xám (đậm nhạt thống nhất) vùng không triển khai, rút khung nhìn gọn về phạm vi; ghi chú ranh giới phạm vi
 can_cu: []

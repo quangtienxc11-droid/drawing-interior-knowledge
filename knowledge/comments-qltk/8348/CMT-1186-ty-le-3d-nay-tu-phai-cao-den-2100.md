@@ -10,7 +10,8 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["111"]
+loai_ban_ve: [mat-bang-tran]
 vi_tri: 8348 · B1.A.111 · trang 18
 muc: LR
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: ai-y-do
 dang_loi: ydo.ty-le-theo-3d-concept
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: tỷ lệ 3D này, tủ phải cao đến 2100!
 mo_ta_loi: tỷ lệ 3D này, tủ phải cao đến 2100!
 trang_thai_xu_ly: Mở

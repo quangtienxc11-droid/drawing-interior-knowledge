@@ -10,7 +10,8 @@ hang_muc:
 - bia-danh-muc
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["302.2"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F1-LB-302.2 · trang 4
 muc: CS
 vai: Chủ trì
@@ -18,6 +19,7 @@ nhom: Khung tên
 bo_nao: luat-cung
 dang_loi: khungten.chinh-ta-dong-bo-ten
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: 'kiểm tra: số lượng bản vẽ đang là 60? thiếu đâu 4 tờ?'
 mo_ta_loi: 'kiểm tra: số lượng bản vẽ đang là 60? thiếu đâu 4 tờ?'
 trang_thai_xu_ly: Mở

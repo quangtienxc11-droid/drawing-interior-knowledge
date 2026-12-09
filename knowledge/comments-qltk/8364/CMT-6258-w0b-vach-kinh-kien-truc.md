@@ -10,7 +10,8 @@ hang_muc:
 - vach
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["302"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F6-HL-302 · trang 6
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Mã hoá
 bo_nao: luat-cung
 dang_loi: maho.cua-vach-kien-truc
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: 'W0b: VÁCH KÍNH KIẾN TRÚC'
 mo_ta_loi: 'W0b: VÁCH KÍNH KIẾN TRÚC'
 trang_thai_xu_ly: Mở

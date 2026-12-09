@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["304.1"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F25-SPA-304.1 · trang 7
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: khi nào làm V nhựa 30x30? khi nào làm V lưới?
 mo_ta_loi: khi nào làm V nhựa 30x30? khi nào làm V lưới?
 trang_thai_xu_ly: Mở

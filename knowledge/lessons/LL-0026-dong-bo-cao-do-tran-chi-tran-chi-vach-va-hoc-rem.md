@@ -12,12 +12,14 @@ giai_doan:
 - DD
 - CD
 ma_to: []
+loai_ban_ve: [mat-bang-tran]
 muc: CS
 vai: KTS
 nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: tran.dong-bo-cao-do-chi-hoc-rem
 kiem_tu_dong: can-ai
+kiem_bang: ai
 mo_ta_loi: Hai trần cạnh nhau khác cao độ làm chỉ trần lệch; hốc rèm không sát cửa, rèm ló khỏi hốc; rèm che màn hình khi mở
 cach_sua: Binh cao độ trần/hốc rèm đồng bộ; chỉ trần ghi ở MBHT trần; hốc rèm sát cửa, tính khoảng gom rèm
 can_cu: []

@@ -11,7 +11,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["302.3"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F3-RE-302.3 · trang 31
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: xương ngang ở vị trí nối tấm=2400
 mo_ta_loi: xương ngang ở vị trí nối tấm=2400
 trang_thai_xu_ly: Mở

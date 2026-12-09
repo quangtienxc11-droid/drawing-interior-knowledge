@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [mat-bang]
 vi_tri: 8294 · tờ ? · trang 9
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "khoanh mây mới (màu xanh) và ghi chú ngày \n\nở khu vực điều chỉnh thiết kế lần này!"
 mo_ta_loi: khoanh mây mới (màu xanh) và ghi chú ngày ở khu vực điều chỉnh thiết kế lần này!
 trang_thai_xu_ly: Mở

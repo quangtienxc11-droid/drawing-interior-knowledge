@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["506"]
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · F4-BR-506 · trang 31
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: có lót mút không?
 mo_ta_loi: có lót mút không?
 trang_thai_xu_ly: Mở

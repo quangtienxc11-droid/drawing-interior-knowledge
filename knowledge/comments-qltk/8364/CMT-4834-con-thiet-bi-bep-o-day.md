@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - DD
 ma_to: []
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8364 · RE-J-02 · trang 1
 muc: LR
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: ai-y-do
 dang_loi: congnang.kich-thuoc-su-dung
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: còn thiết bị bếp ở đây?
 mo_ta_loi: còn thiết bị bếp ở đây?
 trang_thai_xu_ly: Mở

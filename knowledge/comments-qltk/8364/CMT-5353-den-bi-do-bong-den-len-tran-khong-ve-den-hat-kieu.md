@@ -10,7 +10,8 @@ hang_muc:
 - khac
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["304"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F4-BR-304 · trang 36
 muc: KN
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Ký hiệu
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.ve-thua-sai-loai-net
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "đèn bị đổ bóng đen lên trần, \n\nkhông vẽ đèn hắt kiểu này!"
 mo_ta_loi: đèn bị đổ bóng đen lên trần, không vẽ đèn hắt kiểu này!
 trang_thai_xu_ly: Mở

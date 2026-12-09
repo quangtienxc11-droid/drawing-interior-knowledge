@@ -10,6 +10,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [chi-tiet]
 vi_tri: 8361 · tờ ? · trang 7
 muc: LR
 vai: KTS
@@ -17,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.khoa-tu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: khóa lắp ở đâu?
 mo_ta_loi: khóa lắp ở đâu?
 trang_thai_xu_ly: Mở

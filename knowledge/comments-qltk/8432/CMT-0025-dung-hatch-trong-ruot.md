@@ -9,7 +9,8 @@ hang_muc:
 - fur-co-dinh
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["101.2"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8432 · F1.J-101.2 · trang 3
 muc: CS
 vai: KTV
@@ -17,6 +18,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.hatch-ruot-tu
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'đừng hatch
 
 

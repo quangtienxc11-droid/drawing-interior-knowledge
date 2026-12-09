@@ -14,7 +14,9 @@ vi_tri: 8364 · tờ ? · trang 5
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: "CÙNG VỊ TRÍ TRỤC, PHÒNG KING BED Ở CÁC TẦNG KHÁC, \n\nWC KHÔNG ÁP DỤNG THEO BỐ TRÍ LAYOUT NÀY\" \n\nhoặc ghi:\n\n\"MẶT BẰNG BỐ TRÍ WC PHÒNG KING BED NÀY CHỈ ÁP DỤNG CHO TẦNG 6,\n\nCÁC TẦNG KHÁC TÙY THUỘC TỪNG LAYOUT WC CỤ THỂ\""
 mo_ta_loi: 'CÙNG VỊ TRÍ TRỤC, PHÒNG KING BED Ở CÁC TẦNG KHÁC, WC KHÔNG ÁP DỤNG THEO BỐ TRÍ LAYOUT NÀY" hoặc ghi: "MẶT BẰNG BỐ TRÍ WC PHÒNG KING BED NÀY CHỈ ÁP DỤNG CHO TẦNG 6, CÁC TẦNG KHÁC TÙY THUỘC TỪNG LAYOUT WC CỤ THỂ"'
 trang_thai_xu_ly: Mở

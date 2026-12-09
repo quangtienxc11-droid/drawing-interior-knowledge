@@ -12,12 +12,14 @@ giai_doan:
 - CD
 ma_to:
 - '400'
+loai_ban_ve: [fur-co-dinh]
 muc: KN
 vai: KTV
 nhom: Kiểm trên CAD
 bo_nao: qc-ban-ve-ttta
 dang_loi: cad.xref-fur
 kiem_tu_dong: da-co-luat
+kiem_bang: luat
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

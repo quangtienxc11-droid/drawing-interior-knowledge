@@ -14,12 +14,14 @@ giai_doan:
 - CD
 ma_to:
 - '201'
+loai_ban_ve: [mat-dung]
 muc: CS
 vai: KTV
 nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: thehien.tat-fur-rem-tren-mb
 kiem_tu_dong: can-ai
+kiem_bang: ca-hai
 hieu_luc_tu: 2026-11-11
 van_ban: DES-03-13
 phien_ban: 01 (11/2026)

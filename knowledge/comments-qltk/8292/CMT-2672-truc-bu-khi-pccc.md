@@ -14,7 +14,9 @@ vi_tri: 8292 · tờ ? · trang 2
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: trục bù khí PCCC
 mo_ta_loi: trục bù khí PCCC
 trang_thai_xu_ly: Mở

@@ -11,6 +11,7 @@ hang_muc:
 giai_doan:
 - CD
 ma_to: []
+loai_ban_ve: [bia-quy-uoc]
 vi_tri: 8379 · 08-2026 · trang 2
 muc: CS
 vai: Chủ trì
@@ -18,6 +19,7 @@ nhom: Khung tên
 bo_nao: luat-cung
 dang_loi: khungten.chinh-ta-dong-bo-ten
 kiem_tu_dong: co-the
+kiem_bang: luat
 noi_dung_goc: 'nhớ kiểm tra, đánh dấu lại
 
 

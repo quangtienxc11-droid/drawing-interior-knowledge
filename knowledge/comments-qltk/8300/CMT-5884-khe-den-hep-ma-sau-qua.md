@@ -9,12 +9,15 @@ hang_muc:
 - khac
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["401.8"]
+loai_ban_ve: [fur-co-dinh]
 vi_tri: 8300 · F3-A.401.8 · trang 69
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: khe đèn hẹp mà sâu quá!
 mo_ta_loi: khe đèn hẹp mà sâu quá!
 trang_thai_xu_ly: Mở

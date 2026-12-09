@@ -10,7 +10,8 @@ hang_muc:
 - vach
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["501"]
+loai_ban_ve: [fur-roi]
 vi_tri: 8364 · F25-GYM-501 · trang 17
 muc: CS
 vai: KTV
@@ -18,6 +19,7 @@ nhom: Theo loại tờ
 bo_nao: qc-ban-ve-ttta
 dang_loi: san.diem-duoi-ron-gach
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: phía vệ sinh có lớp gạch ốp vách!
 mo_ta_loi: phía vệ sinh có lớp gạch ốp vách!
 trang_thai_xu_ly: Mở

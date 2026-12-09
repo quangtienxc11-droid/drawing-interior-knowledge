@@ -10,7 +10,8 @@ hang_muc:
 - hien-trang
 giai_doan:
 - DD
-ma_to: []
+ma_to: ["102.1"]
+loai_ban_ve: [mat-bang]
 vi_tri: 8348 · B1.A.102.1 · trang 6
 muc: CS
 vai: KTS
@@ -18,6 +19,7 @@ nhom: Đối chiếu chéo
 bo_nao: qc-ban-ve-ttta
 dang_loi: kientruc.lech-mb-kien-truc
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: 'đồng bộ: hiện trạng/hiện hữa hoặc kiến trúc!'
 mo_ta_loi: 'đồng bộ: hiện trạng/hiện hữa hoặc kiến trúc!'
 trang_thai_xu_ly: Mở

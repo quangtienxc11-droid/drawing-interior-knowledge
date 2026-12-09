@@ -11,7 +11,8 @@ hang_muc:
 - fur-roi
 giai_doan:
 - CD
-ma_to: []
+ma_to: ["302.2"]
+loai_ban_ve: [chi-tiet]
 vi_tri: 8364 · F6-HL-302.2 · trang 26
 muc: CS
 vai: KTS
@@ -19,6 +20,7 @@ nhom: Theo loại tờ
 bo_nao: ai-giacong
 dang_loi: giacong.lien-ket-gia-co
 kiem_tu_dong: can-ai
+kiem_bang: ai
 noi_dung_goc: "phần này có bảng điện, \n\nốp phải có xương!"
 mo_ta_loi: phần này có bảng điện, ốp phải có xương!
 trang_thai_xu_ly: Mở

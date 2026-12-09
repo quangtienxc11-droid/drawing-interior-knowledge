@@ -14,7 +14,9 @@ vi_tri: 8300 · tờ ? · trang 42
 muc: LR
 vai: KTS
 bo_nao: qc-ban-ve-ttta
+dang_loi: khac.chua-phan-loai
 kiem_tu_dong: thu-cong
+kiem_bang: nguoi
 noi_dung_goc: bản vẽ này sắp xếp trước bản vẽ MB vách và cửa!
 mo_ta_loi: bản vẽ này sắp xếp trước bản vẽ MB vách và cửa!
 trang_thai_xu_ly: Mở
