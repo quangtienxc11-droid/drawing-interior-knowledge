@@ -11,3 +11,4 @@ Thumbs.db
 *.dwl
 *.dwl2
 dist/
+dist-viewer/

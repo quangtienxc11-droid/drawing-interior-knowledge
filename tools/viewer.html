@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sổ tay lỗi bản vẽ</title>
+<meta name="claude:search" content="Trang tra cứu kho tri thức QC bản vẽ nội thất: bài học rút từ comment kiểm tra bản vẽ, điều khoản tiêu chuẩn và toàn bộ comment gốc. Người xem lọc theo bộ môn, giai đoạn, mức độ, tìm theo chữ và xem ảnh cắt vùng lỗi có markup đỏ. Trình bày như một sổ tay kiểm bản vẽ với thanh xếp hạng lỗi hay gặp.">
+<style>
+/* VOICE work: sổ tay kỹ thuật nội bộ, gọn, chính xác
+   IDEA tờ bản vẽ đã được QLTK markup đỏ: khung tên, nét mảnh, mây đỏ đánh dấu lỗi
+   PICTURE bảng xếp hạng lỗi QLTK nhắc nhiều nhất (thanh ngang theo số comment, màu theo mức) + ảnh markup trên từng thẻ
+   COLOUR giấy trắng, mực #15181c, đỏ markup #d62828, màu mức NT/CS/LR/KN/NP như tool QC
+   TYPE Times New Roman (quy định của người dùng), fallback Tinos, Liberation Serif
+   LAYOUT laptop: tiêu đề + số liệu trên, xếp hạng toàn chiều rộng, bộ lọc một hàng, lưới thẻ 3 cột; điện thoại: một cột */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#15181c,#e8e6e1);--mut:light-dark(#5b6168,#a3a7ad);--rule:light-dark(#d9dcdf,#2c3036);--pan:light-dark(#f4f5f6,#1b1e22);--red:#d62828;--NT:#d62828;--CS:#e8792b;--LR:#2f6fb5;--KN:#2e9a5b;--NP:#8a9097}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Times New Roman",Tinos,"Liberation Serif",Times,serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.5vw,48px);line-height:1.05;letter-spacing:-.01em;margin:0;font-weight:700;text-wrap:balance}
+h2{font-size:24px;margin:0 0 12px;line-height:1.15}
+h3{font-size:19px;margin:0;line-height:1.25}
+a{color:inherit}
+.head{border-bottom:2px solid var(--ink)}
+.top{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between}
+.figs{display:flex;flex-wrap:wrap;gap:6px 28px}
+.figs b{display:block;font-size:30px;line-height:1}
+.figs span{color:var(--mut);font-size:14px}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:18px}
+nav a{padding:9px 14px;text-decoration:none;border:1px solid var(--rule);border-bottom:0;font-size:16px;min-height:44px;display:flex;align-items:center}
+nav a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rank{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin-top:4px}
+.row{display:grid;grid-template-columns:minmax(0,22em) minmax(0,1fr) 3.5em;gap:12px;align-items:center;cursor:pointer;background:none;border:0;padding:3px 0;color:inherit;font:inherit;text-align:left}
+.row:hover .lbl{text-decoration:underline}
+.lbl{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:18px;background:var(--pan)}
+.bar i{display:block;height:100%}
+.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mut);margin-top:10px}
+.legend s{display:inline-block;width:12px;height:12px;margin-right:5px;vertical-align:-1px;text-decoration:none}
+.filt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:22px 0 18px}
+input,select{font:inherit;font-size:16px;padding:9px 10px;min-height:44px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
+input[type=search]{flex:1 1 220px}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:1px}
+.cnt{color:var(--mut);font-size:15px;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{border:1px solid var(--rule);display:flex;flex-direction:column;background:var(--bg)}
+.card:target{outline:2px solid var(--red)}
+.shot{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border-bottom:1px solid var(--rule)}
+.shot img{width:100%;height:150px;object-fit:cover;object-position:center;background:#fff;display:block}
+.shot img:only-child{grid-column:1/-1}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:5px;font-size:13px}
+.chip{border:1px solid var(--rule);padding:1px 7px;white-space:nowrap}
+.sev{color:#fff;border:0}
+.id{color:var(--mut);font-size:14px}
+.fix{border-left:3px solid var(--KN);padding-left:10px}
+.fix b{font-size:14px;color:var(--mut);font-weight:400;display:block}
+.meta{font-size:14px;color:var(--mut);margin-top:auto}
+details{font-size:15px}
+summary{cursor:pointer;min-height:32px;display:flex;align-items:center;color:var(--LR)}
+details ul{margin:6px 0 0;padding-left:18px}
+details li{margin-bottom:4px}
+.q{color:var(--mut)}
+.empty{padding:40px 0;color:var(--mut)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:700;border-bottom:2px solid var(--ink)}
+.pager{display:flex;gap:8px;align-items:center;margin-top:14px}
+button{font:inherit;font-size:16px;min-height:44px;padding:8px 14px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.how section{border-top:3px solid var(--ink);padding-top:12px}
+.how ol{padding-left:20px;margin:8px 0}
+code{font-family:"Courier New",monospace;font-size:15px;background:var(--pan);padding:1px 4px;overflow-wrap:anywhere}
+pre{background:var(--pan);padding:12px;overflow-x:auto;font-size:14px}
+.note{font-size:14px;color:var(--mut)}
+[hidden]{display:none!important}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr) 3em}.row .bar{grid-column:1/-1;grid-row:2}.lbl{white-space:normal}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l) ": ";color:var(--mut)}}
+</style>
+</head>
+<body>
+<header class="band head"><div class="wrap">
+  <div class="top">
+    <div><h1>Sổ tay lỗi bản vẽ TTTA</h1><p class="note" id="sub" style="margin:8px 0 0">Đang tải dữ liệu kho tri thức…</p></div>
+    <div class="figs" id="figs"></div>
+  </div>
+  <nav id="nav">
+    <a href="#bai-hoc">Bài học</a><a href="#tieu-chuan">Tiêu chuẩn &amp; checklist</a><a href="#comment">Comment gốc</a><a href="#phan-hoi">Phản hồi tool</a><a href="#cach-dung">Cách dùng</a>
+  </nav>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <section id="v-bai-hoc">
+    <h2>Lỗi QLTK nhắc nhiều nhất</h2>
+    <div class="rank" id="rank"></div>
+    <div class="legend" id="legend"></div>
+    <div class="filt">
+      <input type="search" id="q" placeholder="Tìm: hatch, khóa tủ, cầu thang, 305…" aria-label="Tìm bài học">
+      <select id="fMon" aria-label="Bộ môn"></select>
+      <select id="fGd" aria-label="Giai đoạn"></select>
+      <select id="fMuc" aria-label="Mức"></select>
+      <select id="fNao" aria-label="Bộ não"></select>
+      <span class="cnt" id="cnt"></span>
+    </div>
+    <div class="grid" id="cards"></div>
+  </section>
+
+  <section id="v-tieu-chuan" hidden>
+    <h2>Điều khoản tiêu chuẩn và mục checklist</h2>
+    <p class="note">Điều khoản Sổ tay DES-03-13 / PL01 / PL02 đã nhập vào kho, gồm các điều chưa thành luật trong rules.yaml (nguồn ② của cổng kiểm).</p>
+    <div class="grid" id="stds"></div>
+  </section>
+
+  <section id="v-comment" hidden>
+    <h2>Comment gốc của QLTK</h2>
+    <div class="filt" style="margin-top:0">
+      <input type="search" id="cq" placeholder="Tìm trong comment…" aria-label="Tìm comment">
+      <select id="cDa" aria-label="Dự án"></select>
+      <select id="cDl" aria-label="Chủ đề"></select>
+      <span class="cnt" id="ccnt"></span>
+    </div>
+    <div class="scroll"><table class="stack"><thead><tr><th>ID</th><th>Comment</th><th>Dự án</th><th>Vị trí</th><th>Chủ đề</th><th>Người</th></tr></thead><tbody id="ctb"></tbody></table></div>
+    <div class="pager"><button id="prev" type="button">Trước</button><span id="pg" class="note"></span><button id="next" type="button">Sau</button></div>
+  </section>
+
+  <section id="v-phan-hoi" hidden>
+    <h2>Phản hồi của người QC trên tool</h2>
+    <p class="note">Đánh giá phát hiện của luật cứng trong add-in Open PDF Studio. Nhiều "Không phải lỗi" hoặc "Sai mức" ở một luật là dấu hiệu cần sửa ngưỡng hoặc mức trong rules.yaml.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Luật</th><th>Phát hiện</th><th>Vị trí</th><th>Đánh giá</th><th>Mức</th></tr></thead><tbody id="ptb"></tbody></table></div>
+  </section>
+
+  <section id="v-cach-dung" hidden>
+    <h2>Dùng kho tri thức này thế nào</h2>
+    <div class="how">
+      <section><h3>Đội vẽ (KTS, KTV) trước khi trình</h3><ol>
+        <li>Mở tab <b>Bài học</b>, lọc đúng giai đoạn sắp trình (SD, DD, CD) và bộ môn.</li>
+        <li>Đọc phần <b>Cách làm đúng</b> và xem ảnh markup của từng lỗi.</li>
+        <li>Tự rà bộ bản vẽ theo các bài học có mức Nghiêm trọng và Cần sửa trước.</li>
+        <li>Gõ từ khoá (vd "khóa", "hatch", "phễu") để tìm nhanh khi đang vẽ hạng mục đó.</li></ol></section>
+      <section><h3>Người QC, QLTK khi kiểm</h3><ol>
+        <li>Dùng bài học làm căn cứ comment: trích ID (vd LL-0016) để đội vẽ tra lại.</li>
+        <li>Tab <b>Comment gốc</b>: tìm xem lỗi này đã comment ở dự án nào, lúc nào.</li>
+        <li>Lỗi mới chưa có bài học: báo BIM Manager để thêm chủ đề.</li></ol></section>
+      <section><h3>Tool QC và các skill AI</h3><ol>
+        <li>Bài học đã duyệt được xuất thành ví dụ cho bộ não AI (<code>kb.py examples</code>).</li>
+        <li>Dạng lỗi lặp ở nhiều dự án được gửi skill qc-rut-luat để viết luật cứng (<code>kb.py candidates</code>).</li>
+        <li>Mỗi lần merge vào main, GitHub tạo Release <code>kb.zip</code> cho tool.</li></ol></section>
+      <section><h3>Thêm và duyệt tri thức</h3><ol>
+        <li>Gom PDF comment vào <code>TTTA_KhoTriThuc_Nguon\01_Comment_QLTK\&lt;MSCT&gt;</code>.</li>
+        <li>Chạy trích và nhập:</li></ol>
+<pre>python tools/pdf_comments.py *.pdf --msct 8436 --anh
+python tools/kb.py import-comments raw/_trich/*.jsonl
+python tools/kb.py duyet LL-0003 LL-0004
+python tools/kb.py index</pre>
+        <p class="note">Hoặc nhắn Claude trong project "Drawing Interior Knowledge" để làm hộ.</p></section>
+    </div>
+  </section>
+</div></main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NAO={'luat-cung':'Luật cứng','ai-vatlieu':'AI Vật liệu','ai-pccc':'AI PCCC','ai-giacong':'AI Gia công','ai-y-do':'AI Ý đồ','qc-ban-ve-ttta':'Người/AI QC'};
+const DG={dung:'Đúng',sai_muc:'Sai mức',sai_vi_tri:'Sai vị trí',khong_phai_loi:'Không phải lỗi'};
+let D=null,cPage=0;const PER=50;
+const opt=(el,label,vals,names)=>{el.innerHTML=`<option value="">${esc(label)}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(names?names[v]||v:v)}</option>`).join('')};
+const uniq=a=>[...new Set(a)].filter(Boolean).sort();
+const sev=m=>`<span class="chip sev" style="background:var(--${esc(m)})">${esc(D.muc[m]||m)}</span>`;
+const norm=s=>String(s||'').toLowerCase();
+
+function cardHTML(x){
+  const imgs=(x.anh||[]).map(p=>`<img src="${esc(p)}" alt="Ảnh markup ${esc(x.id)}" loading="lazy">`).join('');
+  const quotes=D.comments.filter(c=>c[4]&&c[4]===x.dang_loi).slice(0,8).map(c=>`<li>"${esc(c[1])}" <span class="q">(${esc(c[3])})</span></li>`).join('');
+  const da=(x.du_an||[]).map(([k,v])=>`${esc(k)} (${v})`).join(', ');
+  return `<article class="card" id="${esc(x.id)}">${imgs?`<div class="shot">${imgs}</div>`:''}<div class="body">
+    <div class="chips">${sev(x.muc)}${(x.giai_doan||[]).map(g=>`<span class="chip">${esc(g)}</span>`).join('')}<span class="chip">${esc(NAO[x.bo_nao]||x.bo_nao)}</span>${x.trang_thai==='da-duyet'?'<span class="chip" style="border-color:var(--KN)">Đã duyệt</span>':'<span class="chip">Nháp</span>'}</div>
+    <h3>${esc(x.tieu_de)}</h3>
+    ${x.mo_ta_loi?`<div>${esc(x.mo_ta_loi)}</div>`:''}
+    ${x.cach_sua?`<div class="fix"><b>Cách làm đúng</b>${esc(x.cach_sua)}</div>`:''}
+    ${x.trich_dan?`<details><summary>Trích văn bản</summary><p>${esc(x.trich_dan)}</p></details>`:''}
+    ${quotes?`<details><summary>Comment QLTK (${x.dem||0})</summary><ul>${quotes}</ul></details>`:''}
+    <div class="meta"><span class="id">${esc(x.id)}</span>${x.vai?` · xử lý: ${esc(x.vai)}`:''}${da?` · ${da}`:''}${(x.can_cu||[]).length?`<br>Căn cứ: ${esc(x.can_cu.join('; '))}`:''}${(x.luat_lien_quan||[]).length?` · Luật ${esc(x.luat_lien_quan.join(', '))}`:''}</div>
+  </div></article>`;
+}
+
+function renderLessons(){
+  const q=norm($('#q').value),mon=$('#fMon').value,gd=$('#fGd').value,muc=$('#fMuc').value,nao=$('#fNao').value;
+  const L=D.items.filter(x=>x.loai==='lesson').filter(x=>(!mon||(x.bo_mon||[]).includes(mon))&&(!gd||(x.giai_doan||[]).includes(gd))&&(!muc||x.muc===muc)&&(!nao||x.bo_nao===nao)&&(!q||norm([x.id,x.tieu_de,x.mo_ta_loi,x.cach_sua,(x.hang_muc||[]).join(' '),(x.ma_to||[]).join(' ')].join(' ')).includes(q)||D.comments.some(c=>c[4]===x.dang_loi&&norm(c[1]).includes(q))));
+  L.sort((a,b)=>(b.dem||0)-(a.dem||0));
+  $('#cnt').textContent=`${L.length} bài học`;
+  $('#cards').innerHTML=L.length?L.map(cardHTML).join(''):'<p class="empty">Không có bài học khớp bộ lọc.</p>';
+}
+
+function renderRank(){
+  const L=D.items.filter(x=>x.loai==='lesson'&&x.dem).sort((a,b)=>b.dem-a.dem).slice(0,12);
+  const mx=Math.max(...L.map(x=>x.dem),1);
+  $('#rank').innerHTML=L.map(x=>`<button class="row" type="button" data-id="${esc(x.id)}"><span class="lbl">${esc(x.tieu_de)}</span><span class="bar"><i style="width:${(x.dem/mx*100).toFixed(1)}%;background:var(--${esc(x.muc)})"></i></span><span class="num">${x.dem}</span></button>`).join('');
+  $('#legend').innerHTML=Object.entries(D.muc).map(([k,v])=>`<span><s style="background:var(--${k})"></s>${esc(v)}</span>`).join('')+'<span>Số = số comment QLTK cùng dạng lỗi</span>';
+  $('#rank').addEventListener('click',e=>{const b=e.target.closest('.row');if(!b)return;['#q','#fMon','#fGd','#fMuc','#fNao'].forEach(s=>$(s).value='');renderLessons();const el=document.getElementById(b.dataset.id);if(el)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});
+}
+
+function renderStd(){
+  const S=D.items.filter(x=>x.loai==='tieu-chuan'||x.loai==='checklist');
+  $('#stds').innerHTML=S.map(cardHTML).join('')||'<p class="empty">Chưa có.</p>';
+}
+
+function renderComments(){
+  const q=norm($('#cq').value),da=$('#cDa').value,dl=$('#cDl').value;
+  const C=D.comments.filter(c=>(!da||c[2]===da)&&(!dl||(dl==='-'?!c[4]:c[4]===dl))&&(!q||norm(c[1]+' '+c[3]).includes(q)));
+  const pages=Math.max(1,Math.ceil(C.length/PER));cPage=Math.min(cPage,pages-1);
+  $('#ccnt').textContent=`${C.length} comment`;
+  $('#ctb').innerHTML=C.slice(cPage*PER,cPage*PER+PER).map(c=>`<tr><td data-l="ID">${esc(c[0])}</td><td data-l="Comment">${esc(c[1])}</td><td data-l="Dự án">${esc(c[2])}</td><td data-l="Vị trí">${esc(c[3])}</td><td data-l="Chủ đề">${esc(c[4]||'—')}</td><td data-l="Người">${esc(c[5])}</td></tr>`).join('')||'<tr><td colspan="6" class="empty">Không có comment khớp.</td></tr>';
+  $('#pg').textContent=`Trang ${cPage+1}/${pages}`;$('#prev').disabled=cPage===0;$('#next').disabled=cPage>=pages-1;
+}
+
+function renderPh(){
+  const P=D.items.filter(x=>x.loai==='phan-hoi-qc');
+  $('#ptb').innerHTML=P.map(x=>`<tr><td data-l="Luật">${esc((x.luat_lien_quan||[]).join(', '))}</td><td data-l="Phát hiện">${esc(x.mo_ta_loi)}</td><td data-l="Vị trí">${esc(x.vi_tri)}</td><td data-l="Đánh giá">${esc(DG[x.danh_gia]||x.danh_gia)}</td><td data-l="Mức">${esc(x.muc)}</td></tr>`).join('')||'<tr><td colspan="5" class="empty">Chưa có.</td></tr>';
+}
+
+const VIEWS=['bai-hoc','tieu-chuan','comment','phan-hoi','cach-dung'];
+function route(){
+  let h=location.hash.slice(1);let card=null;
+  if(!VIEWS.includes(h)){if(h&&document.getElementById(h))card=h;h='bai-hoc';}
+  VIEWS.forEach(v=>{$('#v-'+v).hidden=v!==h});
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+  if(card)document.getElementById(card).scrollIntoView();
+}
+
+function init(d){
+  D=d;
+  const L=D.items.filter(x=>x.loai==='lesson');
+  const da=uniq(D.comments.map(c=>c[2]));
+  $('#figs').innerHTML=[[L.length,'bài học'],[D.comments.length,'comment QLTK'],[da.length,'dự án'],[D.items.filter(x=>x.loai==='tieu-chuan').length,'điều tiêu chuẩn']].map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join('');
+  $('#sub').textContent=`Rút từ comment QLTK các dự án ${da.join(', ')}. Đối chiếu rules.yaml ${D.rules.phien_ban||''} (${D.rules.so_luat} luật, ${D.rules.cho} chờ dữ liệu). Bản ghi "Nháp" chưa được BIM Manager duyệt.`;
+  opt($('#fMon'),'Mọi bộ môn',uniq(L.flatMap(x=>x.bo_mon||[])));
+  opt($('#fGd'),'Mọi giai đoạn',['SD','DD','CD']);
+  opt($('#fMuc'),'Mọi mức',Object.keys(D.muc),D.muc);
+  opt($('#fNao'),'Mọi bộ não',uniq(L.map(x=>x.bo_nao)),NAO);
+  opt($('#cDa'),'Mọi dự án',da);
+  opt($('#cDl'),'Mọi chủ đề',uniq(D.comments.map(c=>c[4])));
+  $('#cDl').insertAdjacentHTML('beforeend','<option value="-">Chưa gắn chủ đề</option>');
+  ['#q','#fMon','#fGd','#fMuc','#fNao'].forEach(s=>$(s).addEventListener('input',renderLessons));
+  ['#cq','#cDa','#cDl'].forEach(s=>$(s).addEventListener('input',()=>{cPage=0;renderComments()}));
+  $('#prev').addEventListener('click',()=>{cPage--;renderComments()});
+  $('#next').addEventListener('click',()=>{cPage++;renderComments()});
+  renderRank();renderLessons();renderStd();renderComments();renderPh();route();
+  addEventListener('hashchange',route);
+}
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(init).catch(e=>{$('#sub').textContent='Không tải được data.json ('+e.message+'). Chạy tools/build_viewer.py để tạo dữ liệu.'});
+}
+</script>
+</body>
+</html>
